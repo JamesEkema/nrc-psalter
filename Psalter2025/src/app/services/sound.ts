@@ -1,6 +1,7 @@
 interface InstrumentPreset {
   readonly label: string;
   readonly harmonics: readonly number[];
+  readonly fundamentalRatio: number;
   readonly level: number;
   readonly attack: number;
   readonly sustain: number;
@@ -11,6 +12,7 @@ interface InstrumentPreset {
 export const instruments = {
   organ: {
     label: 'Organ',
+    fundamentalRatio: 1,
     harmonics: [0, 1, 0.26, 0.13, 0.06],
     level: 0.145,
     attack: 0.032,
@@ -18,8 +20,23 @@ export const instruments = {
     decay: 0.4,
     release: 0.062,
   },
+  grandOrgan: {
+    label: 'Grand church organ',
+    // The second harmonic carries the written pitch, with a 16-foot stop an octave below.
+    fundamentalRatio: 0.5,
+    harmonics: [
+      0, 0.30, 1, 0.05, 0.65, 0.035, 0.34, 0.02, 0.32,
+      0.015, 0.14, 0.012, 0.10, 0.008, 0.07, 0.005, 0.045,
+    ],
+    level: 0.17,
+    attack: 0.051,
+    sustain: 0.96,
+    decay: 0.53,
+    release: 0.105,
+  },
   piano: {
     label: 'Soft piano',
+    fundamentalRatio: 1,
     harmonics: [0, 1, 0.64, 0.28, 0.20, 0.13, 0.08, 0.045, 0.028],
     level: 0.23,
     attack: 0.007,
@@ -29,6 +46,7 @@ export const instruments = {
   },
   strings: {
     label: 'Soft strings',
+    fundamentalRatio: 1,
     harmonics: [0, 1, 0.54, 0.40, 0.26, 0.19, 0.13, 0.1, 0.08, 0.055],
     level: 0.145,
     attack: 0.11,

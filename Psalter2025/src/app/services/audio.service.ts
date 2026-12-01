@@ -156,7 +156,7 @@ export class AudioService {
       const oscillator = context.createOscillator();
       const envelope = context.createGain();
       oscillator.setPeriodicWave(wave);
-      oscillator.frequency.value = 440 * 2 ** ((note.pitch - 69) / 12);
+      oscillator.frequency.value = 440 * 2 ** ((note.pitch - 69) / 12) * preset.fundamentalRatio;
       oscillator.connect(envelope);
       envelope.connect(input);
       envelope.gain.setValueAtTime(0, start);

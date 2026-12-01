@@ -66,7 +66,7 @@ h2 { font: 620 clamp(1.62rem, 3.6vw, 2.38rem)/1.14 var(--heading); margin-top: 6
 .range-control input::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; border: 1px solid white; background: var(--green); }
 .sound-row {
   display: grid;
-  grid-template-columns: minmax(112px, 176px) minmax(0, 1fr);
+  grid-template-columns: minmax(180px, 208px) minmax(0, 1fr);
   align-items: end;
   gap: 20px;
   border-top: 1px solid #e1e6db;
@@ -94,11 +94,15 @@ h2 { font: 620 clamp(1.62rem, 3.6vw, 2.38rem)/1.14 var(--heading); margin-top: 6
   .reader-tabs { padding-inline: 16px; }
   .score-panel { margin: 13px; padding-inline: 9px; }
   .player { padding-inline: 13px; }
-  .sound-row { grid-template-columns: minmax(132px, 1fr) minmax(0, 1fr); }
+  .sound-row { grid-template-columns: minmax(196px, 1fr) minmax(0, 1fr); }
   .lyrics { columns: 1; margin-inline: 10px; }
 }
 @media (max-width: 395px) {
   .key { grid-column: 2; }
   .player-row { grid-template-columns: 114px minmax(0, 1fr); align-items: center; }
   .play { grid-row: span 2; align-self: start; }
+}
+
+@media (max-width: 355px) {
+  .sound-row { grid-template-columns: minmax(0, 1fr); }
 }
