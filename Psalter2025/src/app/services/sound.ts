@@ -1,0 +1,71 @@
+interface InstrumentPreset {
+  readonly label: string;
+  readonly harmonics: readonly number[];
+  readonly level: number;
+  readonly attack: number;
+  readonly sustain: number;
+  readonly decay: number;
+  readonly release: number;
+}
+
+export const instruments = {
+  organ: {
+    label: 'Organ',
+    harmonics: [0, 1, 0.26, 0.13, 0.06],
+    level: 0.145,
+    attack: 0.032,
+    sustain: 0.95,
+    decay: 0.4,
+    release: 0.062,
+  },
+  piano: {
+    label: 'Soft piano',
+    harmonics: [0, 1, 0.64, 0.28, 0.20, 0.13, 0.08, 0.045, 0.028],
+    level: 0.23,
+    attack: 0.007,
+    sustain: 0.08,
+    decay: 0.24,
+    release: 0.13,
+  },
+  strings: {
+    label: 'Soft strings',
+    harmonics: [0, 1, 0.54, 0.40, 0.26, 0.19, 0.13, 0.1, 0.08, 0.055],
+    level: 0.145,
+    attack: 0.11,
+    sustain: 0.89,
+    decay: 0.48,
+    release: 0.17,
+  },
+} as const satisfies Record<string, InstrumentPreset>;
+
+export type Instrument = keyof typeof instruments;
+export const instrumentOptions = Object.keys(instruments) as Instrument[];
+
+export function isInstrument(value: string | null): value is Instrument {
+  return value !== null && Object.hasOwn(instruments, value);
+}
+
+export const roomTailSeconds = 1.65;
+
+export function createRoomImpulse(context: AudioContext): AudioBuffer {
+  const sampleRate = context.sampleRate;
+  const impulse = context.createBuffer(2, Math.ceil(sampleRate * roomTailSeconds), sampleRate);
+  let random = 47;
+  for (let channel = 0; channel < impulse.numberOfChannels; channel++) {
+    const samples = impulse.getChannelData(channel);
+    const diffusionStart = Math.round(sampleRate * (0.024 + channel * 0.006));
+    let smoothed = 0;
+    for (let sample = diffusionStart; sample < samples.length; sample++) {
+      // Seeded, low-pass noise keeps the same short, warm room on each device.
+      random = (Math.imul(random, 1664525) + 1013904223) >>> 0;
+      smoothed = 0.68 * smoothed + 0.32 * (random / 0x80000000 - 1);
+      const time = (sample - diffusionStart) / sampleRate;
+      samples[sample] = smoothed * Math.min(1, time / 0.025) * Math.exp(-5.5 * time);
+    }
+    const reflections = [0.013, 0.023, 0.041, 0.061];
+    for (const [index, delay] of reflections.entries()) {
+      samples[Math.round((delay + channel * 0.004) * sampleRate)] += 0.55 / (index + 1);
+    }
+  }
+  return impulse;
+}

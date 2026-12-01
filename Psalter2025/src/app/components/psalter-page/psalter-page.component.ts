@@ -3,6 +3,7 @@ import { renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { readVerse } from '../../services/notation';
 import { Psalter, scanUrl } from '../../services/psalter.service';
+import { instrumentOptions, instruments } from '../../services/sound';
 
 @Component({
   selector: 'app-psalter-page',
@@ -13,6 +14,8 @@ import { Psalter, scanUrl } from '../../services/psalter.service';
 export class PsalterPageComponent {
   readonly psalter = input.required<Psalter>();
   readonly audio = inject(AudioService);
+  readonly instruments = instruments;
+  readonly instrumentOptions = instrumentOptions;
   readonly tab = signal<'score' | 'lyrics'>('score');
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
@@ -89,6 +92,14 @@ export class PsalterPageComponent {
   changeTempo(event: Event): void {
     this.bpm.set((event.target as HTMLInputElement).valueAsNumber);
     this.audio.update(this.music(), this.bpm());
+  }
+
+  changeInstrument(event: Event): void {
+    this.audio.setInstrument((event.target as HTMLSelectElement).value, this.music(), this.bpm());
+  }
+
+  changeReverb(event: Event): void {
+    this.audio.setReverb((event.target as HTMLInputElement).valueAsNumber);
   }
 
   togglePlayback(): void {

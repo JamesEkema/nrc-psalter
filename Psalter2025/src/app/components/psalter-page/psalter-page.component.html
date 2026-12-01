@@ -16,6 +16,56 @@
     </button>
   </div>
 
+  <section class="player" aria-label="Verse playback">
+    <div class="player-row">
+      <button class="play" type="button" (click)="togglePlayback()">
+        @if (audio.playing()) {
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
+          Stop verse
+        } @else {
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
+          Play verse
+        }
+      </button>
+
+      <label class="tempo range-control">
+        <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
+        <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
+          [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100" (input)="changeTempo($event)">
+      </label>
+
+      <label class="key select-control">
+        <span class="control-title">Key <strong>{{ music().key }}</strong></span>
+        <select aria-label="Transpose key" (change)="changeKey($event)">
+          @for (shift of shifts; track shift) {
+            <option [value]="shift" [selected]="shift === transposition()">{{ shift === 0 ? 'Original' : shift > 0 ? '+' + shift : '−' + (-shift) }}</option>
+          }
+        </select>
+      </label>
+    </div>
+    <div class="sound-row">
+      <label class="select-control">
+        <span class="control-title">Instrument</span>
+        <select aria-label="Instrument" (change)="changeInstrument($event)">
+          @for (instrument of instrumentOptions; track instrument) {
+            <option [value]="instrument" [selected]="instrument === audio.instrument()">{{ instruments[instrument].label }}</option>
+          }
+        </select>
+      </label>
+
+      <label class="range-control">
+        <span class="control-title">Reverb <strong>{{ audio.reverb() ? audio.reverb() + '%' : 'Off' }}</strong></span>
+        <input aria-label="Reverb amount" type="range" min="0" max="100" step="1"
+          [value]="audio.reverb()" [style.--fill.%]="audio.reverb()"
+          [attr.aria-valuetext]="audio.reverb() ? audio.reverb() + ' percent' : 'Off'" (input)="changeReverb($event)">
+      </label>
+    </div>
+    @if (audio.error()) {
+      <p class="audio-error" role="alert">{{ audio.error() }}</p>
+    }
+    <div class="playback-progress" aria-hidden="true"><div [style.width.%]="progress() * 100"></div></div>
+  </section>
+
   @if (tab() === 'score') {
     <section class="score-panel" aria-label="Score">
       <div class="score-caption">
@@ -32,37 +82,4 @@
       }
     </ol>
   }
-
-  <section class="player" aria-label="Verse playback">
-    <div class="player-row">
-      <button class="play" type="button" (click)="togglePlayback()">
-        @if (audio.playing()) {
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
-          Stop verse
-        } @else {
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
-          Play verse
-        }
-      </button>
-
-      <label class="tempo">
-        <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
-        <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
-          [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100" (input)="changeTempo($event)">
-      </label>
-
-      <label class="key">
-        <span class="control-title">Key <strong>{{ music().key }}</strong></span>
-        <select aria-label="Transpose key" (change)="changeKey($event)">
-          @for (shift of shifts; track shift) {
-            <option [value]="shift" [selected]="shift === transposition()">{{ shift === 0 ? 'Original' : shift > 0 ? '+' + shift : '−' + (-shift) }}</option>
-          }
-        </select>
-      </label>
-    </div>
-    @if (audio.error()) {
-      <p class="audio-error" role="alert">{{ audio.error() }}</p>
-    }
-    <div class="playback-progress" aria-hidden="true"><div [style.width.%]="progress() * 100"></div></div>
-  </section>
 </article>

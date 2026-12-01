@@ -1,6 +1,6 @@
 # NRC Psalter demo
 
-An installable Angular 21 practice app with two selections from the 1912 Psalter. Search by selection number, title, tune, or lyrics. Read the score or all five stanzas, play the four-part harmony for one verse, and change its tempo or key.
+An installable Angular 21 practice app with two selections from the 1912 Psalter. Search by selection number, title, tune, or lyrics. Read the score or all five stanzas, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Soft piano, or Soft strings and adjust the amount of room reverb while a verse plays.
 
 ## Run in Codex Cloud or on your computer
 
@@ -17,7 +17,7 @@ npm run build
 python3 -m http.server 3000 --bind 0.0.0.0 --directory dist/browser
 ```
 
-Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for the other selection and play its harmony. The service worker prefetches the entire two-selection demo. The catalog and editable ABC notation are bundled with the app, and Web Audio synthesizes playback on the device. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
+Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for the other selection and play its harmony. The service worker prefetches the entire two-selection demo. The catalog and editable ABC notation are bundled with the app, and Web Audio synthesizes the instruments and room reverb on the device. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
 
 ## Source and credits
 
