@@ -23,20 +23,17 @@ export class PsalterPageComponent {
   readonly progress = computed(() => Math.min(1, this.audio.position() / this.music().duration));
 
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
-  private drawnNotes: Element[] = [];
-  private activeNote?: Element;
+  private readonly drawnNotes = new Map<number, SVGElement>();
+  private activeNotes = new Set<SVGElement>();
 
   constructor() {
     effect(() => {
       const score = this.score()?.nativeElement;
-      if (!score) {
-        this.drawnNotes = [];
-        this.activeNote = undefined;
-        return;
-      }
+      this.drawnNotes.clear();
+      if (!score) return;
 
       const music = this.music();
-      renderAbc(score, music.abc, {
+      const [engraved] = renderAbc(score, music.abc, {
         responsive: 'resize',
         staffwidth: this.compact() ? 385 : 660,
         paddingleft: 5,
@@ -45,12 +42,13 @@ export class PsalterPageComponent {
         paddingbottom: 7,
         add_classes: true,
         minPadding: 6,
-        ariaLabel: `${this.psalter().tune}, in ${music.key} major, melody with the first stanza`,
+        ariaLabel: `${this.psalter().tune}, in ${music.key} major, four-part harmony with the first stanza`,
         foregroundColor: '#292c25',
         format: { vocalfont: 'Georgia 12' },
       });
-      this.drawnNotes = Array.from(score.querySelectorAll('.abcjs-note'));
-      this.activeNote = undefined;
+      for (const { absEl, svgEl } of engraved.getSelectableArray()) {
+        if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
+      }
     });
 
     effect(() => {
@@ -59,12 +57,22 @@ export class PsalterPageComponent {
       const playing = this.audio.playing();
       this.score();
 
-      const index = playing ? notes.findIndex(note => position >= note.start && position < note.start + note.duration) : -1;
-      const active = this.drawnNotes[index];
-      if (active === this.activeNote) return;
-      this.activeNote?.classList.remove('is-playing');
-      active?.classList.add('is-playing');
-      this.activeNote = active;
+      const active = new Set<SVGElement>();
+      if (playing) {
+        for (const note of notes) {
+          if (position < note.start || position >= note.start + note.duration) continue;
+          const element = this.drawnNotes.get(note.startChar);
+          if (element) active.add(element);
+        }
+      }
+
+      for (const element of this.activeNotes) {
+        if (!active.has(element)) element.classList.remove('is-playing');
+      }
+      for (const element of active) {
+        if (!this.activeNotes.has(element)) element.classList.add('is-playing');
+      }
+      this.activeNotes = active;
     });
   }
 

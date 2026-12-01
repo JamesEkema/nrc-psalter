@@ -59,6 +59,8 @@ export class AudioService {
   private schedule(music: VerseMusic, bpm: number, offset: number): void {
     const context = this.context!;
     const output = context.createGain();
+    // Leave headroom when four voices sound together, including at unisons.
+    output.gain.value = 0.7;
     output.connect(context.destination);
     this.verseOutput = output;
     this.offset = offset;

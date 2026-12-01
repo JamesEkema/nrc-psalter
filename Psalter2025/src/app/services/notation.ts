@@ -1,5 +1,5 @@
 import { AudioTrackNoteItem, parseOnly, strTranspose } from 'abcjs';
-import { Psalter } from './psalter.service';
+import { Psalter, voices } from './psalter.service';
 
 export interface VerseMusic {
   readonly abc: string;
@@ -9,15 +9,28 @@ export interface VerseMusic {
 }
 
 export function readVerse(psalter: Psalter, semitones: number, compact: boolean): VerseMusic {
-  const header = `X:1\nM:${psalter.meter}\nL:1/8\nK:${psalter.key}\n`;
+  const header = [
+    'X:1',
+    '%%score { (soprano alto) (tenor bass) }',
+    `M:${psalter.meter}`,
+    'L:1/8',
+    `K:${psalter.key}`,
+    'V:soprano clef=treble stem=up',
+    'V:alto clef=treble stem=down',
+    'V:tenor clef=bass stem=up',
+    'V:bass clef=bass stem=down',
+  ];
   const groups = compact
     ? psalter.phrases.map(phrase => [phrase])
     : [psalter.phrases.slice(0, 2), psalter.phrases.slice(2)];
 
-  const originalAbc = header + groups.map(group =>
-    group.map(phrase => phrase.notes).join(' ') + '\nw: ' +
-    group.map(phrase => phrase.underlay).join(' '),
-  ).join('\n') + '\n';
+  const music = groups.flatMap(group => voices.flatMap(voice => {
+    const line = `[V:${voice}] ${group.map(phrase => phrase.notes[voice]).join(' ')}`;
+    return voice === 'soprano'
+      ? [line, 'w: ' + group.map(phrase => phrase.underlay).join(' ')]
+      : [line];
+  }));
+  const originalAbc = [...header, ...music, ''].join('\n');
 
   const original = parseOnly(originalAbc);
   const abc = semitones === 0 ? originalAbc : strTranspose(originalAbc, original, semitones);

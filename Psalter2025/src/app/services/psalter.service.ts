@@ -1,7 +1,10 @@
 import { Injectable } from '@angular/core';
 
+export const voices = ['soprano', 'alto', 'tenor', 'bass'] as const;
+export type Voice = typeof voices[number];
+
 interface Phrase {
-  readonly notes: string;
+  readonly notes: Readonly<Record<Voice, string>>;
   readonly underlay: string;
 }
 
@@ -42,10 +45,42 @@ const selections: readonly Psalter[] = [
       "The Lord will guard the righteous well,\nTheir way to Him is known;\nThe way of sinners, far from God,\nShall surely be o’erthrown.",
     ],
     phrases: [
-      { notes: 'G2 | G2 G2 G2 G2 | G3 E E2 ||', underlay: 'That man is blest who, fear-ing God,' },
-      { notes: 'E2 | A2 A2 G2 F2 | B6 |', underlay: 'From sin re-strains his feet,' },
-      { notes: 'B2 | B2 B2 c2 G2 | B2 A2 G2 ||', underlay: 'Who will not stand with wick-ed men,' },
-      { notes: 'F2 | G2 E2 E2 D2 | E6 |]', underlay: 'Who shuns the scorn-ers’ seat.' },
+      {
+        notes: {
+          soprano: 'G2 | G2 G2 G2 G2 | G3 E E2 ||',
+          alto: 'E2 | E2 E2 E2 E2 | E3 B, B,2 ||',
+          tenor: 'B,2 | B,2 B,2 B,2 B,2 | B,3 G, G,2 ||',
+          bass: 'E,2 | E,2 E,2 D,2 C,2 | B,,3 B,, B,,2 ||',
+        },
+        underlay: 'That man is blest who, fear-ing God,',
+      },
+      {
+        notes: {
+          soprano: 'E2 | A2 A2 G2 F2 | B6 |',
+          alto: 'B,2 | C2 E2 D2 D2 | E6 |',
+          tenor: 'G,2 | F,2 C2 B,2 B,2 | B,6 |',
+          bass: 'B,,2 | B,,2 B,,2 B,2 A,2 | G,6 |',
+        },
+        underlay: 'From sin re-strains his feet,',
+      },
+      {
+        notes: {
+          soprano: 'B2 | B2 B2 c2 G2 | B2 A2 G2 ||',
+          alto: 'D2 | E2 E2 ^E2 E2 | G2 F2 C2 ||',
+          tenor: 'A,2 | G,2 G,2 G,2 C2 | C2 C2 B,2 ||',
+          bass: 'F,2 | E,2 =D,2 C,2 C,2 | F,2 F,,2 G,,2 ||',
+        },
+        underlay: 'Who will not stand with wick-ed men,',
+      },
+      {
+        notes: {
+          soprano: 'F2 | G2 E2 E2 D2 | E6 |]',
+          alto: 'C2 | B,2 B,2 C2 B,2 | B,6 |]',
+          tenor: 'A,2 | E,2 G,2 A,2 A,2 | G,6 |]',
+          bass: 'A,,2 | B,,2 B,,2 B,,2 B,,2 | E,6 |]',
+        },
+        underlay: 'Who shuns the scorn-ers’ seat.',
+      },
     ],
   },
   {
@@ -67,10 +102,42 @@ const selections: readonly Psalter[] = [
       "Well the Lord will guard the righteous,\nFor their way to Him is known;\nBut the way of evildoers\nShall by Him be overthrown.",
     ],
     phrases: [
-      { notes: 'E A | c2 B2 A F | F2 E2 ||', underlay: 'Blest is he who loves God’s pre-cepts,' },
-      { notes: 'E E | F3 E A A | B4 |', underlay: 'Who from sin re-strains his feet,' },
-      { notes: 'c e | e2 c2 A A | A2 F2 ||', underlay: 'He who will not stand with sin-ners,' },
-      { notes: 'F F | E3/2 E/2 E2 B2 | A4 |]', underlay: 'He who shuns the scorn-ers’ seat.' },
+      {
+        notes: {
+          soprano: 'E A | c2 B2 A F | F2 E2 ||',
+          alto: 'C C | E2 D2 C D | D2 C2 ||',
+          tenor: 'A, A, | A,2 A,2 A, A, | A,2 A,2 ||',
+          bass: 'A,, A,, | A,,2 A,,2 A,, A,, | A,,2 A,,2 ||',
+        },
+        underlay: 'Blest is he who loves God’s pre-cepts,',
+      },
+      {
+        notes: {
+          soprano: 'E E | F3 E A A | B4 |',
+          alto: 'E E | D3 E C =D | E4 |',
+          tenor: 'A, A, | A,3 A, A, A, | G,4 |',
+          bass: 'C, C, | D,3 C, F, F, | E,4 |',
+        },
+        underlay: 'Who from sin re-strains his feet,',
+      },
+      {
+        notes: {
+          soprano: 'c e | e2 c2 A A | A2 F2 ||',
+          alto: 'E E | E2 E2 E E | F2 D2 ||',
+          tenor: 'A, C | C2 A,2 A, A, | A,2 A,2 ||',
+          bass: 'A, A, | A,2 A,2 C, C, | D,2 D,2 ||',
+        },
+        underlay: 'He who will not stand with sin-ners,',
+      },
+      {
+        notes: {
+          soprano: 'F F | E3/2 E/2 E2 B2 | A4 |]',
+          alto: 'D D | C3/2 C/2 D2 D2 | C4 |]',
+          tenor: 'A, A, | A,3/2 A,/2 B,2 G,2 | A,4 |]',
+          bass: 'D, D, | E,3/2 E,/2 E,2 E,2 | A,,4 |]',
+        },
+        underlay: 'He who shuns the scorn-ers’ seat.',
+      },
     ],
   },
 ];
