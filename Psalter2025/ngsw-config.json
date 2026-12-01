@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "demo",
+      "installMode": "prefetch",
+      "resources": {
+        "files": ["/index.html", "/manifest.webmanifest", "/*.css", "/*.js", "/icons/*.png", "/media/*.woff2", "/valley.webp"]
+      }
+    },
+    {
+      "name": "offline-status",
+      "installMode": "prefetch",
+      "resources": { "files": ["/offline-ready.txt"] }
+    }
+  ]
+}

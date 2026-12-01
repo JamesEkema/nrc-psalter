@@ -1,0 +1,77 @@
+<header class="topbar">
+  <div class="container topbar-content">
+    <a class="brand" href="./" aria-label="NRC Psalter home">
+      <img src="icons/psalter-192.png" alt="" width="36" height="36">
+      <span>NRC Psalter</span>
+    </a>
+
+    <div class="topbar-actions">
+      <span class="connection" role="status">
+        <span class="status-dot" [class.ready]="offlineReady()"></span>
+        @if (!online()) { Offline }
+        @else if (offlineReady()) { Ready offline }
+        @else { Online }
+      </span>
+      @if (!installed()) {
+        <button type="button" class="install-button" aria-label="Install app" (click)="install()" [attr.aria-expanded]="showInstallHelp()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
+          <span>Install app</span>
+        </button>
+      }
+      @if (showInstallHelp()) {
+        <div class="install-help">
+          <p>To install, open your browser’s menu and choose <strong>Add to Home Screen</strong> or <strong>Install app</strong>.</p>
+          <p>On iPhone, use Safari’s Share menu.</p>
+        </div>
+      }
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-content">
+      <p class="eyebrow">1912 COLLECTION · DEMO</p>
+      <h1 id="page-title">The Psalter</h1>
+      <p>Read, sing, and practice the psalms.</p>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <aside class="library" aria-labelledby="library-heading">
+      <h2 id="library-heading">Selections</h2>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input type="search" [formControl]="searchInput" placeholder="Search number, title, or lyrics" aria-label="Search number, title, or lyrics">
+      </label>
+      <div class="selection-list">
+        @for (entry of results(); track entry.identifier) {
+          <button class="selection" type="button" (click)="select(entry)" [class.selected]="entry === selected()"
+            [attr.aria-current]="entry === selected() ? 'true' : null">
+            <span class="selection-number">{{ entry.identifier }}</span>
+            <span class="selection-copy">
+              <span class="selection-title">{{ entry.title }}</span>
+              <span class="selection-meta">Psalm {{ entry.psalm }} · {{ entry.tune }}</span>
+            </span>
+            <svg class="selection-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+        } @empty {
+          <p class="no-results" role="status">No selections match your search.</p>
+        }
+      </div>
+      <div class="library-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M9 7h6m-6 4h6"/></svg>
+        <span>Two selections from the original <em>Psalter with Responsive Readings</em>.</span>
+      </div>
+    </aside>
+
+    @for (entry of [selected()]; track entry.identifier) {
+      <app-psalter-page [psalter]="entry"></app-psalter-page>
+    }
+  </main>
+
+  <footer>
+    <span>NRC Psalter demo · Based on <a href="https://github.com/jrvermeer/Psalter2025">Jonathan Vermeer’s Psalter2025</a></span>
+    <a href="https://archive.org/details/psalterwithrespo00unit">Original 1912 edition</a>
+  </footer>
+</div>

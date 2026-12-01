@@ -1,0 +1,68 @@
+<article id="selection" tabindex="-1" aria-labelledby="selection-title">
+  <header class="selection-header">
+    <p class="eyebrow"><span>PSALTER {{ psalter().identifier }}</span><span class="meta-dot"></span><span>PSALM {{ psalter().psalm }}</span></p>
+    <h2 id="selection-title">{{ psalter().title }}</h2>
+    <p class="tune">{{ psalter().tune }} <span>·</span> {{ psalter().composer }}</p>
+  </header>
+
+  <div class="reader-tabs" aria-label="Selection view">
+    <button type="button" [attr.aria-pressed]="tab() === 'score'" (click)="tab.set('score')">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V5l11-2v12M9 17a3 2.5 0 1 1-3-2.5A3 2.5 0 0 1 9 17Zm11-2a3 2.5 0 1 1-3-2.5A3 2.5 0 0 1 20 15ZM9 8l11-2"/></svg>
+      Score
+    </button>
+    <button type="button" [attr.aria-pressed]="tab() === 'lyrics'" (click)="tab.set('lyrics')">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 13h7m-7 3h7"/></svg>
+      Lyrics
+    </button>
+  </div>
+
+  @if (tab() === 'score') {
+    <section class="score-panel" aria-label="Score">
+      <div class="score-caption">
+        <span>Verse 1 · Melody</span>
+        <strong>{{ music().key }} major</strong>
+      </div>
+      <div class="notation" #score></div>
+      <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
+    </section>
+  } @else {
+    <ol class="lyrics" aria-label="Stanzas">
+      @for (verse of psalter().verses; track $index) {
+        <li>{{ verse }}</li>
+      }
+    </ol>
+  }
+
+  <section class="player" aria-label="Verse playback">
+    <div class="player-row">
+      <button class="play" type="button" (click)="togglePlayback()">
+        @if (audio.playing()) {
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
+          Stop verse
+        } @else {
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
+          Play verse
+        }
+      </button>
+
+      <label class="tempo">
+        <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
+        <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
+          [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100" (input)="changeTempo($event)">
+      </label>
+
+      <label class="key">
+        <span class="control-title">Key <strong>{{ music().key }}</strong></span>
+        <select aria-label="Transpose key" (change)="changeKey($event)">
+          @for (shift of shifts; track shift) {
+            <option [value]="shift" [selected]="shift === transposition()">{{ shift === 0 ? 'Original' : shift > 0 ? '+' + shift : '−' + (-shift) }}</option>
+          }
+        </select>
+      </label>
+    </div>
+    @if (audio.error()) {
+      <p class="audio-error" role="alert">{{ audio.error() }}</p>
+    }
+    <div class="playback-progress" aria-hidden="true"><div [style.width.%]="progress() * 100"></div></div>
+  </section>
+</article>

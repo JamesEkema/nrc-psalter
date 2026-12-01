@@ -1,0 +1,27 @@
+@use '@fontsource-variable/dm-sans/wght.css' as *;
+@use '@fontsource-variable/literata/wght.css' as *;
+
+:root {
+  color-scheme: light;
+  --background: #f5f4ef;
+  --paper: #fffefa;
+  --ink: #222b25;
+  --muted: #5d675e;
+  --green: #274d39;
+  --line: #dfdfd5;
+  --heading: 'Literata Variable', Georgia, serif;
+  color: var(--ink);
+  background: var(--background);
+  font-family: 'DM Sans Variable', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+a { color: var(--green); text-underline-offset: 3px; }
+p, h1, h2 { margin: 0; }
+:focus-visible { outline: 2px solid #4e745b; outline-offset: 3px; }
+button, input, select { -webkit-tap-highlight-color: transparent; }
+.eyebrow { font-size: .75rem; font-weight: 750; letter-spacing: .13em; }
+svg { display: block; }
