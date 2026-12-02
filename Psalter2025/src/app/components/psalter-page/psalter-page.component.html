@@ -57,12 +57,11 @@
         <div class="notation" #score></div>
         <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
       </section>
+      @if (psalter().verses.length > 1) {
+        <ng-container *ngTemplateOutlet="stanzas; context: { $implicit: psalter().verses.slice(1), first: 2 }"></ng-container>
+      }
     } @else {
-      <ol class="lyrics" aria-label="Stanzas">
-        @for (verse of psalter().verses; track $index) {
-          <li>{{ verse }}</li>
-        }
-      </ol>
+      <ng-container *ngTemplateOutlet="stanzas; context: { $implicit: psalter().verses, first: 1 }"></ng-container>
     }
   </div>
 
@@ -106,6 +105,14 @@
     </dialog>
   }
 </article>
+
+<ng-template #stanzas let-verses let-first="first">
+  <ol class="lyrics" [start]="first" [attr.aria-label]="first === 1 ? 'Stanzas' : 'Remaining stanzas'">
+    @for (verse of verses; track $index) {
+      <li>{{ verse }}</li>
+    }
+  </ol>
+</ng-template>
 
 <ng-template #play>
   <button class="play" type="button" (click)="togglePlayback()">
