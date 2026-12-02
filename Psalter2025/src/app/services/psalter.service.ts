@@ -21,6 +21,7 @@ export interface Psalter {
   readonly bpm: number;
   readonly printPage: number;
   readonly scanLeaf: number;
+  readonly stanzasInScore: number;
   readonly verses: readonly string[];
   readonly phrases: readonly Phrase[];
 }
@@ -39,6 +40,7 @@ const selections: readonly Psalter[] = [
     bpm: 84,
     printPage: 7,
     scanLeaf: 12,
+    stanzasInScore: 5,
     verses: [
       "That man is blest who, fearing God,\nFrom sin restrains his feet,\nWho will not stand with wicked men,\nWho shuns the scorners’ seat.",
       "Yea, blest is he who makes God’s law\nHis portion and delight,\nAnd meditates upon that law\nWith gladness day and night.",
@@ -54,7 +56,13 @@ const selections: readonly Psalter[] = [
           tenor: 'B,2 | B,2 B,2 B,2 B,2 | B,3 G, G,2 ||',
           bass: 'E,2 | E,2 E,2 D,2 C,2 | B,,3 B,, B,,2 ||',
         },
-        underlay: 'That man is blest who, fear-ing God,',
+        underlay: '1.~That man is blest who, fear-ing God,',
+        additionalUnderlay: [
+          "2.~Yea, blest is he who makes God’s law",
+          "3.~That man is nour- ished like a tree",
+          "4.~The wick- ed like the driv- en chaff",
+          "5.~The Lord will guard the right- eous well,",
+        ],
       },
       {
         notes: {
@@ -64,6 +72,12 @@ const selections: readonly Psalter[] = [
           bass: 'B,,2 | B,,2 B,,2 B,2 A,2 | G,6 |',
         },
         underlay: 'From sin re-strains his feet,',
+        additionalUnderlay: [
+          "His por- tion and de- light,",
+          "Set by the riv- er’s side;",
+          "Are swept from off the land;",
+          "Their way to Him is known;",
+        ],
       },
       {
         notes: {
@@ -73,6 +87,12 @@ const selections: readonly Psalter[] = [
           bass: 'F,2 | E,2 =D,2 C,2 C,2 | F,2 F,,2 G,,2 ||',
         },
         underlay: 'Who will not stand with wick-ed men,',
+        additionalUnderlay: [
+          "And med- i- tates up- on that law",
+          "Its leaf is green, its fruit is sure,",
+          "They shall not gath- er with the just,",
+          "The way of sin- ners, far from God,",
+        ],
       },
       {
         notes: {
@@ -82,6 +102,12 @@ const selections: readonly Psalter[] = [
           bass: 'A,,2 | B,,2 B,,2 B,,2 B,,2 | E,6 |]',
         },
         underlay: 'Who shuns the scorn-ers’ seat.',
+        additionalUnderlay: [
+          "With glad- ness day and night.",
+          "And thus his works a- bide.",
+          "Nor in the judg- ment stand.",
+          "Shall sure- ly be o’er- thrown.",
+        ],
       },
     ],
   },
@@ -96,6 +122,7 @@ const selections: readonly Psalter[] = [
     bpm: 92,
     printPage: 8,
     scanLeaf: 13,
+    stanzasInScore: 5,
     verses: [
       "Blest is he who loves God’s precepts,\nWho from sin restrains his feet,\nHe who will not stand with sinners,\nHe who shuns the scorners’ seat.",
       "Blest is he who makes the statutes\nOf the Lord his chief delight,\nIn God’s law, divinely perfect,\nMeditating day and night.",
@@ -111,7 +138,13 @@ const selections: readonly Psalter[] = [
           tenor: 'A, A, | A,2 A,2 A, A, | A,2 A,2 ||',
           bass: 'A,, A,, | A,,2 A,,2 A,, A,, | A,,2 A,,2 ||',
         },
-        underlay: 'Blest is he who loves God’s pre-cepts,',
+        underlay: '1.~Blest is he who loves God’s pre-cepts,',
+        additionalUnderlay: [
+          "2.~Blest is he who makes the stat- utes",
+          "3.~He is like a tree well plant- ed",
+          "4.~Like the driv- en chaff the wick- ed",
+          "5.~Well the Lord will guard the right- eous,",
+        ],
       },
       {
         notes: {
@@ -121,6 +154,12 @@ const selections: readonly Psalter[] = [
           bass: 'C, C, | D,3 C, F, F, | E,4 |',
         },
         underlay: 'Who from sin re-strains his feet,',
+        additionalUnderlay: [
+          "Of the Lord his chief de- light,",
+          "By the flow- ing riv- er’s side,",
+          "Shall be swept from off the land;",
+          "For their way to Him is known;",
+        ],
       },
       {
         notes: {
@@ -130,6 +169,12 @@ const selections: readonly Psalter[] = [
           bass: 'A, A, | A,2 A,2 C, C, | D,2 D,2 ||',
         },
         underlay: 'He who will not stand with sin-ners,',
+        additionalUnderlay: [
+          "In God’s law, di- vine- ly per- fect,",
+          "Ev- er green of leaf and fruit- ful:",
+          "With the just they shall not gath- er,",
+          "But the way of e- vil- do- ers",
+        ],
       },
       {
         notes: {
@@ -139,6 +184,12 @@ const selections: readonly Psalter[] = [
           bass: 'D, D, | E,3/2 E,/2 E,2 E,2 | A,,4 |]',
         },
         underlay: 'He who shuns the scorn-ers’ seat.',
+        additionalUnderlay: [
+          "Med- i- tat- ing day and night.",
+          "Thus shall all his works a- bide.",
+          "Nor shall in the judg- ment stand.",
+          "Shall by Him be o- ver- thrown.",
+        ],
       },
     ],
   },

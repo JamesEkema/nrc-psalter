@@ -49,16 +49,17 @@
   <div class="reader-body" (pointerdown)="beginSwipe($event)" (pointerup)="finishSwipe($event)"
     (pointercancel)="cancelSwipe()">
     @if (tab() === 'score') {
+      @let scoredCount = psalter().stanzasInScore;
       <section class="score-panel" aria-label="Score">
         <div class="score-caption">
-          <span>Verse 1 · Four-part harmony</span>
+          <span>{{ scoreStanzaLabel() }} · Four-part harmony</span>
           <strong>{{ music().key }} major</strong>
         </div>
         <div class="notation" #score></div>
         <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
       </section>
-      @if (psalter().verses.length > 1) {
-        <ng-container *ngTemplateOutlet="stanzas; context: { $implicit: psalter().verses.slice(1), first: 2 }"></ng-container>
+      @if (psalter().verses.length > scoredCount) {
+        <ng-container *ngTemplateOutlet="stanzas; context: { $implicit: psalter().verses.slice(scoredCount), first: scoredCount + 1 }"></ng-container>
       }
     } @else {
       <ng-container *ngTemplateOutlet="stanzas; context: { $implicit: psalter().verses, first: 1 }"></ng-container>

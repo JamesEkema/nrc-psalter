@@ -13,6 +13,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 92,
     printPage: 8,
     scanLeaf: 13,
+    stanzasInScore: 1,
     verses: [
       "Blest is he who loves God’s precepts,\nWho from sin restrains his feet,\nHe who will not stand with sinners,\nHe who shuns the scorners’ seat.",
       "Blest is he who makes the statutes\nOf the Lord his chief delight,\nIn God’s law, divinely perfect,\nMeditating day and night.",
@@ -70,6 +71,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 96,
     printPage: 9,
     scanLeaf: 14,
+    stanzasInScore: 4,
     verses: [
       "Wherefore do the nations rage\nAnd the people vainly dream\nThat in triumph they can wage\nWar against the King supreme?\nChrist His Son a scoff they make,\nAnd the rulers plotting say:\nTheir dominion let us break,\nLet us cast their yoke away,\nTheir dominion let us break,\nLet us cast their yoke away.",
       "But the Lord will scorn them all,\nCalm He sits enthroned on high;\nSoon His wrath will on them fall,\nSore displeased He will reply:\nYet according to My will\nI have set My King to reign,\nAnd on Zion’s holy hill\nMy Anointed I maintain.",
@@ -84,7 +86,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "B,2 B,2 B,3 A, | G,2 D2 D4 |",
           bass: "G,2 G,2 G,2 D,2 | B,,2 G,,2 D,4 |",
         },
-        underlay: "Where- fore do the na- tions rage _",
+        underlay: "1.~Where- fore do the na- tions rage _",
+        additionalUnderlay: [
+          "2.~But the Lord will scorn them all, _",
+          "3.~This His word shall be made known, _",
+          "4.~There- fore, kings, be wise, give ear; _",
+        ],
       },
       {
         notes: {
@@ -94,6 +101,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,2 B,,2 C,2 C,2 | D,2 D,2 G,,4 |",
         },
         underlay: "And the peo- ple vain- ly dream",
+        additionalUnderlay: [
+          "Calm He sits en- throned on high;",
+          "This Je- ho- vah’s firm de- cree:",
+          "Heark- en, judg- es of the earth;",
+        ],
       },
       {
         notes: {
@@ -103,6 +115,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "G,2 G,2 G,2 D,2 | E,2 D,2 (^C,3 A,,) |",
         },
         underlay: "That in tri- umph they can wage _",
+        additionalUnderlay: [
+          "Soon His wrath will on them fall, _",
+          "Thou art My be- lov- ed Son, _",
+          "Learn to serve the Lord with fear, _",
+        ],
       },
       {
         notes: {
@@ -112,6 +129,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,2 ^C,2 D,2 F,,2 | G,,2 A,,2 D,4 |",
         },
         underlay: "War a- gainst the King su- preme?",
+        additionalUnderlay: [
+          "Sore dis- pleased He will re- ply:",
+          "Yea, I have be- got- ten Thee.",
+          "Min- gle trem- bling with your mirth.",
+        ],
       },
       {
         notes: {
@@ -121,6 +143,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "D2 D2 D2 B,2 | F,2 G,2 D,4 |",
         },
         underlay: "Christ His Son a scoff they make, _",
+        additionalUnderlay: [
+          "Yet ac- cord- ing to My will _",
+          "All the earth at Thy re- quest _",
+          "Kiss the Son, lest o’er your way _",
+        ],
       },
       {
         notes: {
@@ -130,6 +157,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "D2 D2 D2 B,2 | F,2 G,2 D,4 |",
         },
         underlay: "And the rul- ers plot- ting say: _",
+        additionalUnderlay: [
+          "I have set My King to reign, _",
+          "I will give Thee for Thy own; _",
+          "His con- sum- ing wrath should break; _",
+        ],
       },
       {
         notes: {
@@ -139,6 +171,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "C,2 C,2 C,2 C,2 | C,2 E,2 A,4 |",
         },
         underlay: "Their do- min- ion let us break,",
+        additionalUnderlay: [
+          "And on Zi- on’s ho- ly hill",
+          "Then Thy might shall be con- fessed",
+          "But su- preme- ly blest are they",
+        ],
       },
       {
         notes: {
@@ -148,6 +185,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "C2 C2 B,2 G,2 | D,2 D,2 [G,G,,]4 |",
         },
         underlay: "Let us _ cast their yoke a- way,",
+        additionalUnderlay: [
+          "My A- _ noint- ed I main- tain;",
+          "And Thy _ foes be o- ver- thrown;",
+          "Who in _ Christ their ref- uge take;",
+        ],
       },
       {
         notes: {
@@ -157,6 +199,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "C,8- | C,2 E,2 (A,2 G,2) |",
         },
         underlay: "Their do- min- ion let us break,",
+        additionalUnderlay: [
+          "And on Zi- on’s ho- ly hill",
+          "Then Thy might shall be con- fessed",
+          "But su- preme- ly blest are they",
+        ],
       },
       {
         notes: {
@@ -166,6 +213,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "F,2 C2 B,2 G,2 | D,2 D,2 [G,G,,]4 |]",
         },
         underlay: "Let us _ cast their yoke a- way.",
+        additionalUnderlay: [
+          "My A- _ noint- ed I main- tain.",
+          "And Thy _ foes be o- ver- thrown.",
+          "Who in _ Christ their ref- uge take.",
+        ],
       },
     ],
   },
@@ -180,6 +232,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 96,
     printPage: 10,
     scanLeaf: 15,
+    stanzasInScore: 5,
     verses: [
       "O wherefore do the nations rage,\nAnd kings and rulers strive in vain,\nAgainst the Lord of earth and heaven\nTo overthrow Messiah’s reign?",
       "Their strength is weakness in the sight\nOf Him Who sits enthroned above;\nHe speaks, and judgments fall on them\nWho tempt His wrath and scorn His love.",
@@ -195,7 +248,13 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "A,4 | A,2 C2 C2 B,2 | A,4 G,4 | A,4 |",
           bass: "F,4 | F,2 C,2 F,2 B,,2 | C,4 C,4 | F,4 |",
         },
-        underlay: "O where- fore do the na- tions rage,",
+        underlay: "1.~O where- fore do the na- tions rage,",
+        additionalUnderlay: [
+          "2.~Their strength is weak- ness in the sight",
+          "3.~By God’s de- cree His Son re- ceives",
+          "4.~Be wise, ye rul- ers of the earth,",
+          "5.~De- lay not, lest His an- ger rise,",
+        ],
       },
       {
         notes: {
@@ -205,6 +264,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "F,4 | F,2 E,2 D,2 C,2 | F,4 G,4 | C,4 |",
         },
         underlay: "And kings and rul- ers strive in vain,",
+        additionalUnderlay: [
+          "Of Him Who sits en- throned a- bove;",
+          "The na- tions for His her- it- age;",
+          "And serve the Lord with god- ly fear;",
+          "And ye should per- ish in your way;",
+        ],
       },
       {
         notes: {
@@ -214,6 +279,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "F,4 | A,2 F,2 B,2 A,2 | G,4 F,4 | C,4 |",
         },
         underlay: "A- gainst the Lord of earth and heaven",
+        additionalUnderlay: [
+          "He speaks, and judg- ments fall on them",
+          "The con- qu’ring Christ su- preme shall reign",
+          "With rev- ’rent joy con- fess the Son",
+          "Lo, all that put their trust in Him",
+        ],
       },
       {
         notes: {
@@ -223,6 +294,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "C,4 | F,2 E,2 F,2 B,,2 | C,4 C,4 | F,4 |]",
         },
         underlay: "To o- ver- throw Mes- si- ah’s reign?",
+        additionalUnderlay: [
+          "Who tempt His wrath and scorn His love.",
+          "As King of kings, from age to age.",
+          "While yet in mer- cy He is near.",
+          "Are blest in- deed, and blest for aye.",
+        ],
       },
     ],
   },
@@ -237,6 +314,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 84,
     printPage: 10,
     scanLeaf: 15,
+    stanzasInScore: 5,
     verses: [
       "O Lord, how are my foes increased!\nAgainst me many rise;\nHow many say, In vain for help\nHe on his God relies!",
       "Thou art my shield and glory, Lord,\nMy Saviour, O Most High.\nThe Lord from out His holy hill\nGives answer when I cry.",
@@ -252,7 +330,13 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "C2 | B,2 A,2 D2 C2 | C3 B, A,2 |",
           bass: "F,2 | F,2 F,2 F,2 F,2 | C,3 C, D,2 |",
         },
-        underlay: "O Lord, how are my foes in- creased!",
+        underlay: "1.~O Lord, how are my foes in- creased!",
+        additionalUnderlay: [
+          "2.~Thou art my shield and glo- ry, Lord,",
+          "3.~I laid me down and slept, I waked,",
+          "4.~A- rise, O Lord; save me, my God;",
+          "5.~Sal- va- tion to the Lord be- longs,",
+        ],
       },
       {
         notes: {
@@ -262,6 +346,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "D,2 | B,2 A,2 G,2 F,2 | E,6 |",
         },
         underlay: "A- gainst me man- y rise;",
+        additionalUnderlay: [
+          "My Sav- iour, O Most High.",
+          "Be- cause the Lord sus- tains;",
+          "For Thou hast owned my cause,",
+          "In Him His saints are blest;",
+        ],
       },
       {
         notes: {
@@ -271,6 +361,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "C,2 | F,2 F,2 F,2 F,2 | B,,3 B,, B,,2 |",
         },
         underlay: "How man- y say, In vain for help",
+        additionalUnderlay: [
+          "The Lord from out His ho- ly hill",
+          "Though man- y thou- sands com- pass me,",
+          "And oft hast beat- en down my foes",
+          "O let Thy bless- ing ev- er- more",
+        ],
       },
       {
         notes: {
@@ -280,6 +376,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,2 | C,2 C,2 C,3 C, | [F,F,,]6 |]",
         },
         underlay: "He on his God re- lies!",
+        additionalUnderlay: [
+          "Gives an- swer when I cry.",
+          "Un- moved my soul re- mains.",
+          "Who scorn Thy right- eous laws.",
+          "Up- on Thy peo- ple rest.",
+        ],
       },
     ],
   },
@@ -294,6 +396,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 96,
     printPage: 11,
     scanLeaf: 16,
+    stanzasInScore: 6,
     verses: [
       "My righteous God, Who oft of old\nHast saved from troubles manifold,\nGive answer when I call to Thee,\nBe gracious now and hear my plea.",
       "How long, O men, will ye defame,\nHow long my glory turn to shame,\nHow long will ye vain follies prize,\nHow long pursue deceit and lies?",
@@ -310,7 +413,14 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "G, G, G, | B,2 E2 B, B, | B,3 |",
           bass: "E, E, E, | E,2 E,2 G, E, | B,,3 |",
         },
-        underlay: "My right- eous God, Who oft of old",
+        underlay: "1.~My right- eous God, Who oft of old",
+        additionalUnderlay: [
+          "2.~How long, O men, will ye de- fame,",
+          "3.~But know, the Lord has set a- part",
+          "4.~In rev- ’rence wait, from sin de- part,",
+          "5.~O who will show us an- y good,",
+          "6.~More joy from Thee has filled my heart",
+        ],
       },
       {
         notes: {
@@ -320,6 +430,13 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,, B,, B,, | B,,2 B,,2 B,, B,, | E,3 |",
         },
         underlay: "Hast saved from troub- les man- i- fold,",
+        additionalUnderlay: [
+          "How long my glo- ry turn to shame,",
+          "The man of god- ly life and heart",
+          "In med- i- ta- tion calm your heart;",
+          "Ex- claims the faith- less mul- ti- tude;",
+          "Than great a- bun- dance could im- part;",
+        ],
       },
       {
         notes: {
@@ -329,6 +446,13 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "E, E, E, | E,2 E, _D, C, B,, | A,,3 |",
         },
         underlay: "Give an- swer when I call to Thee,",
+        additionalUnderlay: [
+          "How long will ye vain fol- lies prize,",
+          "To be His fa- vored one for aye;",
+          "Hold fast the right, be true and just,",
+          "But lift on us, O Lord, we pray,",
+          "I lay me down to peace- ful sleep,",
+        ],
       },
       {
         notes: {
@@ -338,6 +462,13 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "A,, A,, A,, | B,, B,, B,,2 B,,2 | E,3 |]",
         },
         underlay: "Be gra- cious now and hear my plea.",
+        additionalUnderlay: [
+          "How long pur- sue de- ceit and lies?",
+          "Je- ho- vah hears me when I pray.",
+          "And in Je- ho- vah put your trust.",
+          "The bright- ness of Thy face this day.",
+          "For Thou, O Lord, dost safe- ly keep.",
+        ],
       },
     ],
   },
@@ -352,6 +483,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 88,
     printPage: 12,
     scanLeaf: 17,
+    stanzasInScore: 3,
     verses: [
       "On the good and faithful\nGod has set His love;\nWhen they call He sends them\nBlessings from above.\nStand in awe, and sin not,\nBid your heart be still;\nThrough the silent watches\nThink upon His will.",
       "Lay upon God’s altar\nGood and loving deeds,\nAnd in all things trust Him\nTo supply your needs.\nAnxious and despairing,\nMany walk in night;\nBut to those that fear Him\nGod will send His light.",
@@ -365,7 +497,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "A,2 A,2 B,2 A,2 | =G,4 A,4 |",
           bass: "D,2 D,2 D,2 D,2 | D,4 D,4 |",
         },
-        underlay: "On the good and faith- ful",
+        underlay: "1.~On the good and faith- ful",
+        additionalUnderlay: [
+          "2.~Lay up- on God’s al- tar",
+          "3.~In God’s love a- bid- ing,",
+        ],
       },
       {
         notes: {
@@ -375,6 +511,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "D,2 D,2 A,,2 A,,2 | D,8 |",
         },
         underlay: "God has set His love;",
+        additionalUnderlay: [
+          "Good and lov- ing deeds,",
+          "I have joy and peace",
+        ],
       },
       {
         notes: {
@@ -384,6 +524,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "D,2 D,2 D,2 D,2 | C,4 C,4 |",
         },
         underlay: "When they call He sends them",
+        additionalUnderlay: [
+          "And in all things trust Him",
+          "More than all the wick- ed,",
+        ],
       },
       {
         notes: {
@@ -393,6 +537,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "C,2 C,2 C,2 C,2 | (F,4 A,4) |",
         },
         underlay: "Bless- ings from a- bove. _",
+        additionalUnderlay: [
+          "To sup- ply your needs. _",
+          "Though their wealth in- crease. _",
+        ],
       },
       {
         notes: {
@@ -402,6 +550,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "A,2 A,2 A,2 A,2 | D,4 D,4 |",
         },
         underlay: "Stand in awe, and sin _ not,",
+        additionalUnderlay: [
+          "Anx- ious and de- spair- _ ing,",
+          "In His care con- fid- _ ing,",
+        ],
       },
       {
         notes: {
@@ -411,6 +563,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "A,2 A,2 A,2 A,2 | D,4- D,4 |",
         },
         underlay: "Bid your heart be still; _ _",
+        additionalUnderlay: [
+          "Man- y walk in night; _ _",
+          "I will sweet- ly sleep, _ _",
+        ],
       },
       {
         notes: {
@@ -420,6 +576,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "D,2 D,2 E,2 F,2 | G,4 G,4 |",
         },
         underlay: "Through the si- lent watch- es",
+        additionalUnderlay: [
+          "But to those that fear Him",
+          "For the Lord, my Sav- iour,",
+        ],
       },
       {
         notes: {
@@ -429,6 +589,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "A,2 A,2 A,2 A,2 | D,8 |]",
         },
         underlay: "Think up- on His will.",
+        additionalUnderlay: [
+          "God will send His light.",
+          "Will in safe- ty keep.",
+        ],
       },
     ],
   },
@@ -443,6 +607,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 88,
     printPage: 12,
     scanLeaf: 17,
+    stanzasInScore: 4,
     verses: [
       "On the good and faithful\nGod has set His love;\nWhen they call He sends them\nBlessings from above.",
       "Stand in awe, and sin not,\nBid your heart be still;\nThrough the silent watches\nThink upon His will.",
@@ -457,7 +622,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "A,2 A,2 G,2 G,2 | A,4 A,4 |",
           bass: "A,2 E,2 G,2 E,2 | (A,2 E,2) (C,2 A,,2) |",
         },
-        underlay: "On the good and faith- ful",
+        underlay: "1.~On the good and faith- ful",
+        additionalUnderlay: [
+          "2.~Stand in awe, and sin not,",
+          "3.~Anx- ious and de- spair- ing,",
+          "4.~In His care con- fid- ing,",
+        ],
       },
       {
         notes: {
@@ -467,6 +637,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "F,,2 A,,2 C,2 C,2 | F,8 |",
         },
         underlay: "God has set His _ love; _",
+        additionalUnderlay: [
+          "Bid your heart be _ still; _",
+          "Man- y walk in _ night; _",
+          "I will sweet- ly _ sleep, _",
+        ],
       },
       {
         notes: {
@@ -476,6 +651,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,3 B,, B,,2 B,,2 | (E,2 D,2) (C,2 =C,2) |",
         },
         underlay: "When they call He sends them",
+        additionalUnderlay: [
+          "Through the si- lent watch- es",
+          "But to those that fear Him",
+          "For the Lord, my Sav- iour,",
+        ],
       },
       {
         notes: {
@@ -485,6 +665,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,2 B,,2 B,,2 B,,2 | A,,8 |]",
         },
         underlay: "Bless- ings from a- bove.",
+        additionalUnderlay: [
+          "Think up- on His will.",
+          "God will send His light.",
+          "Will in safe- ty keep.",
+        ],
       },
     ],
   },
@@ -499,6 +684,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 88,
     printPage: 13,
     scanLeaf: 18,
+    stanzasInScore: 3,
     verses: [
       "O Jehovah, hear my words,\nTo my thoughts attentive be;\nHear my cry, my King, my God,\nI will make my prayer to Thee.\nWith the morning light, O Lord,\nThou shalt hear my voice arise,\nAnd expectant I will bring\nPrayer as morning sacrifice.",
       "Thou, Jehovah, art a God\nWho delightest not in sin;\nEvil shall not dwell with Thee,\nNor the proud Thy favor win.\nEvildoers Thou dost hate,\nLying tongues Thou wilt defeat;\nGod abhors the man who loves\nViolence and base deceit.",
@@ -512,7 +698,11 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "B,3 B, B,2 B,2 | B,3 B, E4 |",
           bass: "E,3 E, E,2 B,,2 | E,3 E, E,4 |",
         },
-        underlay: "O Je- ho- vah, hear my words, _",
+        underlay: "1.~O Je- ho- vah, hear my words, _",
+        additionalUnderlay: [
+          "2.~Thou, Je- ho- vah, art a God _",
+          "3.~In the full- ness of Thy grace _",
+        ],
       },
       {
         notes: {
@@ -522,6 +712,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,3 B,, B,,2 B,,2 | B,,3 B,, E,4 |",
         },
         underlay: "To my thoughts at- ten- tive be;",
+        additionalUnderlay: [
+          "Who de- light- est not in sin;",
+          "To Thy house I will re- pair,",
+        ],
       },
       {
         notes: {
@@ -531,6 +725,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "E,3 E, E,2 B,,2 | E,3 E, E,4 |",
         },
         underlay: "Hear my cry, my King, my God, _",
+        additionalUnderlay: [
+          "E- vil shall not dwell with Thee, _",
+          "Bow- ing toward Thy ho- ly place, _",
+        ],
       },
       {
         notes: {
@@ -540,6 +738,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,3 B,, B,,2 B,,2 | B,,3 B,, E,4 |",
         },
         underlay: "I will make my prayer _ to Thee.",
+        additionalUnderlay: [
+          "Nor the proud Thy fa- _ vor win.",
+          "In Thy fear will wor- _ ship there.",
+        ],
       },
       {
         notes: {
@@ -549,6 +751,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "E,3 E, E,2 E,2 | E,2 E,2 E,4 |",
         },
         underlay: "With the morn- ing light, O Lord,",
+        additionalUnderlay: [
+          "E- vil- do- ers Thou dost hate,",
+          "Lead me in Thy right- eous- ness,",
+        ],
       },
       {
         notes: {
@@ -558,6 +764,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,3 B,, B,,2 B,,2 | B,,2 B,,2 E,4 |",
         },
         underlay: "Thou shalt hear my voice a- rise,",
+        additionalUnderlay: [
+          "Ly- ing tongues Thou wilt de- feat;",
+          "Let my foes as- sail in vain;",
+        ],
       },
       {
         notes: {
@@ -567,6 +777,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "E,3 E, E,2 E,2 | A,2 A,2 E,4 |",
         },
         underlay: "And ex- pect- ant I will bring",
+        additionalUnderlay: [
+          "God ab- hors the man who loves",
+          "Lest my feet be turned a- side,",
+        ],
       },
       {
         notes: {
@@ -576,6 +790,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "B,,2 B,,2 B,,2 B,,2 | B,,2 B,,2 E,4 |]",
         },
         underlay: "Prayer as morn- ing sac- ri- _ fice.",
+        additionalUnderlay: [
+          "Vi- o- lence and base de- _ ceit.",
+          "Make Thy way be- fore me _ plain.",
+        ],
       },
     ],
   },
@@ -590,6 +808,7 @@ export const fortMacleodSelections: readonly Psalter[] = [
     bpm: 108,
     printPage: 14,
     scanLeaf: 19,
+    stanzasInScore: 3,
     verses: [
       "In the fullness of Thy grace\nTo Thy house I will repair,\nBowing toward Thy holy place,\nIn Thy fear will worship there.\nLead me in Thy righteousness,\nLet my foes assail in vain;\nLest my feet be turned aside,\nMake Thy way before me plain.",
       "False and faithless are my foes,\nIn their mouth no truth is found;\nDeadly are the words they speak,\nAll their thoughts with sin abound.\nBring, O God, their plans to nought,\nHold them guilty in Thy sight,\nFor against Thee and Thy law\nThey have set themselves to fight.",
@@ -603,15 +822,18 @@ export const fortMacleodSelections: readonly Psalter[] = [
           tenor: "C2 C C2 A, | C2 C C2 z |",
           bass: "F,2 F, F,2 F, | C,2 C, C,2 z |",
         },
-        underlay: "In the full- ness of Thy grace",
+        underlay: "1.~In the full- ness of Thy grace",
         additionalUnderlay: [
           "Bow- ing toward Thy ho- ly place,",
-          "D.C.~Lest my feet be turned a- side,",
+          "2.~False and faith- less are my foes,",
+          "Dead- ly are the words they speak,",
+          "3.~O let all that trust Thy care",
+          "Let them joy who love Thy Name,",
         ],
       },
       {
         notes: {
-          soprano: "A2 A c2 B | A3 G3 | F3- F2 !fine! z :|",
+          soprano: "A2 A c2 B | A3 G3 | F3- F2 z :|",
           alto: "F2 F A2 G | F3 E3 | F3- F2 z :|",
           tenor: "C2 C C2 D | C3 B,3 | A,3- A,2 z :|",
           bass: "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z :|",
@@ -619,7 +841,10 @@ export const fortMacleodSelections: readonly Psalter[] = [
         underlay: "To Thy house I will re- pair, _",
         additionalUnderlay: [
           "In Thy fear will wor- ship there. _",
-          "Make Thy way be- fore me plain. _",
+          "In their mouth no truth is found; _",
+          "All their thoughts with sin a- bound. _",
+          "Ev- er glad and joy- ful be; _",
+          "Safe- ly guard- ed, Lord, by Thee. _",
         ],
       },
       {
@@ -630,15 +855,49 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |",
         },
         underlay: "Lead me in Thy right- eous- ness, _",
+        additionalUnderlay: [
+          "Bring, O God, their plans to nought, _",
+          "For a bless- ing from Thy store _",
+        ],
       },
       {
         notes: {
-          soprano: "c2 c c2 c | d3 d3 | c3- c2 !D.C.! z |]",
-          alto: "F2 F F2 F | F3 F3 | F3- F2 z |]",
-          tenor: "A,2 A, A,2 A, | B,3 B,3 | A,3- A,2 z |]",
-          bass: "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |]",
+          soprano: "c2 c c2 c | d3 d3 | c3- c2 z |",
+          alto: "F2 F F2 F | F3 F3 | F3- F2 z |",
+          tenor: "A,2 A, A,2 A, | B,3 B,3 | A,3- A,2 z |",
+          bass: "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |",
         },
         underlay: "Let my foes as- sail in vain; _",
+        additionalUnderlay: [
+          "Hold them guilt- y in Thy sight, _",
+          "To the right- eous Thou wilt yield; _",
+        ],
+      },
+      {
+        notes: {
+          soprano: "A2 A A2 F | G2 G G2 z |",
+          alto: "F2 F F2 F | E2 E E2 z |",
+          tenor: "C2 C C2 A, | C2 C C2 z |",
+          bass: "F,2 F, F,2 F, | C,2 C, C,2 z |",
+        },
+        underlay: "Lest my feet be turned a- side,",
+        additionalUnderlay: [
+          "For a- gainst Thee and Thy law",
+          "Thou wilt com- pass him a- bout",
+        ],
+      },
+      {
+        notes: {
+          soprano: "A2 A c2 B | A3 G3 | F3- F2 z |]",
+          alto: "F2 F A2 G | F3 E3 | F3- F2 z |]",
+          tenor: "C2 C C2 D | C3 B,3 | A,3- A,2 z |]",
+          bass: "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z |]",
+        },
+        underlay: "Make Thy way be- fore me plain. _",
+        additionalUnderlay: [
+          "They have set them- selves to fight. _",
+          "With Thy fa- vor as a shield. _",
+        ],
       },
     ],
   },

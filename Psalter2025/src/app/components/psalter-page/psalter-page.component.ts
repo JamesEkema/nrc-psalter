@@ -27,6 +27,10 @@ export class PsalterPageComponent {
   readonly shifts = [-4, -3, -2, -1, 0, 1, 2, 3, 4];
   readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.compact()));
   readonly source = computed(() => `${scanUrl}/page/n${this.psalter().scanLeaf}/mode/1up`);
+  readonly scoreStanzaLabel = computed(() => {
+    const count = this.psalter().stanzasInScore;
+    return count === 1 ? 'Stanza 1' : `Stanzas 1–${count}`;
+  });
   readonly progress = computed(() => Math.min(1, this.audio.position() / this.music().duration));
 
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
@@ -50,7 +54,7 @@ export class PsalterPageComponent {
         paddingbottom: 7,
         add_classes: true,
         minPadding: 6,
-        ariaLabel: `${this.psalter().tune}, in ${music.key} major, four-part harmony with the first stanza`,
+        ariaLabel: `${this.psalter().tune}, in ${music.key} major, four-part harmony, ${this.scoreStanzaLabel()}`,
         foregroundColor: '#292c25',
         format: { vocalfont: 'Georgia 12' },
       });
