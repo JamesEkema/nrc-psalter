@@ -2,7 +2,7 @@
 
 An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Grand church organ, Soft piano, or Soft strings and adjust the amount of room reverb while a verse plays.
 
-On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings.
+On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
 ## Run in Codex Cloud or on your computer
 
@@ -20,10 +20,6 @@ python3 -m http.server 3000 --bind 0.0.0.0 --directory dist/browser
 ```
 
 Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for a selection you have never opened and play its harmony. The service worker prefetches the app and the whole demo catalog. The editable ABC notation is bundled with the app, and Web Audio synthesizes the instruments and room reverb on the device. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
-
-## Backlog
-
-- [ ] Add independent Soprano, Alto, Tenor, and Bass switches in Sound. Each switch controls whether its part appears in the score and is heard in playback.
 
 ## Source and credits
 

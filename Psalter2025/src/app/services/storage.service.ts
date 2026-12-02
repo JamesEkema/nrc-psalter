@@ -1,4 +1,5 @@
 import { Injectable } from '@angular/core';
+import { Voice, voices } from './psalter.service';
 
 @Injectable({ providedIn: 'root' })
 export class StorageService {
@@ -26,6 +27,19 @@ export class StorageService {
 
   set soundReverb(amount: number) {
     this.write('reverb', String(amount));
+  }
+
+  get soundVoices(): readonly Voice[] {
+    const saved = this.read('voices');
+    if (saved === null) return voices;
+
+    const names = saved ? saved.split(',') : [];
+    const selected = voices.filter(voice => names.includes(voice));
+    return selected.length === names.length ? selected : voices;
+  }
+
+  set soundVoices(selected: readonly Voice[]) {
+    this.write('voices', selected.join(','));
   }
 
   private read(key: string): string | null {

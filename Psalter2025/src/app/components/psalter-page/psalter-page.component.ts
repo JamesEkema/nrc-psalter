@@ -1,9 +1,10 @@
 import { Component, computed, effect, ElementRef, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
 import { renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
-import { readVerse } from '../../services/notation';
-import { Psalter, scanUrl } from '../../services/psalter.service';
+import { filterScoreVoices, readVerse } from '../../services/notation';
+import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
+import { StorageService } from '../../services/storage.service';
 
 @Component({
   selector: 'app-psalter-page',
@@ -12,6 +13,7 @@ import { instrumentOptions, instruments } from '../../services/sound';
   standalone: false,
 })
 export class PsalterPageComponent {
+  private readonly storage = inject(StorageService);
   readonly psalter = input.required<Psalter>();
   readonly audio = inject(AudioService);
   readonly instruments = instruments;
@@ -25,11 +27,18 @@ export class PsalterPageComponent {
   readonly transposition = signal(0);
   readonly compact = input(false);
   readonly shifts = [-4, -3, -2, -1, 0, 1, 2, 3, 4];
-  readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.compact()));
+  readonly voices = voices;
+  readonly enabledVoices = signal<ReadonlySet<Voice>>(new Set(this.storage.soundVoices));
+  readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.compact(), this.enabledVoices()));
   readonly source = computed(() => `${scanUrl}/page/n${this.psalter().scanLeaf}/mode/1up`);
   readonly scoreStanzaLabel = computed(() => {
     const count = this.psalter().stanzasInScore;
     return count === 1 ? 'Stanza 1' : `Stanzas 1–${count}`;
+  });
+  readonly scoreVoiceLabel = computed(() => {
+    const enabled = this.enabledVoices();
+    if (enabled.size === voices.length) return 'Four-part harmony';
+    return voices.filter(voice => enabled.has(voice)).map(voice => voice[0].toUpperCase() + voice.slice(1)).join(', ');
   });
   readonly progress = computed(() => Math.min(1, this.audio.position() / this.music().duration));
 
@@ -41,8 +50,9 @@ export class PsalterPageComponent {
   constructor() {
     effect(() => {
       const score = this.score()?.nativeElement;
+      const enabled = this.enabledVoices();
       this.drawnNotes.clear();
-      if (!score) return;
+      if (!score || !enabled.size) return;
 
       const music = this.music();
       const [engraved] = renderAbc(score, music.abc, {
@@ -53,8 +63,9 @@ export class PsalterPageComponent {
         paddingtop: 7,
         paddingbottom: 7,
         add_classes: true,
-        minPadding: 6,
-        ariaLabel: `${this.psalter().tune}, in ${music.key} major, four-part harmony, ${this.scoreStanzaLabel()}`,
+        minPadding: enabled.has('soprano') ? 6 : 9,
+        ariaLabel: `${this.psalter().tune}, in ${music.key} major, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
+        afterParsing: tune => filterScoreVoices(tune, enabled),
         foregroundColor: '#292c25',
         format: { vocalfont: 'Georgia 12' },
       });
@@ -131,8 +142,19 @@ export class PsalterPageComponent {
     this.audio.setReverb((event.target as HTMLInputElement).valueAsNumber);
   }
 
+  changeVoice(voice: Voice, event: Event): void {
+    const enabled = new Set(this.enabledVoices());
+    if ((event.target as HTMLInputElement).checked) enabled.add(voice);
+    else enabled.delete(voice);
+    this.enabledVoices.set(enabled);
+    this.storage.soundVoices = [...enabled];
+
+    if (enabled.size && this.audio.playing()) this.audio.update(this.music(), this.bpm());
+    else this.audio.stop();
+  }
+
   togglePlayback(): void {
     if (this.audio.playing()) this.audio.stop();
-    else void this.audio.play(this.music(), this.bpm());
+    else if (this.enabledVoices().size) void this.audio.play(this.music(), this.bpm());
   }
 }

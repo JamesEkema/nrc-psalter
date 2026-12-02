@@ -41,6 +41,7 @@
         <ng-container *ngTemplateOutlet="instrument"></ng-container>
         <ng-container *ngTemplateOutlet="reverb"></ng-container>
       </div>
+      <ng-container *ngTemplateOutlet="parts"></ng-container>
       <ng-container *ngTemplateOutlet="feedback"></ng-container>
       <ng-container *ngTemplateOutlet="progressBar"></ng-container>
     </section>
@@ -52,10 +53,14 @@
       @let scoredCount = psalter().stanzasInScore;
       <section class="score-panel" aria-label="Score">
         <div class="score-caption">
-          <span>{{ scoreStanzaLabel() }} · Four-part harmony</span>
+          <span>{{ scoreStanzaLabel() }}@if (enabledVoices().size) { · {{ scoreVoiceLabel() }} }</span>
           <strong>{{ music().key }} major</strong>
         </div>
-        <div class="notation" #score></div>
+        @if (enabledVoices().size) {
+          <div class="notation" #score></div>
+        } @else {
+          <p class="voice-parts-empty" role="status">Turn on a voice part to show the score and play it.</p>
+        }
         <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
       </section>
       @if (psalter().verses.length > scoredCount) {
@@ -93,6 +98,7 @@
           </button>
         </header>
         <div class="sheet-controls">
+          <ng-container *ngTemplateOutlet="parts"></ng-container>
           <ng-container *ngTemplateOutlet="instrument"></ng-container>
           <ng-container *ngTemplateOutlet="key"></ng-container>
           <ng-container *ngTemplateOutlet="tempo"></ng-container>
@@ -116,7 +122,7 @@
 </ng-template>
 
 <ng-template #play>
-  <button class="play" type="button" (click)="togglePlayback()">
+  <button class="play" type="button" [disabled]="!enabledVoices().size" (click)="togglePlayback()">
     @if (audio.playing()) {
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
       Stop verse
@@ -125,6 +131,18 @@
       Play verse
     }
   </button>
+</ng-template>
+
+<ng-template #parts>
+  <fieldset class="voice-parts">
+    <legend class="control-title">Voice parts</legend>
+    @for (voice of voices; track voice) {
+      <label>
+        <input type="checkbox" [checked]="enabledVoices().has(voice)" (change)="changeVoice(voice, $event)">
+        {{ voice | titlecase }}
+      </label>
+    }
+  </fieldset>
 </ng-template>
 
 <ng-template #tempo>
