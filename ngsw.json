@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796237238106,
+  "timestamp": 1796239068129,
   "index": "/nrc-psalter/index.html",
   "assetGroups": [
     {
@@ -14,7 +14,7 @@
         "/nrc-psalter/icons/psalter-192.png",
         "/nrc-psalter/icons/psalter-512.png",
         "/nrc-psalter/index.html",
-        "/nrc-psalter/main-SCOU625U.js",
+        "/nrc-psalter/main-NQUYE5LF.js",
         "/nrc-psalter/manifest.webmanifest",
         "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2",
         "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2",
@@ -26,7 +26,7 @@
         "/nrc-psalter/media/literata-latin-wght-normal-PDEDWKTH.woff2",
         "/nrc-psalter/media/literata-vietnamese-wght-normal-IWIAX3GD.woff2",
         "/nrc-psalter/polyfills-5CFQRCPP.js",
-        "/nrc-psalter/styles-NQW2GML2.css",
+        "/nrc-psalter/styles-42VUKAUL.css",
         "/nrc-psalter/valley.webp"
       ],
       "patterns": []
@@ -48,8 +48,8 @@
   "hashTable": {
     "/nrc-psalter/icons/psalter-192.png": "efc055fd9ecec6766fde375c6fd0858167b05e86",
     "/nrc-psalter/icons/psalter-512.png": "77339777f5c352e23a653fe3acc2b49186a27277",
-    "/nrc-psalter/index.html": "4f9678bd911818eeb830dea7a802288295e740eb",
-    "/nrc-psalter/main-SCOU625U.js": "6aec98bca45b59a6a4b9b1f5adac744e42251ee0",
+    "/nrc-psalter/index.html": "dfde48c8922708aece7156a006aea33051d00e50",
+    "/nrc-psalter/main-NQUYE5LF.js": "edab33d2a91a4dbce82294da1732f370d72566a1",
     "/nrc-psalter/manifest.webmanifest": "7460d5d48e7faf21b0deccd2452fe293517d608c",
     "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2": "f78180b12b6a10916c19c50b9f8e7736d63bed4a",
     "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2": "c57593e0adc4cf99dd9e67cb782242220a061a9d",
@@ -62,7 +62,7 @@
     "/nrc-psalter/media/literata-vietnamese-wght-normal-IWIAX3GD.woff2": "67d3fc8139bbccc696e7046fcb1bc86d2734cb17",
     "/nrc-psalter/offline-ready.txt": "3b33e3e1f1df574b10214878220677b06c0becae",
     "/nrc-psalter/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
-    "/nrc-psalter/styles-NQW2GML2.css": "c79702fef128621f6840817ddac4b27f74b446e3",
+    "/nrc-psalter/styles-42VUKAUL.css": "9b1de633ed9b6934f83af5b4e0013bfc7ccae1f2",
     "/nrc-psalter/valley.webp": "b7871c211de6c9f5a4cdfdfa6143d8b730ed3c80"
   },
   "navigationUrls": [
