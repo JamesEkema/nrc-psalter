@@ -1,4 +1,4 @@
-import { AudioTrackNoteItem, parseOnly, strTranspose } from 'abcjs';
+import { AudioTrackNoteItem, parseOnly, strTranspose, TuneObject } from 'abcjs';
 import { Psalter, voices } from './psalter.service';
 
 export interface VerseMusic {
@@ -6,6 +6,19 @@ export interface VerseMusic {
   readonly key: string;
   readonly notes: readonly AudioTrackNoteItem[];
   readonly duration: number;
+}
+
+function daCapoReturnLength(tune: TuneObject): number {
+  let elapsed = 0;
+  let fine = 0;
+  for (const element of tune.lines.flatMap(line => line.staff?.[0]?.voices[0] ?? [])) {
+    if (element.el_type === 'note') elapsed += element.duration;
+    if (element.el_type === 'note' || element.el_type === 'bar') {
+      if (element.decoration?.includes('fine')) fine = elapsed;
+      if (element.decoration?.includes('D.C.')) return fine;
+    }
+  }
+  return 0;
 }
 
 export function readVerse(psalter: Psalter, semitones: number, compact: boolean): VerseMusic {
@@ -28,9 +41,13 @@ export function readVerse(psalter: Psalter, semitones: number, compact: boolean)
 
   const music = groups.flatMap(group => voices.flatMap(voice => {
     const line = `[V:${voice}] ${group.map(phrase => phrase.notes[voice]).join(' ')}`;
-    return voice === 'soprano'
-      ? [line, 'w: ' + group.map(phrase => phrase.underlay).join(' ')]
-      : [line];
+    if (voice !== 'soprano') return [line];
+
+    const primary = group.map(phrase => phrase.underlay).join(' ');
+    const additional = group[0].additionalUnderlay?.map((_, row) =>
+      group.map(phrase => phrase.additionalUnderlay?.[row]).join(' '),
+    ) ?? [];
+    return [line, ...[primary, ...additional].map(words => `w: ${words}`)];
   }));
   const originalAbc = [...header, ...music, ''].join('\n');
 
@@ -39,11 +56,18 @@ export function readVerse(psalter: Psalter, semitones: number, compact: boolean)
   const tune = semitones === 0 ? original[0] : parseOnly(abc)[0];
   const signature = tune.getKeySignature();
   const audio = tune.setUpAudio({});
+  const notes = audio.tracks.flat().filter(event => event.cmd === 'note');
+  const returnLength = daCapoReturnLength(tune);
+  // ABCJS plays the written repeat. Add the final trip to Fine with the same score positions.
+  const returnNotes = notes.filter(note => note.start < returnLength).map(note => ({
+    ...note,
+    start: note.start + audio.totalDuration,
+  }));
 
   return {
     abc,
     key: (signature.root + signature.acc).replace('b', '♭').replace('#', '♯'),
-    notes: audio.tracks.flat().filter(event => event.cmd === 'note'),
-    duration: audio.totalDuration,
+    notes: notes.concat(returnNotes),
+    duration: audio.totalDuration + returnLength,
   };
 }

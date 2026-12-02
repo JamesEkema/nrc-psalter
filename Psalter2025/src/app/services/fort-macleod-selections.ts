@@ -604,33 +604,23 @@ export const fortMacleodSelections: readonly Psalter[] = [
           bass: "F,2 F, F,2 F, | C,2 C, C,2 z |",
         },
         underlay: "In the full- ness of Thy grace",
+        additionalUnderlay: [
+          "Bow- ing toward Thy ho- ly place,",
+          "D.C.~Lest my feet be turned a- side,",
+        ],
       },
       {
         notes: {
-          soprano: "A2 A c2 B | A3 G3 | F3- F2 z |",
-          alto: "F2 F A2 G | F3 E3 | F3- F2 z |",
-          tenor: "C2 C C2 D | C3 B,3 | A,3- A,2 z |",
-          bass: "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z |",
+          soprano: "A2 A c2 B | A3 G3 | F3- F2 !fine! z :|",
+          alto: "F2 F A2 G | F3 E3 | F3- F2 z :|",
+          tenor: "C2 C C2 D | C3 B,3 | A,3- A,2 z :|",
+          bass: "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z :|",
         },
         underlay: "To Thy house I will re- pair, _",
-      },
-      {
-        notes: {
-          soprano: "A2 A A2 F | G2 G G2 z |",
-          alto: "F2 F F2 F | E2 E E2 z |",
-          tenor: "C2 C C2 A, | C2 C C2 z |",
-          bass: "F,2 F, F,2 F, | C,2 C, C,2 z |",
-        },
-        underlay: "Bow- ing toward Thy ho- ly place,",
-      },
-      {
-        notes: {
-          soprano: "A2 A c2 B | A3 G3 | F3- F2 z |",
-          alto: "F2 F A2 G | F3 E3 | F3- F2 z |",
-          tenor: "C2 C C2 D | C3 B,3 | A,3- A,2 z |",
-          bass: "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z |",
-        },
-        underlay: "In Thy fear will wor- ship there. _",
+        additionalUnderlay: [
+          "In Thy fear will wor- ship there. _",
+          "Make Thy way be- fore me plain. _",
+        ],
       },
       {
         notes: {
@@ -643,30 +633,12 @@ export const fortMacleodSelections: readonly Psalter[] = [
       },
       {
         notes: {
-          soprano: "c2 c c2 c | d3 d3 | c3- c2 z |",
-          alto: "F2 F F2 F | F3 F3 | F3- F2 z |",
-          tenor: "A,2 A, A,2 A, | B,3 B,3 | A,3- A,2 z |",
-          bass: "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |",
+          soprano: "c2 c c2 c | d3 d3 | c3- c2 !D.C.! z |]",
+          alto: "F2 F F2 F | F3 F3 | F3- F2 z |]",
+          tenor: "A,2 A, A,2 A, | B,3 B,3 | A,3- A,2 z |]",
+          bass: "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |]",
         },
         underlay: "Let my foes as- sail in vain; _",
-      },
-      {
-        notes: {
-          soprano: "A2 A A2 F | G2 G G2 z |",
-          alto: "F2 F F2 F | E2 E E2 z |",
-          tenor: "C2 C C2 A, | C2 C C2 z |",
-          bass: "F,2 F, F,2 F, | C,2 C, C,2 z |",
-        },
-        underlay: "Lest my feet be turned a- side,",
-      },
-      {
-        notes: {
-          soprano: "A2 A c2 B | A3 G3 | F3- F2 z |]",
-          alto: "F2 F A2 G | F3 E3 | F3- F2 z |]",
-          tenor: "C2 C C2 D | C3 B,3 | A,3- A,2 z |]",
-          bass: "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z |]",
-        },
-        underlay: "Make Thy way be- fore me plain. _",
       },
     ],
   },

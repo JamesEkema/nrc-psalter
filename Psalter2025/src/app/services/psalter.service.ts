@@ -7,6 +7,7 @@ export type Voice = typeof voices[number];
 interface Phrase {
   readonly notes: Readonly<Record<Voice, string>>;
   readonly underlay: string;
+  readonly additionalUnderlay?: readonly string[];
 }
 
 export interface Psalter {
