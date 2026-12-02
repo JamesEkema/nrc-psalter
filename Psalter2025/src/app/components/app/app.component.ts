@@ -1,10 +1,18 @@
-import { Component, computed, DestroyRef, HostListener, inject, signal } from '@angular/core';
+import { ChangeDetectorRef, Component, computed, DestroyRef, ElementRef, HostListener, inject, signal, viewChild } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormControl } from '@angular/forms';
 import { SwUpdate } from '@angular/service-worker';
 import { AudioService } from '../../services/audio.service';
 import { Psalter, PsalterService } from '../../services/psalter.service';
 import { StorageService } from '../../services/storage.service';
+
+const findModes = [
+  { value: 'number', label: 'Number' },
+  { value: 'text', label: 'Text' },
+  { value: 'psalm', label: 'Psalm index' },
+] as const;
+
+type FindMode = typeof findModes[number]['value'];
 
 interface InstallPrompt extends Event {
   prompt(): Promise<unknown>;
@@ -21,6 +29,8 @@ export class AppComponent {
   private readonly storage = inject(StorageService);
   private readonly audio = inject(AudioService);
   private readonly updates = inject(SwUpdate);
+  private readonly changeDetector = inject(ChangeDetectorRef);
+  private readonly findDialog = viewChild<ElementRef<HTMLDialogElement>>('findDialog');
   private installPrompt?: InstallPrompt;
 
   readonly installed = signal(matchMedia('(display-mode: standalone)').matches ||
@@ -28,11 +38,26 @@ export class AppComponent {
   readonly online = signal(navigator.onLine);
   readonly offlineReady = signal(false);
   readonly showInstallHelp = signal(false);
+  readonly compact = signal(matchMedia('(max-width: 760px)').matches);
+  readonly readerView = signal<'score' | 'lyrics'>('score');
+  readonly findModes = findModes;
+  readonly findMode = signal<FindMode>('number');
+  readonly numberInput = new FormControl('', { nonNullable: true });
+  readonly numberError = signal('');
+  readonly textInput = new FormControl('', { nonNullable: true });
+  readonly textQuery = toSignal(this.textInput.valueChanges, { initialValue: '' });
+  readonly textResults = computed(() => this.textQuery().trim() ? this.catalog.search(this.textQuery()) : []);
+  readonly psalmNumbers = [...new Set(this.catalog.psalters.map(entry => entry.psalm))].sort((a, b) => a - b);
+  readonly selectedPsalm = signal<number | null>(null);
+  readonly psalmResults = computed(() => this.catalog.psalters.filter(entry => entry.psalm === this.selectedPsalm()));
   readonly searchInput = new FormControl('', { nonNullable: true });
   private readonly query = toSignal(this.searchInput.valueChanges, { initialValue: '' });
   readonly results = computed(() => this.catalog.search(this.query()));
   readonly selected = signal(this.catalog.psalters.find(entry => entry.identifier === this.storage.selection) ??
     this.catalog.psalters[0]);
+  private readonly selectedIndex = computed(() => this.catalog.psalters.indexOf(this.selected()));
+  readonly hasPrevious = computed(() => this.selectedIndex() > 0);
+  readonly hasNext = computed(() => this.selectedIndex() + 1 < this.catalog.psalters.length);
 
   constructor() {
     if (!this.updates.isEnabled) return;
@@ -59,9 +84,61 @@ export class AppComponent {
     this.selected.set(entry);
     this.storage.selection = entry.identifier;
 
-    if (matchMedia('(max-width: 760px)').matches) {
-      requestAnimationFrame(() => document.getElementById('selection')?.focus());
+    if (this.compact()) {
+      requestAnimationFrame(() => {
+        window.scrollTo(0, 0);
+        document.getElementById('selection-title')?.focus({ preventScroll: true });
+      });
     }
+  }
+
+  navigate(offset: -1 | 1): void {
+    const entry = this.catalog.psalters[this.selectedIndex() + offset];
+    if (entry) this.select(entry);
+  }
+
+  openFind(): void {
+    const dialog = this.findDialog()?.nativeElement;
+    if (!dialog || dialog.open) return;
+    this.resetFind();
+    this.changeDetector.detectChanges();
+    dialog.showModal();
+    dialog.querySelector('input')?.focus();
+  }
+
+  setFindMode(mode: FindMode): void {
+    this.findMode.set(mode);
+    this.changeDetector.detectChanges();
+    this.findDialog()?.nativeElement.querySelector('input')?.focus();
+  }
+
+  openNumber(): void {
+    const number = this.numberInput.value.trim();
+    const identifier = number.replace(/^0+(?=\d)/, '');
+    const entry = this.catalog.psalters.find(selection => selection.identifier === identifier);
+    if (entry) {
+      this.openFindResult(entry);
+    } else {
+      this.numberError.set(number ? `Psalter ${number} is unavailable.` : 'Enter a Psalter number.');
+    }
+  }
+
+  openFindResult(entry: Psalter): void {
+    this.findDialog()?.nativeElement.close();
+    this.select(entry);
+  }
+
+  private resetFind(): void {
+    this.findMode.set('number');
+    this.numberInput.reset();
+    this.textInput.reset();
+    this.numberError.set('');
+    this.selectedPsalm.set(null);
+  }
+
+  @HostListener('window:resize')
+  updateLayout(): void {
+    this.compact.set(matchMedia('(max-width: 760px)').matches);
   }
 
   @HostListener('window:online')

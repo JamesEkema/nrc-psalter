@@ -28,45 +28,36 @@
   </div>
 </header>
 
-<div class="container">
-  <section class="hero" aria-labelledby="page-title">
-    <div class="hero-content">
-      <p class="eyebrow">1912 COLLECTION · DEMO</p>
-      <h1 id="page-title">The Psalter</h1>
-      <p>Read, sing, and practice the psalms.</p>
-    </div>
-  </section>
+<div class="container content-shell">
+  @if (!compact()) {
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-content">
+        <p class="eyebrow">1912 COLLECTION · DEMO</p>
+        <h1 id="page-title">The Psalter</h1>
+        <p>Read, sing, and practice the psalms.</p>
+      </div>
+    </section>
+  }
 
   <main class="workspace">
-    <aside class="library" aria-labelledby="library-heading">
-      <h2 id="library-heading">Selections</h2>
-      <label class="search">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
-        <input type="search" [formControl]="searchInput" placeholder="Search number, title, or lyrics" aria-label="Search number, title, or lyrics">
-      </label>
-      <div class="selection-list">
-        @for (entry of results(); track entry.identifier) {
-          <button class="selection" type="button" (click)="select(entry)" [class.selected]="entry === selected()"
-            [attr.aria-current]="entry === selected() ? 'true' : null">
-            <span class="selection-number">{{ entry.identifier }}</span>
-            <span class="selection-copy">
-              <span class="selection-title">{{ entry.title }}</span>
-              <span class="selection-meta">Psalm {{ entry.psalm }} · {{ entry.tune }}</span>
-            </span>
-            <svg class="selection-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-          </button>
-        } @empty {
-          <p class="no-results" role="status">No selections match your search.</p>
-        }
-      </div>
-      <div class="library-note">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M9 7h6m-6 4h6"/></svg>
-        <span>Two selections from the original <em>Psalter with Responsive Readings</em>.</span>
-      </div>
-    </aside>
+    @if (!compact()) {
+      <aside class="library" aria-labelledby="library-heading">
+        <h2 id="library-heading">Selections</h2>
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <input type="search" [formControl]="searchInput" placeholder="Search number, title, or lyrics" aria-label="Search number, title, or lyrics">
+        </label>
+        <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: results() }"></ng-container>
+        <div class="library-note">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M9 7h6m-6 4h6"/></svg>
+          <span>Two selections from the original <em>Psalter with Responsive Readings</em>.</span>
+        </div>
+      </aside>
+    }
 
     @for (entry of [selected()]; track entry.identifier) {
-      <app-psalter-page [psalter]="entry"></app-psalter-page>
+      <app-psalter-page [psalter]="entry" [compact]="compact()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
+        (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>
     }
   </main>
 
@@ -75,3 +66,83 @@
     <a href="https://archive.org/details/psalterwithrespo00unit">Original 1912 edition</a>
   </footer>
 </div>
+
+@if (compact()) {
+  <dialog #findDialog class="reader-sheet find-sheet" aria-labelledby="find-title"
+    (click)="$event.target === findDialog ? findDialog.close() : null">
+    <div class="sheet-content">
+      <header class="sheet-header">
+        <h2 id="find-title">Find a Psalter</h2>
+        <button type="button" class="sheet-close" aria-label="Close Find" (click)="findDialog.close()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="find-modes" role="group" aria-label="Find by">
+        @for (mode of findModes; track mode.value) {
+          <button type="button" [attr.aria-pressed]="findMode() === mode.value" (click)="setFindMode(mode.value)">
+            {{ mode.label }}
+          </button>
+        }
+      </div>
+
+      @switch (findMode()) {
+        @case ('number') {
+          <form class="find-form" (submit)="$event.preventDefault(); openNumber()">
+            <label for="psalter-number">Psalter number</label>
+            <div class="number-row">
+              <input id="psalter-number" type="text" inputmode="numeric" enterkeyhint="go" autocomplete="off"
+                [formControl]="numberInput" [attr.aria-describedby]="numberError() ? 'number-error' : null"
+                [attr.aria-invalid]="numberError() ? 'true' : null" (input)="numberError.set('')">
+              <button type="submit" class="find-open">Open</button>
+            </div>
+            @if (numberError()) {
+              <p id="number-error" class="no-results" role="status">{{ numberError() }}</p>
+            }
+          </form>
+        }
+        @case ('text') {
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+            <input type="search" [formControl]="textInput" placeholder="Title, tune, or lyrics"
+              aria-label="Search by title, tune, or lyrics">
+          </label>
+          @if (textQuery().trim()) {
+            <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: textResults().slice(0, 12), inSheet: true }"></ng-container>
+            @if (textResults().length > 12) {
+              <p class="no-results" role="status">Showing the first 12 matches. Type more to narrow your search.</p>
+            }
+          }
+        }
+        @case ('psalm') {
+          <div class="psalm-grid" role="group" aria-label="Psalms">
+            @for (psalm of psalmNumbers; track psalm) {
+              <button type="button" [attr.aria-label]="'Psalm ' + psalm"
+                [attr.aria-pressed]="selectedPsalm() === psalm" (click)="selectedPsalm.set(psalm)">{{ psalm }}</button>
+            }
+          </div>
+          @if (selectedPsalm() !== null) {
+            <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: psalmResults(), inSheet: true }"></ng-container>
+          }
+        }
+      }
+    </div>
+  </dialog>
+}
+
+<ng-template #selectionRows let-matches let-inSheet="inSheet">
+  <div class="selection-list">
+    @for (entry of matches; track entry.identifier) {
+      <button class="selection" type="button" (click)="inSheet ? openFindResult(entry) : select(entry)"
+        [class.selected]="entry === selected()" [attr.aria-current]="entry === selected() ? 'true' : null">
+        <span class="selection-number">{{ entry.identifier }}</span>
+        <span class="selection-copy">
+          <span class="selection-title">{{ entry.title }}</span>
+          <span class="selection-meta">Psalm {{ entry.psalm }} · {{ entry.tune }}</span>
+        </span>
+        <svg class="selection-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    } @empty {
+      <p class="no-results" role="status">No selections match your search.</p>
+    }
+  </div>
+</ng-template>

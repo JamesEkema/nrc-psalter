@@ -25,3 +25,37 @@ p, h1, h2 { margin: 0; }
 button, input, select { -webkit-tap-highlight-color: transparent; }
 .eyebrow { font-size: .75rem; font-weight: 750; letter-spacing: .13em; }
 svg { display: block; }
+
+.reader-sheet {
+  position: fixed;
+  inset: auto 0 0;
+  width: min(100%, 32rem);
+  max-width: 100%;
+  max-height: min(86dvh, 38rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0 auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 18px 18px 0 0;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 -12px 32px #152a2020;
+}
+.reader-sheet::backdrop { background: #18292262; }
+body:has(.reader-sheet[open]) { overflow: hidden; }
+.sheet-content { padding: 14px 18px calc(20px + env(safe-area-inset-bottom)); }
+.sheet-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+.sheet-header h2 { font: 630 1.35rem/1.25 var(--heading); }
+.sheet-close {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--green);
+}
+.sheet-close svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }

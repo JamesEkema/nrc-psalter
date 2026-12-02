@@ -1,7 +1,11 @@
-<article id="selection" tabindex="-1" aria-labelledby="selection-title">
+<article id="selection" aria-labelledby="selection-title">
   <header class="selection-header">
     <p class="eyebrow"><span>PSALTER {{ psalter().identifier }}</span><span class="meta-dot"></span><span>PSALM {{ psalter().psalm }}</span></p>
-    <h2 id="selection-title">{{ psalter().title }}</h2>
+    @if (compact()) {
+      <h1 id="selection-title" class="selection-title" tabindex="-1">{{ psalter().title }}</h1>
+    } @else {
+      <h2 id="selection-title" class="selection-title">{{ psalter().title }}</h2>
+    }
     <p class="tune">{{ psalter().tune }} <span>·</span> {{ psalter().composer }}</p>
   </header>
 
@@ -14,72 +18,152 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 13h7m-7 3h7"/></svg>
       Lyrics
     </button>
+    @if (compact()) {
+      <div class="reader-steps" role="group" aria-label="Adjacent selections">
+        <button type="button" aria-label="Previous selection" [disabled]="!hasPrevious()" (click)="stepRequested.emit(-1)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+        <button type="button" aria-label="Next selection" [disabled]="!hasNext()" (click)="stepRequested.emit(1)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    }
   </div>
 
-  <section class="player" aria-label="Verse playback">
-    <div class="player-row">
-      <button class="play" type="button" (click)="togglePlayback()">
-        @if (audio.playing()) {
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
-          Stop verse
-        } @else {
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
-          Play verse
-        }
-      </button>
-
-      <label class="tempo range-control">
-        <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
-        <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
-          [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100" (input)="changeTempo($event)">
-      </label>
-
-      <label class="key select-control">
-        <span class="control-title">Key <strong>{{ music().key }}</strong></span>
-        <select aria-label="Transpose key" (change)="changeKey($event)">
-          @for (shift of shifts; track shift) {
-            <option [value]="shift" [selected]="shift === transposition()">{{ shift === 0 ? 'Original' : shift > 0 ? '+' + shift : '−' + (-shift) }}</option>
-          }
-        </select>
-      </label>
-    </div>
-    <div class="sound-row">
-      <label class="select-control">
-        <span class="control-title">Instrument</span>
-        <select aria-label="Instrument" (change)="changeInstrument($event)">
-          @for (instrument of instrumentOptions; track instrument) {
-            <option [value]="instrument" [selected]="instrument === audio.instrument()">{{ instruments[instrument].label }}</option>
-          }
-        </select>
-      </label>
-
-      <label class="range-control">
-        <span class="control-title">Reverb <strong>{{ audio.reverb() ? audio.reverb() + '%' : 'Off' }}</strong></span>
-        <input aria-label="Reverb amount" type="range" min="0" max="100" step="1"
-          [value]="audio.reverb()" [style.--fill.%]="audio.reverb()"
-          [attr.aria-valuetext]="audio.reverb() ? audio.reverb() + ' percent' : 'Off'" (input)="changeReverb($event)">
-      </label>
-    </div>
-    @if (audio.error()) {
-      <p class="audio-error" role="alert">{{ audio.error() }}</p>
-    }
-    <div class="playback-progress" aria-hidden="true"><div [style.width.%]="progress() * 100"></div></div>
-  </section>
-
-  @if (tab() === 'score') {
-    <section class="score-panel" aria-label="Score">
-      <div class="score-caption">
-        <span>Verse 1 · Four-part harmony</span>
-        <strong>{{ music().key }} major</strong>
+  @if (!compact()) {
+    <section class="player" aria-label="Verse playback">
+      <div class="player-row">
+        <ng-container *ngTemplateOutlet="play"></ng-container>
+        <ng-container *ngTemplateOutlet="tempo"></ng-container>
+        <ng-container *ngTemplateOutlet="key"></ng-container>
       </div>
-      <div class="notation" #score></div>
-      <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
+      <div class="sound-row">
+        <ng-container *ngTemplateOutlet="instrument"></ng-container>
+        <ng-container *ngTemplateOutlet="reverb"></ng-container>
+      </div>
+      <ng-container *ngTemplateOutlet="feedback"></ng-container>
+      <ng-container *ngTemplateOutlet="progressBar"></ng-container>
     </section>
-  } @else {
-    <ol class="lyrics" aria-label="Stanzas">
-      @for (verse of psalter().verses; track $index) {
-        <li>{{ verse }}</li>
-      }
-    </ol>
+  }
+
+  <div class="reader-body" (pointerdown)="beginSwipe($event)" (pointerup)="finishSwipe($event)"
+    (pointercancel)="cancelSwipe()">
+    @if (tab() === 'score') {
+      <section class="score-panel" aria-label="Score">
+        <div class="score-caption">
+          <span>Verse 1 · Four-part harmony</span>
+          <strong>{{ music().key }} major</strong>
+        </div>
+        <div class="notation" #score></div>
+        <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
+      </section>
+    } @else {
+      <ol class="lyrics" aria-label="Stanzas">
+        @for (verse of psalter().verses; track $index) {
+          <li>{{ verse }}</li>
+        }
+      </ol>
+    }
+  </div>
+
+  @if (compact()) {
+    <nav class="reader-toolbar" aria-label="Reader controls">
+      <ng-container *ngTemplateOutlet="feedback"></ng-container>
+      <ng-container *ngTemplateOutlet="progressBar"></ng-container>
+      <div class="toolbar-actions">
+        <button class="toolbar-action" type="button" aria-haspopup="dialog" (click)="findRequested.emit()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+          Find
+        </button>
+        <ng-container *ngTemplateOutlet="play"></ng-container>
+        <button class="toolbar-action" type="button" aria-haspopup="dialog" (click)="soundDialog.showModal()">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4v6m0 4v6m7-16v10m0 4v2m7-16v3m0 4v9M3 14h4m3 4h4m3-7h4"/></svg>
+          Sound
+        </button>
+      </div>
+    </nav>
+
+    <dialog #soundDialog class="reader-sheet sound-sheet" aria-labelledby="sound-title"
+      (click)="$event.target === soundDialog ? soundDialog.close() : null">
+      <div class="sheet-content">
+        <header class="sheet-header">
+          <h2 id="sound-title">Sound</h2>
+          <button type="button" class="sheet-close" aria-label="Close Sound" (click)="soundDialog.close()">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </header>
+        <div class="sheet-controls">
+          <ng-container *ngTemplateOutlet="instrument"></ng-container>
+          <ng-container *ngTemplateOutlet="key"></ng-container>
+          <ng-container *ngTemplateOutlet="tempo"></ng-container>
+          <ng-container *ngTemplateOutlet="reverb"></ng-container>
+        </div>
+        <ng-container *ngTemplateOutlet="feedback"></ng-container>
+        <div class="sheet-play">
+          <ng-container *ngTemplateOutlet="play"></ng-container>
+        </div>
+      </div>
+    </dialog>
   }
 </article>
+
+<ng-template #play>
+  <button class="play" type="button" (click)="togglePlayback()">
+    @if (audio.playing()) {
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
+      Stop verse
+    } @else {
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
+      Play verse
+    }
+  </button>
+</ng-template>
+
+<ng-template #tempo>
+  <label class="range-control">
+    <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
+    <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
+      [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100" (input)="changeTempo($event)">
+  </label>
+</ng-template>
+
+<ng-template #key>
+  <label class="select-control">
+    <span class="control-title">Key <strong>{{ music().key }}</strong></span>
+    <select aria-label="Transpose key" (change)="changeKey($event)">
+      @for (shift of shifts; track shift) {
+        <option [value]="shift" [selected]="shift === transposition()">{{ shift === 0 ? 'Original' : shift > 0 ? '+' + shift : '−' + (-shift) }}</option>
+      }
+    </select>
+  </label>
+</ng-template>
+
+<ng-template #instrument>
+  <label class="select-control">
+    <span class="control-title">Instrument</span>
+    <select aria-label="Instrument" (change)="changeInstrument($event)">
+      @for (instrument of instrumentOptions; track instrument) {
+        <option [value]="instrument" [selected]="instrument === audio.instrument()">{{ instruments[instrument].label }}</option>
+      }
+    </select>
+  </label>
+</ng-template>
+
+<ng-template #reverb>
+  <label class="range-control">
+    <span class="control-title">Reverb <strong>{{ audio.reverb() ? audio.reverb() + '%' : 'Off' }}</strong></span>
+    <input aria-label="Reverb amount" type="range" min="0" max="100" step="1"
+      [value]="audio.reverb()" [style.--fill.%]="audio.reverb()"
+      [attr.aria-valuetext]="audio.reverb() ? audio.reverb() + ' percent' : 'Off'" (input)="changeReverb($event)">
+  </label>
+</ng-template>
+
+<ng-template #feedback>
+  @if (audio.error()) {
+    <p class="audio-error" role="alert">{{ audio.error() }}</p>
+  }
+</ng-template>
+
+<ng-template #progressBar>
+  <div class="playback-progress" aria-hidden="true"><div [style.width.%]="progress() * 100"></div></div>
+</ng-template>

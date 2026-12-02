@@ -2,6 +2,8 @@
 
 An installable Angular 21 practice app with two selections from the 1912 Psalter. Search by selection number, title, tune, or lyrics. Read the score or all five stanzas, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Grand church organ, Soft piano, or Soft strings and adjust the amount of room reverb while a verse plays.
 
+On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings.
+
 ## Run in Codex Cloud or on your computer
 
 ```sh

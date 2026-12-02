@@ -1,4 +1,4 @@
-import { Component, computed, effect, ElementRef, HostListener, inject, input, linkedSignal, signal, viewChild } from '@angular/core';
+import { Component, computed, effect, ElementRef, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
 import { renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { readVerse } from '../../services/notation';
@@ -16,10 +16,14 @@ export class PsalterPageComponent {
   readonly audio = inject(AudioService);
   readonly instruments = instruments;
   readonly instrumentOptions = instrumentOptions;
-  readonly tab = signal<'score' | 'lyrics'>('score');
+  readonly tab = model<'score' | 'lyrics'>('score');
+  readonly hasPrevious = input(false);
+  readonly hasNext = input(false);
+  readonly stepRequested = output<-1 | 1>();
+  readonly findRequested = output<void>();
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
-  readonly compact = signal(matchMedia('(max-width: 760px)').matches);
+  readonly compact = input(false);
   readonly shifts = [-4, -3, -2, -1, 0, 1, 2, 3, 4];
   readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.compact()));
   readonly source = computed(() => `${scanUrl}/page/n${this.psalter().scanLeaf}/mode/1up`);
@@ -28,6 +32,7 @@ export class PsalterPageComponent {
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
   private readonly drawnNotes = new Map<number, SVGElement>();
   private activeNotes = new Set<SVGElement>();
+  private swipeStart?: PointerEvent;
 
   constructor() {
     effect(() => {
@@ -79,9 +84,29 @@ export class PsalterPageComponent {
     });
   }
 
-  @HostListener('window:resize')
-  onResize(): void {
-    this.compact.set(matchMedia('(max-width: 760px)').matches);
+  beginSwipe(event: PointerEvent): void {
+    const target = event.target;
+    this.swipeStart = this.compact() && event.pointerType === 'touch' && event.isPrimary &&
+      !(target instanceof Element && target.closest('a, button, input, select'))
+      ? event
+      : undefined;
+  }
+
+  finishSwipe(event: PointerEvent): void {
+    const start = this.swipeStart;
+    this.cancelSwipe();
+    if (!start || start.pointerId !== event.pointerId) return;
+
+    const across = event.clientX - start.clientX;
+    const down = event.clientY - start.clientY;
+    if (Math.abs(across) < 64 || Math.abs(across) < Math.abs(down) * 1.5) return;
+
+    if (across < 0 && this.hasNext()) this.stepRequested.emit(1);
+    if (across > 0 && this.hasPrevious()) this.stepRequested.emit(-1);
+  }
+
+  cancelSwipe(): void {
+    this.swipeStart = undefined;
   }
 
   changeKey(event: Event): void {

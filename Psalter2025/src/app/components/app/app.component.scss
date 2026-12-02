@@ -148,17 +148,65 @@ footer {
   .library { padding: 15px; }
   .workspace { gap: 15px; grid-template-columns: minmax(235px, 265px) minmax(0, 1fr); }
 }
+.find-modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 17px;
+  border-radius: 9px;
+  background: #eef1e9;
+}
+.find-modes button, .psalm-grid button {
+  min-height: 44px;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--green);
+  font-size: .9rem;
+  font-weight: 650;
+}
+.find-modes button[aria-pressed='true'], .psalm-grid button[aria-pressed='true'] {
+  background: var(--paper);
+  border-color: #d8ded3;
+}
+.find-form { display: grid; gap: 7px; }
+.find-form > label { font-weight: 650; font-size: .9rem; }
+.number-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.number-row input {
+  width: 100%;
+  min-height: 46px;
+  padding: 8px 10px;
+  border: 1px solid #d8dcd2;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+}
+.find-open {
+  min-width: 78px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+}
+.find-form .no-results { padding: 3px 0 0; color: #8b301e; }
+.find-sheet .selection-list { margin-bottom: 0; }
+.find-sheet .search input { font-size: 1rem; }
+.psalm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
+.psalm-grid button { border-color: var(--line); }
+.psalm-grid button[aria-pressed='true'] { color: #fff; background: var(--green); }
+
 @media (max-width: 760px) {
   .container { width: calc(100% - 28px); }
-  .topbar-content { min-height: 60px; }
+  .content-shell { width: 100%; padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+  .topbar { padding-top: env(safe-area-inset-top); }
+  .topbar-content { min-height: 58px; }
   .topbar-actions { gap: 9px; }
-  .hero { margin-top: 14px; padding: 23px; min-height: 156px; }
-  .workspace { grid-template-columns: minmax(0, 1fr); margin-top: 14px; }
-  .library { padding: 15px; }
-  .library-note { display: none; }
-  .selection-list { margin-bottom: 0; }
-  .selection { min-height: 58px; }
-  .search input { font-size: 1rem; }
+  .workspace { display: block; margin-top: 0; }
+  .selection { min-height: 58px; width: 100%; }
+  footer { padding: 17px 16px 20px; }
 }
 @media (max-width: 435px) {
   .install-button { width: 44px; justify-content: center; padding-inline: 0; }
