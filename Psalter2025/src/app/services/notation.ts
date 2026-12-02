@@ -20,9 +20,11 @@ export function readVerse(psalter: Psalter, semitones: number, compact: boolean)
     'V:tenor clef=bass stem=up',
     'V:bass clef=bass stem=down',
   ];
-  const groups = compact
-    ? psalter.phrases.map(phrase => [phrase])
-    : [psalter.phrases.slice(0, 2), psalter.phrases.slice(2)];
+  const phrasesPerSystem = compact ? 1 : 2;
+  const groups = Array.from({ length: Math.ceil(psalter.phrases.length / phrasesPerSystem) }, (_, index) => {
+    const start = index * phrasesPerSystem;
+    return psalter.phrases.slice(start, start + phrasesPerSystem);
+  });
 
   const music = groups.flatMap(group => voices.flatMap(voice => {
     const line = `[V:${voice}] ${group.map(phrase => phrase.notes[voice]).join(' ')}`;

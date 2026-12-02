@@ -1,6 +1,6 @@
 # NRC Psalter demo
 
-An installable Angular 21 practice app with two selections from the 1912 Psalter. Search by selection number, title, tune, or lyrics. Read the score or all five stanzas, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Grand church organ, Soft piano, or Soft strings and adjust the amount of room reverb while a verse plays.
+An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Grand church organ, Soft piano, or Soft strings and adjust the amount of room reverb while a verse plays.
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings.
 
@@ -19,7 +19,7 @@ npm run build
 python3 -m http.server 3000 --bind 0.0.0.0 --directory dist/browser
 ```
 
-Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for the other selection and play its harmony. The service worker prefetches the entire two-selection demo. The catalog and editable ABC notation are bundled with the app, and Web Audio synthesizes the instruments and room reverb on the device. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
+Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for a selection you have never opened and play its harmony. The service worker prefetches the app and the whole demo catalog. The editable ABC notation is bundled with the app, and Web Audio synthesizes the instruments and room reverb on the device. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
 
 ## Backlog
 
@@ -29,5 +29,6 @@ Wait for **Ready offline**, close the tab, disconnect, and open the same address
 
 - Adapted from [Jonathan Vermeer’s Psalter2025 source at 2a8fe6f](https://github.com/jrvermeer/Psalter2025/tree/2a8fe6fa8d68ed0a7ef933aab65d7d109f24ef44), with his written permission as recorded by James Ekema. This repository starts from an allowlisted source export.
 - No. 1, “The Blessedness of the Godly,” uses John H. Gower’s “Meditation” in [the 1912 edition, page 7](https://archive.org/details/psalterwithrespo00unit/page/n12/mode/1up). No. 2, “The Righteous and Unrighteous,” uses Luther O. Emerson’s “Redeemer” in [the same edition, page 8](https://archive.org/details/psalterwithrespo00unit/page/n13/mode/1up).
-- The demo transcribes the soprano, alto, tenor, and bass parts and the lyrics directly from the historical print. It uses original artwork and synthesized playback. Both playback and engraving use the same transposed ABC. The BPM defaults are demo settings.
-- This repository is scoped to the private demo. The U.S. historical source was used for the proof of concept. Canadian rights and permissions for recordings, later settings, NRC additions, and back matter are separate release decisions.
+- The original two scores were transcribed by hand. No. 2's second tune, “Sardis,” and Nos. 3–10 were converted from [Fort Macleod NRC's editable MusicXML](https://nrcfortmacleod.ca/psalters/) and compared with the tunes, keys, and lyrics on [pages 8–14 of the 1912 print](https://archive.org/details/psalterwithrespo00unit/page/n13/mode/1up). Nos. 8 and 9 use the printed keys, one semitone above the MusicXML files. No. 10 uses the book's three stanzas and plays the repeat and return within the first stanza.
+- The app uses original artwork and synthesized playback. Playback and engraving use the same transposed ABC. BPM defaults are demo settings.
+- The `gh-pages` branch contains the original two-selection build. Confirm reuse of the Fort Macleod transcriptions before publishing the expanded catalog. Canadian rights and permissions for recordings, later settings, NRC additions, and back matter are separate release decisions.

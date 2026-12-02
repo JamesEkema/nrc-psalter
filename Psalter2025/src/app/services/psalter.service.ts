@@ -1,4 +1,5 @@
 import { Injectable } from '@angular/core';
+import { fortMacleodSelections } from './fort-macleod-selections';
 
 export const voices = ['soprano', 'alto', 'tenor', 'bass'] as const;
 export type Voice = typeof voices[number];
@@ -140,6 +141,7 @@ const selections: readonly Psalter[] = [
       },
     ],
   },
+  ...fortMacleodSelections,
 ];
 
 function searchable(text: string): string {
@@ -155,6 +157,7 @@ export class PsalterService {
     if (!text) return this.psalters;
     return this.psalters.filter(psalter =>
       psalter.identifier === text ||
+      psalter.identifier.replace(/[a-z]+$/, '') === text ||
       searchable(`psalm ${psalter.psalm}`) === text ||
       [psalter.title, psalter.tune, ...psalter.verses].some(value => searchable(value).includes(text)),
     );

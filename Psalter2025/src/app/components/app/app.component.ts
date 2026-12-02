@@ -114,7 +114,7 @@ export class AppComponent {
 
   openNumber(): void {
     const number = this.numberInput.value.trim();
-    const identifier = number.replace(/^0+(?=\d)/, '');
+    const identifier = number.toLowerCase().replace(/^0+(?=\d)/, '');
     const entry = this.catalog.psalters.find(selection => selection.identifier === identifier);
     if (entry) {
       this.openFindResult(entry);
