@@ -69,7 +69,7 @@
   padding: 32px 39px;
   border: 1px solid #294637;
   border-radius: 15px;
-  background: linear-gradient(100deg, #162e23f2 4%, #1a3728be 45%, #18382a21 84%), url('/valley.webp') center 55% / cover #244736;
+  background: linear-gradient(100deg, #162e23f2 4%, #1a3728be 45%, #18382a21 84%), var(--hero-image) center 55% / cover #244736;
   color: #fbf8ec;
 }
 .hero .eyebrow { color: #e7d9aa; }
