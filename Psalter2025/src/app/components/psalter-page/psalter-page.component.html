@@ -183,6 +183,7 @@
             @case ('loading') { Loading {{ preset.family.toLowerCase() }}… }
             @case ('cached') { {{ preset.family }} ready offline }
             @case ('ready') { {{ preset.family }} ready for this session }
+            @case ('previous') { Saved piano ready offline. Play online to update. }
             @case ('idle') { {{ preset.downloadBytes / 1000000 | number:'1.1-1' }} MB {{ preset.family.toLowerCase() }} pack }
           }
         }

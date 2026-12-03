@@ -81,9 +81,12 @@ export const bufferedInstruments = {
     format: 'recording',
     level: 0.45,
     release: 0.6,
-    downloadBytes: 1311070,
+    downloadBytes: 1467130,
     // The Kawai pack follows the same pitch and frame layout as the Steinway.
-    pack: { file: 'instruments/kawai-grand-v1.flac', rate: grandRate, regions: grandRegions } satisfies InstrumentPack,
+    pack: {
+      file: 'instruments/kawai-grand-v2.flac', previousFile: 'instruments/kawai-grand-v1.flac',
+      rate: grandRate, regions: grandRegions,
+    } satisfies InstrumentPack,
   },
   modeledGrandPiano: {
     label: 'Synthesized Steinway',

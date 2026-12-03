@@ -15,7 +15,7 @@ function instrumentLoadMessage(instrument: BufferedInstrument): string {
     : `Could not load the ${family.toLowerCase()}. Connect to the internet and tap Play verse to try again.`;
 }
 
-type InstrumentStatus = 'idle' | 'loading' | 'cached' | 'ready' | 'error';
+type InstrumentStatus = 'idle' | 'loading' | 'cached' | 'ready' | 'previous' | 'error';
 
 interface Room {
   readonly dry: GainNode;
@@ -146,7 +146,8 @@ export class AudioService {
   }
 
   private prepareInstrument(instrument: BufferedInstrument): Promise<void> {
-    if (this.instrumentBuffers.has(instrument)) return Promise.resolve();
+    const buffered = this.instrumentBuffers.has(instrument);
+    if (buffered && (this.instrumentStates()[instrument] !== 'previous' || !navigator.onLine)) return Promise.resolve();
     const pending = this.instrumentLoads.get(instrument);
     if (pending) return pending;
     this.setInstrumentStatus(instrument, 'loading');
@@ -155,14 +156,18 @@ export class AudioService {
         const context = this.context ??= new AudioContext();
         const preset = bufferedInstruments[instrument];
         return preset.format === 'model'
-          ? { buffer: await renderInstrument(context, preset.pack), cached: false }
+          ? { buffer: await renderInstrument(context, preset.pack), status: 'ready' as const }
           : loadSamplePack(context, preset.pack);
       })
-      .then(({ buffer, cached }) => {
+      .then(({ buffer, status }) => {
         this.instrumentBuffers.set(instrument, buffer);
-        this.setInstrumentStatus(instrument, cached ? 'cached' : 'ready');
+        this.setInstrumentStatus(instrument, status);
       })
       .catch(error => {
+        if (buffered) {
+          this.setInstrumentStatus(instrument, 'previous');
+          return;
+        }
         this.setInstrumentStatus(instrument, 'error');
         throw error;
       })

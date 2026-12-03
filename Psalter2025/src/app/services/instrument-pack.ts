@@ -9,28 +9,46 @@ export interface InstrumentPack {
   readonly regions: readonly InstrumentRegion[];
   readonly loopCrossfadeFrames?: number;
   readonly softenOvertones?: boolean;
+  readonly previousFile?: string;
 }
 
 const instrumentCache = 'nrc-psalter-instruments';
 
-export async function loadSamplePack(context: BaseAudioContext, pack: InstrumentPack): Promise<{ buffer: AudioBuffer; cached: boolean }> {
-  const url = new URL(pack.file, document.baseURI).href;
-  const cache = await globalThis.caches?.open(instrumentCache).catch((): undefined => undefined);
+async function decodeSaved(context: BaseAudioContext, cache: Cache | undefined, url: string): Promise<AudioBuffer | undefined> {
   const saved = await cache?.match(url).catch((): undefined => undefined);
   if (saved) {
     try {
-      return { buffer: await context.decodeAudioData(await saved.arrayBuffer()), cached: true };
+      return await context.decodeAudioData(await saved.arrayBuffer());
     } catch {
       await cache?.delete(url).catch(() => false);
     }
   }
+  return undefined;
+}
 
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`Instrument download failed (${response.status}).`);
-  const copy = cache && response.clone();
-  const buffer = await context.decodeAudioData(await response.arrayBuffer());
-  const cached = !!(cache && copy && await cache.put(url, copy).then(() => true, () => false));
-  return { buffer, cached };
+export async function loadSamplePack(context: BaseAudioContext, pack: InstrumentPack): Promise<{
+  buffer: AudioBuffer; status: 'cached' | 'ready' | 'previous';
+}> {
+  const url = new URL(pack.file, document.baseURI).href;
+  const previousUrl = pack.previousFile ? new URL(pack.previousFile, document.baseURI).href : undefined;
+  const cache = await globalThis.caches?.open(instrumentCache).catch((): undefined => undefined);
+  const saved = await decodeSaved(context, cache, url);
+  if (saved) return { buffer: saved, status: 'cached' };
+
+  try {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`Instrument download failed (${response.status}).`);
+    const copy = cache && response.clone();
+    const buffer = await context.decodeAudioData(await response.arrayBuffer());
+    const cached = !!(cache && copy && await cache.put(url, copy).then(() => true, () => false));
+    if (cached && previousUrl) await cache?.delete(previousUrl).catch(() => false);
+    return { buffer, status: cached ? 'cached' : 'ready' };
+  } catch (error) {
+    // Keep an earlier download playable when the replacement cannot be fetched.
+    const previous = previousUrl && await decodeSaved(context, cache, previousUrl);
+    if (previous) return { buffer: previous, status: 'previous' };
+    throw error;
+  }
 }
 
 export async function removeRetiredOrganSamples(): Promise<void> {
