@@ -1,7 +1,7 @@
 import { Component, computed, effect, ElementRef, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
 import { renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
-import { filterScoreVoices, readVerse } from '../../services/notation';
+import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { StorageService } from '../../services/storage.service';
@@ -26,7 +26,7 @@ export class PsalterPageComponent {
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
   readonly compact = input(false);
-  readonly shifts = [-4, -3, -2, -1, 0, 1, 2, 3, 4];
+  readonly keyOptions = computed(() => transpositionOptions(this.psalter().key));
   readonly voices = voices;
   readonly enabledVoices = signal<ReadonlySet<Voice>>(new Set(this.storage.soundVoices));
   readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.compact(), this.enabledVoices()));
@@ -40,7 +40,16 @@ export class PsalterPageComponent {
     if (enabled.size === voices.length) return 'Four-part harmony';
     return voices.filter(voice => enabled.has(voice)).map(voice => voice[0].toUpperCase() + voice.slice(1)).join(', ');
   });
-  readonly progress = computed(() => Math.min(1, this.audio.position() / this.music().duration));
+  readonly verseCount = computed(() => Math.max(1, this.psalter().verses.length));
+  readonly scrubPreview = signal<number | null>(null);
+  readonly progress = computed(() => {
+    const withinVerse = Math.max(0, this.audio.position()) / this.music().duration;
+    return Math.min(100, 100 * (this.audio.verseNumber() - 1 + withinVerse) / this.verseCount());
+  });
+  readonly scrubValue = computed(() => this.scrubPreview() ?? this.progress());
+  readonly displayedVerse = computed(() => this.scrubPreview() === null
+    ? this.audio.verseNumber()
+    : Math.min(this.verseCount(), Math.floor(this.scrubValue() * this.verseCount() / 100) + 1));
 
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
   private readonly drawnNotes = new Map<number, SVGElement>();
@@ -48,6 +57,9 @@ export class PsalterPageComponent {
   private swipeStart?: PointerEvent;
 
   constructor() {
+    effect(() => {
+      if (!this.audio.playing()) this.scrubPreview.set(null);
+    });
     effect(() => {
       const score = this.score()?.nativeElement;
       const enabled = this.enabledVoices();
@@ -129,13 +141,17 @@ export class PsalterPageComponent {
     this.audio.update(this.music(), this.bpm());
   }
 
-  changeTempo(event: Event): void {
+  previewTempo(event: Event): void {
     this.bpm.set((event.target as HTMLInputElement).valueAsNumber);
+  }
+
+  changeTempo(event: Event): void {
+    this.previewTempo(event);
     this.audio.update(this.music(), this.bpm());
   }
 
   changeInstrument(event: Event): void {
-    this.audio.setInstrument((event.target as HTMLSelectElement).value, this.music(), this.bpm());
+    this.audio.setInstrument((event.target as HTMLSelectElement).value);
   }
 
   changeReverb(event: Event): void {
@@ -155,6 +171,15 @@ export class PsalterPageComponent {
 
   togglePlayback(): void {
     if (this.audio.playing()) this.audio.stop();
-    else if (this.enabledVoices().size) void this.audio.play(this.music(), this.bpm());
+    else if (this.enabledVoices().size) void this.audio.play(this.music(), this.bpm(), this.verseCount());
+  }
+
+  previewSeek(event: Event): void {
+    this.scrubPreview.set((event.target as HTMLInputElement).valueAsNumber);
+  }
+
+  seek(event: Event): void {
+    this.audio.seek((event.target as HTMLInputElement).valueAsNumber / 100);
+    this.scrubPreview.set(null);
   }
 }

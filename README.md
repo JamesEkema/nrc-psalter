@@ -1,8 +1,8 @@
 # NRC Psalter demo
 
-An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony for one verse, and change its tempo or key. Choose from organs, pianos, and strings, and adjust the amount of room reverb while a verse plays.
+An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony once per verse, or drag the playhead to another part. Change the tempo or choose any key from the transposition menu. Choose from organs, pianos, and strings, and adjust the amount of reverb while the music plays.
 
-On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings. The reverb slider blends from **Dry** to **Church** using a generated room response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
+On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings. The reverb slider blends in a generated church response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
 ## Run in Codex Cloud or on your computer
 

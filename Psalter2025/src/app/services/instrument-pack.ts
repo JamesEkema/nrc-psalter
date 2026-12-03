@@ -66,21 +66,27 @@ export async function removeRetiredOrganSamples(): Promise<void> {
 
 export function startBufferedNote(
   context: AudioContext, buffer: AudioBuffer, pack: InstrumentPack, destination: AudioNode, pitch: number, when: number,
-): AudioBufferSourceNode {
+  elapsed: number,
+): AudioBufferSourceNode | undefined {
   const { regions, rate } = pack;
   const region = regions.find(([highestKey]) => pitch <= highestKey) ?? regions[regions.length - 1];
   const [, rootKey, startFrame, frameCount, loopStart, loopEnd] = region;
+  const playbackRate = 2 ** ((pitch - rootKey) / 12);
+  const sampleFrame = elapsed * playbackRate * rate;
+  const loops = loopStart !== undefined && loopEnd !== undefined;
+  if (!loops && sampleFrame >= frameCount) return undefined;
   const source = context.createBufferSource();
   source.buffer = buffer;
-  source.playbackRate.value = 2 ** ((pitch - rootKey) / 12);
+  source.playbackRate.value = playbackRate;
   source.connect(destination);
-  if (loopStart !== undefined && loopEnd !== undefined) {
+  if (loops) {
     source.loop = true;
     source.loopStart = (startFrame + loopStart) / rate;
     source.loopEnd = (startFrame + loopEnd) / rate;
-    source.start(when, startFrame / rate);
+    const frame = sampleFrame < loopEnd ? sampleFrame : loopStart + (sampleFrame - loopStart) % (loopEnd - loopStart);
+    source.start(when, (startFrame + frame) / rate);
   } else {
-    source.start(when, startFrame / rate, frameCount / rate);
+    source.start(when, (startFrame + sampleFrame) / rate, (frameCount - sampleFrame) / rate);
   }
   return source;
 }

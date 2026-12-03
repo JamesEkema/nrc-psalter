@@ -1,4 +1,4 @@
-<article id="selection" aria-labelledby="selection-title">
+<article id="selection" aria-labelledby="selection-title" [class.playback-active]="audio.playing()">
   <header class="selection-header">
     <p class="eyebrow"><span>PSALTER {{ psalter().identifier }}</span><span class="meta-dot"></span><span>PSALM {{ psalter().psalm }}</span></p>
     @if (compact()) {
@@ -105,6 +105,7 @@
           <ng-container *ngTemplateOutlet="reverb"></ng-container>
         </div>
         <ng-container *ngTemplateOutlet="feedback"></ng-container>
+        <ng-container *ngTemplateOutlet="progressBar"></ng-container>
         <div class="sheet-play">
           <ng-container *ngTemplateOutlet="play"></ng-container>
         </div>
@@ -123,14 +124,14 @@
 
 <ng-template #play>
   <button class="play" type="button"
-    [disabled]="!enabledVoices().size || audio.instrumentStatus() === 'loading'"
+    [disabled]="!enabledVoices().size || (!audio.playing() && audio.instrumentStatus() === 'loading')"
     (click)="togglePlayback()">
     @if (audio.playing()) {
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
-      Stop verse
+      Stop
     } @else {
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
-      Play verse
+      Play
     }
   </button>
 </ng-template>
@@ -151,7 +152,8 @@
   <label class="range-control">
     <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
     <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
-      [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100" (input)="changeTempo($event)">
+      [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100"
+      (input)="previewTempo($event)" (change)="changeTempo($event)">
   </label>
 </ng-template>
 
@@ -159,8 +161,8 @@
   <label class="select-control">
     <span class="control-title">Key <strong>{{ music().key }}</strong></span>
     <select aria-label="Transpose key" (change)="changeKey($event)">
-      @for (shift of shifts; track shift) {
-        <option [value]="shift" [selected]="shift === transposition()">{{ shift === 0 ? 'Original' : shift > 0 ? '+' + shift : '−' + (-shift) }}</option>
+      @for (option of keyOptions(); track option.shift) {
+        <option [value]="option.shift" [selected]="option.shift === transposition()">{{ option.label }}</option>
       }
     </select>
   </label>
@@ -194,7 +196,7 @@
 
 <ng-template #reverb>
   @let amount = audio.reverb();
-  @let reverbLabel = amount === 0 ? 'Dry' : amount === 100 ? 'Church' : amount + '% Church';
+  @let reverbLabel = amount ? amount + '%' : 'Off';
   <label class="range-control">
     <span class="control-title">Reverb <strong>{{ reverbLabel }}</strong></span>
     <input aria-label="Reverb amount" type="range" min="0" max="100" step="1"
@@ -210,5 +212,15 @@
 </ng-template>
 
 <ng-template #progressBar>
-  <div class="playback-progress" aria-hidden="true"><div [style.width.%]="progress() * 100"></div></div>
+  @if (audio.playing()) {
+    <div class="playback-progress">
+      <label class="range-control">
+        <input aria-label="Playback position" type="range" min="0" max="100" step="1"
+          [value]="scrubValue()" [style.--fill.%]="scrubValue()"
+          [attr.aria-valuetext]="'Verse ' + displayedVerse() + ' of ' + verseCount() + ', ' + (scrubValue() | number:'1.0-0') + '% played'"
+          (input)="previewSeek($event)" (change)="seek($event)" (pointercancel)="scrubPreview.set(null)">
+      </label>
+      <span class="verse-count">Verse {{ displayedVerse() }} of {{ verseCount() }}</span>
+    </div>
+  }
 </ng-template>

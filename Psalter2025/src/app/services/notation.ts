@@ -8,6 +8,23 @@ export interface VerseMusic {
   readonly duration: number;
 }
 
+function keyName(tune: TuneObject): string {
+  const signature = tune.getKeySignature();
+  return (signature.root + signature.acc).replace('b', '♭').replace('#', '♯');
+}
+
+export function transpositionOptions(key: string): readonly { shift: number; label: string }[] {
+  const abc = `X:1\nK:${key}\nC|\n`;
+  const tune = parseOnly(abc);
+  // Twelve consecutive semitone offsets offer every key, including C.
+  return Array.from({ length: 12 }, (_, index) => {
+    const shift = index - 5;
+    const name = keyName(shift === 0 ? tune[0] : parseOnly(strTranspose(abc, tune, shift))[0]);
+    const amount = shift === 0 ? 'Original' : shift > 0 ? `+${shift}` : `−${-shift}`;
+    return { shift, label: `${amount} ${name}` };
+  });
+}
+
 export function readVerse(
   psalter: Psalter, semitones: number, compact: boolean, enabled: ReadonlySet<Voice>,
 ): VerseMusic {
@@ -43,12 +60,11 @@ export function readVerse(
   const original = parseOnly(originalAbc);
   const abc = semitones === 0 ? originalAbc : strTranspose(originalAbc, original, semitones);
   const tune = semitones === 0 ? original[0] : parseOnly(abc)[0];
-  const signature = tune.getKeySignature();
   const audio = tune.setUpAudio({});
 
   return {
     abc,
-    key: (signature.root + signature.acc).replace('b', '♭').replace('#', '♯'),
+    key: keyName(tune),
     notes: audio.tracks.flatMap((track, index) =>
       enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
     ),

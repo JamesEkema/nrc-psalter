@@ -11,8 +11,8 @@ import { StorageService } from './storage.service';
 function instrumentLoadMessage(instrument: BufferedInstrument): string {
   const { format, family } = bufferedInstruments[instrument];
   return format === 'model'
-    ? `Could not generate the ${family.toLowerCase()} sound. Tap Play verse to try again.`
-    : `Could not load the ${family.toLowerCase()}. Connect to the internet and tap Play verse to try again.`;
+    ? `Could not generate the ${family.toLowerCase()} sound. Tap Play to try again.`
+    : `Could not load the ${family.toLowerCase()}. Connect to the internet and tap Play to try again.`;
 }
 
 type InstrumentStatus = 'idle' | 'loading' | 'cached' | 'ready' | 'previous' | 'error';
@@ -26,8 +26,20 @@ interface Room {
 
 interface ScheduledVerse {
   readonly input: GainNode;
-  readonly sources: Set<AudioScheduledSourceNode>;
+  readonly sources: Map<AudioScheduledSourceNode, number>;
+  readonly fadeIn: number;
 }
+
+interface Playback {
+  readonly music: VerseMusic;
+  readonly bpm: number;
+  readonly instrument: Instrument;
+  readonly verseCount: number;
+}
+
+const verseGapSeconds = 0.65;
+const scheduleLeadSeconds = 0.025;
+const transitionSeconds = 0.024;
 
 @Injectable({ providedIn: 'root' })
 export class AudioService {
@@ -45,6 +57,7 @@ export class AudioService {
   private impulse?: AudioBuffer;
   private room?: Room;
   private verse?: ScheduledVerse;
+  private playback?: Playback;
   private tailTimer?: number;
   private frame?: number;
   private generation = 0;
@@ -55,6 +68,7 @@ export class AudioService {
   readonly playing = signal(false);
   readonly error = signal('');
   readonly position = signal(0);
+  readonly verseNumber = signal(1);
   readonly instrument = this.currentInstrument.asReadonly();
   readonly reverb = this.currentReverb.asReadonly();
   readonly bufferedInstrument = computed(() => {
@@ -70,7 +84,7 @@ export class AudioService {
     void removeRetiredOrganSamples();
   }
 
-  async play(music: VerseMusic, bpm: number): Promise<void> {
+  async play(music: VerseMusic, bpm: number, verseCount: number): Promise<void> {
     const generation = ++this.generation;
     this.error.set('');
     try {
@@ -83,30 +97,38 @@ export class AudioService {
       this.cancelSchedule();
       this.closeRoom();
       this.room = this.createRoom();
-      this.schedule(music, bpm, 0);
+      this.playback = { music, bpm, instrument, verseCount };
+      this.verseNumber.set(1);
+      this.scheduleVerse(0, this.context.currentTime + scheduleLeadSeconds);
       this.playing.set(true);
     } catch {
       if (generation !== this.generation) return;
       this.stop();
       const instrument = this.instrument();
       this.error.set(this.instrumentStatus() === 'error' && usesInstrumentBuffer(instrument)
-        ? instrumentLoadMessage(instrument) : 'Playback could not start. Tap Play verse to try again.');
+        ? instrumentLoadMessage(instrument) : 'Playback could not start. Tap Play to try again.');
     }
   }
 
-  setInstrument(instrument: string, music: VerseMusic, bpm: number): void {
+  setInstrument(instrument: string): void {
     if (!isInstrument(instrument) || instrument === this.instrument()) return;
+    this.error.set('');
+    if (!this.playback) this.stop();
     this.currentInstrument.set(instrument);
     this.storage.soundInstrument = instrument;
     if (usesInstrumentBuffer(instrument) && !this.instrumentBuffers.has(instrument)) {
-      this.stop();
-      void this.prepareInstrument(instrument).catch(() => {
-        if (this.instrument() === instrument) this.error.set(instrumentLoadMessage(instrument));
-      });
-    } else if (this.playing()) {
-      this.update(music, bpm);
-    } else {
-      this.stop();
+      void this.prepareInstrument(instrument)
+        .then(() => {
+          const playback = this.playback;
+          if (this.instrument() === instrument && playback && playback.instrument !== instrument) {
+            this.reschedule({ ...playback, instrument });
+          }
+        })
+        .catch(() => {
+          if (this.instrument() === instrument) this.error.set(instrumentLoadMessage(instrument));
+        });
+    } else if (this.playback && this.playback.instrument !== instrument) {
+      this.reschedule({ ...this.playback, instrument });
     }
   }
 
@@ -123,25 +145,48 @@ export class AudioService {
   }
 
   update(music: VerseMusic, bpm: number): void {
-    if (!this.playing()) {
+    if (!this.playback) {
       this.generation++;
       return;
     }
-    const offset = this.currentPosition();
-    if (offset >= music.duration) {
-      this.finish();
+    this.reschedule({ ...this.playback, music, bpm });
+  }
+
+  seek(fraction: number): void {
+    const playback = this.playback;
+    if (!playback || !Number.isFinite(fraction)) return;
+    if (fraction >= 1) {
+      this.stop();
       return;
     }
+    const versePosition = Math.max(0, fraction) * playback.verseCount;
+    const verseIndex = Math.floor(versePosition);
+    const offset = (versePosition - verseIndex) * playback.music.duration;
     this.cancelSchedule();
-    this.schedule(music, bpm, offset);
+    this.closeRoom();
+    this.room = this.createRoom();
+    this.verseNumber.set(verseIndex + 1);
+    this.scheduleVerse(offset, this.context!.currentTime + scheduleLeadSeconds, transitionSeconds);
+  }
+
+  private reschedule(playback: Playback): void {
+    const handoff = Math.max(this.context!.currentTime + scheduleLeadSeconds, this.startTime);
+    const offset = this.positionAt(handoff);
+    const previousWholeNoteSeconds = this.wholeNoteSeconds;
+    this.playback = playback;
+    if (offset >= playback.music.duration) return;
+    this.cancelSchedule(handoff);
+    this.scheduleVerse(offset, handoff, transitionSeconds, previousWholeNoteSeconds);
   }
 
   stop(): void {
     this.generation++;
+    this.playback = undefined;
     this.cancelSchedule();
     this.closeRoom();
     this.playing.set(false);
     this.position.set(0);
+    this.verseNumber.set(1);
     this.error.set('');
   }
 
@@ -200,58 +245,71 @@ export class AudioService {
     return { dry, wet, convolver, output };
   }
 
-  private schedule(music: VerseMusic, bpm: number, offset: number): void {
+  private scheduleVerse(offset: number, startTime: number, fadeIn = 0, previousWholeNoteSeconds?: number): void {
     const context = this.context!;
     const room = this.room!;
+    const { music, bpm, instrument } = this.playback!;
     const input = context.createGain();
+    if (fadeIn) {
+      input.gain.setValueAtTime(0, startTime);
+      input.gain.linearRampToValueAtTime(1, startTime + fadeIn);
+    }
     input.connect(room.dry);
     input.connect(room.convolver);
-    const sources = new Set<AudioScheduledSourceNode>();
-    this.verse = { input, sources };
+    const sources = new Map<AudioScheduledSourceNode, number>();
+    this.verse = { input, sources, fadeIn };
     this.offset = offset;
     this.wholeNoteSeconds = 240 / bpm;
-    this.startTime = context.currentTime + 0.025;
+    this.startTime = startTime;
+    this.position.set(offset);
 
-    const instrument = this.instrument();
     const preset = instruments[instrument];
     const buffered = usesInstrumentBuffer(instrument);
     const buffer = buffered ? this.instrumentBuffers.get(instrument) : undefined;
 
     for (const note of music.notes) {
       const end = note.start + note.duration;
-      if (end <= offset) continue;
+      if (end <= offset || note.duration <= 0) continue;
 
-      const start = this.startTime + (Math.max(note.start, offset) - offset) * this.wholeNoteSeconds;
-      const release = this.startTime + (end - offset) * this.wholeNoteSeconds;
+      const start = startTime + (Math.max(note.start, offset) - offset) * this.wholeNoteSeconds;
+      const release = startTime + (end - offset) * this.wholeNoteSeconds;
+      const elapsed = Math.max(0, offset - note.start) * (previousWholeNoteSeconds ?? this.wholeNoteSeconds);
       const peak = preset.level * (0.65 + 0.0035 * note.volume);
       const envelope = context.createGain();
       envelope.connect(input);
-      let source: AudioScheduledSourceNode;
+      let source: AudioScheduledSourceNode | undefined;
       if (buffered) {
         envelope.gain.setValueAtTime(0, start);
-        envelope.gain.linearRampToValueAtTime(peak, start + Math.min(0.003, (release - start) * 0.5));
+        envelope.gain.linearRampToValueAtTime(peak, start + Math.min(elapsed > 0 ? .014 : .003, (release - start) * .5));
         envelope.gain.setValueAtTime(peak, release);
-        source = startBufferedNote(context, buffer!, bufferedInstruments[instrument].pack, envelope, note.pitch, start);
+        source = startBufferedNote(context, buffer!, bufferedInstruments[instrument].pack, envelope, note.pitch, start, elapsed);
+        if (!source) {
+          envelope.disconnect();
+          continue;
+        }
       } else {
-        source = this.startSynthNote(context, instrument, envelope, note.pitch, start, release, peak);
+        source = this.startSynthNote(context, instrument, envelope, note.pitch, start, release, peak, elapsed);
       }
       envelope.gain.linearRampToValueAtTime(0, release + preset.release);
       source.stop(release + preset.release + 0.005);
-      sources.add(source);
+      sources.set(source, start);
       source.onended = () => {
         sources.delete(source);
         source.disconnect();
         envelope.disconnect();
+        if (!sources.size) input.disconnect();
       };
     }
+    if (!sources.size) input.disconnect();
 
     const tick = () => {
-      const position = this.currentPosition();
+      const now = context.currentTime;
+      const position = this.positionAt(now);
       if (position >= music.duration) {
-        this.finish();
+        this.advanceVerse();
         return;
       }
-      this.position.set(position);
+      this.position.set(now < startTime && offset === 0 ? -1 : position);
       this.frame = requestAnimationFrame(tick);
     };
 
@@ -262,7 +320,7 @@ export class AudioService {
 
   private startSynthNote(
     context: AudioContext, instrument: SynthInstrument, envelope: GainNode, pitch: number,
-    start: number, release: number, peak: number,
+    start: number, release: number, peak: number, elapsed: number,
   ): OscillatorNode {
     const preset = synthesizedInstruments[instrument];
     let wave = this.waves.get(instrument);
@@ -271,11 +329,14 @@ export class AudioService {
       this.waves.set(instrument, wave);
     }
 
-    const attackEnd = start + Math.min(preset.attack, (release - start) * 0.55);
-    const sustain = preset.sustain + (1 - preset.sustain) * Math.exp(-(release - attackEnd) / preset.decay);
+    const length = elapsed + release - start;
+    const attack = Math.min(preset.attack, length * .55);
+    const fade = elapsed ? Math.min(.014, (release - start) * .5) : attack;
+    const tail = preset.sustain + (1 - preset.sustain) * Math.exp(-(length - attack) / preset.decay);
+    const sustainProgress = Math.max(0, elapsed + fade - attack) / (length - attack);
     envelope.gain.setValueAtTime(0, start);
-    envelope.gain.linearRampToValueAtTime(peak, attackEnd);
-    envelope.gain.exponentialRampToValueAtTime(peak * sustain, release);
+    envelope.gain.linearRampToValueAtTime(peak * tail ** sustainProgress, start + fade);
+    envelope.gain.exponentialRampToValueAtTime(peak * tail, release);
     const oscillator = context.createOscillator();
     oscillator.setPeriodicWave(wave);
     oscillator.frequency.value = 440 * 2 ** ((pitch - 69) / 12) * preset.fundamentalRatio;
@@ -284,24 +345,33 @@ export class AudioService {
     return oscillator;
   }
 
-  private currentPosition(): number {
-    return this.offset + Math.max(0, this.context!.currentTime - this.startTime) / this.wholeNoteSeconds;
+  private positionAt(time: number): number {
+    return this.offset + Math.max(0, time - this.startTime) / this.wholeNoteSeconds;
   }
 
-  private finish(): void {
-    if (this.frame !== undefined) cancelAnimationFrame(this.frame);
+  private advanceVerse(): void {
     this.frame = undefined;
+    const playback = this.playback!;
+    if (this.verseNumber() < playback.verseCount) {
+      const end = this.startTime + (playback.music.duration - this.offset) * this.wholeNoteSeconds;
+      const next = Math.max(end + verseGapSeconds, this.context!.currentTime + scheduleLeadSeconds);
+      this.verseNumber.update(verse => verse + 1);
+      this.scheduleVerse(0, next);
+      return;
+    }
+    this.playback = undefined;
     this.playing.set(false);
     this.position.set(0);
+    this.verseNumber.set(1);
     // Let the last chord release and its room tail decay naturally.
     this.tailTimer = window.setTimeout(() => {
       this.verse?.input.disconnect();
       this.verse = undefined;
       this.closeRoom();
-    }, (roomTailSeconds + instruments[this.instrument()].release + 0.05) * 1000);
+    }, (roomTailSeconds + instruments[playback.instrument].release + 0.05) * 1000);
   }
 
-  private cancelSchedule(): void {
+  private cancelSchedule(handoff?: number): void {
     if (this.frame !== undefined) {
       cancelAnimationFrame(this.frame);
       this.frame = undefined;
@@ -310,10 +380,14 @@ export class AudioService {
     if (!verse) return;
     this.verse = undefined;
 
-    const time = this.context!.currentTime;
-    verse.input.gain.setTargetAtTime(0, time, 0.004);
-    for (const source of verse.sources) source.stop(time + 0.024);
-    window.setTimeout(() => verse.input.disconnect(), 30);
+    const now = this.context!.currentTime;
+    const time = handoff ?? now;
+    const gain = verse.fadeIn ? Math.max(0, Math.min(1, (time - this.startTime) / verse.fadeIn)) : 1;
+    verse.input.gain.cancelScheduledValues(time);
+    verse.input.gain.setValueAtTime(gain, time);
+    verse.input.gain.setTargetAtTime(0, time, .006);
+    for (const [source, start] of verse.sources) source.stop(start < time ? time + .035 : time);
+    window.setTimeout(() => verse.input.disconnect(), (time - now + .044) * 1000);
   }
 
   private closeRoom(): void {
