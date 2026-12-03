@@ -27,10 +27,10 @@ To save an optional recorded piano, select it while connected and wait for **Pia
 | --- | ---: | ---: |
 | Acoustic upright piano | 1.9 MB | |
 | Steinway grand piano | 3.4 MB | 187 KB |
-| Pipe organ (Full and Mostly Full) | | 149 KB shared |
+| Pipe organ (Full) | | 149 KB |
 | Pipe organ (Quiet) | | 106 KB |
 
-The models are included in **Ready offline**. On first use in a session, the browser generates an instrument’s notes in a background worker and keeps them in memory. The pipe organs loop the sustained tone and release it when the note ends. Mostly Full uses the Full model with stronger fundamentals and softer mixture pipes and upper overtones.
+The models are included in **Ready offline**. On first use in a session, the browser generates an instrument’s notes in a background worker and keeps them in memory. The pipe organs loop the sustained tone and release it when the note ends. The Full preset uses a softened voicing with stronger fundamentals and gentler mixture pipes and upper overtones.
 
 ## Source and credits
 

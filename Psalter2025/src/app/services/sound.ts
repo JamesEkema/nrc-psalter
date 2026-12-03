@@ -63,7 +63,7 @@ export const synthesizedInstruments = {
 
 const fullOrganPack = {
   file: 'instruments/vcsl-pipe-organ-full-v1.bin', rate: pipeOrganRate, regions: fullOrganRegions,
-  loopCrossfadeFrames: pipeOrganLoopCrossfade,
+  loopCrossfadeFrames: pipeOrganLoopCrossfade, softenOvertones: true,
 } satisfies InstrumentPack;
 
 export const bufferedInstruments = {
@@ -97,17 +97,9 @@ export const bufferedInstruments = {
     label: 'Pipe organ (Full)',
     family: 'Organ',
     format: 'model',
-    level: 0.28,
-    release: 0.15,
-    pack: fullOrganPack,
-  },
-  modeledMostlyFullOrgan: {
-    label: 'Pipe organ (Mostly Full)',
-    family: 'Organ',
-    format: 'model',
     level: 0.30,
     release: 0.15,
-    pack: { ...fullOrganPack, softenOvertones: true } satisfies InstrumentPack,
+    pack: fullOrganPack,
   },
   modeledQuietOrgan: {
     label: 'Pipe organ (Quiet)',
