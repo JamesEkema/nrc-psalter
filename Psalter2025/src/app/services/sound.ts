@@ -39,16 +39,6 @@ export const synthesizedInstruments = {
     decay: 0.53,
     release: 0.105,
   },
-  piano: {
-    label: 'Soft piano',
-    fundamentalRatio: 1,
-    harmonics: [0, 1, 0.64, 0.28, 0.20, 0.13, 0.08, 0.045, 0.028],
-    level: 0.23,
-    attack: 0.007,
-    sustain: 0.08,
-    decay: 0.24,
-    release: 0.13,
-  },
   strings: {
     label: 'Soft strings',
     fundamentalRatio: 1,
@@ -84,6 +74,16 @@ export const bufferedInstruments = {
     release: 0.6,
     downloadBytes: grandDownloadBytes,
     pack: { file: 'instruments/steinway-b-v1.flac', rate: grandRate, regions: grandRegions } satisfies InstrumentPack,
+  },
+  kawaiGrandPiano: {
+    label: 'Kawai grand piano',
+    family: 'Piano',
+    format: 'recording',
+    level: 0.45,
+    release: 0.6,
+    downloadBytes: 1311070,
+    // The Kawai pack follows the same pitch and frame layout as the Steinway.
+    pack: { file: 'instruments/kawai-grand-v1.flac', rate: grandRate, regions: grandRegions } satisfies InstrumentPack,
   },
   modeledGrandPiano: {
     label: 'Synthesized Steinway',

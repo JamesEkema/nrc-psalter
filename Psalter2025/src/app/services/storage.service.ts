@@ -13,6 +13,7 @@ export class StorageService {
 
   get soundInstrument(): string | null {
     const instrument = this.read('instrument');
+    if (instrument === 'piano') return 'kawaiGrandPiano';
     if (instrument === 'sampledFullOrgan' || instrument === 'modeledMostlyFullOrgan') return 'modeledFullOrgan';
     if (instrument === 'sampledQuietOrgan') return 'modeledQuietOrgan';
     return instrument;
