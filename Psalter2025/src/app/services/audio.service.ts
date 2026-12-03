@@ -1,7 +1,10 @@
 import { inject, Injectable, NgZone, signal } from '@angular/core';
 import { VerseMusic } from './notation';
-import { createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds } from './sound';
+import { createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds, SynthInstrument, synthesizedInstruments } from './sound';
 import { StorageService } from './storage.service';
+import { loadUprightPiano, startPianoNote } from './upright-piano';
+
+const pianoLoadError = 'Could not load the piano. Connect to the internet and tap Play verse to try again.';
 
 interface Room {
   readonly dry: GainNode;
@@ -12,7 +15,7 @@ interface Room {
 
 interface ScheduledVerse {
   readonly input: GainNode;
-  readonly oscillators: Set<OscillatorNode>;
+  readonly sources: Set<AudioScheduledSourceNode>;
 }
 
 @Injectable({ providedIn: 'root' })
@@ -22,7 +25,9 @@ export class AudioService {
   private readonly savedInstrument = this.storage.soundInstrument;
   private readonly currentInstrument = signal<Instrument>(isInstrument(this.savedInstrument) ? this.savedInstrument : 'organ');
   private readonly currentReverb = signal(this.storage.soundReverb);
-  private readonly waves = new Map<Instrument, PeriodicWave>();
+  private readonly waves = new Map<SynthInstrument, PeriodicWave>();
+  private pianoBuffer?: AudioBuffer;
+  private pianoLoading?: Promise<void>;
 
   private context?: AudioContext;
   private impulse?: AudioBuffer;
@@ -40,6 +45,7 @@ export class AudioService {
   readonly position = signal(0);
   readonly instrument = this.currentInstrument.asReadonly();
   readonly reverb = this.currentReverb.asReadonly();
+  readonly pianoStatus = signal<'idle' | 'loading' | 'cached' | 'ready' | 'error'>('idle');
 
   async play(music: VerseMusic, bpm: number): Promise<void> {
     const generation = ++this.generation;
@@ -47,6 +53,8 @@ export class AudioService {
     try {
       this.context ??= new AudioContext();
       await this.context.resume();
+      if (generation !== this.generation) return;
+      if (this.instrument() === 'uprightPiano') await this.preparePiano();
       if (generation !== this.generation) return;
       this.cancelSchedule();
       this.closeRoom();
@@ -56,7 +64,8 @@ export class AudioService {
     } catch {
       if (generation !== this.generation) return;
       this.stop();
-      this.error.set('Playback could not start. Tap Play verse to try again.');
+      this.error.set(this.instrument() === 'uprightPiano' && this.pianoStatus() === 'error'
+        ? pianoLoadError : 'Playback could not start. Tap Play verse to try again.');
     }
   }
 
@@ -64,7 +73,16 @@ export class AudioService {
     if (!isInstrument(instrument) || instrument === this.instrument()) return;
     this.currentInstrument.set(instrument);
     this.storage.soundInstrument = instrument;
-    this.update(music, bpm);
+    if (instrument === 'uprightPiano' && !this.pianoBuffer) {
+      this.stop();
+      void this.preparePiano().catch(() => {
+        if (this.instrument() === 'uprightPiano') this.error.set(pianoLoadError);
+      });
+    } else if (this.playing()) {
+      this.update(music, bpm);
+    } else {
+      this.stop();
+    }
   }
 
   setReverb(amount: number): void {
@@ -80,7 +98,10 @@ export class AudioService {
   }
 
   update(music: VerseMusic, bpm: number): void {
-    if (!this.playing()) return;
+    if (!this.playing()) {
+      this.generation++;
+      return;
+    }
     const offset = this.currentPosition();
     if (offset >= music.duration) {
       this.finish();
@@ -97,6 +118,24 @@ export class AudioService {
     this.playing.set(false);
     this.position.set(0);
     this.error.set('');
+  }
+
+  private preparePiano(): Promise<void> {
+    if (this.pianoBuffer) return Promise.resolve();
+    if (this.pianoLoading) return this.pianoLoading;
+    this.pianoStatus.set('loading');
+    this.pianoLoading = Promise.resolve()
+      .then(() => loadUprightPiano(this.context ??= new AudioContext()))
+      .then(({ buffer, cached }) => {
+        this.pianoBuffer = buffer;
+        this.pianoStatus.set(cached ? 'cached' : 'ready');
+      })
+      .catch(error => {
+        this.pianoStatus.set('error');
+        throw error;
+      })
+      .finally(() => { this.pianoLoading = undefined; });
+    return this.pianoLoading;
   }
 
   private createRoom(): Room {
@@ -125,22 +164,14 @@ export class AudioService {
     const input = context.createGain();
     input.connect(room.dry);
     input.connect(room.convolver);
-    const oscillators = new Set<OscillatorNode>();
-    this.verse = { input, oscillators };
+    const sources = new Set<AudioScheduledSourceNode>();
+    this.verse = { input, sources };
     this.offset = offset;
     this.wholeNoteSeconds = 240 / bpm;
     this.startTime = context.currentTime + 0.025;
 
     const instrument = this.instrument();
     const preset = instruments[instrument];
-    let wave = this.waves.get(instrument);
-    if (!wave) {
-      wave = context.createPeriodicWave(
-        new Float32Array(preset.harmonics.length),
-        new Float32Array(preset.harmonics),
-      );
-      this.waves.set(instrument, wave);
-    }
 
     for (const note of music.notes) {
       const end = note.start + note.duration;
@@ -148,27 +179,24 @@ export class AudioService {
 
       const start = this.startTime + (Math.max(note.start, offset) - offset) * this.wholeNoteSeconds;
       const release = this.startTime + (end - offset) * this.wholeNoteSeconds;
-      const duration = release - start;
-      const attackEnd = start + Math.min(preset.attack, duration * 0.55);
       const peak = preset.level * (0.65 + 0.0035 * note.volume);
-      const sustain = preset.sustain + (1 - preset.sustain) * Math.exp(-(release - attackEnd) / preset.decay);
-
-      const oscillator = context.createOscillator();
       const envelope = context.createGain();
-      oscillator.setPeriodicWave(wave);
-      oscillator.frequency.value = 440 * 2 ** ((note.pitch - 69) / 12) * preset.fundamentalRatio;
-      oscillator.connect(envelope);
       envelope.connect(input);
-      envelope.gain.setValueAtTime(0, start);
-      envelope.gain.linearRampToValueAtTime(peak, attackEnd);
-      envelope.gain.exponentialRampToValueAtTime(peak * sustain, release);
+      let source: AudioScheduledSourceNode;
+      if (instrument === 'uprightPiano') {
+        envelope.gain.setValueAtTime(0, start);
+        envelope.gain.linearRampToValueAtTime(peak, start + Math.min(0.003, (release - start) * 0.5));
+        envelope.gain.setValueAtTime(peak, release);
+        source = startPianoNote(context, this.pianoBuffer!, envelope, note.pitch, start);
+      } else {
+        source = this.startSynthNote(context, instrument, envelope, note.pitch, start, release, peak);
+      }
       envelope.gain.linearRampToValueAtTime(0, release + preset.release);
-      oscillator.start(start);
-      oscillator.stop(release + preset.release + 0.005);
-      oscillators.add(oscillator);
-      oscillator.onended = () => {
-        oscillators.delete(oscillator);
-        oscillator.disconnect();
+      source.stop(release + preset.release + 0.005);
+      sources.add(source);
+      source.onended = () => {
+        sources.delete(source);
+        source.disconnect();
         envelope.disconnect();
       };
     }
@@ -186,6 +214,30 @@ export class AudioService {
     this.zone.runOutsideAngular(() => {
       this.frame = requestAnimationFrame(tick);
     });
+  }
+
+  private startSynthNote(
+    context: AudioContext, instrument: SynthInstrument, envelope: GainNode, pitch: number,
+    start: number, release: number, peak: number,
+  ): OscillatorNode {
+    const preset = synthesizedInstruments[instrument];
+    let wave = this.waves.get(instrument);
+    if (!wave) {
+      wave = context.createPeriodicWave(new Float32Array(preset.harmonics.length), new Float32Array(preset.harmonics));
+      this.waves.set(instrument, wave);
+    }
+
+    const attackEnd = start + Math.min(preset.attack, (release - start) * 0.55);
+    const sustain = preset.sustain + (1 - preset.sustain) * Math.exp(-(release - attackEnd) / preset.decay);
+    envelope.gain.setValueAtTime(0, start);
+    envelope.gain.linearRampToValueAtTime(peak, attackEnd);
+    envelope.gain.exponentialRampToValueAtTime(peak * sustain, release);
+    const oscillator = context.createOscillator();
+    oscillator.setPeriodicWave(wave);
+    oscillator.frequency.value = 440 * 2 ** ((pitch - 69) / 12) * preset.fundamentalRatio;
+    oscillator.connect(envelope);
+    oscillator.start(start);
+    return oscillator;
   }
 
   private currentPosition(): number {
@@ -216,7 +268,7 @@ export class AudioService {
 
     const time = this.context!.currentTime;
     verse.input.gain.setTargetAtTime(0, time, 0.004);
-    for (const oscillator of verse.oscillators) oscillator.stop(time + 0.024);
+    for (const source of verse.sources) source.stop(time + 0.024);
     window.setTimeout(() => verse.input.disconnect(), 30);
   }
 

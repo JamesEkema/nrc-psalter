@@ -50,6 +50,7 @@ svg { display: block; }
 }
 .voice-parts input { width: 17px; height: 17px; margin: 0; accent-color: var(--green); }
 .voice-parts-empty { padding-block: 24px; color: var(--muted); }
+.instrument-status { color: var(--muted); }
 .play:disabled { opacity: .5; cursor: default; }
 @media (min-width: 1000px) {
   .voice-parts { grid-template-columns: repeat(4, minmax(0, 1fr)); }

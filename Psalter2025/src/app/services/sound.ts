@@ -9,7 +9,7 @@ interface InstrumentPreset {
   readonly release: number;
 }
 
-export const instruments = {
+export const synthesizedInstruments = {
   organ: {
     label: 'Organ',
     fundamentalRatio: 1,
@@ -56,6 +56,12 @@ export const instruments = {
   },
 } as const satisfies Record<string, InstrumentPreset>;
 
+export const instruments = {
+  ...synthesizedInstruments,
+  uprightPiano: { label: 'Acoustic upright piano', level: 0.29, release: 0.6 },
+} as const;
+
+export type SynthInstrument = keyof typeof synthesizedInstruments;
 export type Instrument = keyof typeof instruments;
 export const instrumentOptions = Object.keys(instruments) as Instrument[];
 
