@@ -21,16 +21,16 @@ python3 -m http.server 3000 --bind 0.0.0.0 --directory dist/browser
 
 Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for a selection you have never opened and play its harmony. The service worker prefetches the app and the whole demo catalog. The editable ABC notation is bundled with the app, which uses Web Audio for playback and room reverb. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
 
-To save an optional recorded instrument, select it while connected and wait for **Piano ready offline** or **Organ ready offline**. Each pack is stored in the browser and used for every selection and key.
+To save an optional recorded piano, select it while connected and wait for **Piano ready offline**. Each pack is stored in the browser and used for every selection and key.
 
 | Instrument | Recorded pack | Synthesized model |
 | --- | ---: | ---: |
 | Acoustic upright piano | 1.9 MB | |
 | Steinway grand piano | 3.4 MB | 187 KB |
-| Pipe organ (Full) | 1.53 MB | 149 KB |
-| Pipe organ (Quiet) | 1.15 MB | 106 KB |
+| Pipe organ (Full and Mostly Full) | | 149 KB shared |
+| Pipe organ (Quiet) | | 106 KB |
 
-The three models are included in **Ready offline**. On first use in a session, the browser generates a model’s notes in a background worker and keeps them in memory. Both versions of the pipe organ loop the sustained tone and release it when the note ends.
+The models are included in **Ready offline**. On first use in a session, the browser generates an instrument’s notes in a background worker and keeps them in memory. The pipe organs loop the sustained tone and release it when the note ends. Mostly Full uses the Full model with stronger fundamentals and softer mixture pipes and upper overtones.
 
 ## Source and credits
 
@@ -42,5 +42,5 @@ The three models are included in **Ready offline**. On first use in a session, t
 - The acoustic upright piano uses recorded notes by Gonzalo and Roberto from FreePats Upright Piano KW (small, 2019-07-03), dedicated to the public domain under CC0 1.0. The 26 mono recordings are bundled losslessly in one FLAC with their original note ranges and loops. [FreePats Upright Piano KW](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - The acoustic grand piano uses 23 close-miked notes from the Steinway Model B in the CC0 Versilian Community Sample Library. The app uses the soft velocity layer with the sustain pedal up. The recordings were mixed to mono, shortened, resampled to 32 kHz, and packed into a FLAC covering the demo’s range. [Versilian Community Sample Library](https://versilian-studios.com/vcsl/) · [Source recordings](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B)
 - The Synthesized Steinway fits the frequencies and changing amplitudes and phases of partials in those CC0 notes. It reconstructs the attack and decay from the fitted coefficients. Run `python scripts/build_steinway_model.py` from `Psalter2025` with NumPy, SciPy, and FFmpeg to regenerate the model from the grand piano FLAC.
-- The Full and Quiet pipe organs use 17 manual notes per registration from the CC0 Versilian Community Sample Library, recorded by Simon Dalzell of Ivy Audio. The app uses the Loud and Quiet folders. Its recorded packs use mono FLAC with loop points matched against the pipe waveforms. The synthesized packs reconstruct the attack and sustained tone from fitted partials. To regenerate both packs with NumPy, SciPy, and FFmpeg, pass the library's `Pipe Organ` directory to `python scripts/build_pipe_organs.py` from `Psalter2025`. [Pinned source recordings and credits](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ) · [Versilian’s CC0 library terms](https://versilian-studios.com/vcsl/)
+- The Full and Quiet pipe organ models fit 17 manual notes per registration from the CC0 Versilian Community Sample Library, recorded by Simon Dalzell of Ivy Audio. The models reconstruct the attack and sustained tone from fitted partials. To regenerate them with NumPy, SciPy, and FFmpeg, pass the library's `Pipe Organ` directory to `python scripts/build_pipe_organs.py` from `Psalter2025`. [Pinned source recordings and credits](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ) · [Versilian’s CC0 library terms](https://versilian-studios.com/vcsl/)
 - The `gh-pages` branch serves the [Psalters 1–10 demo](https://jamesekema.github.io/nrc-psalter/). Confirm reuse of the Fort Macleod transcriptions and Canadian rights before a wider release. Recordings, later settings, NRC additions, and back matter have separate permissions to verify.

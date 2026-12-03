@@ -1,7 +1,7 @@
 import { computed, inject, Injectable, NgZone, signal } from '@angular/core';
 import { renderInstrument } from './modeled-instrument';
 import { VerseMusic } from './notation';
-import { loadSamplePack, startBufferedNote } from './instrument-pack';
+import { loadSamplePack, removeRetiredOrganSamples, startBufferedNote } from './instrument-pack';
 import {
   BufferedInstrument, bufferedInstruments, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
   SynthInstrument, synthesizedInstruments, usesInstrumentBuffer,
@@ -65,6 +65,10 @@ export class AudioService {
     const instrument = this.instrument();
     return usesInstrumentBuffer(instrument) ? this.instrumentStates()[instrument] ?? 'idle' : 'idle';
   });
+
+  constructor() {
+    void removeRetiredOrganSamples();
+  }
 
   async play(music: VerseMusic, bpm: number): Promise<void> {
     const generation = ++this.generation;

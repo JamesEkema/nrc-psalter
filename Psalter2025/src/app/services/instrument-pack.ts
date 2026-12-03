@@ -8,11 +8,14 @@ export interface InstrumentPack {
   readonly rate: number;
   readonly regions: readonly InstrumentRegion[];
   readonly loopCrossfadeFrames?: number;
+  readonly softenOvertones?: boolean;
 }
+
+const instrumentCache = 'nrc-psalter-instruments';
 
 export async function loadSamplePack(context: BaseAudioContext, pack: InstrumentPack): Promise<{ buffer: AudioBuffer; cached: boolean }> {
   const url = new URL(pack.file, document.baseURI).href;
-  const cache = await globalThis.caches?.open('nrc-psalter-instruments').catch((): undefined => undefined);
+  const cache = await globalThis.caches?.open(instrumentCache).catch((): undefined => undefined);
   const saved = await cache?.match(url).catch((): undefined => undefined);
   if (saved) {
     try {
@@ -28,6 +31,19 @@ export async function loadSamplePack(context: BaseAudioContext, pack: Instrument
   const buffer = await context.decodeAudioData(await response.arrayBuffer());
   const cached = !!(cache && copy && await cache.put(url, copy).then(() => true, () => false));
   return { buffer, cached };
+}
+
+export async function removeRetiredOrganSamples(): Promise<void> {
+  try {
+    if (!(await globalThis.caches?.has(instrumentCache))) return;
+    const cache = await globalThis.caches.open(instrumentCache);
+    await Promise.all([
+      cache.delete(new URL('instruments/vcsl-pipe-organ-full-v1.flac', document.baseURI).href),
+      cache.delete(new URL('instruments/vcsl-pipe-organ-quiet-v1.flac', document.baseURI).href),
+    ]);
+  } catch {
+    // Cache storage can be unavailable in private or restricted browsing.
+  }
 }
 
 export function startBufferedNote(

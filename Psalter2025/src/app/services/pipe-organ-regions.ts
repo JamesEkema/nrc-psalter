@@ -4,7 +4,6 @@ import type { InstrumentRegion } from './instrument-pack';
 export const pipeOrganRate = 32000;
 export const pipeOrganLoopCrossfade = 1920;
 
-export const fullOrganDownloadBytes = 1525390;
 export const fullOrganRegions: readonly InstrumentRegion[] = [
   [37, 36, 0, 80640, 25280, 75975],
   [40, 39, 80640, 80640, 25280, 71307],
@@ -25,7 +24,6 @@ export const fullOrganRegions: readonly InstrumentRegion[] = [
   [127, 84, 1290240, 80640, 25280, 74437],
 ];
 
-export const quietOrganDownloadBytes = 1146751;
 export const quietOrganRegions: readonly InstrumentRegion[] = [
   [37, 36, 0, 80640, 25280, 73979],
   [40, 39, 80640, 80640, 25280, 72126],

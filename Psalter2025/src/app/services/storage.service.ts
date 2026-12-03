@@ -12,7 +12,10 @@ export class StorageService {
   }
 
   get soundInstrument(): string | null {
-    return this.read('instrument');
+    const instrument = this.read('instrument');
+    if (instrument === 'sampledFullOrgan') return 'modeledFullOrgan';
+    if (instrument === 'sampledQuietOrgan') return 'modeledQuietOrgan';
+    return instrument;
   }
 
   set soundInstrument(instrument: string) {

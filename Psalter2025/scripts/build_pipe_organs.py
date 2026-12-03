@@ -2,7 +2,7 @@
 
 import argparse
 from pathlib import Path
-from subprocess import check_output, run
+from subprocess import check_output
 
 import numpy as np
 from scipy.signal import correlate
@@ -64,25 +64,13 @@ def write_pack(source, registration):
     signal *= .94 / np.max(np.abs(signal))
     ends = [choose_loop_end(note) for note in signal]
     dry = np.rint(signal * 32767).astype('<i2')
-    stem = INSTRUMENTS / f'vcsl-pipe-organ-{registration}-v1'
-    model = stem.with_suffix('.bin')
+    model = INSTRUMENTS / f'vcsl-pipe-organ-{registration}-v1.bin'
     model.write_bytes(encode_model(dry, RATE, MARKS, max_partials=26))
-    blend = (1 - np.cos(np.linspace(0, np.pi, CROSSFADE))) / 2
-    for note, end in zip(signal, ends):
-        note[end - CROSSFADE:end] = (
-            note[end - CROSSFADE:end] * (1 - blend) + note[LOOP_START - CROSSFADE:LOOP_START] * blend
-        )
-    recording = stem.with_suffix('.flac')
-    run([
-        'ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(RATE), '-ac', '1',
-        '-i', 'pipe:0', '-c:a', 'flac', '-compression_level', '8', str(recording),
-    ], input=np.rint(signal * 32767).astype('<i2').tobytes(), check=True)
-    rows = [
+    print(registration, model.stat().st_size, 'bytes modeled')
+    return [
         [key + 1 if key != KEYS[-1] else 127, key, i * FRAMES, FRAMES, LOOP_START, end]
         for i, (key, end) in enumerate(zip(KEYS, ends))
     ]
-    print(registration, recording.stat().st_size, 'bytes sampled,', model.stat().st_size, 'bytes modeled')
-    return rows, recording.stat().st_size
 
 
 def main():
@@ -98,9 +86,8 @@ def main():
         '',
     ]
     for registration in ('full', 'quiet'):
-        rows, download = write_pack(source, registration)
+        rows = write_pack(source, registration)
         metadata.extend([
-            f'export const {registration}OrganDownloadBytes = {download};',
             f'export const {registration}OrganRegions: readonly InstrumentRegion[] = [',
             *[f'  {row},' for row in rows],
             '];',

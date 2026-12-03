@@ -13,7 +13,8 @@ export async function renderInstrument(context: BaseAudioContext, pack: Instrume
       };
       worker.onerror = event => reject(new Error(event.message));
       worker.onmessageerror = () => reject(new Error('Could not read synthesized instrument.'));
-      worker.postMessage(model, [model]);
+      const softenedRoots = pack.softenOvertones ? pack.regions.map(([, root]) => root) : undefined;
+      worker.postMessage({ model, softenedRoots }, [model]);
     });
     const [, , lastStart, lastLength] = pack.regions[pack.regions.length - 1];
     if (rendered.rate !== pack.rate || rendered.samples.length !== lastStart + lastLength) {

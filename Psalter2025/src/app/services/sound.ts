@@ -1,9 +1,6 @@
 import { grandDownloadBytes, grandRate, grandRegions } from './grand-piano-regions';
 import type { InstrumentPack } from './instrument-pack';
-import {
-  fullOrganDownloadBytes, fullOrganRegions, pipeOrganLoopCrossfade, pipeOrganRate,
-  quietOrganDownloadBytes, quietOrganRegions,
-} from './pipe-organ-regions';
+import { fullOrganRegions, pipeOrganLoopCrossfade, pipeOrganRate, quietOrganRegions } from './pipe-organ-regions';
 import { uprightRate, uprightRegions } from './upright-piano-regions';
 
 interface InstrumentPreset {
@@ -64,8 +61,10 @@ export const synthesizedInstruments = {
   },
 } as const satisfies Record<string, InstrumentPreset>;
 
-const fullOrganPack = { rate: pipeOrganRate, regions: fullOrganRegions } as const;
-const quietOrganPack = { rate: pipeOrganRate, regions: quietOrganRegions } as const;
+const fullOrganPack = {
+  file: 'instruments/vcsl-pipe-organ-full-v1.bin', rate: pipeOrganRate, regions: fullOrganRegions,
+  loopCrossfadeFrames: pipeOrganLoopCrossfade,
+} satisfies InstrumentPack;
 
 export const bufferedInstruments = {
   uprightPiano: {
@@ -94,42 +93,31 @@ export const bufferedInstruments = {
     release: 0.6,
     pack: { file: 'instruments/steinway-b-model-v1.bin', rate: grandRate, regions: grandRegions } satisfies InstrumentPack,
   },
-  sampledFullOrgan: {
-    label: 'Pipe organ (Full, sampled)',
-    family: 'Organ',
-    format: 'recording',
-    level: 0.28,
-    release: 0.15,
-    downloadBytes: fullOrganDownloadBytes,
-    pack: { ...fullOrganPack, file: 'instruments/vcsl-pipe-organ-full-v1.flac' } satisfies InstrumentPack,
-  },
   modeledFullOrgan: {
-    label: 'Pipe organ (Full, synthesized)',
+    label: 'Pipe organ (Full)',
     family: 'Organ',
     format: 'model',
     level: 0.28,
     release: 0.15,
-    pack: {
-      ...fullOrganPack, file: 'instruments/vcsl-pipe-organ-full-v1.bin', loopCrossfadeFrames: pipeOrganLoopCrossfade,
-    } satisfies InstrumentPack,
+    pack: fullOrganPack,
   },
-  sampledQuietOrgan: {
-    label: 'Pipe organ (Quiet, sampled)',
+  modeledMostlyFullOrgan: {
+    label: 'Pipe organ (Mostly Full)',
     family: 'Organ',
-    format: 'recording',
-    level: 0.28,
+    format: 'model',
+    level: 0.30,
     release: 0.15,
-    downloadBytes: quietOrganDownloadBytes,
-    pack: { ...quietOrganPack, file: 'instruments/vcsl-pipe-organ-quiet-v1.flac' } satisfies InstrumentPack,
+    pack: { ...fullOrganPack, softenOvertones: true } satisfies InstrumentPack,
   },
   modeledQuietOrgan: {
-    label: 'Pipe organ (Quiet, synthesized)',
+    label: 'Pipe organ (Quiet)',
     family: 'Organ',
     format: 'model',
     level: 0.28,
     release: 0.15,
     pack: {
-      ...quietOrganPack, file: 'instruments/vcsl-pipe-organ-quiet-v1.bin', loopCrossfadeFrames: pipeOrganLoopCrossfade,
+      file: 'instruments/vcsl-pipe-organ-quiet-v1.bin', rate: pipeOrganRate, regions: quietOrganRegions,
+      loopCrossfadeFrames: pipeOrganLoopCrossfade,
     } satisfies InstrumentPack,
   },
 } as const;
