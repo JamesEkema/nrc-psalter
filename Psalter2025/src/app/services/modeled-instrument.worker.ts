@@ -1,4 +1,4 @@
-async function synthesizePiano(model: ArrayBuffer): Promise<{ rate: number; samples: Float32Array<ArrayBuffer> }> {
+async function synthesizeInstrument(model: ArrayBuffer): Promise<{ rate: number; samples: Float32Array<ArrayBuffer> }> {
   const stream = new Blob([model]).stream().pipeThrough(new DecompressionStream('deflate'));
   const data = new DataView(await new Response(stream).arrayBuffer());
   const rate = data.getUint16(0, true);
@@ -47,13 +47,13 @@ async function synthesizePiano(model: ArrayBuffer): Promise<{ rate: number; samp
       cursor += 4;
     }
   }
-  if (cursor !== data.byteLength) throw new Error('Unexpected piano model length.');
+  if (cursor !== data.byteLength) throw new Error('Unexpected instrument model length.');
   return { rate, samples };
 }
 
 addEventListener('message', async ({ data }: MessageEvent<ArrayBuffer>) => {
   try {
-    const rendered = await synthesizePiano(data);
+    const rendered = await synthesizeInstrument(data);
     postMessage(rendered, [rendered.samples.buffer]);
   } catch {
     postMessage(null);

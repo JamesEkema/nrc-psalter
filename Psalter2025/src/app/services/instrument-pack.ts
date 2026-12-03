@@ -1,15 +1,16 @@
-export type PianoSampleRegion = readonly [
+export type InstrumentRegion = readonly [
   highestKey: number, rootKey: number, startFrame: number, frameCount: number,
   loopStartFrame?: number, loopEndFrame?: number,
 ];
 
-export interface PianoSamplePack {
+export interface InstrumentPack {
   readonly file: string;
   readonly rate: number;
-  readonly regions: readonly PianoSampleRegion[];
+  readonly regions: readonly InstrumentRegion[];
+  readonly loopCrossfadeFrames?: number;
 }
 
-export async function loadPiano(context: BaseAudioContext, pack: PianoSamplePack): Promise<{ buffer: AudioBuffer; cached: boolean }> {
+export async function loadSamplePack(context: BaseAudioContext, pack: InstrumentPack): Promise<{ buffer: AudioBuffer; cached: boolean }> {
   const url = new URL(pack.file, document.baseURI).href;
   const cache = await globalThis.caches?.open('nrc-psalter-instruments').catch((): undefined => undefined);
   const saved = await cache?.match(url).catch((): undefined => undefined);
@@ -22,15 +23,15 @@ export async function loadPiano(context: BaseAudioContext, pack: PianoSamplePack
   }
 
   const response = await fetch(url);
-  if (!response.ok) throw new Error(`Piano download failed (${response.status}).`);
+  if (!response.ok) throw new Error(`Instrument download failed (${response.status}).`);
   const copy = cache && response.clone();
   const buffer = await context.decodeAudioData(await response.arrayBuffer());
   const cached = !!(cache && copy && await cache.put(url, copy).then(() => true, () => false));
   return { buffer, cached };
 }
 
-export function startPianoNote(
-  context: AudioContext, buffer: AudioBuffer, pack: PianoSamplePack, destination: AudioNode, pitch: number, when: number,
+export function startBufferedNote(
+  context: AudioContext, buffer: AudioBuffer, pack: InstrumentPack, destination: AudioNode, pitch: number, when: number,
 ): AudioBufferSourceNode {
   const { regions, rate } = pack;
   const region = regions.find(([highestKey]) => pitch <= highestKey) ?? regions[regions.length - 1];

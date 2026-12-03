@@ -1,9 +1,9 @@
-import type { PianoSampleRegion } from './sampled-piano';
+import type { InstrumentRegion } from './instrument-pack';
 
 // Sample positions in the FLAC assembled from the Versilian Steinway B, close mic and soft layer.
 export const grandRate = 32000;
 export const grandDownloadBytes = 3432899;
-export const grandRegions: readonly PianoSampleRegion[] = [
+export const grandRegions: readonly InstrumentRegion[] = [
   [39, 38, 0, 204800],
   [41, 40, 204800, 204800],
   [43, 42, 409600, 204800],

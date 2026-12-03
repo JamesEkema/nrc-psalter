@@ -1,9 +1,9 @@
-import type { PianoSampleRegion } from './sampled-piano';
+import type { InstrumentRegion } from './instrument-pack';
 
 // Sample positions in the 44.1 kHz FLAC assembled from FreePats Upright Piano KW.
 // The sample regions and sustain loops are from the accompanying SFZ.
 export const uprightRate = 44100;
-export const uprightRegions: readonly PianoSampleRegion[] = [
+export const uprightRegions: readonly InstrumentRegion[] = [
   [26, 24, 0, 424673, 306378, 424658],
   [32, 30, 424673, 351572, 240705, 351557],
   [36, 35, 776245, 366948, 256475, 366933],

@@ -1,20 +1,21 @@
 import { computed, inject, Injectable, NgZone, signal } from '@angular/core';
-import { renderPiano } from './modeled-piano';
+import { renderInstrument } from './modeled-instrument';
 import { VerseMusic } from './notation';
-import { loadPiano, startPianoNote } from './sampled-piano';
+import { loadSamplePack, startBufferedNote } from './instrument-pack';
 import {
-  BufferedPiano, bufferedPianos, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
-  SynthInstrument, synthesizedInstruments, usesPianoBuffer,
+  BufferedInstrument, bufferedInstruments, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
+  SynthInstrument, synthesizedInstruments, usesInstrumentBuffer,
 } from './sound';
 import { StorageService } from './storage.service';
 
-function pianoLoadMessage(instrument: Instrument): string {
-  return instrument === 'modeledGrandPiano'
-    ? 'Could not generate the Steinway sound. Tap Play verse to try again.'
-    : 'Could not load the piano. Connect to the internet and tap Play verse to try again.';
+function instrumentLoadMessage(instrument: BufferedInstrument): string {
+  const { format, family } = bufferedInstruments[instrument];
+  return format === 'model'
+    ? `Could not generate the ${family.toLowerCase()} sound. Tap Play verse to try again.`
+    : `Could not load the ${family.toLowerCase()}. Connect to the internet and tap Play verse to try again.`;
 }
 
-type PianoStatus = 'idle' | 'loading' | 'cached' | 'ready' | 'error';
+type InstrumentStatus = 'idle' | 'loading' | 'cached' | 'ready' | 'error';
 
 interface Room {
   readonly dry: GainNode;
@@ -36,9 +37,9 @@ export class AudioService {
   private readonly currentInstrument = signal<Instrument>(isInstrument(this.savedInstrument) ? this.savedInstrument : 'organ');
   private readonly currentReverb = signal(this.storage.soundReverb);
   private readonly waves = new Map<SynthInstrument, PeriodicWave>();
-  private readonly pianoBuffers = new Map<BufferedPiano, AudioBuffer>();
-  private readonly pianoLoads = new Map<BufferedPiano, Promise<void>>();
-  private readonly pianoStates = signal<Partial<Record<BufferedPiano, PianoStatus>>>({});
+  private readonly instrumentBuffers = new Map<BufferedInstrument, AudioBuffer>();
+  private readonly instrumentLoads = new Map<BufferedInstrument, Promise<void>>();
+  private readonly instrumentStates = signal<Partial<Record<BufferedInstrument, InstrumentStatus>>>({});
 
   private context?: AudioContext;
   private impulse?: AudioBuffer;
@@ -56,13 +57,13 @@ export class AudioService {
   readonly position = signal(0);
   readonly instrument = this.currentInstrument.asReadonly();
   readonly reverb = this.currentReverb.asReadonly();
-  readonly piano = computed(() => {
+  readonly bufferedInstrument = computed(() => {
     const instrument = this.instrument();
-    return usesPianoBuffer(instrument) ? bufferedPianos[instrument] : undefined;
+    return usesInstrumentBuffer(instrument) ? bufferedInstruments[instrument] : undefined;
   });
-  readonly pianoStatus = computed<PianoStatus>(() => {
+  readonly instrumentStatus = computed<InstrumentStatus>(() => {
     const instrument = this.instrument();
-    return usesPianoBuffer(instrument) ? this.pianoStates()[instrument] ?? 'idle' : 'idle';
+    return usesInstrumentBuffer(instrument) ? this.instrumentStates()[instrument] ?? 'idle' : 'idle';
   });
 
   async play(music: VerseMusic, bpm: number): Promise<void> {
@@ -73,7 +74,7 @@ export class AudioService {
       await this.context.resume();
       if (generation !== this.generation) return;
       const instrument = this.instrument();
-      if (usesPianoBuffer(instrument)) await this.preparePiano(instrument);
+      if (usesInstrumentBuffer(instrument)) await this.prepareInstrument(instrument);
       if (generation !== this.generation) return;
       this.cancelSchedule();
       this.closeRoom();
@@ -83,8 +84,9 @@ export class AudioService {
     } catch {
       if (generation !== this.generation) return;
       this.stop();
-      this.error.set(this.pianoStatus() === 'error'
-        ? pianoLoadMessage(this.instrument()) : 'Playback could not start. Tap Play verse to try again.');
+      const instrument = this.instrument();
+      this.error.set(this.instrumentStatus() === 'error' && usesInstrumentBuffer(instrument)
+        ? instrumentLoadMessage(instrument) : 'Playback could not start. Tap Play verse to try again.');
     }
   }
 
@@ -92,10 +94,10 @@ export class AudioService {
     if (!isInstrument(instrument) || instrument === this.instrument()) return;
     this.currentInstrument.set(instrument);
     this.storage.soundInstrument = instrument;
-    if (usesPianoBuffer(instrument) && !this.pianoBuffers.has(instrument)) {
+    if (usesInstrumentBuffer(instrument) && !this.instrumentBuffers.has(instrument)) {
       this.stop();
-      void this.preparePiano(instrument).catch(() => {
-        if (this.instrument() === instrument) this.error.set(pianoLoadMessage(instrument));
+      void this.prepareInstrument(instrument).catch(() => {
+        if (this.instrument() === instrument) this.error.set(instrumentLoadMessage(instrument));
       });
     } else if (this.playing()) {
       this.update(music, bpm);
@@ -139,34 +141,34 @@ export class AudioService {
     this.error.set('');
   }
 
-  private preparePiano(instrument: BufferedPiano): Promise<void> {
-    if (this.pianoBuffers.has(instrument)) return Promise.resolve();
-    const pending = this.pianoLoads.get(instrument);
+  private prepareInstrument(instrument: BufferedInstrument): Promise<void> {
+    if (this.instrumentBuffers.has(instrument)) return Promise.resolve();
+    const pending = this.instrumentLoads.get(instrument);
     if (pending) return pending;
-    this.setPianoStatus(instrument, 'loading');
+    this.setInstrumentStatus(instrument, 'loading');
     const loading = Promise.resolve()
       .then(async () => {
         const context = this.context ??= new AudioContext();
-        const piano = bufferedPianos[instrument];
-        return piano.format === 'model'
-          ? { buffer: await renderPiano(context, piano.pack), cached: false }
-          : loadPiano(context, piano.pack);
+        const preset = bufferedInstruments[instrument];
+        return preset.format === 'model'
+          ? { buffer: await renderInstrument(context, preset.pack), cached: false }
+          : loadSamplePack(context, preset.pack);
       })
       .then(({ buffer, cached }) => {
-        this.pianoBuffers.set(instrument, buffer);
-        this.setPianoStatus(instrument, cached ? 'cached' : 'ready');
+        this.instrumentBuffers.set(instrument, buffer);
+        this.setInstrumentStatus(instrument, cached ? 'cached' : 'ready');
       })
       .catch(error => {
-        this.setPianoStatus(instrument, 'error');
+        this.setInstrumentStatus(instrument, 'error');
         throw error;
       })
-      .finally(() => { this.pianoLoads.delete(instrument); });
-    this.pianoLoads.set(instrument, loading);
+      .finally(() => { this.instrumentLoads.delete(instrument); });
+    this.instrumentLoads.set(instrument, loading);
     return loading;
   }
 
-  private setPianoStatus(instrument: BufferedPiano, status: PianoStatus): void {
-    this.pianoStates.update(states => ({ ...states, [instrument]: status }));
+  private setInstrumentStatus(instrument: BufferedInstrument, status: InstrumentStatus): void {
+    this.instrumentStates.update(states => ({ ...states, [instrument]: status }));
   }
 
   private createRoom(): Room {
@@ -203,8 +205,8 @@ export class AudioService {
 
     const instrument = this.instrument();
     const preset = instruments[instrument];
-    const buffered = usesPianoBuffer(instrument);
-    const buffer = buffered ? this.pianoBuffers.get(instrument) : undefined;
+    const buffered = usesInstrumentBuffer(instrument);
+    const buffer = buffered ? this.instrumentBuffers.get(instrument) : undefined;
 
     for (const note of music.notes) {
       const end = note.start + note.duration;
@@ -220,7 +222,7 @@ export class AudioService {
         envelope.gain.setValueAtTime(0, start);
         envelope.gain.linearRampToValueAtTime(peak, start + Math.min(0.003, (release - start) * 0.5));
         envelope.gain.setValueAtTime(peak, release);
-        source = startPianoNote(context, buffer!, bufferedPianos[instrument].pack, envelope, note.pitch, start);
+        source = startBufferedNote(context, buffer!, bufferedInstruments[instrument].pack, envelope, note.pitch, start);
       } else {
         source = this.startSynthNote(context, instrument, envelope, note.pitch, start, release, peak);
       }
