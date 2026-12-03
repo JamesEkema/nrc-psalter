@@ -60,9 +60,10 @@ export const synthesizedInstruments = {
   },
 } as const satisfies Record<string, InstrumentPreset>;
 
-export const sampledInstruments = {
+export const bufferedPianos = {
   uprightPiano: {
     label: 'Acoustic upright piano',
+    format: 'recording',
     level: 0.29,
     release: 0.6,
     downloadBytes: 1926233,
@@ -70,20 +71,28 @@ export const sampledInstruments = {
   },
   grandPiano: {
     label: 'Acoustic grand piano',
+    format: 'recording',
     level: 0.52,
     release: 0.6,
     downloadBytes: grandDownloadBytes,
     pack: { file: 'instruments/steinway-b-v1.flac', rate: grandRate, regions: grandRegions } satisfies PianoSamplePack,
   },
+  modeledGrandPiano: {
+    label: 'Synthesized Steinway',
+    format: 'model',
+    level: 0.48,
+    release: 0.6,
+    pack: { file: 'instruments/steinway-b-model-v1.bin', rate: grandRate, regions: grandRegions } satisfies PianoSamplePack,
+  },
 } as const;
 
 export const instruments = {
   ...synthesizedInstruments,
-  ...sampledInstruments,
+  ...bufferedPianos,
 } as const;
 
 export type SynthInstrument = keyof typeof synthesizedInstruments;
-export type SampledInstrument = keyof typeof sampledInstruments;
+export type BufferedPiano = keyof typeof bufferedPianos;
 export type Instrument = keyof typeof instruments;
 export const instrumentOptions = Object.keys(instruments) as Instrument[];
 
@@ -91,8 +100,8 @@ export function isInstrument(value: string | null): value is Instrument {
   return value !== null && Object.hasOwn(instruments, value);
 }
 
-export function isSampledInstrument(instrument: Instrument): instrument is SampledInstrument {
-  return Object.hasOwn(sampledInstruments, instrument);
+export function usesPianoBuffer(instrument: Instrument): instrument is BufferedPiano {
+  return Object.hasOwn(bufferedPianos, instrument);
 }
 
 export const roomTailSeconds = 1.65;

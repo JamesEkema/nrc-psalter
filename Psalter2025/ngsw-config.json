@@ -6,7 +6,10 @@
       "name": "demo",
       "installMode": "prefetch",
       "resources": {
-        "files": ["/index.html", "/manifest.webmanifest", "/*.css", "/*.js", "/icons/*.png", "/media/*.woff2", "/valley.webp"]
+        "files": [
+          "/index.html", "/manifest.webmanifest", "/*.css", "/*.js", "/icons/*.png",
+          "/media/*.woff2", "/valley.webp", "/instruments/steinway-b-model-v1.bin"
+        ]
       }
     },
     {

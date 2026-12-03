@@ -1,6 +1,6 @@
 # NRC Psalter demo
 
-An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Grand church organ, Soft piano, Soft strings, Acoustic upright piano, or Acoustic grand piano and adjust the amount of room reverb while a verse plays.
+An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony for one verse, and change its tempo or key. Choose Organ, Grand church organ, Soft piano, Soft strings, Acoustic upright piano, Acoustic grand piano, or Synthesized Steinway and adjust the amount of room reverb while a verse plays.
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
@@ -23,6 +23,8 @@ Wait for **Ready offline**, close the tab, disconnect, and open the same address
 
 To save an optional acoustic piano, select it while connected and wait for **Piano ready offline**. The upright takes 1.9 MB and the grand takes 3.4 MB. Each pack is stored in the browser and used for every selection and key.
 
+The 187 KB Synthesized Steinway model is included in **Ready offline**. The first time you select or play it in a session, the browser generates all 23 source notes in a background worker and keeps them in memory.
+
 ## Source and credits
 
 - Adapted from [Jonathan Vermeer’s Psalter2025 source at 2a8fe6f](https://github.com/jrvermeer/Psalter2025/tree/2a8fe6fa8d68ed0a7ef933aab65d7d109f24ef44), with his written permission as recorded by James Ekema. This repository starts from an allowlisted source export.
@@ -32,4 +34,5 @@ To save an optional acoustic piano, select it while connected and wait for **Pia
 - The app uses original artwork. Playback and engraving use the same transposed ABC. BPM defaults are demo settings.
 - The acoustic upright piano uses recorded notes by Gonzalo and Roberto from FreePats Upright Piano KW (small, 2019-07-03), dedicated to the public domain under CC0 1.0. The 26 mono recordings are bundled losslessly in one FLAC with their original note ranges and loops. [FreePats Upright Piano KW](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - The acoustic grand piano uses 23 close-miked notes from the Steinway Model B in the CC0 Versilian Community Sample Library. The app uses the soft velocity layer with the sustain pedal up. The recordings were mixed to mono, shortened, resampled to 32 kHz, and packed into a FLAC covering the demo’s range. [Versilian Community Sample Library](https://versilian-studios.com/vcsl/) · [Source recordings](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B)
+- The Synthesized Steinway fits the frequencies and changing amplitudes and phases of partials in those CC0 notes. It reconstructs the attack and decay from the fitted coefficients. Run `python scripts/build_steinway_model.py` from `Psalter2025` with NumPy, SciPy, and FFmpeg to regenerate the model from the grand piano FLAC.
 - The `gh-pages` branch serves the [Psalters 1–10 demo](https://jamesekema.github.io/nrc-psalter/). Confirm reuse of the Fort Macleod transcriptions and Canadian rights before a wider release. Recordings, later settings, NRC additions, and back matter have separate permissions to verify.

@@ -174,13 +174,17 @@
         <option [value]="instrument" [selected]="instrument === audio.instrument()">{{ instruments[instrument].label }}</option>
       }
     </select>
-    @if (audio.sampledPiano(); as piano) {
+    @if (audio.piano(); as piano) {
       <small class="instrument-status" aria-live="polite">
-        @switch (audio.pianoStatus()) {
-          @case ('loading') { Loading piano… }
-          @case ('cached') { Piano ready offline }
-          @case ('ready') { Piano ready for this session }
-          @case ('idle') { {{ piano.downloadBytes / 1000000 | number:'1.1-1' }} MB piano pack }
+        @if (piano.format === 'model') {
+          @if (audio.pianoStatus() === 'loading') { Generating piano sound… }
+        } @else {
+          @switch (audio.pianoStatus()) {
+            @case ('loading') { Loading piano… }
+            @case ('cached') { Piano ready offline }
+            @case ('ready') { Piano ready for this session }
+            @case ('idle') { {{ piano.downloadBytes / 1000000 | number:'1.1-1' }} MB piano pack }
+          }
         }
       </small>
     }
