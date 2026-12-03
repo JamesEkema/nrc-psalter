@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796316075749,
+  "timestamp": 1796316988293,
   "index": "/nrc-psalter/index.html",
   "assetGroups": [
     {
@@ -17,7 +17,7 @@
         "/nrc-psalter/instruments/steinway-b-model-v1.bin",
         "/nrc-psalter/instruments/vcsl-pipe-organ-full-v1.bin",
         "/nrc-psalter/instruments/vcsl-pipe-organ-quiet-v1.bin",
-        "/nrc-psalter/main-ANDQILMA.js",
+        "/nrc-psalter/main-TSN7VRZ6.js",
         "/nrc-psalter/manifest.webmanifest",
         "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2",
         "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2",
@@ -31,7 +31,7 @@
         "/nrc-psalter/polyfills-5CFQRCPP.js",
         "/nrc-psalter/styles-TG2Z3GXU.css",
         "/nrc-psalter/valley.webp",
-        "/nrc-psalter/worker-GXKNPQ2V.js"
+        "/nrc-psalter/worker-LBSU6XWP.js"
       ],
       "patterns": []
     },
@@ -52,11 +52,11 @@
   "hashTable": {
     "/nrc-psalter/icons/psalter-192.png": "efc055fd9ecec6766fde375c6fd0858167b05e86",
     "/nrc-psalter/icons/psalter-512.png": "77339777f5c352e23a653fe3acc2b49186a27277",
-    "/nrc-psalter/index.html": "228326ce1d991fa67662edec4d3056ca44189d7f",
+    "/nrc-psalter/index.html": "18d8dbd0d438e93564e8b884c2e35156aee149e2",
     "/nrc-psalter/instruments/steinway-b-model-v1.bin": "12e08248372acc05306988ee868770f4a360d3cf",
     "/nrc-psalter/instruments/vcsl-pipe-organ-full-v1.bin": "fee9fee74c68686d544957cb3705cddf1195e175",
     "/nrc-psalter/instruments/vcsl-pipe-organ-quiet-v1.bin": "8e8f469ec2b5635e18ffea3135c4ed790e99a91a",
-    "/nrc-psalter/main-ANDQILMA.js": "9afc2971e80b2569c4c94aae42838eb4eb3c37b7",
+    "/nrc-psalter/main-TSN7VRZ6.js": "797cdb11869f61605bf06923cc0990a5b5f5cb17",
     "/nrc-psalter/manifest.webmanifest": "7460d5d48e7faf21b0deccd2452fe293517d608c",
     "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2": "f78180b12b6a10916c19c50b9f8e7736d63bed4a",
     "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2": "c57593e0adc4cf99dd9e67cb782242220a061a9d",
@@ -71,7 +71,7 @@
     "/nrc-psalter/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
     "/nrc-psalter/styles-TG2Z3GXU.css": "36cf15029670343100e44d4e6584646c12aa8f6d",
     "/nrc-psalter/valley.webp": "b7871c211de6c9f5a4cdfdfa6143d8b730ed3c80",
-    "/nrc-psalter/worker-GXKNPQ2V.js": "15ae568c7dc50c4e377a583a7faad6ce1ae0a760"
+    "/nrc-psalter/worker-LBSU6XWP.js": "28fc2bf301e48f28d97c353f083ba5eeb3df0d43"
   },
   "navigationUrls": [
     {
