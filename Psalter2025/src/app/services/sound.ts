@@ -135,26 +135,53 @@ export function usesInstrumentBuffer(instrument: Instrument): instrument is Buff
   return Object.hasOwn(bufferedInstruments, instrument);
 }
 
-export const roomTailSeconds = 1.65;
+export const roomTailSeconds = 3.25;
+
+export function churchReverbGains(amount: number): { dry: number; wet: number } {
+  // Give the lower half of the slider more range while keeping zero completely dry.
+  const mix = Math.sqrt(amount / 100);
+  return { dry: 1 - 0.11 * mix, wet: 0.24 * mix };
+}
 
 export function createRoomImpulse(context: AudioContext): AudioBuffer {
   const sampleRate = context.sampleRate;
   const impulse = context.createBuffer(2, Math.ceil(sampleRate * roomTailSeconds), sampleRate);
-  let random = 47;
+  let random = 1944;
+  const nextNoise = () => {
+    random = (Math.imul(random, 1664525) + 1013904223) >>> 0;
+    return random / 0x80000000 - 1;
+  };
+  // Shared reflections give the reverb a center that still comes through on a mono speaker.
+  const common = Float32Array.from({ length: impulse.length }, nextNoise);
+  const smoothing = (hz: number) => 1 - Math.exp(-2 * Math.PI * hz / sampleRate);
+  const bassCut = smoothing(135);
+  const brightCut = smoothing(3300);
+  const darkCut = smoothing(1350);
+  const brightDecay = Math.log(1000) / 1.9;
+  const darkDecay = Math.log(1000) / 2.75;
+  const reflections = [[0.031, 0.27], [0.045, 0.21], [0.065, 0.14], [0.082, 0.10], [0.104, 0.075]];
+
   for (let channel = 0; channel < impulse.numberOfChannels; channel++) {
     const samples = impulse.getChannelData(channel);
-    const diffusionStart = Math.round(sampleRate * (0.024 + channel * 0.006));
-    let smoothed = 0;
+    const diffusionStart = Math.round(sampleRate * (0.051 + channel * 0.006));
+    let bass = 0;
+    let filtered = 0;
+    let bright = 0;
+    let dark = 0;
     for (let sample = diffusionStart; sample < samples.length; sample++) {
-      // Seeded, low-pass noise keeps the same short, warm room on each device.
-      random = (Math.imul(random, 1664525) + 1013904223) >>> 0;
-      smoothed = 0.68 * smoothed + 0.32 * (random / 0x80000000 - 1);
+      const noise = 0.62 * common[sample - diffusionStart] + 0.66 * nextNoise();
+      bass += bassCut * (noise - bass);
+      filtered += brightCut * (noise - bass - filtered);
+      bright += brightCut * (filtered - bright);
+      dark += darkCut * (bright - dark);
       const time = (sample - diffusionStart) / sampleRate;
-      samples[sample] = smoothed * Math.min(1, time / 0.025) * Math.exp(-5.5 * time);
+      const rise = Math.min(1, time / 0.028);
+      samples[sample] = rise * (0.63 * dark * Math.exp(-darkDecay * time)
+        + 0.37 * bright * Math.exp(-brightDecay * time));
     }
-    const reflections = [0.013, 0.023, 0.041, 0.061];
-    for (const [index, delay] of reflections.entries()) {
-      samples[Math.round((delay + channel * 0.004) * sampleRate)] += 0.55 / (index + 1);
+    for (const [index, [delay, gain]] of reflections.entries()) {
+      const offset = index % 2 === channel ? 0.004 : 0;
+      samples[Math.round((delay + offset) * sampleRate)] += gain;
     }
   }
   return impulse;

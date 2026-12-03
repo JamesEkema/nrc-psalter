@@ -193,11 +193,13 @@
 </ng-template>
 
 <ng-template #reverb>
+  @let amount = audio.reverb();
+  @let reverbLabel = amount === 0 ? 'Dry' : amount === 100 ? 'Church' : amount + '% Church';
   <label class="range-control">
-    <span class="control-title">Reverb <strong>{{ audio.reverb() ? audio.reverb() + '%' : 'Off' }}</strong></span>
+    <span class="control-title">Reverb <strong>{{ reverbLabel }}</strong></span>
     <input aria-label="Reverb amount" type="range" min="0" max="100" step="1"
-      [value]="audio.reverb()" [style.--fill.%]="audio.reverb()"
-      [attr.aria-valuetext]="audio.reverb() ? audio.reverb() + ' percent' : 'Off'" (input)="changeReverb($event)">
+      [value]="amount" [style.--fill.%]="amount"
+      [attr.aria-valuetext]="reverbLabel" (input)="changeReverb($event)">
   </label>
 </ng-template>
 

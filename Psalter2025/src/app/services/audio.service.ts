@@ -3,7 +3,7 @@ import { renderInstrument } from './modeled-instrument';
 import { VerseMusic } from './notation';
 import { loadSamplePack, removeRetiredOrganSamples, startBufferedNote } from './instrument-pack';
 import {
-  BufferedInstrument, bufferedInstruments, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
+  BufferedInstrument, bufferedInstruments, churchReverbGains, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
   SynthInstrument, synthesizedInstruments, usesInstrumentBuffer,
 } from './sound';
 import { StorageService } from './storage.service';
@@ -116,9 +116,9 @@ export class AudioService {
     this.storage.soundReverb = amount;
     if (this.room) {
       const time = this.context!.currentTime;
-      const mix = amount / 100;
-      this.room.dry.gain.setTargetAtTime(1 - mix * 0.22, time, 0.018);
-      this.room.wet.gain.setTargetAtTime(mix * 0.65, time, 0.018);
+      const gains = churchReverbGains(amount);
+      this.room.dry.gain.setTargetAtTime(gains.dry, time, 0.018);
+      this.room.wet.gain.setTargetAtTime(gains.wet, time, 0.018);
     }
   }
 
@@ -182,15 +182,15 @@ export class AudioService {
 
   private createRoom(): Room {
     const context = this.context!;
-    const mix = this.reverb() / 100;
+    const gains = churchReverbGains(this.reverb());
     const dry = context.createGain();
     const wet = context.createGain();
     const convolver = context.createConvolver();
     const output = context.createGain();
     this.impulse ??= createRoomImpulse(context);
     convolver.buffer = this.impulse;
-    dry.gain.value = 1 - mix * 0.22;
-    wet.gain.value = mix * 0.65;
+    dry.gain.value = gains.dry;
+    wet.gain.value = gains.wet;
     // Keep headroom when several voices sound at once.
     output.gain.value = 0.78;
     convolver.connect(wet);
