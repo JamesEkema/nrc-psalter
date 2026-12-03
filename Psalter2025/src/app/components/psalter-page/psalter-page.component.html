@@ -123,7 +123,7 @@
 
 <ng-template #play>
   <button class="play" type="button"
-    [disabled]="!enabledVoices().size || (audio.instrument() === 'uprightPiano' && audio.pianoStatus() === 'loading')"
+    [disabled]="!enabledVoices().size || audio.pianoStatus() === 'loading'"
     (click)="togglePlayback()">
     @if (audio.playing()) {
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
@@ -174,13 +174,13 @@
         <option [value]="instrument" [selected]="instrument === audio.instrument()">{{ instruments[instrument].label }}</option>
       }
     </select>
-    @if (audio.instrument() === 'uprightPiano') {
+    @if (audio.sampledPiano(); as piano) {
       <small class="instrument-status" aria-live="polite">
         @switch (audio.pianoStatus()) {
           @case ('loading') { Loading piano… }
           @case ('cached') { Piano ready offline }
           @case ('ready') { Piano ready for this session }
-          @case ('idle') { 1.9 MB piano pack }
+          @case ('idle') { {{ piano.downloadBytes / 1000000 | number:'1.1-1' }} MB piano pack }
         }
       </small>
     }

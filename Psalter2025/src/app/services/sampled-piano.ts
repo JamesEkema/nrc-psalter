@@ -1,7 +1,16 @@
-import { uprightRate, uprightRegions } from './upright-piano-regions';
+export type PianoSampleRegion = readonly [
+  highestKey: number, rootKey: number, startFrame: number, frameCount: number,
+  loopStartFrame?: number, loopEndFrame?: number,
+];
 
-export async function loadUprightPiano(context: BaseAudioContext): Promise<{ buffer: AudioBuffer; cached: boolean }> {
-  const url = new URL('instruments/upright-kw-v1.flac', document.baseURI).href;
+export interface PianoSamplePack {
+  readonly file: string;
+  readonly rate: number;
+  readonly regions: readonly PianoSampleRegion[];
+}
+
+export async function loadPiano(context: BaseAudioContext, pack: PianoSamplePack): Promise<{ buffer: AudioBuffer; cached: boolean }> {
+  const url = new URL(pack.file, document.baseURI).href;
   const cache = await globalThis.caches?.open('nrc-psalter-instruments').catch((): undefined => undefined);
   const saved = await cache?.match(url).catch((): undefined => undefined);
   if (saved) {
@@ -21,9 +30,10 @@ export async function loadUprightPiano(context: BaseAudioContext): Promise<{ buf
 }
 
 export function startPianoNote(
-  context: AudioContext, buffer: AudioBuffer, destination: AudioNode, pitch: number, when: number,
+  context: AudioContext, buffer: AudioBuffer, pack: PianoSamplePack, destination: AudioNode, pitch: number, when: number,
 ): AudioBufferSourceNode {
-  const region = uprightRegions.find(([highestKey]) => pitch <= highestKey) ?? uprightRegions[uprightRegions.length - 1];
+  const { regions, rate } = pack;
+  const region = regions.find(([highestKey]) => pitch <= highestKey) ?? regions[regions.length - 1];
   const [, rootKey, startFrame, frameCount, loopStart, loopEnd] = region;
   const source = context.createBufferSource();
   source.buffer = buffer;
@@ -31,11 +41,11 @@ export function startPianoNote(
   source.connect(destination);
   if (loopStart !== undefined && loopEnd !== undefined) {
     source.loop = true;
-    source.loopStart = (startFrame + loopStart) / uprightRate;
-    source.loopEnd = (startFrame + loopEnd) / uprightRate;
-    source.start(when, startFrame / uprightRate);
+    source.loopStart = (startFrame + loopStart) / rate;
+    source.loopEnd = (startFrame + loopEnd) / rate;
+    source.start(when, startFrame / rate);
   } else {
-    source.start(when, startFrame / uprightRate, frameCount / uprightRate);
+    source.start(when, startFrame / rate, frameCount / rate);
   }
   return source;
 }

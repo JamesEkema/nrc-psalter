@@ -1,3 +1,7 @@
+import { grandDownloadBytes, grandRate, grandRegions } from './grand-piano-regions';
+import type { PianoSamplePack } from './sampled-piano';
+import { uprightRate, uprightRegions } from './upright-piano-regions';
+
 interface InstrumentPreset {
   readonly label: string;
   readonly harmonics: readonly number[];
@@ -56,17 +60,39 @@ export const synthesizedInstruments = {
   },
 } as const satisfies Record<string, InstrumentPreset>;
 
+export const sampledInstruments = {
+  uprightPiano: {
+    label: 'Acoustic upright piano',
+    level: 0.29,
+    release: 0.6,
+    downloadBytes: 1926233,
+    pack: { file: 'instruments/upright-kw-v1.flac', rate: uprightRate, regions: uprightRegions } satisfies PianoSamplePack,
+  },
+  grandPiano: {
+    label: 'Acoustic grand piano',
+    level: 0.52,
+    release: 0.6,
+    downloadBytes: grandDownloadBytes,
+    pack: { file: 'instruments/steinway-b-v1.flac', rate: grandRate, regions: grandRegions } satisfies PianoSamplePack,
+  },
+} as const;
+
 export const instruments = {
   ...synthesizedInstruments,
-  uprightPiano: { label: 'Acoustic upright piano', level: 0.29, release: 0.6 },
+  ...sampledInstruments,
 } as const;
 
 export type SynthInstrument = keyof typeof synthesizedInstruments;
+export type SampledInstrument = keyof typeof sampledInstruments;
 export type Instrument = keyof typeof instruments;
 export const instrumentOptions = Object.keys(instruments) as Instrument[];
 
 export function isInstrument(value: string | null): value is Instrument {
   return value !== null && Object.hasOwn(instruments, value);
+}
+
+export function isSampledInstrument(instrument: Instrument): instrument is SampledInstrument {
+  return Object.hasOwn(sampledInstruments, instrument);
 }
 
 export const roomTailSeconds = 1.65;
