@@ -40,7 +40,7 @@
   }
 
   <main class="workspace">
-    @if (!compact()) {
+    @if (!compact() && index.hasValue()) {
       <aside class="library" aria-labelledby="library-heading">
         <h2 id="library-heading">Selections</h2>
         <label class="search">
@@ -55,9 +55,26 @@
       </aside>
     }
 
-    @for (entry of [selected()]; track entry.identifier) {
+    @if (index.error()) {
+      <section class="library">
+        <p role="alert">The Psalter catalog could not be opened.</p>
+        <button type="button" class="install-button" (click)="index.reload()">Try again</button>
+      </section>
+    } @else if (!index.hasValue()) {
+      <p role="status">Opening the Psalter catalog…</p>
+    } @else if (score.error()) {
+      <section class="library">
+        <p role="alert">Psalter {{ selected().identifier }} could not be opened.</p>
+        <button type="button" class="install-button" (click)="score.reload()">Try again</button>
+        @if (compact()) {
+          <button type="button" class="install-button" (click)="openFind()">Find another Psalter</button>
+        }
+      </section>
+    } @else if (score.value(); as entry) {
       <app-psalter-page [psalter]="entry" [compact]="compact()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
         (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>
+    } @else {
+      <p role="status">Opening Psalter {{ selected().identifier }}…</p>
     }
   </main>
 
@@ -115,7 +132,7 @@
         }
         @case ('psalm') {
           <div class="psalm-grid" role="group" aria-label="Psalms">
-            @for (psalm of psalmNumbers; track psalm) {
+            @for (psalm of psalmNumbers(); track psalm) {
               <button type="button" [attr.aria-label]="'Psalm ' + psalm"
                 [attr.aria-pressed]="selectedPsalm() === psalm" (click)="selectedPsalm.set(psalm)">{{ psalm }}</button>
             }

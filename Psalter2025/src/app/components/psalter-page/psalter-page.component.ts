@@ -42,14 +42,9 @@ export class PsalterPageComponent {
   });
   readonly verseCount = computed(() => Math.max(1, this.psalter().verses.length));
   readonly scrubPreview = signal<number | null>(null);
-  readonly progress = computed(() => {
-    const withinVerse = Math.max(0, this.audio.position()) / this.music().duration;
-    return Math.min(100, 100 * (this.audio.verseNumber() - 1 + withinVerse) / this.verseCount());
-  });
+  readonly progress = computed(() =>
+    Math.min(100, Math.max(0, 100 * this.audio.position() / this.music().duration)));
   readonly scrubValue = computed(() => this.scrubPreview() ?? this.progress());
-  readonly displayedVerse = computed(() => this.scrubPreview() === null
-    ? this.audio.verseNumber()
-    : Math.min(this.verseCount(), Math.floor(this.scrubValue() * this.verseCount() / 100) + 1));
 
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
   private readonly drawnNotes = new Map<number, SVGElement>();

@@ -215,12 +215,12 @@
   @if (audio.playing()) {
     <div class="playback-progress">
       <label class="range-control">
-        <input aria-label="Playback position" type="range" min="0" max="100" step="1"
+        <input aria-label="Position in verse" type="range" min="0" max="100" step="1"
           [value]="scrubValue()" [style.--fill.%]="scrubValue()"
-          [attr.aria-valuetext]="'Verse ' + displayedVerse() + ' of ' + verseCount() + ', ' + (scrubValue() | number:'1.0-0') + '% played'"
+          [attr.aria-valuetext]="'Verse ' + audio.verseNumber() + ' of ' + verseCount() + ', ' + (scrubValue() | number:'1.0-0') + '% played'"
           (input)="previewSeek($event)" (change)="seek($event)" (pointercancel)="scrubPreview.set(null)">
       </label>
-      <span class="verse-count">Verse {{ displayedVerse() }} of {{ verseCount() }}</span>
+      <span class="verse-count">Verse {{ audio.verseNumber() }} of {{ verseCount() }}</span>
     </div>
   }
 </ng-template>

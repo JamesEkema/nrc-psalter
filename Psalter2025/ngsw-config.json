@@ -8,7 +8,7 @@
       "resources": {
         "files": [
           "/index.html", "/manifest.webmanifest", "/*.css", "/*.js", "/icons/*.png",
-          "/media/*.woff2", "/valley.webp", "/instruments/*.bin"
+          "/media/*.woff2", "/valley.webp", "/instruments/*.bin", "/psalters/*.json"
         ]
       }
     },

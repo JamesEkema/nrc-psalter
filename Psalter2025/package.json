@@ -2,10 +2,15 @@
   "name": "psalter2025",
   "version": "0.0.0",
   "scripts": {
+    "catalog": "node scripts/build-catalog-index.mjs",
     "ng": "ng",
+    "prestart": "npm run catalog",
     "start": "ng serve --host=127.0.0.1",
+    "prebuild": "npm run catalog",
     "build": "ng build",
+    "prewatch": "npm run catalog",
     "watch": "ng build --watch --configuration development",
+    "pretest": "npm run catalog",
     "test": "ng test"
   },
   "private": true,

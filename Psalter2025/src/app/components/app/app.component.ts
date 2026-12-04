@@ -1,9 +1,12 @@
-import { ChangeDetectorRef, Component, computed, DestroyRef, ElementRef, HostListener, inject, signal, viewChild } from '@angular/core';
+import {
+  afterRenderEffect, ChangeDetectorRef, Component, computed, DestroyRef, ElementRef, HostListener,
+  inject, linkedSignal, resource, signal, viewChild,
+} from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FormControl } from '@angular/forms';
 import { SwUpdate } from '@angular/service-worker';
 import { AudioService } from '../../services/audio.service';
-import { Psalter, PsalterService } from '../../services/psalter.service';
+import { PsalterIndexEntry, PsalterService } from '../../services/psalter.service';
 import { StorageService } from '../../services/storage.service';
 
 const findModes = [
@@ -31,6 +34,7 @@ export class AppComponent {
   private readonly updates = inject(SwUpdate);
   private readonly changeDetector = inject(ChangeDetectorRef);
   private readonly findDialog = viewChild<ElementRef<HTMLDialogElement>>('findDialog');
+  private readonly focusSelection = signal<string | null>(null);
   private installPrompt?: InstallPrompt;
 
   readonly installed = signal(matchMedia('(display-mode: standalone)').matches ||
@@ -47,19 +51,35 @@ export class AppComponent {
   readonly textInput = new FormControl('', { nonNullable: true });
   readonly textQuery = toSignal(this.textInput.valueChanges, { initialValue: '' });
   readonly textResults = computed(() => this.textQuery().trim() ? this.catalog.search(this.textQuery()) : []);
-  readonly psalmNumbers = [...new Set(this.catalog.psalters.map(entry => entry.psalm))].sort((a, b) => a - b);
+  readonly psalmNumbers = computed(() =>
+    [...new Set(this.catalog.psalters().map(entry => entry.psalm))].sort((a, b) => a - b));
   readonly selectedPsalm = signal<number | null>(null);
-  readonly psalmResults = computed(() => this.catalog.psalters.filter(entry => entry.psalm === this.selectedPsalm()));
+  readonly psalmResults = computed(() => this.catalog.psalters().filter(entry => entry.psalm === this.selectedPsalm()));
   readonly searchInput = new FormControl('', { nonNullable: true });
   private readonly query = toSignal(this.searchInput.valueChanges, { initialValue: '' });
   readonly results = computed(() => this.catalog.search(this.query()));
-  readonly selected = signal(this.catalog.psalters.find(entry => entry.identifier === this.storage.selection) ??
-    this.catalog.psalters[0]);
-  private readonly selectedIndex = computed(() => this.catalog.psalters.indexOf(this.selected()));
+  readonly index = this.catalog.index;
+  readonly selected = linkedSignal(() => {
+    const entries = this.catalog.psalters();
+    return entries.find(entry => entry.identifier === this.storage.selection) ?? entries[0];
+  });
+  readonly score = resource({
+    params: () => this.selected(),
+    loader: ({ params, abortSignal }) => this.catalog.load(params, abortSignal),
+  });
+  private readonly selectedIndex = computed(() => this.catalog.psalters().indexOf(this.selected()));
   readonly hasPrevious = computed(() => this.selectedIndex() > 0);
-  readonly hasNext = computed(() => this.selectedIndex() + 1 < this.catalog.psalters.length);
+  readonly hasNext = computed(() => this.selectedIndex() + 1 < this.catalog.psalters().length);
 
   constructor() {
+    afterRenderEffect(() => {
+      const target = this.focusSelection();
+      if (target && this.score.hasValue() && this.score.value().identifier === target) {
+        window.scrollTo(0, 0);
+        document.getElementById('selection-title')?.focus({ preventScroll: true });
+        this.focusSelection.set(null);
+      }
+    });
     if (!this.updates.isEnabled) return;
 
     const controller = navigator.serviceWorker;
@@ -78,22 +98,17 @@ export class AppComponent {
     void controller.ready.then(checkOffline);
   }
 
-  select(entry: Psalter): void {
+  select(entry: PsalterIndexEntry): void {
     if (entry === this.selected()) return;
     this.audio.stop();
     this.selected.set(entry);
     this.storage.selection = entry.identifier;
 
-    if (this.compact()) {
-      requestAnimationFrame(() => {
-        window.scrollTo(0, 0);
-        document.getElementById('selection-title')?.focus({ preventScroll: true });
-      });
-    }
+    if (this.compact()) this.focusSelection.set(entry.identifier);
   }
 
   navigate(offset: -1 | 1): void {
-    const entry = this.catalog.psalters[this.selectedIndex() + offset];
+    const entry = this.catalog.psalters()[this.selectedIndex() + offset];
     if (entry) this.select(entry);
   }
 
@@ -115,7 +130,7 @@ export class AppComponent {
   openNumber(): void {
     const number = this.numberInput.value.trim();
     const identifier = number.toLowerCase().replace(/^0+(?=\d)/, '');
-    const entry = this.catalog.psalters.find(selection => selection.identifier === identifier);
+    const entry = this.catalog.psalters().find(selection => selection.identifier === identifier);
     if (entry) {
       this.openFindResult(entry);
     } else {
@@ -123,7 +138,7 @@ export class AppComponent {
     }
   }
 
-  openFindResult(entry: Psalter): void {
+  openFindResult(entry: PsalterIndexEntry): void {
     this.findDialog()?.nativeElement.close();
     this.select(entry);
   }

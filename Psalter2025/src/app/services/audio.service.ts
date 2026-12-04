@@ -155,17 +155,10 @@ export class AudioService {
   seek(fraction: number): void {
     const playback = this.playback;
     if (!playback || !Number.isFinite(fraction)) return;
-    if (fraction >= 1) {
-      this.stop();
-      return;
-    }
-    const versePosition = Math.max(0, fraction) * playback.verseCount;
-    const verseIndex = Math.floor(versePosition);
-    const offset = (versePosition - verseIndex) * playback.music.duration;
+    const offset = Math.min(1, Math.max(0, fraction)) * playback.music.duration;
     this.cancelSchedule();
     this.closeRoom();
     this.room = this.createRoom();
-    this.verseNumber.set(verseIndex + 1);
     this.scheduleVerse(offset, this.context!.currentTime + scheduleLeadSeconds, transitionSeconds);
   }
 

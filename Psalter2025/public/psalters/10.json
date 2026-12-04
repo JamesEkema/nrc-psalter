@@ -1,0 +1,104 @@
+{
+  "identifier": "10",
+  "title": "Confident Access to God",
+  "psalm": 5,
+  "tune": "Martyn",
+  "composer": "Simeon B. Marsh",
+  "meter": "6/8",
+  "key": "F",
+  "bpm": 108,
+  "printPage": 14,
+  "scanLeaf": 19,
+  "stanzasInScore": 3,
+  "verses": [
+    "In the fullness of Thy grace\nTo Thy house I will repair,\nBowing toward Thy holy place,\nIn Thy fear will worship there.\nLead me in Thy righteousness,\nLet my foes assail in vain;\nLest my feet be turned aside,\nMake Thy way before me plain.",
+    "False and faithless are my foes,\nIn their mouth no truth is found;\nDeadly are the words they speak,\nAll their thoughts with sin abound.\nBring, O God, their plans to nought,\nHold them guilty in Thy sight,\nFor against Thee and Thy law\nThey have set themselves to fight.",
+    "O let all that trust Thy care\nEver glad and joyful be;\nLet them joy who love Thy Name,\nSafely guarded, Lord, by Thee.\nFor a blessing from Thy store\nTo the righteous Thou wilt yield;\nThou wilt compass him about\nWith Thy favor as a shield."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A A2 F | G2 G G2 z |",
+        "alto": "F2 F F2 F | E2 E E2 z |",
+        "tenor": "C2 C C2 A, | C2 C C2 z |",
+        "bass": "F,2 F, F,2 F, | C,2 C, C,2 z |"
+      },
+      "underlay": "1.~In the full- ness of Thy grace",
+      "additionalUnderlay": [
+        "Bow- ing toward Thy ho- ly place,",
+        "2.~False and faith- less are my foes,",
+        "Dead- ly are the words they speak,",
+        "3.~O let all that trust Thy care",
+        "Let them joy who love Thy Name,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A c2 B | A3 G3 | F3- F2 z :|",
+        "alto": "F2 F A2 G | F3 E3 | F3- F2 z :|",
+        "tenor": "C2 C C2 D | C3 B,3 | A,3- A,2 z :|",
+        "bass": "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z :|"
+      },
+      "underlay": "To Thy house I will re- pair, _",
+      "additionalUnderlay": [
+        "In Thy fear will wor- ship there. _",
+        "In their mouth no truth is found; _",
+        "All their thoughts with sin a- bound. _",
+        "Ev- er glad and joy- ful be; _",
+        "Safe- ly guard- ed, Lord, by Thee. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c c2 c | d3 d3 | c3- c2 z |",
+        "alto": "F2 F F2 F | F3 F3 | F3- F2 z |",
+        "tenor": "A,2 A, A,2 A, | B,3 B,3 | A,3- A,2 z |",
+        "bass": "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |"
+      },
+      "underlay": "Lead me in Thy right- eous- ness, _",
+      "additionalUnderlay": [
+        "Bring, O God, their plans to nought, _",
+        "For a bless- ing from Thy store _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c c2 c | d3 d3 | c3- c2 z |",
+        "alto": "F2 F F2 F | F3 F3 | F3- F2 z |",
+        "tenor": "A,2 A, A,2 A, | B,3 B,3 | A,3- A,2 z |",
+        "bass": "F,2 F, F,2 F, | B,,3 B,,3 | F,3- F,2 z |"
+      },
+      "underlay": "Let my foes as- sail in vain; _",
+      "additionalUnderlay": [
+        "Hold them guilt- y in Thy sight, _",
+        "To the right- eous Thou wilt yield; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A A2 F | G2 G G2 z |",
+        "alto": "F2 F F2 F | E2 E E2 z |",
+        "tenor": "C2 C C2 A, | C2 C C2 z |",
+        "bass": "F,2 F, F,2 F, | C,2 C, C,2 z |"
+      },
+      "underlay": "Lest my feet be turned a- side,",
+      "additionalUnderlay": [
+        "For a- gainst Thee and Thy law",
+        "Thou wilt com- pass him a- bout"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A c2 B | A3 G3 | F3- F2 z |]",
+        "alto": "F2 F A2 G | F3 E3 | F3- F2 z |]",
+        "tenor": "C2 C C2 D | C3 B,3 | A,3- A,2 z |]",
+        "bass": "F,2 F, F,2 B,, | C,3 C,3 | F,3- F,2 z |]"
+      },
+      "underlay": "Make Thy way be- fore me plain. _",
+      "additionalUnderlay": [
+        "They have set them- selves to fight. _",
+        "With Thy fa- vor as a shield. _"
+      ]
+    }
+  ]
+}

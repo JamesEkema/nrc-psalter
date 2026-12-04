@@ -1,0 +1,87 @@
+{
+  "identifier": "6",
+  "title": "A Trustful Appeal to God",
+  "psalm": 4,
+  "tune": "Rest",
+  "composer": "William B. Bradbury",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 96,
+  "printPage": 11,
+  "scanLeaf": 16,
+  "stanzasInScore": 6,
+  "verses": [
+    "My righteous God, Who oft of old\nHast saved from troubles manifold,\nGive answer when I call to Thee,\nBe gracious now and hear my plea.",
+    "How long, O men, will ye defame,\nHow long my glory turn to shame,\nHow long will ye vain follies prize,\nHow long pursue deceit and lies?",
+    "But know, the Lord has set apart\nThe man of godly life and heart\nTo be His favored one for aye;\nJehovah hears me when I pray.",
+    "In reverence wait, from sin depart,\nIn meditation calm your heart;\nHold fast the right, be true and just,\nAnd in Jehovah put your trust.",
+    "O who will show us any good,\nExclaims the faithless multitude;\nBut lift on us, O Lord, we pray,\nThe brightness of Thy face this day.",
+    "More joy from Thee has filled my heart\nThan great abundance could impart;\nI lay me down to peaceful sleep,\nFor Thou, O Lord, dost safely keep."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B B B | e2 B2 B G | F3 |",
+        "alto": "E E E | G2 G2 E E | D3 |",
+        "tenor": "G, G, G, | B,2 E2 B, B, | B,3 |",
+        "bass": "E, E, E, | E,2 E,2 G, E, | B,,3 |"
+      },
+      "underlay": "1.~My right- eous God, Who oft of old",
+      "additionalUnderlay": [
+        "2.~How long, O men, will ye de- fame,",
+        "3.~But know, the Lord has set a- part",
+        "4.~In rev- ’rence wait, from sin de- part,",
+        "5.~O who will show us an- y good,",
+        "6.~More joy from Thee has filled my heart"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A A A | f2 d2 c d | e3 |",
+        "alto": "F F F | A2 F2 A A | G3 |",
+        "tenor": "B, B, B, | B,2 B,2 B, B, | B,3 |",
+        "bass": "B,, B,, B,, | B,,2 B,,2 B,, B,, | E,3 |"
+      },
+      "underlay": "Hast saved from troub- les man- i- fold,",
+      "additionalUnderlay": [
+        "How long my glo- ry turn to shame,",
+        "The man of god- ly life and heart",
+        "In med- i- ta- tion calm your heart;",
+        "Ex- claims the faith- less mul- ti- tude;",
+        "Than great a- bun- dance could im- part;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B B B | B2 G2 A B | c3 |",
+        "alto": "E E E | E2 E2 E E | E3 |",
+        "tenor": "G, G, G, | G,2 B,2 A, G, | A,3 |",
+        "bass": "E, E, E, | E,2 E, _D, C, B,, | A,,3 |"
+      },
+      "underlay": "Give an- swer when I call to Thee,",
+      "additionalUnderlay": [
+        "How long will ye vain fol- lies prize,",
+        "To be His fa- vored one for aye;",
+        "Hold fast the right, be true and just,",
+        "But lift on us, O Lord, we pray,",
+        "I lay me down to peace- ful sleep,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c e c | B G F2 A2 | G3 |]",
+        "alto": "E E E | E E D2 F2 | E3 |]",
+        "tenor": "A, C A, | G, B, B,2 B,2 | B,3 |]",
+        "bass": "A,, A,, A,, | B,, B,, B,,2 B,,2 | E,3 |]"
+      },
+      "underlay": "Be gra- cious now and hear my plea.",
+      "additionalUnderlay": [
+        "How long pur- sue de- ceit and lies?",
+        "Je- ho- vah hears me when I pray.",
+        "And in Je- ho- vah put your trust.",
+        "The bright- ness of Thy face this day.",
+        "For Thou, O Lord, dost safe- ly keep."
+      ]
+    }
+  ]
+}

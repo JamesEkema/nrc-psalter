@@ -5,6 +5,7 @@
 /tmp
 /out-tsc
 /bazel-out
+/public/psalters/index.json
 
 # Node
 /node_modules

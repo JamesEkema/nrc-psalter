@@ -1,6 +1,6 @@
 # NRC Psalter demo
 
-An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony once per verse, or drag the playhead to another part. Change the tempo or choose any key from the transposition menu. Choose from organs, pianos, and strings, and adjust the amount of reverb while the music plays.
+An installable Angular 21 practice app with Psalters 1–10 from the 1912 print, including the second tune for No. 2. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony once per verse, or drag the playhead within the current verse. Change the tempo or choose any key from the transposition menu. Choose from organs, pianos, and strings, and adjust the amount of reverb while the music plays.
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, and Psalm index. **Sound** contains the playback settings. The reverb slider blends in a generated church response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
@@ -19,7 +19,9 @@ npm run build
 python3 -m http.server 3000 --bind 0.0.0.0 --directory dist/browser
 ```
 
-Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for a selection you have never opened and play its harmony. The service worker prefetches the app and the whole demo catalog. The editable ABC notation is bundled with the app, which uses Web Audio for playback and room reverb. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
+Wait for **Ready offline**, close the tab, disconnect, and open the same address in a new tab in the same browser profile. Search for a selection you have never opened and play its harmony. The service worker prefetches the app and the whole demo catalog. The app loads individual scores as needed and uses Web Audio for playback and room reverb. Instrument and reverb settings stay with the browser profile. A production PWA preview needs a secure context and a host that serves the production files, including the Angular service worker.
+
+Each file in `Psalter2025/public/psalters/` contains one setting's lyrics and editable ABC notation. Alternate tunes have their own identifiers, such as `2b.json` for “Sardis.” The npm start and build scripts generate the search index from these files. If you edit searchable text while the development server is running, run `npm run catalog` again from `Psalter2025` to refresh the index.
 
 To save an optional recorded piano, select it while connected and wait for **Piano ready offline**. Each pack is stored in the browser and used for every selection and key.
 

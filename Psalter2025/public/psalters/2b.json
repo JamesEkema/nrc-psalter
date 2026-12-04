@@ -1,0 +1,58 @@
+{
+  "identifier": "2b",
+  "title": "The Righteous and Unrighteous",
+  "psalm": 1,
+  "tune": "Sardis",
+  "composer": "Arranged from Beethoven",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 92,
+  "printPage": 8,
+  "scanLeaf": 13,
+  "stanzasInScore": 1,
+  "verses": [
+    "Blest is he who loves God’s precepts,\nWho from sin restrains his feet,\nHe who will not stand with sinners,\nHe who shuns the scorners’ seat.",
+    "Blest is he who makes the statutes\nOf the Lord his chief delight,\nIn God’s law, divinely perfect,\nMeditating day and night.",
+    "He is like a tree well planted\nBy the flowing river’s side,\nEver green of leaf and fruitful:\nThus shall all his works abide.",
+    "Like the driven chaff the wicked\nShall be swept from off the land;\nWith the just they shall not gather,\nNor shall in the judgment stand.",
+    "Well the Lord will guard the righteous,\nFor their way to Him is known;\nBut the way of evildoers\nShall by Him be overthrown."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 E2 F3 G | A2 c B A2 G2 |",
+        "alto": "C2 C2 C3 C | F2 A G F2 E2 |",
+        "tenor": "A,2 B,2 C3 B, | A,2 D2 C2 C2 |",
+        "bass": "F,2 G,2 A,3 E, | F,2 B,,2 C,2 C,2 |"
+      },
+      "underlay": "Blest is he who loves God’s _ pre- cepts,"
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A3 d | c2 =B2 c4 |",
+        "alto": "E2 E2 D3 A | G2 G2 E4 |",
+        "tenor": "^C2 C2 A,3 F | E2 D2 C4 |",
+        "bass": "A,2 G,2 F,3 D, | G,2 G,,2 C,4 |"
+      },
+      "underlay": "Who from sin re- strains his feet,"
+    },
+    {
+      "notes": {
+        "soprano": "c2 =B2 _B2 A2 | G3 F F2 E2 |",
+        "alto": "G2 F2 G2 F2 | D3 D C2 C2 |",
+        "tenor": "E2 D2 C2 C2 | B,3 _A, G,2 G,2 |",
+        "bass": "C,2 D,2 E,2 F,2 | B,,3 =B,, C,2 C,2 |"
+      },
+      "underlay": "He who will not stand with sin- ners,"
+    },
+    {
+      "notes": {
+        "soprano": "F2 ^F2 G2 d2 | F2 A G F4 |]",
+        "alto": "C2 _E2 D2 F2 | F2 E2 F4 |]",
+        "tenor": "F,2 C2 B,2 ^G,2 | A,2 B,2 A,4 |]",
+        "bass": "A,,2 A,,2 B,,2 =B,,2 | C,2 C,2 F,4 |]"
+      },
+      "underlay": "He who shuns the scorn- ers’ _ seat."
+    }
+  ]
+}
