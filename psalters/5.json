@@ -1,0 +1,82 @@
+{
+  "identifier": "5",
+  "title": "God Our Guardian",
+  "psalm": 3,
+  "tune": "Dalehurst",
+  "composer": "Arthur Cottman",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 84,
+  "printPage": 10,
+  "scanLeaf": 15,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord, how are my foes increased!\nAgainst me many rise;\nHow many say, In vain for help\nHe on his God relies!",
+    "Thou art my shield and glory, Lord,\nMy Saviour, O Most High.\nThe Lord from out His holy hill\nGives answer when I cry.",
+    "I laid me down and slept, I waked,\nBecause the Lord sustains;\nThough many thousands compass me,\nUnmoved my soul remains.",
+    "Arise, O Lord; save me, my God;\nFor Thou hast owned my cause,\nAnd oft hast beaten down my foes\nWho scorn Thy righteous laws.",
+    "Salvation to the Lord belongs,\nIn Him His saints are blest;\nO let Thy blessing evermore\nUpon Thy people rest."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | G2 F2 B2 A2 | A3 G F2 |",
+        "alto": "F2 | E2 F2 F2 F2 | E3 E F2 |",
+        "tenor": "C2 | B,2 A,2 D2 C2 | C3 B, A,2 |",
+        "bass": "F,2 | F,2 F,2 F,2 F,2 | C,3 C, D,2 |"
+      },
+      "underlay": "1.~O Lord, how are my foes in- creased!",
+      "additionalUnderlay": [
+        "2.~Thou art my shield and glo- ry, Lord,",
+        "3.~I laid me down and slept, I waked,",
+        "4.~A- rise, O Lord; save me, my God;",
+        "5.~Sal- va- tion to the Lord be- longs,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 A2 B2 B2 | B6 |",
+        "alto": "F2 | D2 ^F2 G2 G2 | G6 |",
+        "tenor": "A,2 | B,2 C2 D2 _D2 | C6 |",
+        "bass": "D,2 | B,2 A,2 G,2 F,2 | E,6 |"
+      },
+      "underlay": "A- gainst me man- y rise;",
+      "additionalUnderlay": [
+        "My Sav- iour, O Most High.",
+        "Be- cause the Lord sus- tains;",
+        "For Thou hast owned my cause,",
+        "In Him His saints are blest;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 c2 d2 c2 | c3 B F2 |",
+        "alto": "E2 | F2 _E2 E2 E2 | D3 D D2 |",
+        "tenor": "C2 | C2 A,2 A,2 A,2 | B,3 B, B,2 |",
+        "bass": "C,2 | F,2 F,2 F,2 F,2 | B,,3 B,, B,,2 |"
+      },
+      "underlay": "How man- y say, In vain for help",
+      "additionalUnderlay": [
+        "The Lord from out His ho- ly hill",
+        "Though man- y thou- sands com- pass me,",
+        "And oft hast beat- en down my foes",
+        "O let Thy bless- ing ev- er- more"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 A2 B3 E | F6 |]",
+        "alto": "_D2 | C2 F2 E3 C | C6 |]",
+        "tenor": "F,2 | F,2 A,2 G,3 B, | A,6 |]",
+        "bass": "B,,2 | C,2 C,2 C,3 C, | [F,F,,]6 |]"
+      },
+      "underlay": "He on his God re- lies!",
+      "additionalUnderlay": [
+        "Gives an- swer when I cry.",
+        "Un- moved my soul re- mains.",
+        "Who scorn Thy right- eous laws.",
+        "Up- on Thy peo- ple rest."
+      ]
+    }
+  ]
+}

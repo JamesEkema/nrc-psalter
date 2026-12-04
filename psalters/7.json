@@ -1,0 +1,124 @@
+{
+  "identifier": "7",
+  "title": "Quieting Thoughts",
+  "psalm": 4,
+  "tune": "Penitence",
+  "composer": "Spencer Lane",
+  "meter": "4/4",
+  "key": "Db",
+  "bpm": 88,
+  "printPage": 12,
+  "scanLeaf": 17,
+  "stanzasInScore": 3,
+  "verses": [
+    "On the good and faithful\nGod has set His love;\nWhen they call He sends them\nBlessings from above.\nStand in awe, and sin not,\nBid your heart be still;\nThrough the silent watches\nThink upon His will.",
+    "Lay upon God’s altar\nGood and loving deeds,\nAnd in all things trust Him\nTo supply your needs.\nAnxious and despairing,\nMany walk in night;\nBut to those that fear Him\nGod will send His light.",
+    "In God’s love abiding,\nI have joy and peace\nMore than all the wicked,\nThough their wealth increase.\nIn His care confiding,\nI will sweetly sleep,\nFor the Lord, my Saviour,\nWill in safety keep."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 F2 | B4 A4 |",
+        "alto": "D2 D2 D2 D2 | =E4 F4 |",
+        "tenor": "A,2 A,2 B,2 A,2 | =G,4 A,4 |",
+        "bass": "D,2 D,2 D,2 D,2 | D,4 D,4 |"
+      },
+      "underlay": "1.~On the good and faith- ful",
+      "additionalUnderlay": [
+        "2.~Lay up- on God’s al- tar",
+        "3.~In God’s love a- bid- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 F2 A2 E2 | F8 |",
+        "alto": "F2 D2 C2 C2 | D8 |",
+        "tenor": "A,2 A,2 A,2 A,2 | A,8 |",
+        "bass": "D,2 D,2 A,,2 A,,2 | D,8 |"
+      },
+      "underlay": "God has set His love;",
+      "additionalUnderlay": [
+        "Good and lov- ing deeds,",
+        "I have joy and peace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 F2 | c4 A4 |",
+        "alto": "D2 D2 D2 D2 | F4 F4 |",
+        "tenor": "A,2 A,2 B,2 A,2 | A,4 C4 |",
+        "bass": "D,2 D,2 D,2 D,2 | C,4 C,4 |"
+      },
+      "underlay": "When they call He sends them",
+      "additionalUnderlay": [
+        "And in all things trust Him",
+        "More than all the wick- ed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "=G2 c2 B2 G2 | A4- A4 |",
+        "alto": "=E2 E2 E2 E2 | (F4 G4) |",
+        "tenor": "C2 C2 C2 C2 | C4- C4 |",
+        "bass": "C,2 C,2 C,2 C,2 | (F,4 A,4) |"
+      },
+      "underlay": "Bless- ings from a- bove. _",
+      "additionalUnderlay": [
+        "To sup- ply your needs. _",
+        "Though their wealth in- crease. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 c2 B2 A2 | (d2 F2) A4 |",
+        "alto": "G2 G2 G2 G2 | (F2 D2) F4 |",
+        "tenor": "C2 E2 D2 C2 | A,4 D4 |",
+        "bass": "A,2 A,2 A,2 A,2 | D,4 D,4 |"
+      },
+      "underlay": "Stand in awe, and sin _ not,",
+      "additionalUnderlay": [
+        "Anx- ious and de- spair- _ ing,",
+        "In His care con- fid- _ ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 c2 B2 A2 | (d2 B2) A4 |",
+        "alto": "G2 G2 G2 G2 | (F2 =E2) F4 |",
+        "tenor": "C2 E2 D2 C2 | (A,2 =G,2) A,4 |",
+        "bass": "A,2 A,2 A,2 A,2 | D,4- D,4 |"
+      },
+      "underlay": "Bid your heart be still; _ _",
+      "additionalUnderlay": [
+        "Man- y walk in night; _ _",
+        "I will sweet- ly sleep, _ _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 f2 e2 d2 | d4 B4 |",
+        "alto": "F2 A2 A2 A2 | G4 G4 |",
+        "tenor": "D2 D2 C2 _C2 | B,4 D4 |",
+        "bass": "D,2 D,2 E,2 F,2 | G,4 G,4 |"
+      },
+      "underlay": "Through the si- lent watch- es",
+      "additionalUnderlay": [
+        "But to those that fear Him",
+        "For the Lord, my Sav- iour,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 A2 | A8 |]",
+        "alto": "F2 E2 F2 G2 | F8 |]",
+        "tenor": "D2 C2 D2 E2 | D8 |]",
+        "bass": "A,2 A,2 A,2 A,2 | D,8 |]"
+      },
+      "underlay": "Think up- on His will.",
+      "additionalUnderlay": [
+        "God will send His light.",
+        "Will in safe- ty keep."
+      ]
+    }
+  ]
+}

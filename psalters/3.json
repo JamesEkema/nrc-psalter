@@ -1,0 +1,161 @@
+{
+  "identifier": "3",
+  "title": "The Kingship of Jesus Christ",
+  "psalm": 2,
+  "tune": "Herald Angels",
+  "composer": "Arranged from Mendelssohn",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 96,
+  "printPage": 9,
+  "scanLeaf": 14,
+  "stanzasInScore": 4,
+  "verses": [
+    "Wherefore do the nations rage\nAnd the people vainly dream\nThat in triumph they can wage\nWar against the King supreme?\nChrist His Son a scoff they make,\nAnd the rulers plotting say:\nTheir dominion let us break,\nLet us cast their yoke away,\nTheir dominion let us break,\nLet us cast their yoke away.",
+    "But the Lord will scorn them all,\nCalm He sits enthroned on high;\nSoon His wrath will on them fall,\nSore displeased He will reply:\nYet according to My will\nI have set My King to reign,\nAnd on Zion’s holy hill\nMy Anointed I maintain.",
+    "This His word shall be made known,\nThis Jehovah’s firm decree:\nThou art My beloved Son,\nYea, I have begotten Thee.\nAll the earth at Thy request\nI will give Thee for Thy own;\nThen Thy might shall be confessed\nAnd Thy foes be overthrown.",
+    "Therefore, kings, be wise, give ear;\nHearken, judges of the earth;\nLearn to serve the Lord with fear,\nMingle trembling with your mirth.\nKiss the Son, lest o’er your way\nHis consuming wrath should break;\nBut supremely blest are they\nWho in Christ their refuge take."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 G2 G3 F | G2 B2 (B2 A2) |",
+        "alto": "D2 D2 D3 D | D2 G2 (G2 F2) |",
+        "tenor": "B,2 B,2 B,3 A, | G,2 D2 D4 |",
+        "bass": "G,2 G,2 G,2 D,2 | B,,2 G,,2 D,4 |"
+      },
+      "underlay": "1.~Where- fore do the na- tions rage _",
+      "additionalUnderlay": [
+        "2.~But the Lord will scorn them all, _",
+        "3.~This His word shall be made known, _",
+        "4.~There- fore, kings, be wise, give ear; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d3 c | B2 A2 B4 |",
+        "alto": "G2 F2 E2 A2 | G2 F2 G4 |",
+        "tenor": "D2 D2 E2 E2 | D2 D2 D4 |",
+        "bass": "B,,2 B,,2 C,2 C,2 | D,2 D,2 G,,4 |"
+      },
+      "underlay": "And the peo- ple vain- ly dream",
+      "additionalUnderlay": [
+        "Calm He sits en- throned on high;",
+        "This Je- ho- vah’s firm de- cree:",
+        "Heark- en, judg- es of the earth;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 G2 G3 F | G2 B2 (B2 A2) |",
+        "alto": "D2 D2 D3 D | B,2 G2 G4 |",
+        "tenor": "B,2 B,2 B,3 A, | G,2 D2 E4 |",
+        "bass": "G,2 G,2 G,2 D,2 | E,2 D,2 (^C,3 A,,) |"
+      },
+      "underlay": "That in tri- umph they can wage _",
+      "additionalUnderlay": [
+        "Soon His wrath will on them fall, _",
+        "Thou art My be- lov- ed Son, _",
+        "Learn to serve the Lord with fear, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 A2 A3 F | F2 E2 D4 |",
+        "alto": "F2 E2 F3 D | D2 ^C2 D4 |",
+        "tenor": "D2 E2 D3 A, | B,2 G,2 F,4 |",
+        "bass": "B,,2 ^C,2 D,2 F,,2 | G,,2 A,,2 D,4 |"
+      },
+      "underlay": "War a- gainst the King su- preme?",
+      "additionalUnderlay": [
+        "Sore dis- pleased He will re- ply:",
+        "Yea, I have be- got- ten Thee.",
+        "Min- gle trem- bling with your mirth."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 G2 | c2 B2 (B2 A2) |",
+        "alto": "D2 D2 D2 G2 | A2 G2 (G2 F2) |",
+        "tenor": "D2 D2 D2 D2 | D2 D2 D4 |",
+        "bass": "D2 D2 D2 B,2 | F,2 G,2 D,4 |"
+      },
+      "underlay": "Christ His Son a scoff they make, _",
+      "additionalUnderlay": [
+        "Yet ac- cord- ing to My will _",
+        "All the earth at Thy re- quest _",
+        "Kiss the Son, lest o’er your way _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 G2 | c2 B2 (B2 A2) |",
+        "alto": "D2 D2 D2 G2 | A2 G2 (G2 F2) |",
+        "tenor": "D2 D2 D2 D2 | D2 D2 D4 |",
+        "bass": "D2 D2 D2 B,2 | F,2 G,2 D,4 |"
+      },
+      "underlay": "And the rul- ers plot- ting say: _",
+      "additionalUnderlay": [
+        "I have set My King to reign, _",
+        "I will give Thee for Thy own; _",
+        "His con- sum- ing wrath should break; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 e2 e2 d2 | c2 B2 c4 |",
+        "alto": "c2 c2 c2 B2 | A2 ^G2 A4 |",
+        "tenor": "E2 E2 E2 E2 | E2 D2 C4 |",
+        "bass": "C,2 C,2 C,2 C,2 | C,2 E,2 A,4 |"
+      },
+      "underlay": "Their do- min- ion let us break,",
+      "additionalUnderlay": [
+        "And on Zi- on’s ho- ly hill",
+        "Then Thy might shall be con- fessed",
+        "But su- preme- ly blest are they"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 B c d3 G | G2 A2 B4 |",
+        "alto": "F2 F2 G3 D | D2 F2 G4 |",
+        "tenor": "D2 D2 D3 B, | B,2 D2 D4 |",
+        "bass": "C2 C2 B,2 G,2 | D,2 D,2 [G,G,,]4 |"
+      },
+      "underlay": "Let us _ cast their yoke a- way,",
+      "additionalUnderlay": [
+        "My A- _ noint- ed I main- tain;",
+        "And Thy _ foes be o- ver- thrown;",
+        "Who in _ Christ their ref- uge take;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e3 e e2 d2 | c2 B2 c4 |",
+        "alto": "c2 c2 c2 B2 | A2 ^G2 A4 |",
+        "tenor": "[EC]2 [EC]2 [EC]2 [DB,]2 | [CA,]2 [B,^G,]2 C4 |",
+        "bass": "C,8- | C,2 E,2 (A,2 G,2) |"
+      },
+      "underlay": "Their do- min- ion let us break,",
+      "additionalUnderlay": [
+        "And on Zi- on’s ho- ly hill",
+        "Then Thy might shall be con- fessed",
+        "But su- preme- ly blest are they"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 B c d3 G | G2 A2 G4 |]",
+        "alto": "D2 F2 G3 G | D2 D2 D4 |]",
+        "tenor": "D2 D2 D3 B, | B,2 C2 B,4 |]",
+        "bass": "F,2 C2 B,2 G,2 | D,2 D,2 [G,G,,]4 |]"
+      },
+      "underlay": "Let us _ cast their yoke a- way.",
+      "additionalUnderlay": [
+        "My A- _ noint- ed I main- tain.",
+        "And Thy _ foes be o- ver- thrown.",
+        "Who in _ Christ their ref- uge take."
+      ]
+    }
+  ]
+}

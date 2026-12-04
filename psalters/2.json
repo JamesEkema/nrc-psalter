@@ -1,0 +1,82 @@
+{
+  "identifier": "2",
+  "title": "The Righteous and Unrighteous",
+  "psalm": 1,
+  "tune": "Redeemer",
+  "composer": "Luther O. Emerson",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 92,
+  "printPage": 8,
+  "scanLeaf": 13,
+  "stanzasInScore": 5,
+  "verses": [
+    "Blest is he who loves God’s precepts,\nWho from sin restrains his feet,\nHe who will not stand with sinners,\nHe who shuns the scorners’ seat.",
+    "Blest is he who makes the statutes\nOf the Lord his chief delight,\nIn God’s law, divinely perfect,\nMeditating day and night.",
+    "He is like a tree well planted\nBy the flowing river’s side,\nEver green of leaf and fruitful:\nThus shall all his works abide.",
+    "Like the driven chaff the wicked\nShall be swept from off the land;\nWith the just they shall not gather,\nNor shall in the judgment stand.",
+    "Well the Lord will guard the righteous,\nFor their way to Him is known;\nBut the way of evildoers\nShall by Him be overthrown."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E A | c2 B2 A F | F2 E2 ||",
+        "alto": "C C | E2 D2 C D | D2 C2 ||",
+        "tenor": "A, A, | A,2 A,2 A, A, | A,2 A,2 ||",
+        "bass": "A,, A,, | A,,2 A,,2 A,, A,, | A,,2 A,,2 ||"
+      },
+      "underlay": "1.~Blest is he who loves God’s pre-cepts,",
+      "additionalUnderlay": [
+        "2.~Blest is he who makes the stat- utes",
+        "3.~He is like a tree well plant- ed",
+        "4.~Like the driv- en chaff the wick- ed",
+        "5.~Well the Lord will guard the right- eous,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E E | F3 E A A | B4 |",
+        "alto": "E E | D3 E C =D | E4 |",
+        "tenor": "A, A, | A,3 A, A, A, | G,4 |",
+        "bass": "C, C, | D,3 C, F, F, | E,4 |"
+      },
+      "underlay": "Who from sin re-strains his feet,",
+      "additionalUnderlay": [
+        "Of the Lord his chief de- light,",
+        "By the flow- ing riv- er’s side,",
+        "Shall be swept from off the land;",
+        "For their way to Him is known;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c e | e2 c2 A A | A2 F2 ||",
+        "alto": "E E | E2 E2 E E | F2 D2 ||",
+        "tenor": "A, C | C2 A,2 A, A, | A,2 A,2 ||",
+        "bass": "A, A, | A,2 A,2 C, C, | D,2 D,2 ||"
+      },
+      "underlay": "He who will not stand with sin-ners,",
+      "additionalUnderlay": [
+        "In God’s law, di- vine- ly per- fect,",
+        "Ev- er green of leaf and fruit- ful:",
+        "With the just they shall not gath- er,",
+        "But the way of e- vil- do- ers"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F F | E3/2 E/2 E2 B2 | A4 |]",
+        "alto": "D D | C3/2 C/2 D2 D2 | C4 |]",
+        "tenor": "A, A, | A,3/2 A,/2 B,2 G,2 | A,4 |]",
+        "bass": "D, D, | E,3/2 E,/2 E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "He who shuns the scorn-ers’ seat.",
+      "additionalUnderlay": [
+        "Med- i- tat- ing day and night.",
+        "Thus shall all his works a- bide.",
+        "Nor shall in the judg- ment stand.",
+        "Shall by Him be o- ver- thrown."
+      ]
+    }
+  ]
+}

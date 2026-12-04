@@ -1,0 +1,82 @@
+{
+  "identifier": "1",
+  "title": "The Blessedness of the Godly",
+  "psalm": 1,
+  "tune": "Meditation",
+  "composer": "John H. Gower",
+  "meter": "4/4",
+  "key": "E",
+  "bpm": 84,
+  "printPage": 7,
+  "scanLeaf": 12,
+  "stanzasInScore": 5,
+  "verses": [
+    "That man is blest who, fearing God,\nFrom sin restrains his feet,\nWho will not stand with wicked men,\nWho shuns the scorners’ seat.",
+    "Yea, blest is he who makes God’s law\nHis portion and delight,\nAnd meditates upon that law\nWith gladness day and night.",
+    "That man is nourished like a tree\nSet by the river’s side;\nIts leaf is green, its fruit is sure,\nAnd thus his works abide.",
+    "The wicked like the driven chaff\nAre swept from off the land;\nThey shall not gather with the just,\nNor in the judgment stand.",
+    "The Lord will guard the righteous well,\nTheir way to Him is known;\nThe way of sinners, far from God,\nShall surely be o’erthrown."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 G2 G2 G2 | G3 E E2 ||",
+        "alto": "E2 | E2 E2 E2 E2 | E3 B, B,2 ||",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | B,3 G, G,2 ||",
+        "bass": "E,2 | E,2 E,2 D,2 C,2 | B,,3 B,, B,,2 ||"
+      },
+      "underlay": "1.~That man is blest who, fear-ing God,",
+      "additionalUnderlay": [
+        "2.~Yea, blest is he who makes God’s law",
+        "3.~That man is nour- ished like a tree",
+        "4.~The wick- ed like the driv- en chaff",
+        "5.~The Lord will guard the right- eous well,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A2 A2 G2 F2 | B6 |",
+        "alto": "B,2 | C2 E2 D2 D2 | E6 |",
+        "tenor": "G,2 | F,2 C2 B,2 B,2 | B,6 |",
+        "bass": "B,,2 | B,,2 B,,2 B,2 A,2 | G,6 |"
+      },
+      "underlay": "From sin re-strains his feet,",
+      "additionalUnderlay": [
+        "His por- tion and de- light,",
+        "Set by the riv- er’s side;",
+        "Are swept from off the land;",
+        "Their way to Him is known;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 c2 G2 | B2 A2 G2 ||",
+        "alto": "D2 | E2 E2 ^E2 E2 | G2 F2 C2 ||",
+        "tenor": "A,2 | G,2 G,2 G,2 C2 | C2 C2 B,2 ||",
+        "bass": "F,2 | E,2 =D,2 C,2 C,2 | F,2 F,,2 G,,2 ||"
+      },
+      "underlay": "Who will not stand with wick-ed men,",
+      "additionalUnderlay": [
+        "And med- i- tates up- on that law",
+        "Its leaf is green, its fruit is sure,",
+        "They shall not gath- er with the just,",
+        "The way of sin- ners, far from God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 E2 E2 D2 | E6 |]",
+        "alto": "C2 | B,2 B,2 C2 B,2 | B,6 |]",
+        "tenor": "A,2 | E,2 G,2 A,2 A,2 | G,6 |]",
+        "bass": "A,,2 | B,,2 B,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "Who shuns the scorn-ers’ seat.",
+      "additionalUnderlay": [
+        "With glad- ness day and night.",
+        "And thus his works a- bide.",
+        "Nor in the judg- ment stand.",
+        "Shall sure- ly be o’er- thrown."
+      ]
+    }
+  ]
+}

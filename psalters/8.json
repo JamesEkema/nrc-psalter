@@ -1,0 +1,77 @@
+{
+  "identifier": "8",
+  "title": "Faith and Peace",
+  "psalm": 4,
+  "tune": "Merrial",
+  "composer": "Joseph Barnby",
+  "meter": "4/4",
+  "key": "A",
+  "bpm": 88,
+  "printPage": 12,
+  "scanLeaf": 17,
+  "stanzasInScore": 4,
+  "verses": [
+    "On the good and faithful\nGod has set His love;\nWhen they call He sends them\nBlessings from above.",
+    "Stand in awe, and sin not,\nBid your heart be still;\nThrough the silent watches\nThink upon His will.",
+    "Anxious and despairing,\nMany walk in night;\nBut to those that fear Him\nGod will send His light.",
+    "In His care confiding,\nI will sweetly sleep,\nFor the Lord, my Saviour,\nWill in safety keep."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 E2 E2 | E4 E4 |",
+        "alto": "C2 C2 B,2 C D | C4 C4 |",
+        "tenor": "A,2 A,2 G,2 G,2 | A,4 A,4 |",
+        "bass": "A,2 E,2 G,2 E,2 | (A,2 E,2) (C,2 A,,2) |"
+      },
+      "underlay": "1.~On the good and faith- ful",
+      "additionalUnderlay": [
+        "2.~Stand in awe, and sin not,",
+        "3.~Anx- ious and de- spair- ing,",
+        "4.~In His care con- fid- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 ^E2 F G | (F4 A4) |",
+        "alto": "C2 C2 C2 C2 | C8 |",
+        "tenor": "A,2 A,2 G,2 B,2 | (A,2 C2 F2 E2) |",
+        "bass": "F,,2 A,,2 C,2 C,2 | F,8 |"
+      },
+      "underlay": "God has set His _ love; _",
+      "additionalUnderlay": [
+        "Bid your heart be _ still; _",
+        "Man- y walk in _ night; _",
+        "I will sweet- ly _ sleep, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3 A G2 F2 | E4 E4 |",
+        "alto": "C3 C ^D2 D2 | E4 E4 |",
+        "tenor": "^D2 F,2 B,2 A,2 | G,4 A,4 |",
+        "bass": "B,,3 B,, B,,2 B,,2 | (E,2 D,2) (C,2 =C,2) |"
+      },
+      "underlay": "When they call He sends them",
+      "additionalUnderlay": [
+        "Through the si- lent watch- es",
+        "But to those that fear Him",
+        "For the Lord, my Sav- iour,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E3 E E2 E2 | E8 |]",
+        "alto": "D3 D D2 D2 | C8 |]",
+        "tenor": "A,2 G,2 F,2 G,2 | A,8 |]",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | A,,8 |]"
+      },
+      "underlay": "Bless- ings from a- bove.",
+      "additionalUnderlay": [
+        "Think up- on His will.",
+        "God will send His light.",
+        "Will in safe- ty keep."
+      ]
+    }
+  ]
+}
