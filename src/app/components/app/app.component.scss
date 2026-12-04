@@ -84,7 +84,13 @@
   margin-top: 22px;
 }
 .library { background: var(--paper); border-radius: 12px; border: 1px solid var(--line); padding: 20px; }
-.library h2 { font: 650 1.3rem/1.25 var(--heading); margin: 2px 0 16px; }
+.library-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.library h2 { font: 650 1.3rem/1.25 var(--heading); }
+.library-favorites {
+  min-height: 36px; padding: 4px 9px; border: 1px solid #d8ded3; border-radius: 7px;
+  color: var(--green); background: transparent; font-size: .82rem; font-weight: 650;
+}
+.library-favorites:hover, .library-favorites[aria-pressed='true'] { background: #eaf0e7; }
 .search {
   display: flex;
   align-items: center;
@@ -128,6 +134,9 @@
 .selection-copy { min-width: 0; display: grid; gap: 3px; }
 .selection-title { font-size: .88rem; line-height: 1.25; font-weight: 700; }
 .selection-meta { color: var(--muted); font-size: .78rem; }
+.selection-snippet { margin-top: 2px; color: var(--muted); font-size: .8rem; line-height: 1.4; overflow-wrap: anywhere; }
+.stanza-label { display: block; font-weight: 700; }
+.selection-snippet mark { color: #392800; background: #f5e6b6; border-radius: 2px; }
 .selection-arrow { width: 13px; height: 13px; }
 .no-results { padding: 12px 0; font-size: .9rem; color: var(--muted); }
 .library-note { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); border-top: 1px solid var(--line); padding-top: 15px; font-size: .84rem; line-height: 1.45; }
@@ -150,7 +159,7 @@ footer {
 }
 .find-modes {
   display: grid;
-  grid-template-columns: 1fr 1fr 1.2fr;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 4px;
   padding: 4px;
   margin-bottom: 17px;
@@ -167,6 +176,7 @@ footer {
   font-size: .9rem;
   font-weight: 650;
 }
+.find-modes button { padding-inline: 3px; }
 .find-modes button[aria-pressed='true'], .psalm-grid button[aria-pressed='true'] {
   background: var(--paper);
   border-color: #d8ded3;

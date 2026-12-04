@@ -42,12 +42,19 @@
   <main class="workspace">
     @if (!compact() && index.hasValue()) {
       <aside class="library" aria-labelledby="library-heading">
-        <h2 id="library-heading">Selections</h2>
+        <div class="library-heading">
+          <h2 id="library-heading">Selections</h2>
+          <button class="library-favorites" type="button" [attr.aria-pressed]="favoritesOnly()"
+            (click)="favoritesOnly.set(!favoritesOnly())">Favorites</button>
+        </div>
         <label class="search">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
           <input type="search" [formControl]="searchInput" placeholder="Search number, title, or lyrics" aria-label="Search number, title, or lyrics">
         </label>
-        <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: results() }"></ng-container>
+        <ng-container *ngTemplateOutlet="selectionRows; context: {
+          $implicit: results(),
+          emptyMessage: favoritesOnly() && !favoriteResults().length ? noFavorites : null
+        }"></ng-container>
         <div class="library-note">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M9 7h6m-6 4h6"/></svg>
           <span>From the original <em>Psalter with Responsive Readings</em>.</span>
@@ -72,6 +79,7 @@
       </section>
     } @else if (score.value(); as entry) {
       <app-psalter-page [psalter]="entry" [compact]="compact()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
+        [favorite]="isFavorite()" (favoriteToggled)="toggleFavorite(entry.identifier)"
         (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>
     } @else {
       <p role="status">Opening Psalter {{ selected().identifier }}…</p>
@@ -141,25 +149,37 @@
             <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: psalmResults(), inSheet: true }"></ng-container>
           }
         }
+        @case ('favorites') {
+          <ng-container *ngTemplateOutlet="selectionRows; context: {
+            $implicit: favoriteResults(), inSheet: true, emptyMessage: noFavorites
+          }"></ng-container>
+        }
       }
     </div>
   </dialog>
 }
 
-<ng-template #selectionRows let-matches let-inSheet="inSheet">
+<ng-template #selectionRows let-matches let-inSheet="inSheet" let-emptyMessage="emptyMessage">
   <div class="selection-list">
     @for (entry of matches; track entry.identifier) {
       <button class="selection" type="button" (click)="inSheet ? openFindResult(entry) : select(entry)"
-        [class.selected]="entry === selected()" [attr.aria-current]="entry === selected() ? 'true' : null">
+        [class.selected]="entry.identifier === selected()?.identifier"
+        [attr.aria-current]="entry.identifier === selected()?.identifier ? 'true' : null">
         <span class="selection-number">{{ entry.identifier }}</span>
         <span class="selection-copy">
           <span class="selection-title">{{ entry.title }}</span>
           <span class="selection-meta">Psalm {{ entry.psalm }} · {{ entry.tune }}</span>
+          @if (entry.snippet; as snippet) {
+            <span class="selection-snippet">
+              <span class="stanza-label">Stanza {{ snippet.stanza }}</span>
+              {{ snippet.before }}<mark>{{ snippet.match }}</mark>{{ snippet.after }}
+            </span>
+          }
         </span>
         <svg class="selection-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
       </button>
     } @empty {
-      <p class="no-results" role="status">No selections match your search.</p>
+      <p class="no-results" role="status">{{ emptyMessage || 'No selections match your search.' }}</p>
     }
   </div>
 </ng-template>

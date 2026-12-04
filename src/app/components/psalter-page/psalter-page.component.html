@@ -1,11 +1,19 @@
 <article id="selection" aria-labelledby="selection-title" [class.playback-active]="audio.playing()">
   <header class="selection-header">
-    <p class="eyebrow"><span>PSALTER {{ psalter().identifier }}</span><span class="meta-dot"></span><span>PSALM {{ psalter().psalm }}</span></p>
-    @if (compact()) {
-      <h1 id="selection-title" class="selection-title" tabindex="-1">{{ psalter().title }}</h1>
-    } @else {
-      <h2 id="selection-title" class="selection-title">{{ psalter().title }}</h2>
-    }
+    <div class="selection-heading">
+      @if (compact()) {
+        <h1 id="selection-title" class="selection-title" tabindex="-1">Psalter {{ psalter().identifier }}</h1>
+      } @else {
+        <h2 id="selection-title" class="selection-title">Psalter {{ psalter().identifier }}</h2>
+      }
+      <button class="favorite" type="button" [attr.aria-label]="'Favorite Psalter ' + psalter().identifier"
+        [attr.aria-pressed]="favorite()" (click)="favoriteToggled.emit()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.6 4.4 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.4 6.3-.9Z"/></svg>
+      </button>
+    </div>
+    <p class="selection-details">
+      <span>{{ psalter().title }}</span><span class="meta-dot" aria-hidden="true"></span><span>Psalm {{ psalter().psalm }}</span>
+    </p>
     <p class="tune">{{ psalter().tune }} <span>·</span> {{ psalter().composer }}</p>
   </header>
 

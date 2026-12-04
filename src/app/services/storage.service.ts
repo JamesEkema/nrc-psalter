@@ -11,6 +11,19 @@ export class StorageService {
     this.write('selection', identifier);
   }
 
+  get favorites(): readonly string[] {
+    try {
+      const saved: unknown = JSON.parse(this.read('favorites') ?? '[]');
+      return Array.isArray(saved) ? saved.filter(id => typeof id === 'string') : [];
+    } catch {
+      return [];
+    }
+  }
+
+  set favorites(identifiers: readonly string[]) {
+    this.write('favorites', JSON.stringify(identifiers));
+  }
+
   get soundInstrument(): string | null {
     const instrument = this.read('instrument');
     if (instrument === 'piano') return 'kawaiGrandPiano';

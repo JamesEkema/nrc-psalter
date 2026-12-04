@@ -17,7 +17,18 @@ interface Selection {
 }
 
 export interface PsalterIndexEntry extends Selection {
-  readonly searchableVerses: readonly string[];
+  readonly verses: readonly string[];
+}
+
+interface LyricSnippet {
+  readonly stanza: number;
+  readonly before: string;
+  readonly match: string;
+  readonly after: string;
+}
+
+interface PsalterSearchResult extends PsalterIndexEntry {
+  readonly snippet?: LyricSnippet;
 }
 
 export interface Psalter extends Selection {
@@ -38,24 +49,61 @@ function searchable(text: string): string {
   return text.toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
+function lyricSnippet(verse: string, stanza: number, start: number, length: number): LyricSnippet {
+  // Match on normalized words and use their original positions for the excerpt.
+  let normalizedOffset = 0;
+  const words = [...verse.matchAll(/[\p{L}\p{N}’']+/gu)].flatMap(word => {
+    const size = searchable(word[0]).length;
+    if (!size) return [];
+    const range = {
+      source: word.index, sourceEnd: word.index + word[0].length,
+      start: normalizedOffset, end: normalizedOffset + size,
+    };
+    normalizedOffset = range.end + 1;
+    return [range];
+  });
+  const first = words.findIndex(word => word.end > start);
+  const end = words.findIndex(word => word.start >= start + length);
+  const matchStart = words[first].source;
+  const matchEnd = words[(end < 0 ? words.length : end) - 1].sourceEnd;
+  const contextStart = Math.max(0, first - 4);
+  const contextEnd = end < 0 ? words.length : Math.min(words.length, end + 5);
+  return {
+    stanza,
+    before: (contextStart ? '…' : '') + verse.slice(words[contextStart].source, matchStart).replace(/\s+/g, ' '),
+    match: verse.slice(matchStart, matchEnd).replace(/\s+/g, ' '),
+    after: verse.slice(matchEnd, words[contextEnd]?.source).replace(/\s+/g, ' ').trimEnd()
+      + (contextEnd < words.length ? '…' : ''),
+  };
+}
+
 @Injectable({ providedIn: 'root' })
 export class PsalterService {
   readonly index = resource({
     loader: ({ abortSignal }) => this.loadJson<readonly PsalterIndexEntry[]>('index', abortSignal),
   });
   readonly psalters = computed(() => this.index.hasValue() ? this.index.value() : []);
+  private readonly searchablePsalters = computed(() => this.psalters().map(entry => ({
+    entry, title: searchable(entry.title), tune: searchable(entry.tune), verses: entry.verses.map(searchable),
+  })));
 
-  search(query: string): readonly PsalterIndexEntry[] {
+  search(query: string): readonly PsalterSearchResult[] {
     const text = searchable(query);
     if (!text) return this.psalters();
-    return this.psalters().filter(psalter =>
-      psalter.identifier === text ||
-      psalter.identifier.replace(/[a-z]+$/, '') === text ||
-      `psalm ${psalter.psalm}` === text ||
-      searchable(psalter.title).includes(text) ||
-      searchable(psalter.tune).includes(text) ||
-      psalter.searchableVerses.some(verse => verse.includes(text)),
-    );
+    const results: PsalterSearchResult[] = [];
+    for (const { entry, title, tune, verses } of this.searchablePsalters()) {
+      const stanza = verses.findIndex(verse => verse.includes(text));
+      if (stanza >= 0) {
+        results.push({
+          ...entry,
+          snippet: lyricSnippet(entry.verses[stanza], stanza + 1, verses[stanza].indexOf(text), text.length),
+        });
+      } else if (entry.identifier === text || entry.identifier.replace(/[a-z]+$/, '') === text ||
+        `psalm ${entry.psalm}` === text || title.includes(text) || tune.includes(text)) {
+        results.push(entry);
+      }
+    }
+    return results;
   }
 
   load(entry: PsalterIndexEntry, signal: AbortSignal): Promise<Psalter> {

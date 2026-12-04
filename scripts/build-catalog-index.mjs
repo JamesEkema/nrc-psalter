@@ -13,9 +13,7 @@ const index = await Promise.all(files.map(async file => {
   if (!/^\d+[a-z]*$/.test(identifier) || file !== `${identifier}.json`) {
     throw new Error(`The filename and identifier must match in ${file}.`);
   }
-  const searchableVerses = verses.map(text =>
-    text.toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim());
-  return { identifier, title, psalm, tune, searchableVerses };
+  return { identifier, title, psalm, tune, verses };
 }));
 
 const contents = JSON.stringify(index) + '\n';

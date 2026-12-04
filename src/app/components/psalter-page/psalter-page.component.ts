@@ -21,6 +21,8 @@ export class PsalterPageComponent {
   readonly tab = model<'score' | 'lyrics'>('score');
   readonly hasPrevious = input(false);
   readonly hasNext = input(false);
+  readonly favorite = input(false);
+  readonly favoriteToggled = output<void>();
   readonly stepRequested = output<-1 | 1>();
   readonly findRequested = output<void>();
   readonly bpm = linkedSignal(() => this.psalter().bpm);

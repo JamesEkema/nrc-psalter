@@ -13,6 +13,7 @@ const findModes = [
   { value: 'number', label: 'Number' },
   { value: 'text', label: 'Text' },
   { value: 'psalm', label: 'Psalm index' },
+  { value: 'favorites', label: 'Favorites' },
 ] as const;
 
 type FindMode = typeof findModes[number]['value'];
@@ -55,9 +56,16 @@ export class AppComponent {
     [...new Set(this.catalog.psalters().map(entry => entry.psalm))].sort((a, b) => a - b));
   readonly selectedPsalm = signal<number | null>(null);
   readonly psalmResults = computed(() => this.catalog.psalters().filter(entry => entry.psalm === this.selectedPsalm()));
+  private readonly favorites = signal<ReadonlySet<string>>(new Set(this.storage.favorites));
+  readonly favoriteResults = computed(() => this.catalog.psalters().filter(entry => this.favorites().has(entry.identifier)));
+  readonly favoritesOnly = signal(false);
+  readonly noFavorites = 'Use the star on a Psalter to save it here.';
   readonly searchInput = new FormControl('', { nonNullable: true });
   private readonly query = toSignal(this.searchInput.valueChanges, { initialValue: '' });
-  readonly results = computed(() => this.catalog.search(this.query()));
+  readonly results = computed(() => {
+    const results = this.catalog.search(this.query());
+    return this.favoritesOnly() ? results.filter(entry => this.favorites().has(entry.identifier)) : results;
+  });
   readonly index = this.catalog.index;
   readonly selected = linkedSignal(() => {
     const entries = this.catalog.psalters();
@@ -67,9 +75,11 @@ export class AppComponent {
     params: () => this.selected(),
     loader: ({ params, abortSignal }) => this.catalog.load(params, abortSignal),
   });
-  private readonly selectedIndex = computed(() => this.catalog.psalters().indexOf(this.selected()));
+  private readonly selectedIndex = computed(() =>
+    this.catalog.psalters().findIndex(entry => entry.identifier === this.selected()?.identifier));
   readonly hasPrevious = computed(() => this.selectedIndex() > 0);
   readonly hasNext = computed(() => this.selectedIndex() + 1 < this.catalog.psalters().length);
+  readonly isFavorite = computed(() => this.favorites().has(this.selected()?.identifier));
 
   constructor() {
     afterRenderEffect(() => {
@@ -99,12 +109,27 @@ export class AppComponent {
   }
 
   select(entry: PsalterIndexEntry): void {
-    if (entry === this.selected()) return;
+    if (entry.identifier === this.selected()?.identifier) return;
     this.audio.stop();
     this.selected.set(entry);
     this.storage.selection = entry.identifier;
 
     if (this.compact()) this.focusSelection.set(entry.identifier);
+  }
+
+  toggleFavorite(identifier: string): void {
+    const favorites = new Set(this.favorites());
+    if (favorites.has(identifier)) favorites.delete(identifier);
+    else favorites.add(identifier);
+    this.favorites.set(favorites);
+    this.storage.favorites = [...favorites];
+  }
+
+  @HostListener('window:storage', ['$event'])
+  updateFavorites(event: StorageEvent): void {
+    if (event.storageArea === localStorage && (event.key === 'nrc-psalter.favorites' || event.key === null)) {
+      this.favorites.set(new Set(this.storage.favorites));
+    }
   }
 
   navigate(offset: -1 | 1): void {

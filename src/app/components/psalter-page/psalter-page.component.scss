@@ -1,11 +1,20 @@
 :host { min-width: 0; }
 article { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 12px; }
 .selection-header { padding: 24px 26px 15px; }
-.selection-header .eyebrow { color: var(--green); display: flex; gap: 9px; align-items: center; }
+.selection-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.selection-details { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; color: var(--muted); font-size: .88rem; }
+.selection-details span:last-child { white-space: nowrap; }
 .meta-dot { width: 3px; height: 3px; border-radius: 50%; background: #8a9b89; }
-.selection-title { font: 620 clamp(1.62rem, 3.6vw, 2.38rem)/1.14 var(--heading); margin-top: 6px; }
-.tune { margin-top: 8px; font-size: .96rem; color: var(--muted); }
+.selection-title { font: 620 clamp(1.95rem, 5.5vw, 2.5rem)/1.18 var(--heading); }
+.tune { margin-top: 3px; font-size: .86rem; color: var(--muted); }
 .tune span { margin-inline: 3px; }
+.favorite {
+  display: grid; place-items: center; flex: none; width: 44px; height: 44px;
+  border: 1px solid var(--line); border-radius: 9px; background: transparent; color: var(--green);
+}
+.favorite svg { width: 23px; height: 23px; fill: transparent; stroke: currentColor; stroke-width: 1.65; stroke-linejoin: round; }
+.favorite:hover, .favorite[aria-pressed='true'] { background: #faf0d6; }
+.favorite[aria-pressed='true'] svg { fill: #b57920; stroke: #835715; }
 .reader-tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--line); padding-inline: 26px; }
 .reader-tabs button {
   display: inline-flex; align-items: center; gap: 7px;
@@ -142,7 +151,6 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   article { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
   article.playback-active { padding-bottom: 25px; }
   .selection-header { padding: 19px 16px 11px; }
-  .selection-title { font-size: clamp(1.66rem, 6.25vw, 2.1rem); }
   .reader-tabs { gap: 12px; align-items: center; padding-inline: 15px; }
   .reader-tabs button { min-height: 46px; }
   .reader-steps { display: flex; margin-left: auto; }
