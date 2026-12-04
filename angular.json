@@ -3,7 +3,7 @@
     "version": 1,
     "newProjectRoot": "projects",
     "projects": {
-        "Psalter2025": {
+        "nrc-psalter": {
             "projectType": "application",
             "schematics": {
                 "@schematics/angular:component": {
@@ -71,10 +71,10 @@
                     "builder": "@angular/build:dev-server",
                     "configurations": {
                         "production": {
-                            "buildTarget": "Psalter2025:build:production"
+                            "buildTarget": "nrc-psalter:build:production"
                         },
                         "development": {
-                            "buildTarget": "Psalter2025:build:development"
+                            "buildTarget": "nrc-psalter:build:development"
                         }
                     },
                     "defaultConfiguration": "development",
@@ -85,7 +85,7 @@
                 "extract-i18n": {
                     "builder": "@angular/build:extract-i18n",
                     "options": {
-                        "buildTarget": "Psalter2025:build"
+                        "buildTarget": "nrc-psalter:build"
                     }
                 }
             }

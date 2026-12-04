@@ -1,5 +1,5 @@
 {
-  "name": "psalter2025",
+  "name": "nrc-psalter",
   "version": "0.0.0",
   "scripts": {
     "catalog": "node scripts/build-catalog-index.mjs",
