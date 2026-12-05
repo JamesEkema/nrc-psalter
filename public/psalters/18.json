@@ -1,0 +1,86 @@
+{
+  "identifier": "18",
+  "title": "Complaint Against the Wicked",
+  "psalm": 10,
+  "tune": "Briggs",
+  "composer": "William A. Tarbutton",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 100,
+  "printPage": 21,
+  "scanLeaf": 26,
+  "stanzasInScore": 5,
+  "verses": [
+    "Why standest Thou afar, O Lord,\nWhy art Thou hid in trouble’s hour?\nThe wicked persecute the poor\nIn haughty pride and reckless power.",
+    "Let their devices work their fall,\nFor in their shame is all their pride;\nAnd while they seek unrighteous gain\nThe Lord of justice is defied.",
+    "The wicked thinks, in foolish pride,\nThere is no God Who will repay;\nHe has no fear of God or man\nBecause God’s judgments long delay.",
+    "Unmoved by fear of coming doom,\nOn fraud and wickedness intent,\nWith craft he lurks and waits to catch\nThe helpless and the innocent.",
+    "A lion crouching for his prey,\nHe waits the poor to overthrow;\nHe thinks that God remembers not,\nOr hides His face and will not know.",
+    "Arise, O Lord, lift up Thy hand,\nO God, protect the poor and meek;\nWhy should the proud Thy justice doubt,\nAnd words of bold defiance speak?",
+    "O Lord, Thou wilt indeed requite,\nThe sin and sorrow Thou dost see;\nThe helpless and the fatherless\nCommit themselves, O Lord, to Thee.",
+    "Break Thou the power of wicked men\nAnd let their works no longer stand;\nThe Lord is King for evermore,\nWho drove the nations from His land.",
+    "Lord, Thou hast heard the lowly prayer,\nThe fainting heart Thou wilt restore,\nThe helpless cause Thou wilt maintain,\nThat mortal man may boast no more."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F G F | B3 B A B | c3 |",
+        "alto": "D E D | F3 F F F | F3 |",
+        "tenor": "B, B, B, | D3 D C B, | A,3 |",
+        "bass": "B,, B,, B,, | B,,3 B,, C, D, | F,3 |"
+      },
+      "underlay": "1.~Why stand- est Thou a- far, O Lord,",
+      "additionalUnderlay": [
+        "2.~Let their de- vi- ces work their fall,",
+        "3.~The wick- ed thinks, in fool- ish pride,",
+        "4.~Un- moved by fear of com- ing doom,",
+        "5.~A li- on crouch- ing for his prey,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c d c | B3 d c A | B3 |",
+        "alto": "F F F | F3 F F E | D3 |",
+        "tenor": "A, B, A, | B,3 B, A, C | B,3 |",
+        "bass": "F, B, F, | D,3 B,, F, F, | B,,3 |"
+      },
+      "underlay": "Why art Thou hid in troub- le’s hour?",
+      "additionalUnderlay": [
+        "For in their shame is all their pride;",
+        "There is no God Who will re- pay;",
+        "On fraud and wick- ed- ness in- tent,",
+        "He waits the poor to o- ver- throw;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B A G | F3 F B c | d3 |",
+        "alto": "D F E | D3 D F F | F3 |",
+        "tenor": "B, B, B, | B,3 B, B, A, | B,3 |",
+        "bass": "B,, B,, B,, | B,,3 B,, D, F, | B,3 |"
+      },
+      "underlay": "The wick- ed per- se- cute the poor",
+      "additionalUnderlay": [
+        "And while they seek un- right- eous gain",
+        "He has no fear of God or man",
+        "With craft he lurks and waits to catch",
+        "He thinks that God re- mem- bers not,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d c B | G3 c B A | B3 |]",
+        "alto": "F F F | E3 G F E | D3 |]",
+        "tenor": "B, A, B, | B,3 E D C | B,3 |]",
+        "bass": "B,, C, D, | E,3 C, F, F, | B,,3 |]"
+      },
+      "underlay": "In haugh- ty pride and reck- less power.",
+      "additionalUnderlay": [
+        "The Lord of jus- tice is de- fied.",
+        "Be- cause God’s judg- ments long de- lay.",
+        "The help- less and the in- no- cent.",
+        "Or hides His face and will not know."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "identifier": "15",
+  "title": "God’s Glory in His Works",
+  "psalm": 8,
+  "tune": "Thanksgiving",
+  "composer": "Walter B. Gilbert",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 96,
+  "printPage": 18,
+  "scanLeaf": 23,
+  "stanzasInScore": 3,
+  "verses": [
+    "Lord, our Lord, Thy glorious Name\nAll Thy wondrous works proclaim;\nIn the heavens with radiant signs\nEvermore Thy glory shines.\nInfant lips Thou dost ordain\nWrath and vengeance to restrain,\nWeakest means fulfill Thy will,\nMighty enemies to still.",
+    "Moon and stars in shining height\nNightly tell their Maker’s might;\nWhen Thy wondrous heavens I scan,\nThen I know how weak is man.\nWhat is man that he should be\nLoved and visited by Thee,\nRaised to an exalted height,\nCrowned with honor in Thy sight?",
+    "With dominion crowned he stands\nO’er the creatures of Thy hands;\nAll to him subjection yield\nIn the sea and air and field.\nLord, our Lord, Thy glorious Name\nAll Thy wondrous works proclaim;\nThine the Name of matchless worth,\nExcellent in all the earth."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c3 B c2 G2 | A2 G F E4 |",
+        "alto": "E3 F G2 E2 | F2 D2 C4 |",
+        "tenor": "G,3 G, G,2 C2 | C2 B,2 C4 |",
+        "bass": "C,3 D, E,2 C,2 | F,2 G,2 C,4 |"
+      },
+      "underlay": "1.~Lord, our Lord, Thy glo- rious _ Name",
+      "additionalUnderlay": [
+        "2.~Moon and stars in shin- ing _ height",
+        "3.~With do- min- ion crowned he _ stands"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 ^F2 G2 A2 | B2 A2 G4 |",
+        "alto": "E2 D2 D2 E2 | D2 C2 B,4 |",
+        "tenor": "G,2 A,2 G,2 G,2 | G,2 ^F,2 G,4 |",
+        "bass": "C,2 C,2 B,,2 C,2 | D,2 D,2 G,4 |"
+      },
+      "underlay": "All Thy won- drous works pro- claim;",
+      "additionalUnderlay": [
+        "Night- ly tell their Mak- er’s might;",
+        "O’er the crea- tures of Thy hands;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3 B c2 G2 | A2 G F E4 |",
+        "alto": "E3 F G2 E2 | F2 D2 D4 |",
+        "tenor": "G,3 D C2 C2 | C2 B,2 B,4 |",
+        "bass": "C,3 D, E,2 C,2 | F,2 G,2 ^G,4 |"
+      },
+      "underlay": "In the heavens with ra- diant _ signs",
+      "additionalUnderlay": [
+        "When Thy won- drous heavens I _ scan,",
+        "All to him sub- jec- tion _ yield"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 ^F2 G2 A2 | B2 A2 G4 |",
+        "alto": "C2 D2 D2 G2 | G2 ^F2 G4 |",
+        "tenor": "C2 A,2 B,2 ^C2 | D2 D C B,4 |",
+        "bass": "A,2 C,2 B,,2 E,2 | D,2 D,2 G,4 |"
+      },
+      "underlay": "Ev- er- more Thy glo- ry shines.",
+      "additionalUnderlay": [
+        "Then I know how weak is man.",
+        "In the sea and air and field."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 e2 d2 | c2 B A G4 |",
+        "alto": "E2 E2 G2 G2 | G2 F2 E4 |",
+        "tenor": "C2 C2 C2 B,2 | C2 C2 C4 |",
+        "bass": "C,2 C,2 C,2 D,2 | E,2 F,2 C,4 |"
+      },
+      "underlay": "In- fant lips Thou dost or- _ dain",
+      "additionalUnderlay": [
+        "What is man that he should _ be",
+        "Lord, our Lord, Thy glo- rious _ Name"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 f2 e2 | d2 c2 B4 |",
+        "alto": "A2 G2 F2 A2 | A2 A2 G4 |",
+        "tenor": "C2 ^C2 D2 C2 | D2 D2 D4 |",
+        "bass": "F,2 E,2 D,2 E,2 | F,2 ^F,2 G,4 |"
+      },
+      "underlay": "Wrath and venge- ance to re- strain,",
+      "additionalUnderlay": [
+        "Loved and vi- sit- ed by Thee,",
+        "All Thy won- drous works pro- claim;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3 B c2 G2 | A2 G F E4 |",
+        "alto": "E3 F G2 E2 | F2 D2 C4 |",
+        "tenor": "C3 G, G,2 C2 | C2 B,2 C4 |",
+        "bass": "C,3 D, E,2 C,2 | F,2 G,2 A,4 |"
+      },
+      "underlay": "Weak- est means ful- fill Thy _ will,",
+      "additionalUnderlay": [
+        "Raised to an ex- alt- ed _ height,",
+        "Thine the Name of match- less _ worth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 A2 c2 | c4 B4 | c8 |]",
+        "alto": "G2 E2 F2 E2 | G4 D4 | E8 |]",
+        "tenor": "C2 C2 C2 C2 | D4 G,4 | G,8 |]",
+        "bass": "E,2 C,2 F,2 A,2 | G,4 G,,4 | C,8 |]"
+      },
+      "underlay": "Might- y en- e- mies to still.",
+      "additionalUnderlay": [
+        "Crowned with hon- or in Thy sight?",
+        "Ex- cel- lent in all the earth."
+      ]
+    }
+  ]
+}

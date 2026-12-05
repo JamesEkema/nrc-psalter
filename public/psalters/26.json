@@ -1,0 +1,82 @@
+{
+  "identifier": "26",
+  "title": "An Ideal Worshiper",
+  "psalm": 15,
+  "tune": "Innocents",
+  "composer": "The Parish Choir",
+  "meter": "4/4",
+  "key": "E",
+  "bpm": 92,
+  "printPage": 27,
+  "scanLeaf": 32,
+  "stanzasInScore": 5,
+  "verses": [
+    "Who, O Lord, shall dwell with Thee\nIn the temple of Thy grace?\nWho Thy constant guest shall be\nIn Thy high and holy place?",
+    "He who walks in righteousness,\nAll his actions just and clear;\nHe whose words the truth express,\nSpoken from a heart sincere.",
+    "He to whom does not belong\nTongue of malice or deceit;\nWho will not his neighbor wrong,\nNor a slanderous tale repeat.",
+    "Who the wicked man will spurn,\nHonor those that fear the Lord;\nNor will from his promise turn\nThough but loss be his reward.",
+    "Who no usury will claim,\nNor with bribes pollute his hand:\nHe who thus his life shall frame\nShall unmoved forever stand."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G3 A | B2 e2 d2 c2 | B4 |",
+        "alto": "E3 D | E2 G2 F2 E F | G4 |",
+        "tenor": "B,3 A, | G,2 B,2 A, B, C D | E4 |",
+        "bass": "E,3 F, | G,2 E,2 F, G, A,2 | E,4 |"
+      },
+      "underlay": "1.~Who, O Lord, shall dwell with Thee",
+      "additionalUnderlay": [
+        "2.~He who walks in right- eous- ness,",
+        "3.~He to whom does not be- long",
+        "4.~Who the wick- ed man will spurn,",
+        "5.~Who no u- su- ry will claim,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E3 F | G2 B2 A2 G2 | F4 |",
+        "alto": "B,3 D | E2 F2 E2 E2 | D4 |",
+        "tenor": "G,3 A, | B,2 D2 C2 B,2 | B,4 |",
+        "bass": "G,3 F, | E,2 B,,2 C,2 E,2 | B,,4 |"
+      },
+      "underlay": "In the tem- ple of Thy grace?",
+      "additionalUnderlay": [
+        "All his ac- tions just and clear;",
+        "Tongue of mal- ice or de- ceit;",
+        "Hon- or those that fear the Lord;",
+        "Nor with bribes pol- lute his hand:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3 A | B2 e2 d2 c2 | B4 |",
+        "alto": "E3 D | E2 G2 F3 E | D4 |",
+        "tenor": "B,3 A, | G,2 G,2 B,2 ^A,2 | B,4 |",
+        "bass": "E,3 F, | G,2 C,2 D, E, F,2 | (B,2 A,2) |"
+      },
+      "underlay": "Who Thy con- stant guest shall be",
+      "additionalUnderlay": [
+        "He whose words the truth ex- press,",
+        "Who will not his neigh- bor wrong,",
+        "Nor will from his prom- ise turn",
+        "He who thus his life shall frame"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E3 F | G2 A2 G2 F2 | E4 |]",
+        "alto": "E3 D | E2 F2 E2 D2 | E4 |]",
+        "tenor": "B,3 B, | B,2 C2 B,2 A,2 | G,4 |]",
+        "bass": "G,3 F, | E,2 A,,2 B,,2 B,,2 | E,4 |]"
+      },
+      "underlay": "In Thy high and ho- ly place?",
+      "additionalUnderlay": [
+        "Spo- ken from a heart sin- cere.",
+        "Nor a slan- derous tale re- peat.",
+        "Though but loss be his re- ward.",
+        "Shall un- moved for- ev- er stand."
+      ]
+    }
+  ]
+}

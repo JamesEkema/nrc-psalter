@@ -1,0 +1,124 @@
+{
+  "identifier": "24",
+  "title": "Tests of Christian Character",
+  "psalm": 15,
+  "tune": "Helen",
+  "composer": "Silas J. Vail",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 104,
+  "printPage": 26,
+  "scanLeaf": 31,
+  "stanzasInScore": 3,
+  "verses": [
+    "Who, O Lord, with Thee abiding,\nIn Thy house shall be Thy guest?\nWho, his feet to Zion turning,\nIn Thy holy hill shall rest?\nHe that ever walks uprightly,\nDoes the right without a fear,\nWhen he speaks, he speaks not lightly,\nBut with truth and love sincere.",
+    "He that slanders not his brother,\nDoes no evil to a friend;\nTo reproaches of another\nHe refuses to attend.\nWicked men win not his favor,\nBut the good who fear the Lord;\nFrom his vow he will not waver,\nThough it bring him sad reward.",
+    "Freely to the needy lending,\nNo excess he asks again;\nAnd the innocent befriending,\nHe desires not praise of men.\nDoing this, and evil spurning,\nHe shall nevermore be moved:\nThis the man with Thee sojourning,\nThis the man by Thee approved."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D3/2 G1/2 | B3 G F3/2 A1/2 | G2 D2 |",
+        "alto": "D3/2 D1/2 | G3 D D3/2 D1/2 | D2 D2 |",
+        "tenor": "B,3/2 B,1/2 | D3 B, A,3/2 C1/2 | B,2 B,2 |",
+        "bass": "G,3/2 G,1/2 | G,3 G, D,3/2 D,1/2 | G,2 G,2 |"
+      },
+      "underlay": "1.~Who, O Lord, with Thee a- bid- ing,",
+      "additionalUnderlay": [
+        "2.~He that slan- ders not his broth- er,",
+        "3.~Free- ly to the need- y lend- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3/2 B1/2 | d3 B G3/2 B1/2 | A4 |",
+        "alto": "D3/2 D1/2 | G3 G G3/2 G1/2 | F4 |",
+        "tenor": "B,3/2 B,1/2 | B,3 D D3/2 D1/2 | D4 |",
+        "bass": "G,3/2 G,1/2 | G,3 G, B,3/2 G,1/2 | D,4 |"
+      },
+      "underlay": "In Thy house shall be Thy guest?",
+      "additionalUnderlay": [
+        "Does no e- vil to a friend;",
+        "No ex- cess he asks a- gain;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D3/2 G1/2 | B3 B B3/2 d1/2 | d2 c2 |",
+        "alto": "D3/2 D1/2 | G3 G G3/2 =F1/2 | E2 E2 |",
+        "tenor": "B,3/2 B,1/2 | D3 D D3/2 G,1/2 | G,2 G,2 |",
+        "bass": "G,3/2 G,1/2 | G,3 G, G,3/2 B,,1/2 | C,2 C,2 |"
+      },
+      "underlay": "Who, his feet to Zi- on turn- ing,",
+      "additionalUnderlay": [
+        "To re- proach- es of an- oth- er",
+        "And the in- no- cent be- friend- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3/2 A1/2 | G3 B B3/2 A1/2 | G4 |",
+        "alto": "E3/2 E1/2 | D3 G F3/2 F1/2 | G4 |",
+        "tenor": "G,3/2 A,1/2 | B,3 D D3/2 C1/2 | B,4 |",
+        "bass": "C,3/2 C,1/2 | D,3 D, D,3/2 D,1/2 | G,,4 |"
+      },
+      "underlay": "In Thy ho- ly hill shall rest?",
+      "additionalUnderlay": [
+        "He re- fus- es to at- tend.",
+        "He de- sires not praise of men."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2 G1/2 | A3 A c3/2 F1/2 | G2 G2 |",
+        "alto": "D3/2 D1/2 | F3 F F3/2 D1/2 | D2 D2 |",
+        "tenor": "A,3/2 B,1/2 | C3 C A,3/2 C1/2 | B,2 B,2 |",
+        "bass": "D,3/2 D,1/2 | D,3 D, D,3/2 D,1/2 | G,2 G,2 |"
+      },
+      "underlay": "He that ev- er walks up- right- ly,",
+      "additionalUnderlay": [
+        "Wick- ed men win not his fa- vor,",
+        "Do- ing this, and e- vil spurn- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3/2 c1/2 | d3 d d3/2 B1/2 | A4 |",
+        "alto": "G3/2 A1/2 | B3 B B3/2 G1/2 | F4 |",
+        "tenor": "D3/2 D1/2 | D3 D D3/2 D1/2 | D4 |",
+        "bass": "G,3/2 G,1/2 | G,3 G, G,3/2 G,1/2 | D,4 |"
+      },
+      "underlay": "Does the right with- out a fear,",
+      "additionalUnderlay": [
+        "But the good who fear the Lord;",
+        "He shall nev- er- more be moved:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D3/2 G1/2 | B3 B B3/2 d1/2 | d2 c2 |",
+        "alto": "D3/2 D1/2 | G3 G G3/2 =F1/2 | E2 E2 |",
+        "tenor": "B,3/2 B,1/2 | D3 D D3/2 G,1/2 | G,2 G,2 |",
+        "bass": "G,3/2 G,1/2 | G,3 G, G,3/2 B,,1/2 | C,2 C,2 |"
+      },
+      "underlay": "When he speaks, he speaks not light- ly,",
+      "additionalUnderlay": [
+        "From his vow he will not wav- er,",
+        "This the man with Thee so- journ- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3/2 A1/2 | G3 B B3/2 A1/2 | G4 |]",
+        "alto": "E3/2 E1/2 | D3 G F3/2 F1/2 | G4 |]",
+        "tenor": "G,3/2 A,1/2 | B,3 D D3/2 C1/2 | B,4 |]",
+        "bass": "C,3/2 C,1/2 | D,3 D, D,3/2 D,1/2 | G,,4 |]"
+      },
+      "underlay": "But with truth and love sin- cere.",
+      "additionalUnderlay": [
+        "Though it bring him sad re- ward.",
+        "This the man by Thee ap- proved."
+      ]
+    }
+  ]
+}

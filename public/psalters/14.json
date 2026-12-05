@@ -1,0 +1,84 @@
+{
+  "identifier": "14",
+  "title": "The Name of the Lord",
+  "psalm": 8,
+  "tune": "Clinton",
+  "composer": "Joseph P. Holbrook",
+  "meter": "2/2",
+  "key": "G",
+  "bpm": 124,
+  "printPage": 17,
+  "scanLeaf": 22,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord, our Lord, in all the earth\nHow excellent Thy Name!\nThy glory Thou hast spread afar\nIn all the starry frame.",
+    "From lips of children, Thou, O Lord,\nHast mighty strength ordained,\nThat adversaries should be stilled\nAnd vengeful foes restrained.",
+    "When I regard the wondrous heavens,\nThy handiwork on high,\nThe moon and stars ordained by Thee,\nO what is man, I cry.",
+    "O what is man, in Thy regard\nTo hold so large a place,\nAnd what the son of man, that Thou\nDost visit him in grace?",
+    "On man Thy wisdom hath bestowed\nA power well nigh divine;\nWith honor Thou hast crowned his head\nWith glory like to Thine.",
+    "Thou hast subjected all to him,\nAnd lord of all is he,\nOf flocks and herds, and beasts and birds,\nAnd all within the sea.",
+    "Thy mighty works and wondrous grace\nThy glory, Lord, proclaim.\nO Lord, our Lord, in all the earth\nHow excellent Thy Name."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 B2 A2 | G4 d4 | G2 A2 B4 |",
+        "alto": "D4 D2 D2 | D4 D4 | E2 F2 G4 |",
+        "tenor": "D4 D2 C2 | B,4 A,4 | B,2 D2 D4 |",
+        "bass": "G,4 G,2 G,2 | G,4 F,4 | E,2 D,2 G,4 |"
+      },
+      "underlay": "1.~O Lord, our Lord, in all the earth",
+      "additionalUnderlay": [
+        "2.~From lips of chil- dren, Thou, O Lord,",
+        "3.~When I re- gard the won- drous heavens,",
+        "4.~O what is man, in Thy re- gard",
+        "5.~On man Thy wis- dom hath be- stowed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 c2 c2 | B4 d4 | A6 z2 |",
+        "alto": "G4 G2 D2 | D4 G4 | F6 z2 |",
+        "tenor": "D4 C2 A,2 | B,4 D4 | D6 z2 |",
+        "bass": "G,4 E,2 F,2 | G,4 B,,4 | D,6 z2 |"
+      },
+      "underlay": "How ex- cel- lent Thy Name!",
+      "additionalUnderlay": [
+        "Hast might- y strength or- dained,",
+        "Thy hand- i- work on high,",
+        "To hold so large a place,",
+        "A power well nigh di- vine;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 A2 | G4 d4 | A2 B2 c4 |",
+        "alto": "D4 D2 D2 | D4 G4 | E2 E2 E4 |",
+        "tenor": "D4 D2 C2 | B,4 G,4 | A,2 ^G,2 A,4 |",
+        "bass": "G,4 G,2 G,2 | G,4 B,,4 | C,2 B,,2 A,,4 |"
+      },
+      "underlay": "Thy glo- ry Thou hast spread a- far",
+      "additionalUnderlay": [
+        "That ad- ver- sa- ries should be stilled",
+        "The moon and stars or- dained by Thee,",
+        "And what the son of man, that Thou",
+        "With hon- or Thou hast crowned his head"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 G2 A2 | B4 A4 | G6 z2 |]",
+        "alto": "E4 E2 _E2 | (D2 G2) F4 | G6 z2 |]",
+        "tenor": "A,4 C2 C2 | (B,2 D2) C4 | B,6 z2 |]",
+        "bass": "C,4 C,2 C,2 | D,4 D,4 | G,,6 z2 |]"
+      },
+      "underlay": "In all the star- ry frame.",
+      "additionalUnderlay": [
+        "And venge- ful foes re- strained.",
+        "O what is man, I cry.",
+        "Dost vis- it him in grace?",
+        "With glo- ry like to Thine."
+      ]
+    }
+  ]
+}

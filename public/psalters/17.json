@@ -1,0 +1,97 @@
+{
+  "identifier": "17",
+  "title": "Whole-Hearted Praise",
+  "psalm": 9,
+  "tune": "Anvern",
+  "composer": "Arranged by Lowell Mason",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 96,
+  "printPage": 20,
+  "scanLeaf": 25,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord Most High, with all my heart\nThy wondrous works I will proclaim;\nI will be glad and give Thee thanks\nAnd sing the praises of Thy Name.",
+    "The Lord, the everlasting King,\nIs seated on His judgment throne;\nThe righteous judge of all the world\nWill make His perfect justice known.",
+    "Jehovah will a refuge prove,\nA refuge strong for all oppressed,\nA safe retreat, where weary souls\nIn troublous times may surely rest.",
+    "All they, O Lord, that know Thy Name\nTheir confidence in Thee will place,\nFor Thou hast ne’er forsaken them\nWho earnestly have sought Thy face.",
+    "Sing praises to the Lord Most High,\nTo Him Who doth in Zion dwell,\nDeclare His mighty deeds abroad,\nHis deeds among the nations tell."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C C F | A3 F G E | F3 |",
+        "alto": "C C C | F3 C D C | C3 |",
+        "tenor": "A, A, A, | C3 C B, G, | A,3 |",
+        "bass": "F, F, F, | F,3 A,, B,, C, | F,3 |"
+      },
+      "underlay": "1.~O Lord Most High, with all my heart",
+      "additionalUnderlay": [
+        "2.~The Lord, the ev- er- last- ing King,",
+        "3.~Je- ho- vah will a ref- uge prove,",
+        "4.~All they, O Lord, that know Thy Name",
+        "5.~Sing prais- es to the Lord Most High,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F F A | c3 A B G | A3 |",
+        "alto": "C C F | A3 F G E | F3 |",
+        "tenor": "A, A, C | F3 C D C | C3 |",
+        "bass": "F, F, F, | F,3 F, B,, C, | F,3 |"
+      },
+      "underlay": "Thy won- drous works I will pro- claim;",
+      "additionalUnderlay": [
+        "Is seat- ed on His judg- ment- throne;",
+        "A ref- uge strong for all op- pressed,",
+        "Their con- fi- dence in Thee will place,",
+        "To Him Who doth in Zi- on dwell,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F F F | d3 d f d | (c2 A) |",
+        "alto": "F F F | F3 F F F | F3 |",
+        "tenor": "F, F, F, | B,3 B, D B, | (A,2 C) |",
+        "bass": "F, F, F, | B,,3 B,, B,, B,, | F,3 |"
+      },
+      "underlay": "I will be glad and give Thee thanks _",
+      "additionalUnderlay": [
+        "The right- eous judge of all the world _",
+        "A safe re- treat, where wea- ry souls _",
+        "For Thou hast ne’er for- sak- en them _",
+        "De- clare His might- y deeds a- broad, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c c c | c B G2 G B | (A2 c) |",
+        "alto": "A c F | E G E2 E G | F3 |",
+        "tenor": "C F A, | G, C C2 C2 | (C2 A,) |",
+        "bass": "F, A, F, | C, C, C,2 C,2 | F,3 |"
+      },
+      "underlay": "And sing the prais- es of Thy _ Name. _",
+      "additionalUnderlay": [
+        "Will make His per- fect jus- tice _ known. _",
+        "In troub- lous times may sure- ly _ rest. _",
+        "Who ear- nest- ly have sought Thy _ face. _",
+        "His deeds a- mong the na- tions _ tell. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c f A | c B G2 G c | (c2 A) |]",
+        "alto": "F F F | E E E2 E2 | F2- F |]",
+        "tenor": "A, C C | C G, C2 C G, | (A,2 C) |]",
+        "bass": "F, A, F, | C, C, C,2 C,2 | F,2- F, |]"
+      },
+      "underlay": "And sing the prais- es of Thy _ Name. _",
+      "additionalUnderlay": [
+        "Will make His per- fect jus- tice _ known. _",
+        "In troub- lous times may sure- ly _ rest. _",
+        "Who ear- nest- ly have sought Thy _ face. _",
+        "His deeds a- mong the na- tions _ tell. _"
+      ]
+    }
+  ]
+}

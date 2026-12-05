@@ -1,0 +1,82 @@
+{
+  "identifier": "27",
+  "title": "God the Highest Good",
+  "psalm": 16,
+  "tune": "St. Peter",
+  "composer": "Alexander R. Reinagle",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 92,
+  "printPage": 28,
+  "scanLeaf": 33,
+  "stanzasInScore": 5,
+  "verses": [
+    "O God, preserve me, for in Thee\nAlone my trust has stood;\nMy soul has said, Thou art my Lord,\nMy chief and only good.",
+    "I love Thy saints, who fear Thy Name\nAnd walk as in Thy sight;\nThey are the excellent of earth,\nIn them is my delight.",
+    "Their sorrows shall be multiplied\nWho worship aught but Thee;\nI share not in their offerings,\nNor join their company.",
+    "The Lord is my inheritance,\nThe Lord alone remains\nThe fullness of my cup of bliss;\nThe Lord my lot maintains.",
+    "The lines are fallen unto me\nIn places large and fair;\nA goodly heritage is mine,\nMarked out with gracious care."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | e2 d2 c2 B2 | B2 A2 G2 |",
+        "alto": "E2 | G2 G2 E2 E2 | F2 D2 E2 |",
+        "tenor": "G,2 | B,2 B,2 A,2 B,2 | B,2 B,2 B,2 |",
+        "bass": "E,2 | E,2 G,2 A,2 G,2 | D,2 B,,2 E,2 |"
+      },
+      "underlay": "1.~O God, pre- serve me, for in Thee",
+      "additionalUnderlay": [
+        "2.~I love Thy saints, who fear Thy Name",
+        "3.~Their sor- rows shall be mul- ti- plied",
+        "4.~The Lord is my in- her- it- ance,",
+        "5.~The lines are fall- en un- to me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 E2 A2 G2 | F6 |",
+        "alto": "E2 | C D E2 D2 E2 | D6 |",
+        "tenor": "B,2 | C2 B,2 A,2 B,2 | B,6 |",
+        "bass": "E,2 | A,2 G,2 F,2 E,2 | B,,6 |"
+      },
+      "underlay": "A- lone my trust has stood;",
+      "additionalUnderlay": [
+        "And walk as in Thy sight;",
+        "Who wor- ship aught but Thee;",
+        "The Lord a- lone re- mains",
+        "In pla- ces large and fair;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 G2 c2 B2 | B2 A2 G2 |",
+        "alto": "E2 | E2 E2 E2 E2 | C2 D2 E2 |",
+        "tenor": "B,2 | A,2 B,2 C2 E,2 | F,2 F,2 E,2 |",
+        "bass": "E, _D, | C,2 B,,2 A,,2 G,,2 | F,,2 B,,2 C,2 |"
+      },
+      "underlay": "My soul has said, Thou art my Lord,",
+      "additionalUnderlay": [
+        "They are the ex- cel- lent of earth,",
+        "I share not in their of- fer- ings,",
+        "The full- ness of my cup of bliss;",
+        "A good- ly her- it- age is mine,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G2 F2 E2 D2 | E6 |]",
+        "alto": "C2 | E2 C2 B,2 B,2 | B,6 |]",
+        "tenor": "G,2 | B,2 A,2 G,2 F, A, | G,6 |]",
+        "bass": "C,2 | G,,2 A,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "My chief and on- ly good.",
+      "additionalUnderlay": [
+        "In them is my de- light.",
+        "Nor join their com- pa- ny.",
+        "The Lord my lot main- tains.",
+        "Marked out with gra- cious care."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "identifier": "23b",
+  "title": "Human Corruption",
+  "psalm": 14,
+  "tune": "Lauds",
+  "composer": "Arranged by Richard Redhead",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 96,
+  "printPage": 25,
+  "scanLeaf": 30,
+  "stanzasInScore": 1,
+  "verses": [
+    "The God Who sits enthroned on high\nThe foolish in their heart deny;\nNot one does good; corrupt in thought,\nUnrighteous works their hands have wrought.",
+    "From heaven the Lord with searching eye\nLooked down the sons of men to try,\nTo see if any understood\nAnd sought for God, the only good.",
+    "From righteousness they all depart,\nCorrupt are all, and vile in heart;\nYea, every man has evil done;\nNot one does good, not even one.",
+    "Has knowledge with the wicked failed,\nThat they My people have assailed,\nThat they delight in works of shame,\nAnd call not on Jehovah’s Name?",
+    "Thy lowly servant they despise,\nBecause he on the Lord relies;\nBut they shall tremble yet in fear,\nFor to the righteous God is near.",
+    "O that from Zion His abode\nSalvation were on us bestowed!\nWhen God His exiles shall restore,\nThey shall in song His grace adore."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | A2 G2 G2 c2 | d3 d c2 |",
+        "alto": "E2 | E2 F2 E2 G2 | G3 G E2 |",
+        "tenor": "C2 | C2 D2 C2 C2 | B,3 B, C2 |",
+        "bass": "C,2 | A,,2 B,,2 C,2 E,2 | G,3 G, C,2 |"
+      },
+      "underlay": "1.~The God Who sits en- throned on high"
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 G2 G2 c2 | e3 d d2 |",
+        "alto": "E2 | E2 F2 E2 G2 | G2 ^F2 G2 |",
+        "tenor": "C2 | C2 D2 C2 C2 | C3 C B,2 |",
+        "bass": "C,2 | A,,2 B,,2 C,2 E,2 | A,,2 D,2 G,,2 |"
+      },
+      "underlay": "The fool- ish in their heart de- ny;"
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d2 c2 B2 A2 | G2 G2 G2 |",
+        "alto": "E2 | F2 E2 F2 D2 | G2 F2 E2 |",
+        "tenor": "G,2 | G,2 G,2 G,2 B,2 | C2 D2 C2 |",
+        "bass": "C,2 | B,,2 C,2 D,2 F,2 | E,2 B,,2 C,2 |"
+      },
+      "underlay": "Not one does good; cor- rupt in thought,"
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 G2 G2 c2 | d3 d c2 |]",
+        "alto": "E2 | E2 F2 E2 G2 | F3 F E2 |]",
+        "tenor": "C2 | C2 D2 C2 C2 | B,3 B, C2 |]",
+        "bass": "C,2 | A,,2 B,,2 C,2 E,2 | G,3 G, C,2 |]"
+      },
+      "underlay": "Un- right- eous works their hands have wrought."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "identifier": "30",
+  "title": "The Lord Our Inheritance",
+  "psalm": 16,
+  "tune": "Mary",
+  "composer": "Henry A. Lewis",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 94,
+  "printPage": 30,
+  "scanLeaf": 35,
+  "stanzasInScore": 3,
+  "verses": [
+    "To Thee, O Lord, I fly\nAnd on Thy help depend;\nThou art my Lord and King Most High;\nDo Thou my soul defend.\nA heritage for me\nJehovah will remain;\nMy portion rich and full is He,\nMy right He will maintain.",
+    "The lot to me that fell\nIs beautiful and fair;\nThe heritage in which I dwell\nIs good beyond compare.\nI praise the Lord above\nWhose counsel guides aright;\nMy heart instructs me in His love\nIn seasons of the night.",
+    "I keep before me still\nThe Lord Whom I have proved;\nAt my right hand He guards from ill,\nAnd I shall not be moved.\nLife’s pathway Thou wilt show,\nTo Thy right hand wilt guide,\nWhere streams of pleasure ever flow,\nAnd boundless joys abide."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | A3 G F E | F4 |",
+        "alto": "F2 | F3 E F C | C4 |",
+        "tenor": "A,2 | C3 C C B, | A,4 |",
+        "bass": "F,2 | F,3 B, A, G, | F,4 |"
+      },
+      "underlay": "1.~To Thee, O Lord, I fly",
+      "additionalUnderlay": [
+        "2.~The lot to me that fell",
+        "3.~I keep be- fore me still"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G3 A B A | G4 |",
+        "alto": "C2 | E3 F G F | E4 |",
+        "tenor": "A,2 | C3 C C C | C4 |",
+        "bass": "F,2 | C,3 C, C, C, | C,4 |"
+      },
+      "underlay": "And on Thy help de- pend;",
+      "additionalUnderlay": [
+        "Is beau- ti- ful and fair;",
+        "The Lord Whom I have proved;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A3/2 B1/2 c2 A2 | B3/2 c1/2 d2 |",
+        "alto": "E2 | F3/2 G1/2 A2 F2 | F3/2 F1/2 F2 |",
+        "tenor": "C2 | C3/2 C1/2 F2 C2 | D3/2 A,1/2 B,2 |",
+        "bass": "C,2 | F,3/2 F,1/2 F,2 F, _E, | D,3/2 C,1/2 B,,2 |"
+      },
+      "underlay": "Thou art my Lord and King Most High;",
+      "additionalUnderlay": [
+        "The her- it- age in which I dwell",
+        "At my right hand He guards from ill,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c3 F A G | F3 |",
+        "alto": "F2 | F3 C F E | F3 |",
+        "tenor": "^G,2 | A,3 A, C B, | A,3 |",
+        "bass": "=B,,2 | C,3 C, C, C, | F,3 |"
+      },
+      "underlay": "Do Thou my soul de- fend.",
+      "additionalUnderlay": [
+        "Is good be- yond com- pare.",
+        "And I shall not be moved."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C F A | c4 B2 | A3 |",
+        "alto": "C F A | c4 E2 | F3 |",
+        "tenor": "C, F, A, | C4 C2 | C3 |",
+        "bass": "C, F, A, | C4 C,2 | F,3 |"
+      },
+      "underlay": "A her- it- age for me",
+      "additionalUnderlay": [
+        "I praise the Lord a- bove",
+        "Life’s path- way Thou wilt show,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D F A | A4 G2 | F4 |",
+        "alto": "D F A | A4 E2 | F4 |",
+        "tenor": "D, F, A, | A,4 A,2 | A,4 |",
+        "bass": "D, F, A, | A,4 A,,2 | D,4 |"
+      },
+      "underlay": "Je- ho- vah will re- main;",
+      "additionalUnderlay": [
+        "Whose coun- sel guides a- right;",
+        "To Thy right hand wilt guide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G3/2 ^F1/2 G2 d2 | c3/2 =B1/2 c2 |",
+        "alto": "F2 | E3/2 ^D1/2 E2 E2 | F3/2 F1/2 F2 |",
+        "tenor": "A,2 | C3/2 C1/2 C2 B,2 | A,3/2 ^G,1/2 A,2 |",
+        "bass": "D,2 | C,3/2 C,1/2 C,2 C,2 | F,3/2 F,1/2 F,2 |"
+      },
+      "underlay": "My por- tion rich and full is He,",
+      "additionalUnderlay": [
+        "My heart in- structs me in His love",
+        "Where streams of pleas- ure ev- er flow,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A3 G F E | F4 |]",
+        "alto": "G2 | F3 C C C | C4 |]",
+        "tenor": "D2 | C3 B, A, G, | A,4 |]",
+        "bass": "B,,2 | C,3 C, C, C, | [F,F,,]4 |]"
+      },
+      "underlay": "My right He will main- tain.",
+      "additionalUnderlay": [
+        "In sea- sons of the night.",
+        "And bound- less joys a- bide."
+      ]
+    }
+  ]
+}

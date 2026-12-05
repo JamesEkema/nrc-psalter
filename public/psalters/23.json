@@ -1,0 +1,79 @@
+{
+  "identifier": "23",
+  "title": "Human Corruption",
+  "psalm": 14,
+  "tune": "Blackburn",
+  "composer": "William M. H. Aitken",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 92,
+  "printPage": 25,
+  "scanLeaf": 30,
+  "stanzasInScore": 4,
+  "verses": [
+    "The God Who sits enthroned on high\nThe foolish in their heart deny;\nNot one does good; corrupt in thought,\nUnrighteous works their hands have wrought.",
+    "From heaven the Lord with searching eye\nLooked down the sons of men to try,\nTo see if any understood\nAnd sought for God, the only good.",
+    "From righteousness they all depart,\nCorrupt are all, and vile in heart;\nYea, every man has evil done;\nNot one does good, not even one.",
+    "Has knowledge with the wicked failed,\nThat they My people have assailed,\nThat they delight in works of shame,\nAnd call not on Jehovah’s Name?",
+    "Thy lowly servant they despise,\nBecause he on the Lord relies;\nBut they shall tremble yet in fear,\nFor to the righteous God is near.",
+    "O that from Zion His abode\nSalvation were on us bestowed!\nWhen God His exiles shall restore,\nThey shall in song His grace adore."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 G2 F2 | B4 A4 | (A2 G2) (F2 G2) | A8 |",
+        "alto": "C4 C2 C2 | F4 F4 | E4 (F2 C2) | C8 |",
+        "tenor": "A,4 A,2 A,2 | D4 C4 | (C2 B,2) B,4 | A,8 |",
+        "bass": "F,4 F,2 F,2 | F,4 F,4 | C,4 (D,2 E,2) | F,8 |"
+      },
+      "underlay": "1.~The God Who sits en- throned _ on _ high",
+      "additionalUnderlay": [
+        "2.~From heaven the Lord with search- _ ing _ eye",
+        "3.~From right- eous- ness they all _ de- _ part,",
+        "4.~Has knowl- edge with the wick- _ ed _ failed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 B2 A2 | (A2 G2) (G2 F2) | F4 F4 | E8 |",
+        "alto": "F4 E2 F2 | E4 D4 | C4 =B,4 | C8 |",
+        "tenor": "A,4 C2 C2 | A,4 A,4 | A,4 G,4 | G,8 |",
+        "bass": "A,4 G,2 F,2 | ^C,4 D,4 | D,4 G,,4 | C,8 |"
+      },
+      "underlay": "The fool- ish in _ their _ heart de- ny;",
+      "additionalUnderlay": [
+        "Looked down the sons _ of _ men to try,",
+        "Cor- rupt are all, _ and _ vile in heart;",
+        "That they My peo- _ ple _ have as- sailed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 F2 G2 | A4 G4 | (c2 =B2) (A2 B2) | (c4 B4) |",
+        "alto": "C4 C2 C2 | C4 C4 | F4 F4 | (E4 G4) |",
+        "tenor": "C4 C2 B,2 | A,4 C4 | D4 (C2 D2) | C8 |",
+        "bass": "B,4 A,2 G,2 | F,4 E,4 | D,4 G,4 | (C,4 E,4) |"
+      },
+      "underlay": "Not one does good; cor- rupt _ in _ thought, _",
+      "additionalUnderlay": [
+        "To see if an- y un- _ der- _ stood _",
+        "Yea, ev- ery man has e- _ vil _ done; _",
+        "That they de- light in works _ of _ shame, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 ^G2 A2 | (B2 A2) (G2 F2) | A4 G4 | F8 |]",
+        "alto": "F4 F2 F2 | F4 (E2 F2) | F4 E4 | F8 |]",
+        "tenor": "C4 =B,2 C2 | (D2 C2) (B,2 A,) B, | C4 B,4 | A,8 |]",
+        "bass": "F,4 F,2 F,2 | (B,,2 F,2) (C,2 D,2) | C,4 C,4 | F,8 |]"
+      },
+      "underlay": "Un- right- eous works _ their _ hands have wrought.",
+      "additionalUnderlay": [
+        "And sought for God, _ the _ on- ly good.",
+        "Not one does good, _ not _ e- ven one.",
+        "And call not on _ Je- _ ho- vah’s Name?"
+      ]
+    }
+  ]
+}

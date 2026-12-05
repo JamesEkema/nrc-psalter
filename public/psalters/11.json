@@ -1,0 +1,77 @@
+{
+  "identifier": "11",
+  "title": "Prayer and Protection",
+  "psalm": 5,
+  "tune": "Redhead",
+  "composer": "Richard Redhead",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 92,
+  "printPage": 14,
+  "scanLeaf": 19,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Jehovah, hear my words,\nTo my thoughts attentive be;\nHear my cry, my King, my God,\nI will make my prayer to Thee.",
+    "With the morning light, O Lord,\nThou shalt hear my voice arise,\nAnd expectant I will bring\nPrayer as morning sacrifice.",
+    "O let all that trust Thy care\nEver glad and joyful be;\nLet them joy who love Thy Name,\nSafely guarded, Lord, by Thee.",
+    "For a blessing from Thy store\nTo the righteous Thou wilt yield;\nThou wilt compass him about\nWith Thy favor as a shield."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 D2 E2 | F3 F E4 |",
+        "alto": "C2 C2 B,2 C2 | C3 C C4 |",
+        "tenor": "G,2 G,2 G,2 G,2 | A,3 A, G,4 |",
+        "bass": "C,2 C,2 G,,2 C,2 | F,,3 F,, C,4 |"
+      },
+      "underlay": "1.~O Je- ho- vah, hear my words,",
+      "additionalUnderlay": [
+        "2.~With the morn- ing light, O Lord,",
+        "3.~O let all that trust Thy care",
+        "4.~For a bless- ing from Thy store"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 c2 A2 | ^F3 F G4 |",
+        "alto": "E2 D2 C2 E2 | D3 D D4 |",
+        "tenor": "C2 D2 E2 C2 | A,3 A, B,4 |",
+        "bass": "C,2 B,,2 A,,2 C,2 | D,3 D, G,4 |"
+      },
+      "underlay": "To my thoughts at- ten- tive be;",
+      "additionalUnderlay": [
+        "Thou shalt hear my voice a- rise,",
+        "Ev- er glad and joy- ful be;",
+        "To the right- eous Thou wilt yield;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 F2 | D3 D E4 |",
+        "alto": "^C2 D2 E2 D2 | B,3 B, C4 |",
+        "tenor": "_B,2 B,2 B,2 A,2 | G,3 G, G,4 |",
+        "bass": "E,2 D,2 ^C,2 D,2 | G,,3 G,, C,4 |"
+      },
+      "underlay": "Hear my cry, my King, my God,",
+      "additionalUnderlay": [
+        "And ex- pect- ant I will bring",
+        "Let them joy who love Thy Name,",
+        "Thou wilt com- pass him a- bout"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 D2 E2 | F3 F E4 |]",
+        "alto": "C2 C2 B,2 C2 | C3 C C4 |]",
+        "tenor": "G,2 G,2 G,2 G,2 | A,3 A, G,4 |]",
+        "bass": "C,2 C,2 G,,2 C,2 | F,,3 F,, C,4 |]"
+      },
+      "underlay": "I will make my prayer to Thee.",
+      "additionalUnderlay": [
+        "Prayer as morn- ing sac- ri- fice.",
+        "Safe- ly guard- ed, Lord, by Thee.",
+        "With Thy fa- vor as a shield."
+      ]
+    }
+  ]
+}

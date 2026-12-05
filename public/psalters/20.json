@@ -1,0 +1,72 @@
+{
+  "identifier": "20",
+  "title": "Unshaken Faith Amid Danger",
+  "psalm": 11,
+  "tune": "Protection",
+  "composer": "Anonymous",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 22,
+  "scanLeaf": 27,
+  "stanzasInScore": 3,
+  "verses": [
+    "In God will I trust, though my counselors say,\nO flee as a bird to your mountain away;\nThe wicked are strong and the righteous are weak,\nFoundations are shaken, yet God will I seek.",
+    "The Lord in His temple shall ever abide;\nHis throne is eternal, whatever betide.\nThe children of men He beholds from on high,\nThe wicked to punish, the righteous to try.",
+    "The Lord is most righteous, the Lord loves the right,\nThe evil He hates and will surely requite;\nThe wicked His anger will drive from their place,\nThe upright in rapture shall gaze on His face."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A4 F2 A2 | E4 A2 B2 | c4 B2 c2 | E6 |",
+        "alto": "C2 | C4 D2 D2 | C4 =D2 D2 | E4 E2 E2 | E6 |",
+        "tenor": "A,2 | A,4 A,2 A,2 | A,4 A,2 A,2 | A,4 G,2 G,2 | G,6 |",
+        "bass": "A,,2 | A,,4 D,2 F,2 | A,4 F,2 F,2 | E,4 E,2 C,2 | E,6 |"
+      },
+      "underlay": "1.~In God will I trust, though my coun- sel- ors say,",
+      "additionalUnderlay": [
+        "2.~The Lord in His tem- ple shall ev- er a- bide;",
+        "3.~The Lord is most right- eous, the Lord loves the right,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 F2 A2 | E4 A2 B2 | c4 B2 B2 | A6 |",
+        "alto": "E2 | E4 D2 D2 | C4 =D2 D2 | E4 E2 D2 | C6 |",
+        "tenor": "G,2 | A,4 A,2 A,2 | A,4 A,2 A,2 | A,4 G,2 G,2 | A,6 |",
+        "bass": "E, D, | C,4 D,2 F,2 | A,4 F,2 F,2 | E,4 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "O flee as a bird to your moun- tain a- way;",
+      "additionalUnderlay": [
+        "His throne is e- ter- nal, what- ev- er be- tide.",
+        "The e- vil He hates and will sure- ly re- quite;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | e4 c2 e2 | A4 A2 A2 | c4 B2 c2 | E6 |",
+        "alto": "E2 | E4 E2 E2 | F4 F2 F2 | E4 E2 E2 | E6 |",
+        "tenor": "A,2 | C4 A,2 B,2 | C4 D2 A,2 | A,4 G,2 A,2 | G,6 |",
+        "bass": "A,2 | A,4 A,2 G,2 | F,4 D,2 D,2 | A,,4 E,2 C,2 | E,6 |"
+      },
+      "underlay": "The wick- ed are strong and the right- eous are weak,",
+      "additionalUnderlay": [
+        "The chil- dren of men He be- holds from on high,",
+        "The wick- ed His an- ger will drive from their place,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 F2 A2 | E4 A2 B2 | c4 B2 B2 | A6 |]",
+        "alto": "E2 | E4 D2 D2 | C4 =D2 D2 | E4 E2 D2 | C6 |]",
+        "tenor": "B,2 | A,4 A,2 A,2 | A,4 A,2 A,2 | A,4 G,2 G,2 | A,6 |]",
+        "bass": "D,2 | C,4 D,2 F,2 | A,4 F,2 F,2 | E,4 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "Foun- da- tions are shak- en, yet God will I seek.",
+      "additionalUnderlay": [
+        "The wick- ed to pun- ish, the right- eous to try.",
+        "The up- right in rap- ture shall gaze on His face."
+      ]
+    }
+  ]
+}

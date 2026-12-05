@@ -1,0 +1,105 @@
+{
+  "identifier": "21",
+  "title": "Assurances for Evil Days",
+  "psalm": 12,
+  "tune": "Bremen",
+  "composer": "Thomas Hastings",
+  "meter": "6/4",
+  "key": "Eb",
+  "bpm": 132,
+  "printPage": 23,
+  "scanLeaf": 28,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Lord, be Thou my helper true,\nFor just and godly men are few;\nThe faithful who can find?\nFrom truth and wisdom men depart,\nWith flattering lips and double heart\nThey speak their evil mind.",
+    "The lips that speak, the truth to hide,\nThe tongues of arrogance and pride,\nThat boastful words employ,\nFalse-speaking tongues that boast their might,\nThat own no law, that know no right,\nJehovah will destroy.",
+    "Because the poor are sore oppressed,\nBecause the needy are distressed,\nAnd bitter are their cries,\nThe Lord will be their helper strong;\nTo save them from contempt and wrong\nJehovah will arise.",
+    "Jehovah’s promises are sure,\nHis words are true, His words are pure\nAs silver from the flame.\nThough base men walk on every side,\nHis saints are safe, whate’er betide,\nProtected by His Name."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E4 E2 (G2 F2) E2 | F4 F2 A4 |",
+        "alto": "B,2 | B,4 B,2 B,4 B,2 | D4 D2 F4 |",
+        "tenor": "G,2 | G,4 G,2 (B,2 A,2) G,2 | B,4 B,2 B,4 |",
+        "bass": "E,2 | E,4 E,2 E,4 E,2 | B,,4 B,,2 B,,4 |"
+      },
+      "underlay": "1.~O Lord, be Thou _ my help- er true,",
+      "additionalUnderlay": [
+        "2.~The lips that speak, _ the truth to hide,",
+        "3.~Be- cause the poor _ are sore op- pressed,",
+        "4.~Je- ho- vah’s prom- _ is- es are sure,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G4 G2 (B2 A2) G2 | c4 F2 F4 |",
+        "alto": "D2 | E4 E2 (G2 F2) E2 | E4 E2 D4 |",
+        "tenor": "B,2 | B,4 B,2 B,4 B,2 | A,4 C2 B,4 |",
+        "bass": "B,,2 | E,4 E,2 E,4 E,2 | A,,4 =A,,2 B,,4 |"
+      },
+      "underlay": "For just and god- _ ly men are few;",
+      "additionalUnderlay": [
+        "The tongues of ar- _ ro- gance and pride,",
+        "Be- cause the need- _ y are dis- tressed,",
+        "His words are true, _ His words are pure"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G4 c2 B4 =A2 | B6- B4 |",
+        "alto": "D2 | E4 G2 F4 F2 | F6- F4 |",
+        "tenor": "B,2 | B,4 E2 D4 C2 | D6- D4 |",
+        "bass": "B,,2 | E,4 C,2 F,4 F,2 | B,,6- B,,4 |"
+      },
+      "underlay": "The faith- ful who can find? _",
+      "additionalUnderlay": [
+        "That boast- ful words em- ploy, _",
+        "And bit- ter are their cries, _",
+        "As sil- ver from the flame. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G A | B4 B2 (e2 d2) c2 | B4 B2 B4 |",
+        "alto": "E F | G4 G2 (G2 B2) A2 | G4 F2 G4 |",
+        "tenor": "E2 | E4 E2 B,4 E2 | E4 D2 E4 |",
+        "bass": "E,2 | E,4 E,2 E,4 E,2 | E,4 B,,2 E,4 |"
+      },
+      "underlay": "From _ truth and wis- _ dom men de- part,",
+      "additionalUnderlay": [
+        "False- _ speak- ing tongues _ that boast their might,",
+        "The _ Lord will be _ their help- er strong;",
+        "Though _ base men walk _ on ev- ery side,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G A | B4 B2 (e2 d2) c2 | B4 B2 B4 |",
+        "alto": "E F | G4 G2 (G2 B2) A2 | G4 F2 G4 |",
+        "tenor": "E2 | E4 E2 B,4 E2 | E4 D2 E4 |",
+        "bass": "E,2 | E,4 E,2 E,4 E,2 | E,4 B,,2 E,4 |"
+      },
+      "underlay": "With _ flat- tering lips _ and dou- ble heart",
+      "additionalUnderlay": [
+        "That _ own no law, _ that know no right,",
+        "To _ save them from _ con- tempt and wrong",
+        "His _ saints are safe, _ what- e’er be- tide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c4 c2 (B2 A2) F2 | E6- E4 |]",
+        "alto": "E2 | E4 E2 D4 D2 | E6- E4 |]",
+        "tenor": "G,2 | A,4 A,2 F,4 A,2 | G,6- G,4 |]",
+        "bass": "E,2 | A,,4 A,,2 B,,4 B,,2 | E,6- E,4 |]"
+      },
+      "underlay": "They speak their e- _ vil mind. _",
+      "additionalUnderlay": [
+        "Je- ho- vah will _ de- stroy. _",
+        "Je- ho- vah will _ a- rise. _",
+        "Pro- tect- ed by _ His Name. _"
+      ]
+    }
+  ]
+}
