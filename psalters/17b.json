@@ -1,0 +1,58 @@
+{
+  "identifier": "17b",
+  "title": "Whole-Hearted Praise",
+  "psalm": 9,
+  "tune": "Rivaulx",
+  "composer": "John B. Dykes",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 100,
+  "printPage": 20,
+  "scanLeaf": 25,
+  "stanzasInScore": 1,
+  "verses": [
+    "O Lord Most High, with all my heart\nThy wondrous works I will proclaim;\nI will be glad and give Thee thanks\nAnd sing the praises of Thy Name.",
+    "The Lord, the everlasting King,\nIs seated on His judgment throne;\nThe righteous judge of all the world\nWill make His perfect justice known.",
+    "Jehovah will a refuge prove,\nA refuge strong for all oppressed,\nA safe retreat, where weary souls\nIn troublous times may surely rest.",
+    "All they, O Lord, that know Thy Name\nTheir confidence in Thee will place,\nFor Thou hast ne’er forsaken them\nWho earnestly have sought Thy face.",
+    "Sing praises to the Lord Most High,\nTo Him Who doth in Zion dwell,\nDeclare His mighty deeds abroad,\nHis deeds among the nations tell."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | A4 A2 | B4 B2 | A6 |",
+        "alto": "D2 F2 F2 | G4 F E | D4 E2 | F6 |",
+        "tenor": "F,2 A,2 D2 | E4 D C | B,4 C2 | D6 |",
+        "bass": "D,2 D,2 D,2 | C,4 D,2 | G,4 G,2 | D,6 |"
+      },
+      "underlay": "1.~O Lord Most High, with all my heart"
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 B2 | E4 F2 | G4 G2 | F4 |",
+        "alto": "D2 D2 D2 | D4 D2 | D2 C4 | D4 |",
+        "tenor": "A,2 A,2 B,2 | B,4 A,2 | (B,2 A,2) G,2 | A,4 |",
+        "bass": "F,2 F,2 G,2 | G,4 F,2 | E,4 E,2 | D,4 |"
+      },
+      "underlay": "Thy won- drous works I will pro- claim;"
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F4 F2 | F4 F2 | A4 A2 | A6 |",
+        "alto": "D2 | (C2 D2) E2 | D4 D2 | (E2 F2) G2 | F6 |",
+        "tenor": "B,2 | B,4 ^A,2 | B,4 D2 | D4 C2 | (D4 C2) |",
+        "bass": "G,2 | F,4 F,2 | B,,4 B,2 | A,4 A,2 | D,6 |"
+      },
+      "underlay": "I will be glad and give Thee thanks"
+    },
+    {
+      "notes": {
+        "soprano": "d2 c2 B2 | A4 G2 | A4 E2 | D6 |]",
+        "alto": "D2 D2 D2 | (A,2 B,2) C2 | D2 C4 | D6 |]",
+        "tenor": "B,2 D2 D2 | D4 G,2 | A,4 G,2 | F,6 |]",
+        "bass": "B,2 A,2 G,2 | F,4 E,2 | D,2 A,,4 | D,6 |]"
+      },
+      "underlay": "And sing the prais- es of Thy Name."
+    }
+  ]
+}

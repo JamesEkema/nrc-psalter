@@ -1,0 +1,124 @@
+{
+  "identifier": "29",
+  "title": "Immortality and Resurrection",
+  "psalm": 16,
+  "tune": "Leominster",
+  "composer": "George William Martin",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 88,
+  "printPage": 29,
+  "scanLeaf": 34,
+  "stanzasInScore": 3,
+  "verses": [
+    "To Thee, O Lord, I fly\nAnd on Thy help depend;\nThou art my Lord and King Most High;\nDo Thou my soul defend.\nI praise the Lord above\nWhose counsel guides aright;\nMy heart instructs me in His love\nIn seasons of the night.",
+    "I keep before me still\nThe Lord Whom I have proved;\nAt my right hand He guards from ill,\nAnd I shall not be moved.\nMy heart is glad and blest,\nMy soul its joy shall tell;\nAnd, lo, my flesh in hope shall rest,\nAnd still in safety dwell.",
+    "My soul in death’s dark pit\nShall not be left by Thee;\nCorruption Thou wilt not permit\nThy holy one to see.\nLife’s pathway Thou wilt show,\nTo Thy right hand wilt guide,\nWhere streams of pleasure ever flow,\nAnd boundless joys abide."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | F2 F2 F2 F2 | G6 |",
+        "alto": "D2 | D2 D2 D2 D2 | D6 |",
+        "tenor": "A,2 | A,2 A,2 A,2 A,2 | B,6 |",
+        "bass": "D,2 | D,2 D,2 D,2 D,2 | G,,6 |"
+      },
+      "underlay": "1.~To Thee, O Lord, I fly",
+      "additionalUnderlay": [
+        "2.~I keep be- fore me still",
+        "3.~My soul in death’s dark pit"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | E2 E2 E2 F2 | E6 |",
+        "alto": "D2 | D2 D2 D2 D2 | C6 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | E,6 |",
+        "bass": "G,,2 | G,,2 G,,2 ^G,,2 G,,2 | A,,6 |"
+      },
+      "underlay": "And on Thy help de- pend;",
+      "additionalUnderlay": [
+        "The Lord Whom I have proved;",
+        "Shall not be left by Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 F2 A2 A2 | d2 d2 d2 |",
+        "alto": "C2 | D2 D2 E2 E2 | D2 =C2 B,2 |",
+        "tenor": "A,2 | A,2 A,2 A,2 E,2 | F,2 F,2 G,2 |",
+        "bass": "A,,2 | D,2 D,2 C,2 C,2 | B,,2 A,,2 G,,2 |"
+      },
+      "underlay": "Thou art my Lord and King Most High;",
+      "additionalUnderlay": [
+        "At my right hand He guards from ill,",
+        "Cor- rup- tion Thou wilt not per- mit"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 F2 F2 E2 | D6 |",
+        "alto": "B,2 | A,2 D2 C2 C2 | D6 |",
+        "tenor": "E,2 | F,2 A,2 A,2 G,2 | F,6 |",
+        "bass": "^G,,2 | A,,2 A,,2 A,,2 A,,2 | D,6 |"
+      },
+      "underlay": "Do Thou my soul de- fend.",
+      "additionalUnderlay": [
+        "And I shall not be moved.",
+        "Thy ho- ly one to see."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G3 G G2 D2 | F6 |",
+        "alto": "D2 | D3 D D2 D2 | D6 |",
+        "tenor": "F,2 | B,3 B, B,2 G,2 | A,6 |",
+        "bass": "D,2 | G,,3 G,, G,,2 B,,2 | D,6 |"
+      },
+      "underlay": "I praise the Lord a- bove",
+      "additionalUnderlay": [
+        "My heart is glad and blest,",
+        "Life’s path- way Thou wilt show,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B3 B B2 F2 | A6 |",
+        "alto": "D2 | F3 F F2 F2 | F6 |",
+        "tenor": "A,2 | D3 D D2 B,2 | C6 |",
+        "bass": "D,2 | B,,3 B,, B,,2 D,2 | F,6 |"
+      },
+      "underlay": "Whose coun- sel guides a- right;",
+      "additionalUnderlay": [
+        "My soul its joy shall tell;",
+        "To Thy right hand wilt guide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | d3 d d2 c2 | c2 B2 A2 |",
+        "alto": "G2 | F3 F E2 E2 | E2 D2 ^D2 |",
+        "tenor": "C2 | D2 A,2 ^A,2 A,2 | ^A,2 B,2 B,2 |",
+        "bass": "E,2 | D,3 D, F,2 F,,2 | G,,2 G,,2 B,,2 |"
+      },
+      "underlay": "My heart in- structs me in His love",
+      "additionalUnderlay": [
+        "And, lo, my flesh in hope shall rest,",
+        "Where streams of pleas- ure ev- er flow,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F3 D F2 E2 | D6 |]",
+        "alto": "E2 | D3 D C2 C2 | D6 |]",
+        "tenor": "B,2 | A,3 F, A,2 G,2 | F,6 |]",
+        "bass": "E,2 | A,,3 A,, A,,2 A,,2 | D,6 |]"
+      },
+      "underlay": "In sea- sons of the night.",
+      "additionalUnderlay": [
+        "And still in safe- ty dwell.",
+        "And bound- less joys a- bide."
+      ]
+    }
+  ]
+}

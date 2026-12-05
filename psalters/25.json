@@ -1,0 +1,77 @@
+{
+  "identifier": "25",
+  "title": "The Godly Man",
+  "psalm": 15,
+  "tune": "Lisbon",
+  "composer": "Daniel Read",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 26,
+  "scanLeaf": 31,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, who shall come to Thee,\nAnd stand before Thy face?\nWho shall abide, a welcome guest,\nWithin Thy holy place?",
+    "The man of upright life,\nSincere in word and deed,\nWho slanders neither friend nor foe,\nNor idle tales will heed.",
+    "Who honors godly men,\nBut scorns the false and vile,\nWho keeps his promised word to all,\nThough loss be his the while.",
+    "Who loves not usury,\nNor takes a base reward;\nUnmoved forever he shall be,\nAnd stand before the Lord."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | F E A2 B2 | c4 |",
+        "alto": "C2 | D C C2 E2 | E4 |",
+        "tenor": "A,2 | A, A, A,2 G,2 | A,4 |",
+        "bass": "A,,2 | A,, A,, F,2 E,2 | A,,4 |"
+      },
+      "underlay": "1.~Lord, who shall come to Thee,",
+      "additionalUnderlay": [
+        "2.~The man of up- right life,",
+        "3.~Who hon- ors god- ly men,",
+        "4.~Who loves not u- su- ry,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B A d2 c2 | B4 |",
+        "alto": "E2 | D C F2 E2 | E4 |",
+        "tenor": "A,2 | G, A, A,2 A,2 | G,4 |",
+        "bass": "A,,2 | E, F, D,2 A,,2 | E,4 |"
+      },
+      "underlay": "And stand be- fore Thy face?",
+      "additionalUnderlay": [
+        "Sin- cere in word and deed,",
+        "But scorns the false and vile,",
+        "Nor takes a base re- ward;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A A A2 B2 | c c c2 |",
+        "alto": "E2 | E E E2 E2 | E E E2 |",
+        "tenor": "E,2 | A, A, A,2 G,2 | A, A, A,2 |",
+        "bass": "E,2 | C, C, C,2 E,2 | A, A, A,2 |"
+      },
+      "underlay": "Who shall a- bide, a wel- come guest,",
+      "additionalUnderlay": [
+        "Who slan- ders nei- ther friend nor foe,",
+        "Who keeps his prom- ised word to all,",
+        "Un- moved for- ev- er he shall be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e d c2 B2 | A4 |]",
+        "alto": "E2 | F F E2 D2 | C4 |]",
+        "tenor": "A,2 | A, A, A,2 G,2 | A,4 |]",
+        "bass": "C,2 | D, D, E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "With- in Thy ho- ly place?",
+      "additionalUnderlay": [
+        "Nor i- dle tales will heed.",
+        "Though loss be his the while.",
+        "And stand be- fore the Lord."
+      ]
+    }
+  ]
+}

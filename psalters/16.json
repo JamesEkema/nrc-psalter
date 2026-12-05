@@ -1,0 +1,82 @@
+{
+  "identifier": "16",
+  "title": "The Lord the Righteous Judge",
+  "psalm": 9,
+  "tune": "Frederick",
+  "composer": "George Kingsley",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 100,
+  "printPage": 18,
+  "scanLeaf": 23,
+  "stanzasInScore": 4,
+  "verses": [
+    "Whole-hearted thanksgiving to Thee will I bring,\nIn praise of Thy marvelous deeds I will sing,\nIn Thee I will joy and exultingly cry,\nThy Name I will praise, O Jehovah Most High.",
+    "My enemies turn and are scattered in fear,\nThey stumble and perish because Thou art near;\nFor Thou hast defended my right and my cause,\nThou sittest in judgment, upholding Thy laws.",
+    "Rebuked are the nations, the wicked destroyed,\nTheir memory perished, their dwelling-place void;\nEnthroned and eternal, Jehovah shall reign,\nThe peoples to judge and the right to maintain.",
+    "Thou, Lord, art a refuge for all the oppressed;\nAll trust Thee who know Thee, and trusting are blest;\nFor never, O Lord, did Thy mercy forsake\nThe soul that has sought of Thy grace to partake.",
+    "Give praise to Jehovah, the mighty deeds tell\nOf Him Who has chosen in Zion to dwell,\nOf Him to Whom justice and vengeance belong,\nWho visits the lowly and overthrows wrong.",
+    "Behold my affliction, Thy mercy accord,\nAnd back from death’s portals restore me, O Lord,\nThat I in the gates of Thy Zion may raise\nMy song of salvation and show forth Thy praise.",
+    "The sins of the nations their ruin have wrought,\nTheir own evil-doing destruction has brought;\nIn this the Lord’s justice eternally stands,\nThat sinners are snared in the work of their hands.",
+    "The wicked shall perish, the nations shall fall,\nForgetting their God, Who is God over all;\nBut God will remember the prayer of the weak,\nMost surely fulfilling the hope of the meek.",
+    "Arise in Thy justice, O Lord, and Thy might,\nNo longer let sinners prevail in Thy sight;\nGreat Judge of the nations, in judgment appear\nTo humble the proud and to teach them Thy fear."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 | F2 F2 G2 | (A2 d2) (c A) | G3 F G2 | A4 |",
+        "alto": "C2 | C2 C2 E2 | F2- F2 F- F | E3 D E2 | F4 |",
+        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A, C) | C3 C C2 | C4 |",
+        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,- F, | C,3 C, C,2 | F,4 |"
+      },
+      "underlay": "1.~Whole- heart- ed thanks- giv- ing to _ Thee will I bring,",
+      "additionalUnderlay": [
+        "2.~My en- e- mies turn and are _ scat- tered in fear,",
+        "3.~Re- buked are the na- tions, the _ wick- ed de- stroyed,",
+        "4.~Thou, Lord, art a ref- uge for _ all the op- pressed;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C2 | F2 F2 G2 | (A2 d2) (c A) | G2 e2 d2 | c4 |",
+        "alto": "C2 | C2 C2 E2 | F2- F2 F- F | E2 G2 F2 | E4 |",
+        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A, C) | C2 C2 =B,2 | C4 |",
+        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,- F, | G,2 G,2 G,2 | C,4 |"
+      },
+      "underlay": "In praise of Thy mar- vel- ous _ deeds I will sing,",
+      "additionalUnderlay": [
+        "They stum- ble and per- ish be- _ cause Thou art near;",
+        "Their mem- o- ry per- ished, their _ dwell- ing- place void;",
+        "All trust Thee who know Thee, and _ trust- ing are blest;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | f3 e d2 | c2 A2 c2 | f3 e d2 | c4 |",
+        "alto": "F2 | F3 F F2 | F2 F2 F2 | F3 F F2 | F4 |",
+        "tenor": "A,2 | D3 C B,2 | A,2 C2 A,2 | D3 C B,2 | A,4 |",
+        "bass": "F,2 | B,,3 B,, B,,2 | F,2 F,2 F,2 | B,,3 B,, B,,2 | F,4 |"
+      },
+      "underlay": "In Thee I will joy and ex- ult- ing- ly cry,",
+      "additionalUnderlay": [
+        "For Thou hast de- fend- ed my right and my cause,",
+        "En- throned and e- ter- nal, Je- ho- vah shall reign,",
+        "For nev- er, O Lord, did Thy mer- cy for- sake"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C2 | F2 F2 G2 | (A2 d2) (c A) | G3 F G2 | F4 |]",
+        "alto": "C2 | C2 C2 E2 | F2- F2 F- F | E3 C E2 | F4 |]",
+        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A, C) | B,3 A, B,2 | A,4 |]",
+        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,- F, | C,3 C, C,2 | F,4 |]"
+      },
+      "underlay": "Thy Name I will praise, _ O Je- ho- vah Most High.",
+      "additionalUnderlay": [
+        "Thou sit- test in judg- ment, up- _ hold- ing Thy laws.",
+        "The peo- ples to judge and the _ right to main- tain.",
+        "The soul that has sought of Thy _ grace to par- take."
+      ]
+    }
+  ]
+}

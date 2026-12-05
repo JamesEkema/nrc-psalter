@@ -1,0 +1,84 @@
+{
+  "identifier": "13",
+  "title": "Confidence in Divine Justice",
+  "psalm": 7,
+  "tune": "Paulina",
+  "composer": "Arranged from Donizetti",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 16,
+  "scanLeaf": 21,
+  "stanzasInScore": 5,
+  "verses": [
+    "Jehovah, my God, on Thy help I depend;\nFrom all that pursue me O save and defend;\nLest they like a lion should rend me at will,\nWhile no one is near me their raging to still.",
+    "When wronged without cause I have kindness returned;\nBut if I my neighbor maltreated and spurned,\nMy soul let the enemy seize for his prey,\nMy life and my honor in dust let him lay.",
+    "O Lord, in Thy wrath stay the rage of my foes;\nAwake, and Thy judgment ordained interpose.\nLet peoples surround Thee and wait at Thy feet,\nWhile o’er them for judgment Thou takest Thy seat.",
+    "All nations of men shall be judged by the Lord;\nTo me, O Jehovah, just judgment accord,\nAs faithful and righteous in life I have been,\nAnd ever integrity cherished within.",
+    "Establish the righteous, let evil depart,\nFor God Who is just tries the thoughts of the heart.\nIn God for defense I have placed all my trust;\nThe upright He saves and He judges the just.",
+    "The Lord with the wicked is wroth every day,\nAnd if they repent not is ready to slay;\nBy manifold ruin for others prepared\nThey surely at last shall themselves be ensnared.",
+    "Because He is righteous His praise I will sing,\nThanksgiving and honor to Him I will bring,\nWill sing to the Lord on Whose grace I rely,\nExtolling the Name of Jehovah Most High."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | c4 c2 c2 | =B4 c2 c2 | A4 A2 B2 | c6 |",
+        "alto": "E2 | E4 E2 E2 | F4 E2 E2 | F4 _F2 F2 | E6 |",
+        "tenor": "E,2 | A,4 A,2 E2 | =D4 E2 A,2 | A,4 A,2 A,2 | A,6 |",
+        "bass": "E,2 | A,,4 A,,2 A,2 | A,4 A,2 A,2 | D,4 D,2 D,2 | A,,6 |"
+      },
+      "underlay": "1.~Je- ho- vah, my God, on Thy help I de- pend;",
+      "additionalUnderlay": [
+        "2.~When wronged with- out cause I have kind- ness re- turned;",
+        "3.~O Lord, in Thy wrath stay the rage of my foes;",
+        "4.~All na- tions of men shall be judged by the Lord;",
+        "5.~Es- tab- lish the right- eous, let e- vil de- part,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c4 c2 c2 | c4 d2 c2 | B4 c2 B2 | A6 |",
+        "alto": "E2 | E4 =E2 E2 | F4 F2 A2 | E4 E2 E2 | E6 |",
+        "tenor": "C2 | C4 B,2 B,2 | A,4 B,2 A,2 | G,4 E2 D2 | C6 |",
+        "bass": "A,2 | A,4 G,2 G,2 | F,4 B,,2 C, D, | E,4 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "From all that pur- sue me O save and de- fend;",
+      "additionalUnderlay": [
+        "But if I my neigh- bor mal- treat- ed and spurned,",
+        "A- wake, and Thy judg- ment or- dained in- ter- pose.",
+        "To me, O Je- ho- vah, just judg- ment ac- cord,",
+        "For God Who is just tries the thoughts of the heart."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B4 B2 c2 | A4 A2 A2 | c4 c2 d2 | B6 |",
+        "alto": "C2 | E4 E2 =E2 | F4 F2 F2 | F4 F2 F2 | E6 |",
+        "tenor": "A,2 | G,4 G,2 G,2 | F,4 C2 C2 | A,4 A,2 B,2 | G,6 |",
+        "bass": "A,,2 | E,4 E,2 C,2 | F,4 F,2 F,2 | F,4 F,2 B,,2 | E,6 |"
+      },
+      "underlay": "Lest they like a li- on should rend me at will,",
+      "additionalUnderlay": [
+        "My soul let the en- e- my seize for his prey,",
+        "Let peo- ples sur- round Thee and wait at Thy feet,",
+        "As faith- ful and right- eous in life I have been,",
+        "In God for de- fense I have placed all my trust;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c4 =B2 c2 | e4 d2 c2 | B4 c2 B2 | A6 |]",
+        "alto": "E2 | E4 =D2 E2 | _G4 F2 E2 | F4 E2 E2 | E6 |]",
+        "tenor": "E,2 | A,4 A,2 A, E | C4 B,2 A,2 | A,4 A,2 D2 | C6 |]",
+        "bass": "E,2 | A,,4 A,,2 A,,2 | =A,,4 B,,2 C,2 | D,4 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "While no one is near me their rag- ing to still.",
+      "additionalUnderlay": [
+        "My life and my hon- or in dust let him lay.",
+        "While o’er them for judg- ment Thou tak- est Thy seat.",
+        "And ev- er in- teg- ri- ty cher- ished with- in.",
+        "The up- right He saves and He judg- es the just."
+      ]
+    }
+  ]
+}

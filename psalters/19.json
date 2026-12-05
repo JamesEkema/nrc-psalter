@@ -1,0 +1,82 @@
+{
+  "identifier": "19",
+  "title": "Prayer for the Oppressed",
+  "psalm": 10,
+  "tune": "Clifton",
+  "composer": "C. Warwick Jordan",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 88,
+  "printPage": 22,
+  "scanLeaf": 27,
+  "stanzasInScore": 5,
+  "verses": [
+    "Why dost Thou stand afar,\nO Lord, in our distress?\nAnd why dost Thou conceal Thyself\nWhen troublous times oppress?",
+    "Do Thou, O Lord, arise;\nO God, lift up Thy hand;\nForget Thou not the suffering poor,\nThe humble in the land.",
+    "Their foes Thou dost behold,\nTheir wrongs Thou wilt repay;\nThe poor commit themselves to Thee,\nThou art the orphans’ stay.",
+    "Thou, Lord, hast heard their prayer\nWhen humble hearts drew nigh;\nThou also wilt revive their strength\nAnd ever hear their cry.",
+    "Defend the fatherless\nAnd all who are oppressed,\nThat they by human pride and power\nMay be no more distressed."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | (A2 F2) d2 | c4 B2 | A4 |",
+        "alto": "F2 | F4 F2 | =F4 F2 | F4 |",
+        "tenor": "A,2 | A,4 A,2 | ^G,4 G,2 | A,4 |",
+        "bass": "D,2 | D,4 D,2 | D,4 D,2 | D,4 |"
+      },
+      "underlay": "1.~Why dost _ Thou stand a- far,",
+      "additionalUnderlay": [
+        "2.~Do Thou, _ O Lord, a- rise;",
+        "3.~Their foes _ Thou dost be- hold,",
+        "4.~Thou, Lord, _ hast heard their prayer",
+        "5.~De- fend _ the fa- ther- less"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | (G2 E2) F2 | (G2 B2) A2 | (A6 | F4) |",
+        "alto": "D2 | (E2 C2) D2 | (E2 G2) G2 | (F6 | D4) |",
+        "tenor": "A,2 | A,4 A,2 | A,4 C2 | (D6 | A,4) |",
+        "bass": "D,2 | A,,4 A,,2 | A,,4 A,,2 | D,6- | D,4 |"
+      },
+      "underlay": "O Lord, _ in our _ dis- tress? _",
+      "additionalUnderlay": [
+        "O God, _ lift up _ Thy hand; _",
+        "Their wrongs _ Thou wilt _ re- pay; _",
+        "When hum- _ ble hearts _ drew nigh; _",
+        "And all _ who are _ op- pressed, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | (A2 d2) c2 | B4 B2 | (B2 e2) d2 | c4 |",
+        "alto": "F2 | A4 A2 | (A2 G2) F2 | E4 E2 | E4 |",
+        "tenor": "D2 | D4 D2 | D4 D2 | D4 B,2 | A,4 |",
+        "bass": "D,2 | F,4 F,2 | G,4 G,2 | ^G,4 G,2 | A,4 |"
+      },
+      "underlay": "And why _ dost Thou con- ceal _ Thy- self",
+      "additionalUnderlay": [
+        "For- get _ Thou not the suf- _ fering poor,",
+        "The poor _ com- mit them- selves _ to Thee,",
+        "Thou al- _ so wilt re- vive _ their strength",
+        "That they _ by hu- man pride _ and power"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (A2 F2) D2 | F4 E2 | D4 |]",
+        "alto": "C2 | D4 D2 | D4 C2 | D4 |]",
+        "tenor": "A,2 | A,4 ^G,2 | (A,2 B,2) G,2 | F,4 |]",
+        "bass": "G,2 | F,4 B,,2 | A,,4 A,,2 | D,4 |]"
+      },
+      "underlay": "When troub- _ lous times op- press?",
+      "additionalUnderlay": [
+        "The hum- _ ble in the land.",
+        "Thou art _ the or- phans’ stay.",
+        "And ev- _ er hear their cry.",
+        "May be _ no more dis- tressed."
+      ]
+    }
+  ]
+}
