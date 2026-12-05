@@ -6,10 +6,11 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#f5f4ef",
-  "background_color": "#f5f4ef",
+  "theme_color": "#f7f3f5",
+  "background_color": "#f7f3f5",
   "icons": [
-    { "src": "icons/psalter-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/psalter-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icons/psalter-plum-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/psalter-plum-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/psalter-plum-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

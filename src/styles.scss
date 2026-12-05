@@ -3,12 +3,22 @@
 
 :root {
   color-scheme: light;
-  --background: #f5f4ef;
-  --paper: #fffefa;
-  --ink: #222b25;
-  --muted: #5d675e;
-  --green: #274d39;
-  --line: #dfdfd5;
+  --background: #f7f3f5;
+  --paper: #fffcf9;
+  --ink: #2c222b;
+  --muted: #665863;
+  --accent: #632f50;
+  --accent-hover: #7e4068;
+  --accent-mid: #82516f;
+  --accent-soft: #f1e5ee;
+  --surface-hover: #f8f0f5;
+  --line: #e6dbe2;
+  --control-line: #d9c9d4;
+  --gold: #b57920;
+  --gold-ink: #835715;
+  --gold-soft: #faf0d6;
+  --error: #8b301e;
+  --shadow: #34162b20;
   --heading: 'Literata Variable', Georgia, serif;
   color: var(--ink);
   background: var(--background);
@@ -19,9 +29,9 @@
 body { margin: 0; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
-a { color: var(--green); text-underline-offset: 3px; }
+a { color: var(--accent); text-underline-offset: 3px; }
 p, h1, h2 { margin: 0; }
-:focus-visible { outline: 2px solid #4e745b; outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--accent-mid); outline-offset: 3px; }
 button, input, select { -webkit-tap-highlight-color: transparent; }
 .eyebrow { font-size: .75rem; font-weight: 750; letter-spacing: .13em; }
 svg { display: block; }
@@ -48,7 +58,7 @@ svg { display: block; }
   font-size: .875rem;
   cursor: pointer;
 }
-.voice-parts input { width: 17px; height: 17px; margin: 0; accent-color: var(--green); }
+.voice-parts input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); }
 .voice-parts-empty { padding-block: 24px; color: var(--muted); }
 .instrument-status { color: var(--muted); }
 .play:disabled { opacity: .5; cursor: default; }
@@ -71,9 +81,9 @@ svg { display: block; }
   border-radius: 18px 18px 0 0;
   background: var(--paper);
   color: var(--ink);
-  box-shadow: 0 -12px 32px #152a2020;
+  box-shadow: 0 -12px 32px var(--shadow);
 }
-.reader-sheet::backdrop { background: #18292262; }
+.reader-sheet::backdrop { background: #2e162962; }
 body:has(.reader-sheet[open]) { overflow: hidden; }
 .sheet-content { padding: 14px 18px calc(20px + env(safe-area-inset-bottom)); }
 .sheet-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
@@ -86,6 +96,6 @@ body:has(.reader-sheet[open]) { overflow: hidden; }
   border: 1px solid var(--line);
   border-radius: 50%;
   background: transparent;
-  color: var(--green);
+  color: var(--accent);
 }
 .sheet-close svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
