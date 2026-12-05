@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796395880780,
+  "timestamp": 1796501368306,
   "index": "/nrc-psalter/index.html",
   "assetGroups": [
     {
@@ -11,13 +11,14 @@
         "ignoreVary": true
       },
       "urls": [
-        "/nrc-psalter/icons/psalter-192.png",
-        "/nrc-psalter/icons/psalter-512.png",
+        "/nrc-psalter/icons/psalter-plum-192.png",
+        "/nrc-psalter/icons/psalter-plum-512.png",
+        "/nrc-psalter/icons/psalter-plum-maskable-512.png",
         "/nrc-psalter/index.html",
         "/nrc-psalter/instruments/steinway-b-model-v1.bin",
         "/nrc-psalter/instruments/vcsl-pipe-organ-full-v1.bin",
         "/nrc-psalter/instruments/vcsl-pipe-organ-quiet-v1.bin",
-        "/nrc-psalter/main-VLCO4DJR.js",
+        "/nrc-psalter/main-BKRREFHQ.js",
         "/nrc-psalter/manifest.webmanifest",
         "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2",
         "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2",
@@ -41,7 +42,7 @@
         "/nrc-psalter/psalters/8.json",
         "/nrc-psalter/psalters/9.json",
         "/nrc-psalter/psalters/index.json",
-        "/nrc-psalter/styles-TG2Z3GXU.css",
+        "/nrc-psalter/styles-DQJJGPX7.css",
         "/nrc-psalter/valley.webp",
         "/nrc-psalter/worker-LBSU6XWP.js"
       ],
@@ -62,14 +63,15 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/nrc-psalter/icons/psalter-192.png": "efc055fd9ecec6766fde375c6fd0858167b05e86",
-    "/nrc-psalter/icons/psalter-512.png": "77339777f5c352e23a653fe3acc2b49186a27277",
-    "/nrc-psalter/index.html": "6565868d83431857ae787e701e5610b42001d490",
+    "/nrc-psalter/icons/psalter-plum-192.png": "7cdbc8238825dd3fc0154c7cd8342ff32e31e546",
+    "/nrc-psalter/icons/psalter-plum-512.png": "74c9a0f879d356eb6751fae8212e9b09457a458f",
+    "/nrc-psalter/icons/psalter-plum-maskable-512.png": "09098e40bcc5ccea2253f8751e7fc19900e2e474",
+    "/nrc-psalter/index.html": "d13235dd5487591b6172bd47fb83bd82d713b9a2",
     "/nrc-psalter/instruments/steinway-b-model-v1.bin": "12e08248372acc05306988ee868770f4a360d3cf",
     "/nrc-psalter/instruments/vcsl-pipe-organ-full-v1.bin": "fee9fee74c68686d544957cb3705cddf1195e175",
     "/nrc-psalter/instruments/vcsl-pipe-organ-quiet-v1.bin": "8e8f469ec2b5635e18ffea3135c4ed790e99a91a",
-    "/nrc-psalter/main-VLCO4DJR.js": "99d6c030a8b126c042538c1c581e342b07a77d4f",
-    "/nrc-psalter/manifest.webmanifest": "7460d5d48e7faf21b0deccd2452fe293517d608c",
+    "/nrc-psalter/main-BKRREFHQ.js": "575c2ff8875b3bfe2558ea5fd9a351314729875e",
+    "/nrc-psalter/manifest.webmanifest": "dd51cc86fca94b036d7aea7e5da1ba6d0dc01ff4",
     "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2": "f78180b12b6a10916c19c50b9f8e7736d63bed4a",
     "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2": "c57593e0adc4cf99dd9e67cb782242220a061a9d",
     "/nrc-psalter/media/literata-cyrillic-ext-wght-normal-7BFQULJI.woff2": "f96f36231d4070d3cc5e2b3309ca2d519909acd3",
@@ -93,7 +95,7 @@
     "/nrc-psalter/psalters/8.json": "00f97ab27a52c608ea8f7706a478bacd36f54ef9",
     "/nrc-psalter/psalters/9.json": "b10fab124b4390eea20fc3da304eeb83b1aed57d",
     "/nrc-psalter/psalters/index.json": "07b85cfb63c7011ced086fd5ff350a3e895226fb",
-    "/nrc-psalter/styles-TG2Z3GXU.css": "36cf15029670343100e44d4e6584646c12aa8f6d",
+    "/nrc-psalter/styles-DQJJGPX7.css": "824e1972c5c9cec9b8375e197dcf0a5661cf2b2a",
     "/nrc-psalter/valley.webp": "b7871c211de6c9f5a4cdfdfa6143d8b730ed3c80",
     "/nrc-psalter/worker-LBSU6XWP.js": "28fc2bf301e48f28d97c353f083ba5eeb3df0d43"
   },
