@@ -1,0 +1,79 @@
+{
+  "identifier": "40",
+  "title": "The Divine Law",
+  "psalm": 19,
+  "tune": "Eskridge",
+  "composer": "George C. Stebbins",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 105,
+  "printPage": 39,
+  "scanLeaf": 44,
+  "stanzasInScore": 4,
+  "verses": [
+    "The law that the Lord has ordained\nIs perfect, the soul to restore;\nHis truth makes the simple most wise,\nThe truth that is sure evermore.",
+    "His precepts are righteous and just,\nRejoicing the heart and the mind;\nAnd all His commandments are pure,\nEnlightening the eyes of the blind.",
+    "The fear of the Lord is most clean,\nForever unmoved it has stood;\nHis judgments are perfectly true,\nIn all things most righteous and good.",
+    "Such treasure no gold can supply,\nSuch sweetness no honey afford;\nTheir warnings none heed and obey,\nBut find most abundant reward.",
+    "O who can his errors discern?\nFrom hidden faults, Lord, keep me free;\nLet pride never reign in my heart,\nAnd clear of great sin I shall be.",
+    "I pray that my words and my thoughts\nMay all with Thy precepts accord,\nAnd ever be pleasing to Thee,\nMy rock, my Redeemer, my Lord."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | c2 c2 c2 | B2 A2 G2 | A6- | A2 z2 |",
+        "alto": "C2 | E2 E2 E2 | D2 C2 D2 | C6- | C2 z2 |",
+        "tenor": "A,2 | A,2 A,2 A,2 | G,2 A,2 B,2 | A,6- | A,2 z2 |",
+        "bass": "A,,2 | A,,2 A,,2 A,,2 | E,2 E,2 E,2 | A,,6- | A,,2 z2 |"
+      },
+      "underlay": "1.~The law that the Lord has or- dained _",
+      "additionalUnderlay": [
+        "2.~His pre- cepts are right- eous and just, _",
+        "3.~The fear of the Lord is most clean, _",
+        "4.~Such treas- ure no gold can sup- ply, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E2 F2 G2 | A2 d2 c2 | B6- | B2 z2 |",
+        "alto": "C2 | C2 D2 E2 | E2 E2 E2 | E6- | E2 z2 |",
+        "tenor": "A,2 | A,2 A,2 B,2 | A,2 G,2 A,2 | G,6- | G,2 z2 |",
+        "bass": "A,,2 | A,,2 D,2 D,2 | C,2 B,,2 A,,2 | E,6- | E,2 z2 |"
+      },
+      "underlay": "Is per- fect, the soul to re- store; _",
+      "additionalUnderlay": [
+        "Re- joic- ing the heart and the mind; _",
+        "For- ev- er un- moved it has stood; _",
+        "Such sweet- ness no hon- ey af- ford; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e2 e2 e2 | d2 A2 B2 | c6- | c2 z2 |",
+        "alto": "E2 | E2 E2 _G2 | F2 F2 F2 | =E6- | =E2 z2 |",
+        "tenor": "G,2 | A,2 A,2 A,2 | A,2 A,2 F,2 | G,6- | G,2 z2 |",
+        "bass": "D,2 | C,2 C,2 C,2 | D,2 D,2 D,2 | C,6- | C,2 z2 |"
+      },
+      "underlay": "His truth makes the sim- ple most wise, _",
+      "additionalUnderlay": [
+        "And all His com- mand- ments are pure, _",
+        "His judg- ments are per- fect- ly true, _",
+        "Their warn- ings none heed and o- bey, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 F2 | E2 A2 G2 | A6- | A2 z2 |]",
+        "alto": "E2 | D2 D2 D2 | C2 C2 D2 | C6- | C2 z2 |]",
+        "tenor": "A,2 | F,2 F,2 A,2 | A,2 C2 B,2 | A,6- | A,2 z2 |]",
+        "bass": "A,,2 | D,2 D,2 D,2 | E,2 E,2 E,2 | A,,6- | A,,2 z2 |]"
+      },
+      "underlay": "The truth that is sure ev- er- more. _",
+      "additionalUnderlay": [
+        "En- light- ’ning the eyes of the blind. _",
+        "In all things most right- eous and good. _",
+        "But find most a- bun- dant re- ward. _"
+      ]
+    }
+  ]
+}

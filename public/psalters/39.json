@@ -1,0 +1,77 @@
+{
+  "identifier": "39",
+  "title": "The Witness of Nature to God",
+  "psalm": 19,
+  "tune": "Olena",
+  "composer": "John B. Herbert",
+  "meter": "6/4",
+  "key": "G",
+  "bpm": 111,
+  "printPage": 38,
+  "scanLeaf": 43,
+  "stanzasInScore": 4,
+  "verses": [
+    "The heavens in their splendor declare\nThe might and the glory of God;\nFor day unto day speaks His praise,\nAnd night tells His wisdom abroad.",
+    "They speak not with audible word,\nYet clear is the message they send;\nTheir witness goes out through the earth,\nTheir word to the world’s farthest end.",
+    "Forsaking his tent in the sky,\nArrayed as a bridegroom, the sun\nComes forth in his glorious strength,\nRejoicing his circuit to run.",
+    "He tells through the length of the heavens\nHis Maker’s great wisdom and might,\nAnd nothing in all of the earth\nIs hid from his heat and his light."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | B2 A2 G2 G2 F2 E2 | (E6 D4) |",
+        "alto": "B,2 | D2 D2 D2 E2 D2 C2 | (C6 B,4) |",
+        "tenor": "G,2 | G,2 F,2 G,2 E,2 F,2 G,2 | (A,6 B,4) |",
+        "bass": "G,,2 | G,,2 A,,2 B,,2 C,2 D,2 E,2 | (F,6 G,4) |"
+      },
+      "underlay": "1.~The heavens in their splen- dor de- clare _",
+      "additionalUnderlay": [
+        "2.~They speak not with aud- i- ble word, _",
+        "3.~For- sak- ing his tent in the sky, _",
+        "4.~He tells thro’ the length of the heavens _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 E2 F2 G2 F2 G2 | A6- A4 |",
+        "alto": "D2 | D2 D2 D2 ^C2 C2 C2 | D6- D4 |",
+        "tenor": "B,2 | A,2 A,2 A,2 A,2 A,2 G,2 | F,6- F,4 |",
+        "bass": "G,2 | F,2 F,2 F,2 E,2 E,2 E,2 | D,6- D,4 |"
+      },
+      "underlay": "The might and the glo- ry of God; _",
+      "additionalUnderlay": [
+        "Yet clear is the mes- sage they send; _",
+        "Ar- rayed as a bride- groom, the sun _",
+        "His Mak- er’s great wis- dom and might, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 c2 B2 A2 G2 E2 | (D6 G4) |",
+        "alto": "D2 | ^D2 D2 D2 E2 E2 C2 | (B,6 E4) |",
+        "tenor": "F,2 | F,2 F,2 F,2 E,2 C2 G,2 | (G,6 B,4) |",
+        "bass": "C,2 | B,,2 B,,2 B,,2 C,2 C,2 E,2 | (G,6 E,4) |"
+      },
+      "underlay": "For day un- to day speaks His praise, _",
+      "additionalUnderlay": [
+        "Their wit- ness goes out thro’ the earth, _",
+        "Comes forth in his glo- ri- ous strength, _",
+        "And noth- ing in all of the earth _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 d2 B2 A2 E2 F2 | G6- G4 |]",
+        "alto": "G2 | G2 G2 D2 D2 ^C2 =C2 | B,6- B,4 |]",
+        "tenor": "^C2 | D2 B,2 G,2 F,2 G,2 A,2 | G,6- G,4 |]",
+        "bass": "E,2 | D,2 D,2 D,2 D,2 D,2 D,2 | G,,6- G,,4 |]"
+      },
+      "underlay": "And night tells His wis- dom a- broad. _",
+      "additionalUnderlay": [
+        "Their word to the world’s far- thest end. _",
+        "Re- joic- ing his cir- cuit to run. _",
+        "Is hid from his heat and his light. _"
+      ]
+    }
+  ]
+}

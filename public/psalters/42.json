@@ -1,0 +1,131 @@
+{
+  "identifier": "42",
+  "title": "Love for God’s Word",
+  "psalm": 19,
+  "tune": "Kinsman",
+  "composer": "James McGranahan",
+  "meter": "6/8",
+  "key": "F",
+  "bpm": 80,
+  "printPage": 41,
+  "scanLeaf": 46,
+  "stanzasInScore": 4,
+  "verses": [
+    "Most perfect is the law of God,\nRestoring those that stray;\nHis testimony is most sure,\nProclaiming wisdom’s way.\n\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day.\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day, all the day.",
+    "The precepts of the Lord are right;\nWith joy they fill the heart;\nThe Lord’s commandments all are pure,\nAnd clearest light impart.\n\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day.\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day, all the day.",
+    "The fear of God is undefiled\nAnd ever shall endure;\nThe statutes of the Lord are truth\nAnd righteousness most pure.\n\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day.\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day, all the day.",
+    "They warn from ways of wickedness\nDispleasing to the Lord,\nAnd in the keeping of His word\nThere is a great reward.\n\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day.\nO how love I Thy law!\nO how love I Thy law!\nIt is my meditation all the day, all the day."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C | C F A A2 B | A2 G G2 |",
+        "alto": "C | C2 F F2 F | F2 E E2 |",
+        "tenor": "A, | A,2 C C2 D | C2 C C2 |",
+        "bass": "F, | F,2 F, F,2 F, | C,2 C, C,2 |"
+      },
+      "underlay": "1.~Most per- _ fect is the law of God,",
+      "additionalUnderlay": [
+        "2.~The pre- _ cepts of the Lord are right;",
+        "3.~The fear _ of God is un- de- filed",
+        "4.~They warn _ from ways of wick- ed- ness"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | C E G B2 B | (B3 A2) |",
+        "alto": "C | C2 E E F G | (G3 F2) |",
+        "tenor": "C, | E, G, B, G,2 C | C3- C2 |",
+        "bass": "C, | C,2 C, C, D, E, | F,3- F,2 |"
+      },
+      "underlay": "Re- stor- _ ing those that stray; _",
+      "additionalUnderlay": [
+        "With joy _ they fill the heart; _",
+        "And ev- _ er shall en- dure; _",
+        "Dis- pleas- _ ing to the Lord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | C F A c2 c | c2 B A2 |",
+        "alto": "C | C2 F F2 _E | D2 D D2 |",
+        "tenor": "A, | A,2 C A,2 F, | F,2 F, F,2 |",
+        "bass": "F, | F,2 F, F,2 A,, | B,,2 B,, B,,2 |"
+      },
+      "underlay": "His tes- _ ti- mo- ny is most sure,",
+      "additionalUnderlay": [
+        "The Lord’s _ com- mand- ments all are pure,",
+        "The stat- _ utes of the Lord are truth",
+        "And in _ the keep- ing of His word"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | F E F A2 G | (G3 F2) |",
+        "alto": "D | C2 C C2 C | C3- C2 |",
+        "tenor": "B, | A, G, A, C2 B, | (B,3 A,2) |",
+        "bass": "B,, | C,2 C, C,2 C, | F,3- F,2 |"
+      },
+      "underlay": "Pro- claim- _ ing wis- dom’s way. _",
+      "additionalUnderlay": [
+        "And clear- _ est light im- part. _",
+        "And right- _ eous- ness most pure. _",
+        "There is _ a great re- ward. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Chorus\"z | c3 c3 | c =B c A3 |",
+        "alto": "z | A3 A3 | A ^G A F3 |",
+        "tenor": "z | z6 | z6 |",
+        "bass": "z | z6 | z6 |"
+      },
+      "underlay": "O how love I Thy law!"
+    },
+    {
+      "notes": {
+        "soprano": "A3 A3 | A ^G A F3 |",
+        "alto": "F3 F3 | F F F C3 |",
+        "tenor": "C3 C3 | C =B, C A,3 |",
+        "bass": "F,3 F,3 | F, F, F, F,3 |"
+      },
+      "underlay": "O how love I Thy law!"
+    },
+    {
+      "notes": {
+        "soprano": "F F F E2 D | E3 G3 | c3- c d =B | c3- c3 |",
+        "alto": "D D D C2 =B, | C3 E3 | E3- E F D | E3- E3 |",
+        "tenor": "A, A, A, G,2 G, | G,3 C3 | z3 G,2 G, | (G,3 B,3) |",
+        "bass": "D, D, D, G,2 G, | C,3 C,3 | z3 G,2 G, | C,3- C,3 |"
+      },
+      "underlay": "It is my med- i- ta- tion all _ _ the day. _"
+    },
+    {
+      "notes": {
+        "soprano": "c3 c3 | c =B c A3 |",
+        "alto": "F3 F3 | F F F F3 |",
+        "tenor": "A,3 A,3 | A, ^G, A, C3 |",
+        "bass": "F,3 F,3 | F, F, F, F,3 |"
+      },
+      "underlay": "O how love I Thy law!"
+    },
+    {
+      "notes": {
+        "soprano": "A3 F3 | G F D D3 |",
+        "alto": "_E3 E3 | D D B, B,3 |",
+        "tenor": "C3 C3 | B, B, F, F,3 |",
+        "bass": "F,3 A,,3 | B,, B,, B,, B,,3 |"
+      },
+      "underlay": "O how love I Thy law!"
+    },
+    {
+      "notes": {
+        "soprano": "C C C F2 G | A2 F G2 F | (F6 | F3-) F2 |]",
+        "alto": "A, A, A, C2 F | F2 C C2 C | C3 C _E D | C3- C2 |]",
+        "tenor": "F, F, F, A,2 B, | C2 A, B,2 A, | A,3 A, C B, | A,3- A,2 |]",
+        "bass": "C, C, C, C,2 C, | C,2 C, C,2 C, | (F,6 | F,3-) F,2 |]"
+      },
+      "underlay": "It is my med- i- ta- tion all the day, all~the~day. _"
+    }
+  ]
+}

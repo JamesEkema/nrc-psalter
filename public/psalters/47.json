@@ -1,0 +1,88 @@
+{
+  "identifier": "47",
+  "title": "The Cross of Calvary",
+  "psalm": 22,
+  "tune": "Hebron",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 69,
+  "printPage": 45,
+  "scanLeaf": 50,
+  "stanzasInScore": 5,
+  "verses": [
+    "My God, my God, I cry to Thee;\nO why hast Thou forsaken Me?\nAfar from Me, Thou dost not heed,\nThough day and night for help I plead.",
+    "But Thou art holy in Thy ways,\nEnthroned upon Thy people’s praise;\nOur fathers put their trust in Thee,\nBelieved, and Thou didst set them free.",
+    "They cried, and, trusting in Thy Name,\nWere saved, and were not put to shame.\nBut in the dust My honor lies,\nWhile all reproach and all despise.",
+    "My words a cause for scorn they make,\nThe lip they curl, the head they shake,\nAnd, mocking, bid me trust the Lord\nTill He salvation shall afford.",
+    "My trust on Thee I learned to rest\nWhen I was on My mother’s breast;\nFrom birth Thou art my God alone,\nThy care My life has ever known.",
+    "O let Thy strength and presence cheer,\nFor trouble and distress are near;\nBe Thou not far away from Me,\nI have no source of help but Thee.",
+    "Unnumbered foes would do Me wrong,\nThey press about Me, fierce and strong,\nLike beasts of prey their rage they vent,\nMy courage fails, My strength is spent.",
+    "Down unto death Thou leadest Me,\nConsumed by thirst and agony;\nWith cruel hate and anger fierce\nMy helpless hands and feet they pierce.",
+    "While on My wasted form they stare,\nThe garments torn from Me they share,\nMy shame and sorrow heeding not,\nAnd for My robe they cast the lot.",
+    "O Lord, afar no longer stay;\nO Thou my helper, haste, I pray;\nFrom death and evil set Me free;\nI live, for Thou didst answer Me.",
+    "I live and will declare Thy fame\nWhere brethren gather in Thy Name;\nWhere all Thy faithful people meet,\nI will Thy worthy praise repeat."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | D F G2 F2 | G A B2 |",
+        "alto": "D2 | B, D E2 D2 | E E D2 |",
+        "tenor": "B,2 | B, B, B,2 B,2 | B, F, F,2 |",
+        "bass": "B,,2 | B,, B,, B,,2 B,,2 | E, F, B,,2 |"
+      },
+      "underlay": "1.~My God, my God, I cry to Thee;",
+      "additionalUnderlay": [
+        "2.~But Thou art ho- ly in Thy ways,",
+        "3.~They cried, and, trust- ing in Thy Name,",
+        "4.~My words a cause for scorn they make,",
+        "5.~My trust on Thee I learned to rest"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A c d2 B2 | A G F2 |",
+        "alto": "F2 | F F F2 G2 | F =E F2 |",
+        "tenor": "D2 | C A, B,2 D2 | C B, A,2 |",
+        "bass": "B,,2 | F, F, B,2 B,,2 | C, C, F,2 |"
+      },
+      "underlay": "O why hast Thou for- sak- en Me?",
+      "additionalUnderlay": [
+        "En- throned up- on Thy peo- ple’s praise;",
+        "Were saved, and were not put to shame.",
+        "The lip they curl, the head they shake,",
+        "When I was on My moth- er’s breast;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B c d2 B2 | e d c2 |",
+        "alto": "F2 | F F F2 F2 | F F F2 |",
+        "tenor": "F,2 | F, A, B,2 B,2 | A, B, A,2 |",
+        "bass": "F,2 | D, F, B,2 D,2 | C, B,, F,2 |"
+      },
+      "underlay": "A- far from Me, Thou dost not heed,",
+      "additionalUnderlay": [
+        "Our fa- thers put their trust in Thee,",
+        "But in the dust My hon- or lies,",
+        "And, mock- ing, bid me trust the Lord",
+        "From birth Thou art my God a- lone,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d B G2 F2 | G A B2 |]",
+        "alto": "F2 | F F E2 D2 | E E D2 |]",
+        "tenor": "A,2 | B, B, B,2 B,2 | B, F, F,2 |]",
+        "bass": "F,2 | B, D, E,2 B,,2 | E, F, B,,2 |]"
+      },
+      "underlay": "Though day and night for help I plead.",
+      "additionalUnderlay": [
+        "Be- lieved, and Thou didst set them free.",
+        "While all re- proach and all de- spise.",
+        "Till He sal- va- tion shall af- ford.",
+        "Thy care My life has ev- er known."
+      ]
+    }
+  ]
+}

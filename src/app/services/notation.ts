@@ -1,4 +1,4 @@
-import { AudioTrackNoteItem, parseOnly, strTranspose, TuneObject, VoiceItem } from 'abcjs';
+import { AudioTrackNoteItem, parseOnly, TuneObject, VoiceItem } from 'abcjs';
 import { Psalter, Voice, voices } from './psalter.service';
 
 export interface VerseMusic {
@@ -15,11 +15,10 @@ function keyName(tune: TuneObject): string {
 
 export function transpositionOptions(key: string): readonly { shift: number; label: string }[] {
   const abc = `X:1\nK:${key}\nC|\n`;
-  const tune = parseOnly(abc);
   // Twelve consecutive semitone offsets offer every key, including C.
   return Array.from({ length: 12 }, (_, index) => {
     const shift = index - 5;
-    const name = keyName(shift === 0 ? tune[0] : parseOnly(strTranspose(abc, tune, shift))[0]);
+    const name = keyName(parseOnly(abc, { visualTranspose: shift })[0]);
     const amount = shift === 0 ? 'Original' : shift > 0 ? `+${shift}` : `−${-shift}`;
     return { shift, label: `${amount} ${name}` };
   });
@@ -55,16 +54,16 @@ export function readVerse(
     ) ?? [];
     return [line, ...[primary, ...additional].map(words => `w: ${words}`)];
   }));
-  const originalAbc = [...header, ...music, ''].join('\n');
-
-  const original = parseOnly(originalAbc);
-  const abc = semitones === 0 ? originalAbc : strTranspose(originalAbc, original, semitones);
-  const tune = semitones === 0 ? original[0] : parseOnly(abc)[0];
-  const audio = tune.setUpAudio({});
+  const abc = [...header, ...music, ''].join('\n');
+  const original = parseOnly(abc)[0];
+  // Apply the same offset to the score and MIDI while preserving the source note positions.
+  // Rewriting the ABC can lose an accidental cancellation inside a measure.
+  const display = semitones === 0 ? original : parseOnly(abc, { visualTranspose: semitones })[0];
+  const audio = original.setUpAudio({ midiTranspose: semitones });
 
   return {
     abc,
-    key: keyName(tune),
+    key: keyName(display),
     notes: audio.tracks.flatMap((track, index) =>
       enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
     ),

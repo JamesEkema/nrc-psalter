@@ -25,6 +25,8 @@ export class PsalterPageComponent {
   readonly favoriteToggled = output<void>();
   readonly stepRequested = output<-1 | 1>();
   readonly findRequested = output<void>();
+  readonly minBpm = 48;
+  readonly maxBpm = 150;
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
   readonly compact = input(false);
@@ -66,6 +68,7 @@ export class PsalterPageComponent {
       const music = this.music();
       const [engraved] = renderAbc(score, music.abc, {
         responsive: 'resize',
+        visualTranspose: this.transposition(),
         staffwidth: this.compact() ? 385 : 660,
         paddingleft: 5,
         paddingright: 5,

@@ -1,0 +1,90 @@
+{
+  "identifier": "49",
+  "title": "The Triumphs of the Gospel",
+  "psalm": 22,
+  "tune": "Vision",
+  "composer": "William H. Doane",
+  "meter": "4/2",
+  "key": "Eb",
+  "bpm": 145,
+  "printPage": 47,
+  "scanLeaf": 52,
+  "stanzasInScore": 3,
+  "verses": [
+    "The ends of all the earth shall hear\nAnd turn unto the Lord in fear;\nAll kindreds of the earth shall own\nAnd worship Him as God alone.\n\nAll earth to Him her homage brings,\nThe Lord of lords, the King of kings.",
+    "For His the kingdom, His of right,\nHe rules the nations by His might;\nAll earth to Him her homage brings,\nThe Lord of lords, the King of kings.\n\nAll earth to Him her homage brings,\nThe Lord of lords, the King of kings.",
+    "Both rich and poor, both bond and free,\nShall worship Him with bended knee,\nAnd children’s children shall proclaim\nThe glorious honor of His Name.\n\nAll earth to Him her homage brings,\nThe Lord of lords, the King of kings."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 F2 E2 B6 B2 | c4 e4 B8 |",
+        "alto": "E4 D2 E2 E6 E2 | E4 E4 E8 |",
+        "tenor": "B,4 A,2 G,2 G,6 G,2 | A,4 A,4 G,8 |",
+        "bass": "E,4 E,2 E,2 E,6 E,2 | A,,4 C,4 E,8 |"
+      },
+      "underlay": "1.~The ends of all the earth shall hear",
+      "additionalUnderlay": [
+        "2.~For His the king- dom, His of right,",
+        "3.~Both rich and poor, both bond and free,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 F2 E2 B6 c2 | B4 G4 F8 |",
+        "alto": "E4 D2 E2 E6 E2 | E4 E4 D8 |",
+        "tenor": "B,4 A,2 G,2 G,6 A,2 | G,4 B,4 B,8 |",
+        "bass": "E,4 E,2 E,2 E,6 E,2 | E,4 E,4 B,,8 |"
+      },
+      "underlay": "And turn un- to the Lord in fear;",
+      "additionalUnderlay": [
+        "He rules the na- tions by His might;",
+        "Shall wor- ship Him with bend- ed knee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 F2 E2 B6 B2 | c4 (d2 e2) e8 |",
+        "alto": "E4 D2 E2 G6 G2 | A4 E4 G8 |",
+        "tenor": "B,4 A,2 G,2 E6 E2 | E4 (B,2 C2) B,8 |",
+        "bass": "E,4 E,2 E,2 E,6 E,2 | A,4 A,4 E,8 |"
+      },
+      "underlay": "All kin- dreds of the earth shall _ own",
+      "additionalUnderlay": [
+        "All earth to Him her hom- age _ brings,",
+        "And chil- dren’s chil- dren shall pro- _ claim"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 d2 c2 (B2 G2) (E2 A2) | G4 F4 E8 |",
+        "alto": "E4 E2 E2 E4 (E2 F2) | E4 D4 E8 |",
+        "tenor": "C4 B,2 A,2 (G,2 B,2) (G,2 C2) | B,4 A,4 G,8 |",
+        "bass": "A,,4 A,,2 A,,2 B,,4 (C,2 A,,2) | B,,4 B,,4 E,8 |"
+      },
+      "underlay": "And wor- ship Him _ as _ God a- lone.",
+      "additionalUnderlay": [
+        "The Lord of lords, _ the _ King of kings.",
+        "The glo- rious hon- _ or _ of His Name."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Refrain\"B4 B2 B2 B8 | c4 d2 e2 e8 |",
+        "alto": "D4 E2 F2 (E4 G4) | A4 A2 A2 G8 |",
+        "tenor": "F,4 G,2 A,2 (G,2 B,2 E4) | E4 B,2 C2 B,8 |",
+        "bass": "B,,4 B,,2 B,,2 E,8 | A,4 A,2 A,2 E,8 |"
+      },
+      "underlay": "All earth to Him her hom- age brings,"
+    },
+    {
+      "notes": {
+        "soprano": "e4 d2 c2 (B2 G2) (E2 A2) | G4 F4 E8 |]",
+        "alto": "E4 E2 E2 E4 (E2 F2) | E4 D4 E8 |]",
+        "tenor": "C4 B,2 A,2 (G,2 B,2) (G,2 C2) | B,4 A,4 G,8 |]",
+        "bass": "A,,4 A,,2 A,,2 B,,4 (C,2 A,,2) | B,,4 B,,4 E,8 |]"
+      },
+      "underlay": "The Lord of lords, _ the _ King of kings."
+    }
+  ]
+}

@@ -159,8 +159,8 @@
 <ng-template #tempo>
   <label class="range-control">
     <span class="control-title">Tempo <strong>{{ bpm() }} BPM</strong></span>
-    <input aria-label="Tempo in beats per minute" type="range" min="48" max="144" step="1"
-      [value]="bpm()" [style.--fill.%]="(bpm() - 48) / 96 * 100"
+    <input aria-label="Tempo in beats per minute" type="range" [min]="minBpm" [max]="maxBpm" step="1"
+      [value]="bpm()" [style.--fill.%]="(bpm() - minBpm) / (maxBpm - minBpm) * 100"
       (input)="previewTempo($event)" (change)="changeTempo($event)">
   </label>
 </ng-template>

@@ -1,0 +1,105 @@
+{
+  "identifier": "32",
+  "title": "Our Need of Divine Help",
+  "psalm": 17,
+  "tune": "Longfellow",
+  "composer": "Frederic F. Bullard",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 85,
+  "printPage": 32,
+  "scanLeaf": 37,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, hear the right, regard my cry,\nMy prayer from lips sincere;\nSend Thy approval from on high,\nMy righteousness make clear.\nThou in the night my heart hast tried,\nNor found it turned from Thee aside.",
+    "With steadfast courage I design\nNo wrong to speak or do;\nThy path of life I choose for mine\nAnd walk with purpose true.\nFor help, O God, I cry to Thee,\nAssured that Thou wilt answer me.",
+    "O Thou that ever savest those\nWhose trust on Thee is stayed,\nPreserving them from all their foes\nBy Thy almighty aid,\nLet me Thy loving-kindness see,\nThy wondrous mercy, full and free.",
+    "When I in righteousness at last\nThy glorious face shall see,\nWhen all the weary night is past,\nAnd I awake with Thee\nTo view the glories that abide,\nThen, then I shall be satisfied."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3 F F2 A2 | A3 G G2 |",
+        "alto": "E2 | E3 D D2 F2 | F3 E E2 |",
+        "tenor": "B,2 | B,3 B, B,2 B,2 | B,3 B, B,2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | E,3 E, E,2 |"
+      },
+      "underlay": "1.~Lord, hear the right, re- gard my cry,",
+      "additionalUnderlay": [
+        "2.~With stead- fast cour- age I de- sign",
+        "3.~O Thou that ev- er sav- est those",
+        "4.~When I in right- eous- ness at last"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B3 G E2 F2 | G6 |",
+        "alto": "E2 | E3 E E2 D2 | E6 |",
+        "tenor": "B,2 | G,3 B, G,2 B,2 | B,6 |",
+        "bass": "E,2 | B,,3 B,, B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "My prayer from lips sin- cere;",
+      "additionalUnderlay": [
+        "No wrong to speak or do;",
+        "Whose trust on Thee is stayed,",
+        "Thy glo- rious face shall see,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B3 A A2 c2 | c3 B G2 |",
+        "alto": "G2 | G3 F F2 A2 | A3 G E2 |",
+        "tenor": "B,2 | C3 C C2 D2 | E3 E B,2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | E,3 E, E,2 |"
+      },
+      "underlay": "Send Thy ap- prov- al from on high,",
+      "additionalUnderlay": [
+        "Thy path of life I choose for mine",
+        "Pre- serv- ing them from all their foes",
+        "When all the wea- ry night is past,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | d3 B c2 =A2 | B6 |",
+        "alto": "E2 | F3 B =A2 F2 | F6 |",
+        "tenor": "B,2 | B,3 D E2 E2 | D6 |",
+        "bass": "G,2 | F,3 F, F,2 F,2 | B,6 |"
+      },
+      "underlay": "My right- eous- ness make clear.",
+      "additionalUnderlay": [
+        "And walk with pur- pose true.",
+        "By Thy al- might- y aid,",
+        "And I a- wake with Thee"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | =A2 _A2 G2 e2 | d3 c B2 |",
+        "alto": "D2 | E2 F2 G2 G2 | A3 D E2 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | B,3 B, B,2 |",
+        "bass": "B,,2 | C,2 D,2 E,2 E,2 | F,3 A, G,2 |"
+      },
+      "underlay": "Thou in the night my heart hast tried,",
+      "additionalUnderlay": [
+        "For help, O God, I cry to Thee,",
+        "Let me Thy lov- ing- kind- ness see,",
+        "To view the glo- ries that a- bide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B3 G E2 G2 | F3 E E2 |]",
+        "alto": "E2 | E3 E E2 E2 | D3 E E2 |]",
+        "tenor": "B,2 | G,3 B, G,2 B,2 | A,3 G, G,2 |]",
+        "bass": "E,2 | B,,3 B,, B,,2 B,,2 | B,,3 E, E,2 |]"
+      },
+      "underlay": "Nor found it turned from Thee a- side.",
+      "additionalUnderlay": [
+        "As- sured that Thou wilt an- swer me.",
+        "Thy won- drous mer- cy, full and free.",
+        "Then, then I shall be sat- is- fied."
+      ]
+    }
+  ]
+}

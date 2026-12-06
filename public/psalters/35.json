@@ -1,0 +1,79 @@
+{
+  "identifier": "35",
+  "title": "Holiness and Divine Favor",
+  "psalm": 18,
+  "tune": "Clolata",
+  "composer": "W. St. Clair Palmer",
+  "meter": "3/4",
+  "key": "Db",
+  "bpm": 100,
+  "printPage": 35,
+  "scanLeaf": 40,
+  "stanzasInScore": 4,
+  "verses": [
+    "Since with my God with perfect heart\nI walk and make His word my guide,\nAnd from iniquity depart,\nThe Lord His blessing will provide.",
+    "The merciful shall know Thy grace,\nThe perfect Thy perfection see,\nThe pure shall see Thy own pure face,\nThe froward find a foe in Thee.",
+    "To smite the proud and bring them low,\nTo save the poor is Thy delight.\nThe Lord will cause my lamp to glow,\nMy God will make my darkness light.",
+    "From God the victory I receive;\nMost perfect is His holy way;\nHis word is tried, they who believe\nWill find the Lord their shield and stay.",
+    "For who is God, and strong to save,\nBeside the Lord, our God of might?\n’Tis He that makes me strong and brave,\nThe Lord Who guides my steps aright.",
+    "Thy free salvation is my shield,\nMy sure defense in every strait;\nThy hand upholds me, lest I yield;\nThy gentleness has made me great."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | A6 | c2 B2 A2 | A6 |",
+        "alto": "F2 F2 F2 | G6 | G2 G2 G2 | F6 |",
+        "tenor": "A,2 D2 A,2 | C6 | E2 D2 C2 | D6 |",
+        "bass": "D,2 D,2 D,2 | E,6 | A,2 A,2 A,2 | D,6 |"
+      },
+      "underlay": "1.~Since with my God with per- fect heart",
+      "additionalUnderlay": [
+        "2.~The mer- ci- ful shall know Thy grace,",
+        "3.~To smite the proud and bring them low,",
+        "4.~From God the vic- t’ry I re- ceive;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 | d4 c2 | (c B A2) =G2 | A6 |",
+        "alto": "F2 F2 F2 | _F4 E2 | (F2 E2) E2 | E6 |",
+        "tenor": "D2 D2 D2 | B,4 C2 | (D2 C2) B,2 | C6 |",
+        "bass": "B,2 B,2 B,2 | =G,4 A,2 | (D,2 E,2) E,2 | A,6 |"
+      },
+      "underlay": "I walk and make His word _ _ my guide,",
+      "additionalUnderlay": [
+        "The per- fect Thy per- fec- _ _ tion see,",
+        "To save the poor is Thy _ _ de- light.",
+        "Most per- fect is His ho- _ _ ly way;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 B2 c2 | B4 A2 | (A2 d2) =G2 | A6 |",
+        "alto": "G2 G2 G2 | G4 G2 | F2- F2 =E2 | F6 |",
+        "tenor": "C2 D2 E2 | D4 C2 | (D2 A,2) B,2 | A,6 |",
+        "bass": "A,2 A,2 A,2 | A,4 A,2 | D,2- D,2 D,2 | D,6 |"
+      },
+      "underlay": "And from in- iq- ui- ty _ de- part,",
+      "additionalUnderlay": [
+        "The pure shall see Thy own _ pure face,",
+        "The Lord will cause my lamp _ to glow,",
+        "His word is tried, they who _ be- lieve"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 A2 d2 | c4 B2 | A4 A2 | A6 |]",
+        "alto": "D2 F2 A2 | A4 G2 | F4 G2 | F6 |]",
+        "tenor": "A,2 D2 D2 | D4 D2 | D4 C2 | D6 |]",
+        "bass": "D,2 D,2 F,2 | G,4 G,2 | A,4 A,2 | [A,D,]6 |]"
+      },
+      "underlay": "The Lord His bless- ing will pro- vide.",
+      "additionalUnderlay": [
+        "The fro- ward find a foe in Thee.",
+        "My God will make my dark- ness light.",
+        "Will find the Lord their shield and stay."
+      ]
+    }
+  ]
+}

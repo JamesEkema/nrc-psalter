@@ -1,0 +1,87 @@
+{
+  "identifier": "45",
+  "title": "Jesus Crowned and Triumphant",
+  "psalm": 21,
+  "tune": "Latakia",
+  "composer": "E. G. Taylor",
+  "meter": "4/2",
+  "key": "G",
+  "bpm": 130,
+  "printPage": 43,
+  "scanLeaf": 48,
+  "stanzasInScore": 6,
+  "verses": [
+    "Now the King in Thy strength shall be joyful, O Lord,\nThy salvation shall make him rejoice;\nFor the wish of His heart Thou didst freely accord,\nThe request of His suppliant voice.",
+    "All the blessings of goodness Thou freely didst give;\nWith the purest of gold He is crowned;\nWhen He asked of Thee life Thou hast made Him to live\nWhile the ages shall circle around.",
+    "Through salvation from Thee hath His fame spread abroad,\nThou didst glory and honor impart;\nThou hast made Him most blessed forever, O God,\nAnd Thy presence hath gladdened His heart.",
+    "For the King in the strength of Jehovah Most High\nDid unwavering confidence place;\nOn the Name of Jehovah he still will rely,\nAnd shall stand evermore in His grace.",
+    "By the hand of Thy might and Thy anger destroyed,\nAll Thy foes and their offspring shall fail;\nBy the evil they planned and the craft they employed\nThey shall never against Thee prevail.",
+    "Thou wilt speedily make them turn backward in flight,\nWhen Thy arrows are aimed to destroy.\nO Jehovah, be Thou far exalted in might,\nAnd Thy power shall our praises employ."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 A2 | B4 B2 B2 B4 c3 B | (B2 A2) G2 A2 B4 |",
+        "alto": "B,2 C2 | D4 D2 D2 D4 E3 D | (D2 C2) B,2 C2 D4 |",
+        "tenor": "G,2 G,2 | G,4 G,2 G,2 G,4 G,3 G, | D,4 D,2 D,2 G,4 |",
+        "bass": "G,2 G,2 | G,4 G,2 G,2 G,4 G,3 G, | D,4 D,2 D,2 G,4 |"
+      },
+      "underlay": "1.~Now the King in Thy strength shall be joy- _ ful, O Lord,",
+      "additionalUnderlay": [
+        "2.~All the bless- ings of good- ness Thou free- _ ly didst give;",
+        "3.~Through sal- va- tion from Thee hath His fame _ spread a- broad,",
+        "4.~For the King in the strength of Je- ho- _ vah Most High",
+        "5.~By the hand of Thy might and Thy an- _ ger de- stroyed,",
+        "6.~Thou wilt speed- i- ly make them turn back- _ ward in flight,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c2 | d4 d3 e (d2 B2) G2 B2 | A12 |",
+        "alto": "G2 A2 | B4 B3 c (B2 G2) D2 G2 | F12 |",
+        "tenor": "G,2 G,2 | G,4 G,3 G, (G,2 D,2) B,,2 G,,2 | D,12 |",
+        "bass": "G,2 G,2 | G,4 G,3 G, (G,2 D,2) B,,2 G,,2 | D,12 |"
+      },
+      "underlay": "Thy sal- va- tion shall make _ him re- joice;",
+      "additionalUnderlay": [
+        "With the pur- est of gold _ He is crowned;",
+        "Thou didst glo- ry and hon- _ or im- part;",
+        "Did un- wav- er- ing con- _ fi- dence place;",
+        "All Thy foes and their off- _ spring shall fail;",
+        "When Thy ar- rows are aimed _ to de- stroy."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 | B4 B2 B2 B4 c3 B | (B2 A2) G2 A2 B4 |",
+        "alto": "B,2 C2 | D4 D2 D2 D4 E3 D | (D2 C2) B,2 C2 D4 |",
+        "tenor": "G,2 G,2 | G,4 G,2 G,2 G,4 G,3 G, | D,4 D,2 D,2 G,4 |",
+        "bass": "G,2 G,2 | G,4 G,2 G,2 G,4 G,3 G, | D,4 D,2 D,2 G,4 |"
+      },
+      "underlay": "For the wish of His heart Thou didst free- _ ly ac- cord,",
+      "additionalUnderlay": [
+        "When He asked of Thee life Thou hast made _ Him to live",
+        "Thou hast made Him most bless- ed for- ev- _ er, O God,",
+        "On the Name of Je- ho- vah he still _ will re- ly,",
+        "By the e- vil they planned and the craft _ they em- ployed",
+        "O Je- ho- vah, be Thou far ex- alt- _ ed in might,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c2 | d4 B2 G2 A4 B3 A | G12 |]",
+        "alto": "G2 A2 | B4 G2 D2 C4 D3 C | B,12 |]",
+        "tenor": "G,2 G,2 | G,4 G,2 B,,2 D,4 D,3 D, | G,12 |]",
+        "bass": "G,2 G,2 | G,4 G,2 B,,2 D,4 D,3 D, | G,12 |]"
+      },
+      "underlay": "The re- quest of His sup- pli- ant voice.",
+      "additionalUnderlay": [
+        "While the a- ges shall cir- cle a- round.",
+        "And Thy pres- ence hath glad- dened His heart.",
+        "And shall stand ev- er- more in His grace.",
+        "They shall nev- er a- gainst Thee pre- vail.",
+        "And Thy power shall our prais- es em- ploy."
+      ]
+    }
+  ]
+}

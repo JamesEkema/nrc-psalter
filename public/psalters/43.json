@@ -1,0 +1,87 @@
+{
+  "identifier": "43",
+  "title": "Mutual Intercession",
+  "psalm": 20,
+  "tune": "Ward",
+  "composer": "Arranged by Lowell Mason",
+  "meter": "2/2",
+  "key": "Bb",
+  "bpm": 119,
+  "printPage": 42,
+  "scanLeaf": 47,
+  "stanzasInScore": 6,
+  "verses": [
+    "Jehovah hear thee in thy grief,\nOur fathers’ God defend thee still,\nSend from His holy place relief,\nAnd strengthen thee from Zion’s hill.",
+    "Thy sacrifice may He regard,\nAnd all thy offerings bear in mind;\nThy heart’s desire to thee accord,\nFulfilling all thou hast designed.",
+    "In thy salvation we rejoice,\nAnd in God’s Name our banners raise;\nJehovah hearken to thy voice,\nFulfill thy prayers through all thy days.",
+    "Salvation will the Lord command,\nAnd His anointed will defend;\nYea, with the strength of His right hand\nFrom heaven He will an answer send.",
+    "How vain their every confidence\nWho on mere human help rely;\nBut we remember for defense\nThe Name of God, the Lord Most High.",
+    "Now we arise and upright stand,\nWhile they, subdued and helpless, fall;\nJehovah, save us by Thy hand,\nThe King give answer when we call."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 F2 B2 | A4 B4 | F4 G4 | F6 |",
+        "alto": "D4 D2 F2 | E4 D4 | F4 E4 | D6 |",
+        "tenor": "B,4 B,2 D2 | C4 B,4 | B,4 B,4 | B,6 |",
+        "bass": "B,,4 B,,2 B,,2 | F,4 G,4 | D,4 E,4 | B,,6 |"
+      },
+      "underlay": "1.~Je- ho- vah hear thee in thy grief,",
+      "additionalUnderlay": [
+        "2.~Thy sac- ri- fice may He re- gard,",
+        "3.~In thy sal- va- tion we re- joice,",
+        "4.~Sal- va- tion will the Lord com- mand,",
+        "5.~How vain their ev- ery con- fi- dence",
+        "6.~Now we a- rise and up- right stand,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F4 F4 | (F2 B4) c2 | d4 c2 B2 | c8 |",
+        "alto": "D2 | C4 C4 | F6 F2 | F4 F2 =E2 | F8 |",
+        "tenor": "B,2 | A,4 A,4 | B,6 A,2 | B,4 C4 | A,8 |",
+        "bass": "B,,2 | F,4 (F,2 E,2) | D,6 F,2 | B,4 (A,2 G,2) | F,8 |"
+      },
+      "underlay": "Our fa- thers’ God _ de- fend thee _ still,",
+      "additionalUnderlay": [
+        "And all thy of- _ f’rings bear in _ mind;",
+        "And in God’s Name _ our ban- ners _ raise;",
+        "And His a- noint- _ ed will de- _ fend;",
+        "Who on mere hu- _ man help re- _ ly;",
+        "While they, sub- dued _ and help- less, _ fall;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 B2 | A4 B4 | F4 G4 | F6 |",
+        "alto": "D4 D2 F2 | E4 D4 | F4 E4 | D6 |",
+        "tenor": "B,4 B,2 D2 | C4 B,4 | B,4 B,4 | B,6 |",
+        "bass": "B,,4 B,,2 B,,2 | F,4 G,4 | D,4 E,4 | B,,6 |"
+      },
+      "underlay": "Send from His ho- ly place re- lief,",
+      "additionalUnderlay": [
+        "Thy heart’s de- sire to thee ac- cord,",
+        "Je- ho- vah heark- en to thy voice,",
+        "Yea, with the strength of His right hand",
+        "But we re- mem- ber for de- fense",
+        "Je- ho- vah, save us by Thy hand,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F4 F4 | (F2 B4) c2 | d4 c4 | B8 |]",
+        "alto": "D2 | C4 C4 | F6 F2 | F6 E2 | D8 |]",
+        "tenor": "B,2 | A,4 A,4 | B,6 B,2 | B,4 A,4 | B,8 |]",
+        "bass": "B,,2 | F,4 (F,2 E,2) | D,6 E,2 | F,4 F,4 | B,,8 |]"
+      },
+      "underlay": "And strength- en thee _ from Zi- on’s hill.",
+      "additionalUnderlay": [
+        "Ful- fill- ing all _ thou hast de- signed.",
+        "Ful- fill thy prayers _ thro’ all thy days.",
+        "From heaven He will _ an an- swer send.",
+        "The Name of God, _ the Lord Most High.",
+        "The King give an- _ swer when we call."
+      ]
+    }
+  ]
+}

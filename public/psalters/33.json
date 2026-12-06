@@ -1,0 +1,82 @@
+{
+  "identifier": "33",
+  "title": "Our Refuge in the Lord",
+  "psalm": 17,
+  "tune": "Agawam",
+  "composer": "William B. Bradbury",
+  "meter": "2/4",
+  "key": "C",
+  "bpm": 96,
+  "printPage": 33,
+  "scanLeaf": 38,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, hear the right, attend my cry,\nAnd to my prayer give ear,\nMy prayer that riseth unto Thee\nFrom heart and lips sincere.",
+    "I shunned the ways of wicked men,\nFor I Thy word obey;\nUpon Thy paths my steps held fast,\nMy feet slipped not away.",
+    "On Thee, O God, again I call,\nFor Thou wilt answer me;\nIncline Thy ear and hear the prayer\nThat I direct to Thee.",
+    "Thy wondrous loving-kindness show,\nThou Who by Thy right hand\nDefendest those who trust in Thee\nFrom all who them withstand.",
+    "Soon I in glorious righteousness\nShall see Thee as Thou art;\nThy likeness, Lord, when I awake\nShall satisfy my heart."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | E2 E2 | E2 E2 | G2 G2 | G4 |",
+        "alto": "C4 | C2 C2 | C2 C2 | D2 D2 | E4 |",
+        "tenor": "G,4 | G,2 G,2 | A,2 A,2 | B,2 B,2 | C4 |",
+        "bass": "C,4 | C,2 C,2 | A,,2 A,,2 | G,,2 G,,2 | C,4 |"
+      },
+      "underlay": "1.~Lord, hear the right, at- tend my cry,",
+      "additionalUnderlay": [
+        "2.~I shunned the ways of wick- ed men,",
+        "3.~On Thee, O God, a- gain I call,",
+        "4.~Thy won- drous lov- ing- kind- ness show,",
+        "5.~Soon I in glo- rious right- eous- ness"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 A2 | G2 G2 | G4 |",
+        "alto": "E4 | F2 F2 | E2 D2 | E4 |",
+        "tenor": "C4 | C2 C2 | C2 B,2 | C4 |",
+        "bass": "C,4 | F,2 F,2 | G,2 G,,2 | C,4 |"
+      },
+      "underlay": "And to my prayer give ear,",
+      "additionalUnderlay": [
+        "For I Thy word o- bey;",
+        "For Thou wilt an- swer me;",
+        "Thou Who by Thy right hand",
+        "Shall see Thee as Thou art;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | c2 c2 | c2 c2 | d2 d2 | e4 |",
+        "alto": "E4 | E2 E2 | E2 E2 | G2 G2 | G4 |",
+        "tenor": "C4 | G,2 G,2 | A,2 A,2 | B,2 B,2 | C4 |",
+        "bass": "C,4 | C,2 C,2 | A,2 A,2 | G,2 G,2 | C4 |"
+      },
+      "underlay": "My prayer that ris- eth un- to Thee",
+      "additionalUnderlay": [
+        "Up- on Thy paths my steps held fast,",
+        "In- cline Thy ear and hear the prayer",
+        "De- fend- est those who trust in Thee",
+        "Thy like- ness, Lord, when I a- wake"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | c2 G2 | A2 G2 | G4 |]",
+        "alto": "F4 | E2 G2 | F2 D2 | E4 |]",
+        "tenor": "B,4 | C2 C2 | C2 B,2 | C4 |]",
+        "bass": "G,4 | A,2 E,2 | F,2 G,2 | C,4 |]"
+      },
+      "underlay": "From heart and lips sin- cere.",
+      "additionalUnderlay": [
+        "My feet slipped not a- way.",
+        "That I di- rect to Thee.",
+        "From all who them with- stand.",
+        "Shall sat- is- fy my heart."
+      ]
+    }
+  ]
+}
