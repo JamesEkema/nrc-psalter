@@ -62,7 +62,11 @@
       <section class="score-panel" aria-label="Score">
         <div class="score-caption">
           <span>{{ scoreStanzaLabel() }}@if (enabledVoices().size) { · {{ scoreVoiceLabel() }} }</span>
-          <strong>{{ music().key }} major</strong>
+          <label class="score-key">
+            <span aria-hidden="true">{{ music().key }} major</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+            <ng-container *ngTemplateOutlet="keyPicker; context: { label: 'Change score key' }"></ng-container>
+          </label>
         </div>
         @if (enabledVoices().size) {
           <div class="notation" #score></div>
@@ -168,12 +172,16 @@
 <ng-template #key>
   <label class="select-control">
     <span class="control-title">Key <strong>{{ music().key }}</strong></span>
-    <select aria-label="Transpose key" (change)="changeKey($event)">
-      @for (option of keyOptions(); track option.shift) {
-        <option [value]="option.shift" [selected]="option.shift === transposition()">{{ option.label }}</option>
-      }
-    </select>
+    <ng-container *ngTemplateOutlet="keyPicker; context: { label: 'Transpose key' }"></ng-container>
   </label>
+</ng-template>
+
+<ng-template #keyPicker let-label="label">
+  <select [attr.aria-label]="label" (change)="changeKey($event)">
+    @for (option of keyOptions(); track option.shift) {
+      <option [value]="option.shift" [selected]="option.shift === transposition()">{{ option.label }}</option>
+    }
+  </select>
 </ng-template>
 
 <ng-template #instrument>

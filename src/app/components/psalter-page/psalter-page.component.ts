@@ -68,6 +68,7 @@ export class PsalterPageComponent {
       const music = this.music();
       const [engraved] = renderAbc(score, music.abc, {
         responsive: 'resize',
+        expandToWidest: true,
         visualTranspose: this.transposition(),
         staffwidth: this.compact() ? 385 : 660,
         paddingleft: 5,
@@ -79,7 +80,7 @@ export class PsalterPageComponent {
         ariaLabel: `${this.psalter().tune}, in ${music.key} major, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
         afterParsing: tune => filterScoreVoices(tune, enabled),
         foregroundColor: '#292c25',
-        format: { vocalfont: 'Georgia 12' },
+        format: { vocalfont: 'Georgia 12', stretchlast: 1 },
       });
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
         if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
