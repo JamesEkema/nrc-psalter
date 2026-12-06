@@ -1,0 +1,93 @@
+{
+  "identifier": "80",
+  "title": "God Our Resort in Trouble",
+  "psalm": 31,
+  "tune": "Brecon",
+  "composer": "Nicholas Heins",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 89,
+  "printPage": 70,
+  "scanLeaf": 75,
+  "stanzasInScore": 6,
+  "verses": [
+    "In Thee, O Lord, I put my trust,\nI call upon Thy Name;\nO save me in Thy righteousness,\nNor let me suffer shame.",
+    "Bow down Thy ear to my request,\nAnd swift deliverance send;\nBe Thou to me a rock of strength,\nA fortress to defend.",
+    "Since Thou my rock and fortress art,\nMy leader be, and guide;\nFrom all temptation rescue me,\nThou dost my strength abide.",
+    "To Thee my spirit I commend;\nRedemption is with Thee,\nO Thou, Jehovah, God of truth,\nWho hast delivered me.",
+    "I hate all those that love the false,\nMy trust is in the Lord;\nI will be glad, and joyfully\nThy mercy will record.",
+    "For my affliction Thou hast seen,\nAnd known my many woes;\nThou hast not let me be enslaved,\nBut freed me from my foes.",
+    "Show mercy, Lord, to me distressed,\nAnd send my soul relief;\nMy life is spent with bitterness,\nMy strength consumed with grief.",
+    "I mourn and fail because of sin,\nFriends turn in dread away;\nReproached am I and terrified,\nWhile foes conspire to slay.",
+    "But, Lord, in Thee is all my trust,\nThou art my God, I cried;\nMy life, my times are in Thy hand,\nI in Thy strength confide.",
+    "From all that persecute my soul\nThy gracious help I crave;\nO smile upon Thy servant, Lord,\nAnd in Thy mercy save.",
+    "Let me not be ashamed, O Lord,\nI plead with Thee to save;\nBut let the wicked be ashamed,\nAnd silent in the grave.",
+    "Yea, let their lips henceforth be mute\nWho words of falsehood seek,\nThe lips which with contempt and pride\nAgainst the righteous speak."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E E F2 G2 | B3 A A2 |",
+        "alto": "B,2 B, B, D2 E2 | E3 E E2 |",
+        "tenor": "G,2 G, G, A,2 B,2 | _D3 C C2 |",
+        "bass": "E,2 E, E, E,2 E,2 | E,3 E, E,2 |"
+      },
+      "underlay": "1.~In Thee, O Lord, I put my trust,",
+      "additionalUnderlay": [
+        "2.~Bow down Thy ear to my re- quest,",
+        "3.~Since Thou my rock and for- tress art,",
+        "4.~To Thee my spir- it I com- mend;",
+        "5.~I hate all those that love the false,",
+        "6.~For my af- flic- tion Thou hast seen,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G3 G F2 E2 | D6 |",
+        "alto": "E2 | E3 D C2 C2 | B,6 |",
+        "tenor": "B,2 | B,3 B, A,2 G,2 | F,6 |",
+        "bass": "E,2 | E,3 E, A,,2 A,,2 | B,,6 |"
+      },
+      "underlay": "I call up- on Thy Name;",
+      "additionalUnderlay": [
+        "And swift de- liv- ’rance send;",
+        "My lead- er be, and guide;",
+        "Re- demp- tion is with Thee,",
+        "My trust is in the Lord;",
+        "And known my man- y woes;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | E3 E F2 E2 | E2 F2 G2 |",
+        "alto": "B,2 | B,3 B, _D2 D2 | C2 D2 E2 |",
+        "tenor": "A,2 | G,3 G, B,2 B,2 | C2 _C2 B,2 |",
+        "bass": "B,,2 | E,3 E, G,,2 G,,2 | A,,2 A,2 G,2 |"
+      },
+      "underlay": "O save me in Thy right- eous- ness,",
+      "additionalUnderlay": [
+        "Be Thou to me a rock of strength,",
+        "From all temp- ta- tion res- cue me,",
+        "O Thou, Je- ho- vah, God of truth,",
+        "I will be glad, and joy- ful- ly",
+        "Thou hast not let me be en- slaved,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G3 E G2 F2 | E8 |]",
+        "alto": "E2 | E3 E D2 D2 | E8 |]",
+        "tenor": "C2 | B,3 G, B,2 A,2 | G,8 |]",
+        "bass": "F,2 | B,,3 B,, B,,2 B,,2 | E,8 |]"
+      },
+      "underlay": "Nor let me suf- fer shame.",
+      "additionalUnderlay": [
+        "A for- tress to de- fend.",
+        "Thou dost my strength a- bide.",
+        "Who hast de- liv- ered me.",
+        "Thy mer- cy will re- cord.",
+        "But freed me from my foes."
+      ]
+    }
+  ]
+}

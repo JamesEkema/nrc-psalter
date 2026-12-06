@@ -1,0 +1,82 @@
+{
+  "identifier": "89",
+  "title": "The Secret of a Happy Life",
+  "psalm": 34,
+  "tune": "Alexandria",
+  "composer": "William Arnold",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 106,
+  "printPage": 77,
+  "scanLeaf": 82,
+  "stanzasInScore": 5,
+  "verses": [
+    "Ye children, come, give ear to me\nAnd learn Jehovah’s fear;\nHe who would long and happy live,\nLet him my counsel hear.",
+    "Restrain thy lips from speaking guile,\nFrom wicked speech depart,\nFrom evil turn and do the good,\nSeek peace with all thy heart.",
+    "Jehovah’s eyes are on the just,\nHe hearkens to their cry;\nAgainst the wicked sets His face,\nTheir very name shall die.",
+    "The Lord may suffer many griefs\nUpon the just to fall,\nBut He will bring them safely through,\nDelivering them from all.",
+    "By evil are the evil slain,\nAnd they that hate the just;\nBut all His servants God redeems,\nAnd safe in Him they trust."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B2 A2 | B4 d2 | (c2 B2) A2 | G4 |",
+        "alto": "G2 G2 F2 | G4 G2 | (A2 G2) F2 | G4 |",
+        "tenor": "D2 D2 D2 | D4 D2 | (E2 D2) C2 | B,4 |",
+        "bass": "G,2 G,2 D,2 | G,4 B,,2 | (C,2 D,2) D,2 | G,,4 |"
+      },
+      "underlay": "1.~Ye chil- dren, come, give ear _ to me",
+      "additionalUnderlay": [
+        "2.~Re- strain thy lips from speak- _ ing guile,",
+        "3.~3~Je- ho- vah’s eyes are on _ the just,",
+        "4.~The Lord may suf- fer man- _ y griefs",
+        "5.~By e- vil are the e- _ vil slain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A4 B d | c4 B2 | A4 |",
+        "alto": "G2 | F4 G2 | G4 G2 | F4 |",
+        "tenor": "D2 | D4 D2 | E4 D2 | D4 |",
+        "bass": "G,2 | D,4 G, B,, | C,4 G,2 | D,4 |"
+      },
+      "underlay": "And learn Je- _ ho- vah’s fear;",
+      "additionalUnderlay": [
+        "From wick- ed _ speech de- part,",
+        "He heark- ens _ to their cry;",
+        "Up- on the _ just to fall,",
+        "And they that _ hate the just;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (d2 B2) d2 | e4 e2 | d4 c2 | B4 |",
+        "alto": "F2 | G4 G2 | G4 G2 | G4 F2 | G4 |",
+        "tenor": "C2 | (B,2 D2) B,2 | C4 C2 | B,4 A,2 | G,4 |",
+        "bass": "D,2 | G,4 G,2 | C,4 C,2 | D,4 D,2 | E,4 |"
+      },
+      "underlay": "He who _ would long and hap- py live,",
+      "additionalUnderlay": [
+        "From e- _ vil turn and do the good,",
+        "A- gainst _ the wick- ed sets His face,",
+        "But He _ will bring them safe- ly through,",
+        "But all _ His serv- ants God re- deems,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (d3 e) c2 | B4 A2 | G6 |]",
+        "alto": "D2 | G4 A2 | G4 F2 | G6 |]",
+        "tenor": "G,2 | (B,3 C) E2 | D4 C2 | B,6 |]",
+        "bass": "G,2 | G,4 C,2 | D,4 D,2 | G,,6 |]"
+      },
+      "underlay": "Let him _ my coun- sel hear.",
+      "additionalUnderlay": [
+        "Seek peace _ with all thy heart.",
+        "Their ver- _ y name shall die.",
+        "De- liv- _ ’ring them from all.",
+        "And safe _ in Him they trust."
+      ]
+    }
+  ]
+}

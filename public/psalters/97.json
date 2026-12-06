@@ -1,0 +1,105 @@
+{
+  "identifier": "97",
+  "title": "Well-Doing and Well-Being",
+  "psalm": 37,
+  "tune": "Ganges",
+  "composer": "S. Chandler",
+  "meter": "3/2",
+  "key": "C",
+  "bpm": 138,
+  "printPage": 84,
+  "scanLeaf": 89,
+  "stanzasInScore": 4,
+  "verses": [
+    "A little that the righteous hold\nIs better far than wealth untold\nOf many wicked men;\nDestroyed shall be their arm of pride,\nBut they who in the Lord confide\nShall be upholden then.",
+    "He knows the days the perfect live,\nTo them a heritage will give\nWhich ever shall abide;\nIn evil times no shame they know,\nAnd in the days of famine’s woe\nThey shall be satisfied.",
+    "Although the wicked prospered seem,\nAt last they vanish like a dream\nAnd perish in a day;\nJehovah’s foes shall soon appear\nLike fields once fair, now brown and sear;\nLike smoke they fade away.",
+    "They borrow oft and pay not back,\nBut righteous men do nothing lack,\nAnd give with gracious hand;\nThose cursed by Him shall be destroyed,\nBut such as have His grace enjoyed,\nThey shall possess the land."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C4 | E2 E2 E4 D4 | G2 G2 G4 |",
+        "alto": "C4 | C2 C2 C4 B,4 | C2 E2 D4 |",
+        "tenor": "E,4 | G,2 G,2 G,4 G,4 | G,2 C2 B,4 |",
+        "bass": "C,4 | C,2 C,2 C,4 G,4 | E,2 C,2 G,4 |"
+      },
+      "underlay": "1.~A lit- tle that the right- eous hold",
+      "additionalUnderlay": [
+        "2.~He knows the days the per- fect live,",
+        "3.~Al- though the wick- ed pros- pered seem,",
+        "4.~They bor- row oft and pay not back,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | c2 G2 A4 G4 | A2 E2 D4 |",
+        "alto": "E4 | E2 E2 F4 E4 | E2 C2 B,4 |",
+        "tenor": "C4 | G,2 C2 C4 C4 | C2 G,2 G,4 |",
+        "bass": "C,4 | C,2 C,2 F,4 C,4 | A,,2 C,2 G,,4 |"
+      },
+      "underlay": "Is bet- ter far than wealth un- told",
+      "additionalUnderlay": [
+        "To them a her- it- age will give",
+        "At last they van- ish like a dream",
+        "But right- eous men do noth- ing lack,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C4 | E2 A2 G4 B4 | c8 |",
+        "alto": "C4 | E2 A2 G4 (D2 F2) | E8 |",
+        "tenor": "C,4 | E,2 A,2 G,4 G,4 | G,8 |",
+        "bass": "C,4 | E,2 A,2 G,4 G,,4 | C,8 |"
+      },
+      "underlay": "Of man- y wick- ed men;",
+      "additionalUnderlay": [
+        "Which ev- er shall a- bide;",
+        "And per- ish in a day;",
+        "And give with gra- cious hand;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | c2 c2 c4 e4 | d2 c2 d4 |",
+        "alto": "E4 | E2 E2 G4 G4 | G2 E2 G4 |",
+        "tenor": "C4 | G,2 G,2 G,4 C4 | B,2 C2 B,4 |",
+        "bass": "C,4 | C,2 C,2 E,4 C,4 | G,2 A,2 G,4 |"
+      },
+      "underlay": "De- stroyed shall be their arm of pride,",
+      "additionalUnderlay": [
+        "In e- vil times no shame they know,",
+        "Je- ho- vah’s foes shall soon ap- pear",
+        "Those cursed by Him shall be de- stroyed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | c2 G2 A4 G4 | A2 E2 D4 |",
+        "alto": "G4 | E2 G2 F4 E4 | E2 C2 B,4 |",
+        "tenor": "B,4 | C2 C2 C4 C4 | C2 G,2 G,4 |",
+        "bass": "E,4 | A,2 E,2 F,4 C,4 | A,,2 C,2 G,,4 |"
+      },
+      "underlay": "But they who in the Lord con- fide",
+      "additionalUnderlay": [
+        "And in the days of fam- ine’s woe",
+        "Like fields once fair, now brown and sear;",
+        "But such as have His grace en- joyed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C4 | E2 A2 G4 B4 | c8 |]",
+        "alto": "C4 | E2 A2 G4 (D2 F2) | E8 |]",
+        "tenor": "C,4 | E,2 A,2 G,4 G,4 | G,8 |]",
+        "bass": "C,4 | E,2 A,2 G,4 G,,4 | C,8 |]"
+      },
+      "underlay": "Shall be up- hold- en then.",
+      "additionalUnderlay": [
+        "They shall be sat- is- fied.",
+        "Like smoke they fade a- way.",
+        "They shall pos- sess the land."
+      ]
+    }
+  ]
+}

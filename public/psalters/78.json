@@ -1,0 +1,111 @@
+{
+  "identifier": "78",
+  "title": "Grateful Praise",
+  "psalm": 30,
+  "tune": "Avalon",
+  "composer": "Arranged by William H. Doane",
+  "meter": "3/2",
+  "key": "C",
+  "bpm": 142,
+  "printPage": 68,
+  "scanLeaf": 73,
+  "stanzasInScore": 3,
+  "verses": [
+    "Lord, I will praise Thy Name,\nFor Thou hast set me free,\nNor suffered foes to claim\nA triumph over me;\nO Lord, my God, to Thee I cried\nAnd Thou hast health and strength supplied;\nAnd Thou hast health and strength supplied.",
+    "Thou hast my soul restored\nWhen I was near the grave,\nAnd from the depths, O Lord,\nThou graciously didst save;\nO ye His saints, sing to the Lord,\nWith thanks His holiness record;\nWith thanks His holiness record.",
+    "His wrath is quickly past,\nHis favor lives for aye;\nThough grief a night may last,\nJoy comes at break of day;\nIn my prosperity secure\nI said, My peace shall still endure;\nI said, My peace shall still endure."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 | c6 G2 A2 G2 | (G4 E4) |",
+        "alto": "E4 | E6 G2 F2 F2 | (E4 C4) |",
+        "tenor": "C4 | G,6 C2 C2 B,2 | (C4 G,4) |",
+        "bass": "C,4 | C,6 E,2 F,2 G,2 | C,8 |"
+      },
+      "underlay": "1.~Lord, I will praise Thy Name, _",
+      "additionalUnderlay": [
+        "2.~Thou hast my soul re- stored _",
+        "3.~His wrath is quick- ly past, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 G2 c4 E4 | G8 |",
+        "alto": "E4 | F2 E2 E4 C4 | B,8 |",
+        "tenor": "C4 | C2 C2 G,4 G,4 | G,8 |",
+        "bass": "C,4 | C,2 C,2 C,4 C,4 | G,,8 |"
+      },
+      "underlay": "For Thou hast set me free,",
+      "additionalUnderlay": [
+        "When I was near the grave,",
+        "His fa- vor lives for aye;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | c6 G2 A2 G2 | (G4 E4) |",
+        "alto": "E4 | E6 G2 F2 F2 | (E4 C4) |",
+        "tenor": "C4 | G,6 C2 C2 B,2 | (C4 G,4) |",
+        "bass": "C,4 | C,6 E,2 F,2 G,2 | C,8 |"
+      },
+      "underlay": "Nor suf- fered foes to claim _",
+      "additionalUnderlay": [
+        "And from the depths, O Lord, _",
+        "Though grief a night may last, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | D2 G2 B4 A4 | G8 |",
+        "alto": "C4 | D2 D2 G4 ^F4 | G8 |",
+        "tenor": "G,4 | G,2 B,2 D4 C4 | B,8 |",
+        "bass": "C,4 | B,,2 G,,2 D,4 D,4 | G,,8 |"
+      },
+      "underlay": "A tri- umph o- ver me;",
+      "additionalUnderlay": [
+        "Thou gra- cious- ly didst save;",
+        "Joy comes at break of day;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | G2 G2 G4 G4 | A2 G2 c4 |",
+        "alto": "E4 | E2 E2 F4 E4 | F2 E2 E4 |",
+        "tenor": "C4 | C2 C2 D4 C4 | C2 C2 G,4 |",
+        "bass": "C,4 | C,2 C,2 B,,4 C,4 | C,2 C,2 C,4 |"
+      },
+      "underlay": "O Lord, my God, to Thee I cried",
+      "additionalUnderlay": [
+        "O ye His saints, sing to the Lord,",
+        "In my pros- per- i- ty se- cure"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | G2 G2 G4 G4 | A2 G2 c4 |",
+        "alto": "E4 | E2 E2 F4 E4 | F2 E2 E4 |",
+        "tenor": "C4 | C2 C2 D4 C4 | C2 C2 G,4 |",
+        "bass": "C,4 | C,2 C,2 B,,4 C,4 | C,2 C,2 C,4 |"
+      },
+      "underlay": "And Thou hast health and strength sup- plied;",
+      "additionalUnderlay": [
+        "With thanks His ho- li- ness re- cord;",
+        "I said, My peace shall still en- dure;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | d2 e2 c4 A4 | G2 G2 G4 |]",
+        "alto": "G4 | G2 G2 F4 F4 | E2 F2 E4 |]",
+        "tenor": "C4 | B,2 C2 A,4 C4 | C2 D2 C4 |]",
+        "bass": "E,4 | G,2 C,2 F,4 F,4 | G,2 G,2 C,4 |]"
+      },
+      "underlay": "And Thou hast health and strength sup- plied.",
+      "additionalUnderlay": [
+        "With thanks His ho- li- ness re- cord.",
+        "I said, My peace shall still en- dure."
+      ]
+    }
+  ]
+}

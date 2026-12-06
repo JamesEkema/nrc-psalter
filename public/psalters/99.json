@@ -1,0 +1,112 @@
+{
+  "identifier": "99",
+  "title": "The Righteous and the Evil-Doer",
+  "psalm": 37,
+  "tune": "Rapture",
+  "composer": "Edward Harwood",
+  "meter": "2/2",
+  "key": "A",
+  "bpm": 153,
+  "printPage": 86,
+  "scanLeaf": 91,
+  "stanzasInScore": 5,
+  "verses": [
+    "The wicked, watching for their prey,\nDesire the righteous man to slay,\nBut God is on his side;\nHe will not leave him in their hands,\nNor count him guilty when he stands\nIn judgment to be tried.",
+    "Wait on the Lord and keep His way;\nHe will exalt thee, nor delay\nTo give the land to thee;\nAnd when the wicked are cut off,\nThe wicked who against thee scoff,\nTheir judgment thou shalt see.",
+    "The wicked in great power are seen,\nLike spreading tree with foliage green\nThat grows in native ground.\nI looked again, they were no more;\nI sought the men so proud before,\nBut they could not be found.",
+    "Mark thou the upright day by day,\nBehold the perfect in his way:\nHis journey ends in peace.\nDestroyed at once shall rebels be;\nCut off from all posterity,\nTheir very name shall cease.",
+    "Salvation is from God alone,\nWhom as their covert saints have known\nWhen by sore troubles tried;\nThe Lord Who helped in troubles past\nWill save them to the very last,\nFor they in Him confide."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | A4 E4 | (F3 G) A4 | B4 (A2 G2) | A6 |",
+        "alto": "E2 | E4 E4 | (D3 E) E4 | F4 E4 | E6 |",
+        "tenor": "C2 | C4 A,4 | (A,3 B,) A,4 | (F,2 D2) (C2 B,2) | C6 |",
+        "bass": "A,,2 | A,,4 C,4 | D,4 C,4 | D,4 E,4 | A,,6 |"
+      },
+      "underlay": "1.~The wick- ed, watch- _ ing for their _ prey,",
+      "additionalUnderlay": [
+        "2.~Wait on the Lord _ and keep His _ way;",
+        "3.~The wick- ed in _ great power are _ seen,",
+        "4.~Mark thou the up- _ right day by _ day,",
+        "5.~Sal- va- tion is _ from God a- _ lone,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B4 A4 | (G2 B2) (c2 A2) | G4 F4 | E6 |",
+        "alto": "E2 | E4 ^D4 | E4 (E2 F2) | E4 ^D4 | E6 |",
+        "tenor": "A,2 | B,4 B,4 | (B,2 G,2) (A,2 C2) | B,4 A,4 | G,6 |",
+        "bass": "A,2 | G,4 F,4 | E,4 A,,4 | B,,4 B,,4 | E,6 |"
+      },
+      "underlay": "De- sire the right- _ eous _ man to slay,",
+      "additionalUnderlay": [
+        "He will ex- alt _ thee, _ nor de- lay",
+        "Like spread- ing tree _ with _ fol- iage green",
+        "Be- hold the per- _ fect _ in his way:",
+        "Whom as their cov- _ ert _ saints have known"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 E4 | F4 G4 | A8 |",
+        "alto": "E2 | A4 E4 | F4 E4 | E8 |",
+        "tenor": "E,2 | A,4 E,4 | F,4 B,4 | C8 |",
+        "bass": "E,2 | A,4 E,4 | F,4 E,4 | A,,8 |"
+      },
+      "underlay": "But God is on his side;",
+      "additionalUnderlay": [
+        "To give the land to thee;",
+        "That grows in na- tive ground.",
+        "His jour- ney ends in peace.",
+        "When by sore troub- les tried;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "z4 e4 | (e3 f) e2 d2 | c4 c4 | (d3 e) d2 c2 | B6 |",
+        "alto": "z4 c4 | (c3 d) c2 B2 | A4 A4 | (B3 c) B2 A2 | G6 |",
+        "tenor": "z4 A,4 | A,6 A,2 | A,4 A,,4 | E,6 E,2 | E,6 |",
+        "bass": "z8 | z8 | z8 | z8 | z6 |"
+      },
+      "underlay": "He will _ _ not leave him in _ _ their hands,",
+      "additionalUnderlay": [
+        "And when _ _ the wick- ed are _ _ cut off,",
+        "I looked _ _ a- gain, they were _ _ no more;",
+        "De- stroyed _ _ at once shall reb- _ _ els be;",
+        "The Lord _ _ Who helped in troub- _ _ les past"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c4 B4 | c4 B4 | c4 ^d4 | e6 |",
+        "alto": "E2 | E4 E4 | E4 E4 | E4 A4 | G6 |",
+        "tenor": "G,2 | A,4 B,4 | A,4 G,4 | A,4 B,4 | B,6 |",
+        "bass": "E,2 | A,4 G,4 | A,4 E,4 | A,4 F,4 | E,6 |"
+      },
+      "underlay": "Nor count him guilt- y when he stands",
+      "additionalUnderlay": [
+        "The wick- ed who a- gainst thee scoff,",
+        "I sought the men so proud be- fore,",
+        "Cut off from all pos- ter- i- ty,",
+        "Will save them to the ver- y last,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (c2 B2) c2 d2 | c4 B4 | A6 |]",
+        "alto": "E2 | E6 F2 | E4 [GE]4 | E6 |]",
+        "tenor": "B,2 | (A,2 B,2 A,2) A,2 | A,4 D4 | C6 |]",
+        "bass": "E,2 | (A,2 G,2 A,2) D,2 | E,4 E,4 | A,,6 |]"
+      },
+      "underlay": "In judg- _ _ ment to be tried.",
+      "additionalUnderlay": [
+        "Their judg- _ _ ment thou shalt see.",
+        "But they _ _ could not be found.",
+        "Their ver- _ _ y name shall cease.",
+        "For they _ _ in Him con- fide."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "identifier": "86",
+  "title": "The God of Providence and Grace",
+  "psalm": 33,
+  "tune": "Frances",
+  "composer": "James McGranahan",
+  "meter": "4/4",
+  "key": "A",
+  "bpm": 103,
+  "printPage": 75,
+  "scanLeaf": 80,
+  "stanzasInScore": 3,
+  "verses": [
+    "Let all the earth Jehovah fear,\nLet all that dwell both far and near\nIn awe before Him stand;\nFor, lo, He spake and it was done,\nAnd all with sovereign power begun\nStood fast at His command.",
+    "He makes the nations’ counsels vain,\nThe plans the peoples would maintain\nAre thwarted by His hand.\nJehovah’s counsel stands secure,\nHis purposes of heart endure,\nFor evermore they stand.",
+    "O truly is the nation blest\nWhose God before the world confessed\nJehovah is alone;\nAnd blest the people is whom He\nHas made His heritage to be,\nAnd chosen for His own."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A3 B A2 E2 | C2 D2 E2 |",
+        "alto": "E2 | A3 B A2 E2 | A,2 B,2 C2 |",
+        "tenor": "E,2 | A,3 B, A,2 E,2 | E,2 A,2 A,2 |",
+        "bass": "E,2 | A,3 B, A,2 E,2 | A,,2 A,,2 A,,2 |"
+      },
+      "underlay": "1.~Let all the earth Je- ho- vah fear,",
+      "additionalUnderlay": [
+        "2.~He makes the na- tions’ coun- sels vain,",
+        "3.~O tru- ly is the na- tion blest"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c3 d c2 E2 | F2 G2 A2 |",
+        "alto": "C2 | E3 F E2 E2 | D2 D2 C2 |",
+        "tenor": "E,2 | A,3 A, A,2 A,2 | A,2 E,2 E,2 |",
+        "bass": "A,,2 | A,,3 A,, A,,2 C,2 | D,2 B,,2 A,,2 |"
+      },
+      "underlay": "Let all that dwell both far and near",
+      "additionalUnderlay": [
+        "The plans the peo- ples would main- tain",
+        "Whose God be- fore the world con- fessed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c3 B B2 ^D2 | E6 |",
+        "alto": "E2 | ^D3 D D2 B,2 | B,6 |",
+        "tenor": "A,2 | A,3 A, A,2 A,2 | G,6 |",
+        "bass": "A,,2 | B,,3 B,, B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "In awe be- fore Him stand;",
+      "additionalUnderlay": [
+        "Are thwart- ed by His hand.",
+        "Je- ho- vah is a- lone;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | B3 A G2 A2 | B2 c2 d2 |",
+        "alto": "E2 | E3 E E2 C2 | E2 E2 E2 |",
+        "tenor": "E,2 | D3 C B,2 A,2 | G,2 A,2 B,2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | E,2 E,2 E,2 |"
+      },
+      "underlay": "For, lo, He spake and it was done,",
+      "additionalUnderlay": [
+        "Je- ho- vah’s coun- sel stands se- cure,",
+        "And blest the peo- ple is whom He"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c3 B A2 B2 | c2 d2 e2 |",
+        "alto": "E2 | E3 E E2 E2 | E2 G2 A2 |",
+        "tenor": "E,2 | E3 D C2 G,2 | A,2 B,2 C2 |",
+        "bass": "E,2 | A,3 G, A,2 E,2 | A,2 B,2 C2 |"
+      },
+      "underlay": "And all with sov- ’reign power be- gun",
+      "additionalUnderlay": [
+        "His pur- pos- es of heart en- dure,",
+        "Has made His her- it- age to be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 d2 c2 B2 | A6 |]",
+        "alto": "E2 | D2 F2 E2 D2 | C6 |]",
+        "tenor": "A,2 | A,2 A,2 A,2 G,2 | A,6 |]",
+        "bass": "C,2 | D,2 B,,2 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "Stood fast at His com- mand.",
+      "additionalUnderlay": [
+        "For ev- er- more they stand.",
+        "And cho- sen for His own."
+      ]
+    }
+  ]
+}

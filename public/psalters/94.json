@@ -1,0 +1,87 @@
+{
+  "identifier": "94",
+  "title": "The Love and Justice of God",
+  "psalm": 36,
+  "tune": "Caddo",
+  "composer": "William B. Bradbury",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 103,
+  "printPage": 82,
+  "scanLeaf": 87,
+  "stanzasInScore": 6,
+  "verses": [
+    "Thy mercy and Thy truth, O Lord,\nTranscend the lofty sky;\nThy judgments are a mighty deep,\nAnd as the mountains high.",
+    "Lord, Thou preservest man and beast;\nSince Thou art ever kind,\nBeneath the shadow of Thy wings\nWe may a refuge find.",
+    "With the abundance of Thy house\nWe shall be satisfied,\nFrom rivers of unfailing joy\nOur thirst shall be supplied.",
+    "The fountain of eternal life\nIs found alone with Thee,\nAnd in the brightness of Thy light\nWe clearly light shall see.",
+    "From those that know Thee may Thy love\nAnd mercy ne’er depart,\nAnd may Thy justice still protect\nAnd bless the upright heart.",
+    "The workers of iniquity\nAre fallen utterly;\nThey shall not triumph in their pride,\nOr drive my soul from Thee."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A4 c2 | e4 c2 | (B3 A) c B | A4 |",
+        "alto": "C2 | C4 E2 | E4 E2 | (D3 C) E D | C4 |",
+        "tenor": "A,2 | A,4 A,2 | C4 A,2 | (G,3 A,) G,2 | A,4 |",
+        "bass": "A,,2 | A,,4 A,,2 | A,,4 A,,2 | E,4 E,2 | A,,4 |"
+      },
+      "underlay": "1.~Thy mer- cy and Thy truth, _ O _ Lord,",
+      "additionalUnderlay": [
+        "2.~Lord, Thou pre- serv- est man _ and _ beast;",
+        "3.~With the a- bun- dance of _ Thy _ house",
+        "4.~The foun- tain of e- ter- _ nal _ life",
+        "5.~From those that know Thee may _ Thy _ love",
+        "6.~The work- ers of in- iq- _ ui- _ ty"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A G | F4 A2 | (B2 A2) F2 | E4 |",
+        "alto": "E2 | D4 D2 | D4 D2 | C4 |",
+        "tenor": "A,2 | A,4 F,2 | F,4 A,2 | A,4 |",
+        "bass": "C,2 | D,4 D,2 | D,4 D,2 | A,,4 |"
+      },
+      "underlay": "Tran- _ scend the loft- _ y sky;",
+      "additionalUnderlay": [
+        "Since _ Thou art ev- _ er kind,",
+        "We _ shall be sat- _ is- fied,",
+        "Is _ found a- lone _ with Thee,",
+        "And _ mer- cy ne’er _ de- part,",
+        "Are _ fall- en ut- _ ter- ly;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 c2 | e4 c2 | (B c d2) c2 | B4 |",
+        "alto": "C2 | C4 E2 | E4 E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | A,4 A,2 | C4 A,2 | (G, A, B,2) A,2 | G,4 |",
+        "bass": "A,2 | A,4 A,2 | A,4 A,2 | E,4 E,2 | E,4 |"
+      },
+      "underlay": "Thy judg- ments are a might- _ _ y deep,",
+      "additionalUnderlay": [
+        "Be- neath the shad- ow of _ _ Thy wings",
+        "From riv- ers of un- fail- _ _ ing joy",
+        "And in the bright- ness of _ _ Thy light",
+        "And may Thy jus- tice still _ _ pro- tect",
+        "They shall not tri- umph in _ _ their pride,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c B | A4 A B | (c2 A2) B2 | A4 |]",
+        "alto": "E D | C4 C D | (E2 C2) D2 | C4 |]",
+        "tenor": "G,2 | A,4 A,2 | (A,2 E,2) E,2 | E,4 |]",
+        "bass": "E,2 | F,4 F,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "And _ as the _ moun- _ tains high.",
+      "additionalUnderlay": [
+        "We _ may a _ ref- _ uge find.",
+        "Our _ thirst shall _ be _ sup- plied.",
+        "We _ clear- ly _ light _ shall see.",
+        "And _ bless the _ up- _ right heart.",
+        "Or _ drive my _ soul _ from Thee."
+      ]
+    }
+  ]
+}

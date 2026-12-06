@@ -1,0 +1,122 @@
+{
+  "identifier": "77",
+  "title": "Commemoration and Praise",
+  "psalm": 30,
+  "tune": "Crucifix",
+  "composer": "Greek Melody",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 95,
+  "printPage": 68,
+  "scanLeaf": 73,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord, by Thee delivered,\nI Thee with songs extol;\nMy foes Thou hast not suffered\nTo glory o’er my fall.\nO Lord, my God, I sought Thee,\nAnd Thou didst heal and save;\nThou, Lord, from death didst ransom\nAnd keep me from the grave.",
+    "His holy Name remember,\nYe saints, Jehovah praise;\nHis anger lasts a moment,\nHis favor all our days;\nFor sorrow, like a pilgrim,\nMay tarry for a night,\nBut joy the heart will gladden\nWhen dawns the morning light.",
+    "In prosperous days I boasted,\nUnmoved I shall remain,\nFor, Lord, by Thy good favor\nMy cause Thou didst maintain.\nI soon was sorely troubled,\nFor Thou didst hide Thy face;\nI cried to Thee, Jehovah,\nI sought Jehovah’s grace.",
+    "What profit if I perish,\nIf life Thou dost not spare?\nShall dust repeat Thy praises,\nShall it Thy truth declare?\nO Lord, on me have mercy,\nAnd my petition hear;\nThat Thou mayst be my helper,\nIn mercy, Lord, appear.",
+    "My grief is turned to gladness,\nTo Thee my thanks I raise,\nWho hast removed my sorrow\nAnd girded me with praise;\nAnd now, no longer silent,\nMy heart Thy praise will sing;\nO Lord, my God, forever\nMy thanks to Thee I bring."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E F | G2 G2 G2 G2 | G4 E2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E4 B,2 |",
+        "tenor": "G, A, | B,2 B,2 B,2 B,2 | B,4 G,2 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | E,4 E,2 |"
+      },
+      "underlay": "1.~O _ Lord, by Thee de- liv- ered,",
+      "additionalUnderlay": [
+        "My _ foes Thou hast not suf- fered",
+        "2.~His _ ho- ly Name re- mem- ber,",
+        "His _ an- ger lasts a mo- ment,",
+        "3.~In _ pros- p’rous days I boast- ed,",
+        "For, _ Lord, by Thy good fa- vor",
+        "4.~What _ prof- it if I per- ish,",
+        "Shall _ dust re- peat Thy prais- es,",
+        "5.~My _ grief is turned to glad- ness,",
+        "Who _ hast re- moved my sor- row"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 F2 D2 D2 | E6 :|",
+        "alto": "C2 | C2 C2 B,2 B,2 | B,6 :|",
+        "tenor": "G,2 | A,2 A,2 F,2 F,2 | G,6 :|",
+        "bass": "C,2 | A,,2 A,,2 B,,2 B,,2 | E,6 :|"
+      },
+      "underlay": "I Thee with songs ex- tol;",
+      "additionalUnderlay": [
+        "To glo- ry o’er my fall.",
+        "Ye saints, Je- ho- vah praise;",
+        "His fa- vor all our days;",
+        "Un- moved I shall re- main,",
+        "My cause Thou didst main- tain.",
+        "If life Thou dost not spare?",
+        "Shall it Thy truth de- clare?",
+        "To Thee my thanks I raise,",
+        "And gird- ed me with praise;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e2 e2 d2 c2 | B4 G2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E4 E2 |",
+        "tenor": "G,2 | G,2 G,2 B,2 A,2 | G,4 B,2 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | E,4 E,2 |"
+      },
+      "underlay": "O Lord, my God, I sought Thee,",
+      "additionalUnderlay": [
+        "For sor- row, like a pil- grim,",
+        "I soon was sore- ly troub- led,",
+        "O Lord, on me have mer- cy,",
+        "And now, no lon- ger si- lent,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 B A G2 A G | F6 |",
+        "alto": "E2 | F2 G F E2 F E | D6 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | B,6 |",
+        "bass": "E,2 | B,,2 B,,2 B,,2 B,,2 | B,,6 |"
+      },
+      "underlay": "And Thou didst _ heal and _ save;",
+      "additionalUnderlay": [
+        "May tar- ry _ for a _ night,",
+        "For Thou didst _ hide Thy _ face;",
+        "And my pe- _ ti- tion _ hear;",
+        "My heart Thy _ praise will _ sing;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G A | B2 B2 B2 B2 | (c2 d2) e2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E4 E2 |",
+        "tenor": "B, A, | G,2 G,2 G,2 G,2 | (A,2 B,2) C2 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | A,,4 A,,2 |"
+      },
+      "underlay": "Thou, _ Lord, from death didst ran- _ som",
+      "additionalUnderlay": [
+        "But _ joy the heart will glad- _ den",
+        "I _ cried to Thee, Je- ho- _ vah,",
+        "That _ Thou mayst be my help- _ er,",
+        "O _ Lord, my God, for- ev- _ er"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 G2 F2 | E6 |]",
+        "alto": "E2 | E2 D2 E2 D2 | E6 |]",
+        "tenor": "A,2 | G,2 F,2 B,2 A,2 | G,6 |]",
+        "bass": "A,,2 | B,,2 B,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "And keep me from the grave.",
+      "additionalUnderlay": [
+        "When dawns the morn- ing light.",
+        "I sought Je- ho- vah’s grace.",
+        "In mer- cy, Lord, ap- pear.",
+        "My thanks to Thee I bring."
+      ]
+    }
+  ]
+}

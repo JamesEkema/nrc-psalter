@@ -1,0 +1,98 @@
+{
+  "identifier": "87",
+  "title": "God the Only Deliverer",
+  "psalm": 33,
+  "tune": "Westminster College",
+  "composer": "German Melody",
+  "meter": "2/4",
+  "key": "Eb",
+  "bpm": 111,
+  "printPage": 76,
+  "scanLeaf": 81,
+  "stanzasInScore": 3,
+  "verses": [
+    "Jehovah from His throne on high\nLooks down with clear and searching eye\nOn all that dwell below;\nAnd He that fashioned heart and mind\nLooks ever down on all mankind,\nThe works of men to know.",
+    "Not human strength or mighty hosts,\nNot charging steeds or war-like boasts\nCan save from overthrow;\nBut God will save from death and shame\nAll those who fear and trust His Name,\nAnd they no want shall know.",
+    "Our hope is on Jehovah stayed,\nIn Him our hearts are joyful made,\nOur help and shield is He;\nOur trust is in His holy Name,\nThy mercy, Lord, in faith we claim,\nAs we have hoped in Thee."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | E2 F2 | G2 E2 | G2 A2 | B4 |",
+        "alto": "B,4 | C2 D2 | E2 B,2 | E2 E2 | D4 |",
+        "tenor": "G,4 | G,2 B,2 | B,2 B,2 | B,2 E,2 | F,4 |",
+        "bass": "E,4 | C,2 B,,2 | E,2 G,2 | E,2 C,2 | B,,4 |"
+      },
+      "underlay": "1.~Je- ho- vah from His throne on high",
+      "additionalUnderlay": [
+        "2.~Not hu- man strength or might- y hosts,",
+        "3.~Our hope is on Je- ho- vah stayed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | A2 G2 | F2 E2 | G2 A2 | B4 |",
+        "alto": "E4 | E2 E2 | D2 E2 | B,2 E2 | D4 |",
+        "tenor": "G,4 | A,2 B,2 | A,2 B,2 | G,2 E,2 | F,4 |",
+        "bass": "E,4 | C,2 E,2 | F,2 G,2 | E,2 C,2 | B,,4 |"
+      },
+      "underlay": "Looks down with clear and search- ing eye",
+      "additionalUnderlay": [
+        "Not charg- ing steeds or war- like boasts",
+        "In Him our hearts are joy- ful made,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | B2 A2 | G2 E2 | (F4 | E4) |",
+        "alto": "E4 | D2 C2 | B,2 E2 | (E2 D2 | E4) |",
+        "tenor": "A,4 | F,2 E,2 | E,2 G,2 | (B,4 | G,4) |",
+        "bass": "A,,4 | B,,2 C,2 | E,2 C,2 | (B,,4 | E,4) |"
+      },
+      "underlay": "On all that dwell be- low; _",
+      "additionalUnderlay": [
+        "Can save from o- ver- throw; _",
+        "Our help and shield is He; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | e2 e2 | d2 B2 | c2 c2 | B4 |",
+        "alto": "G4 | G2 E2 | F2 F2 | G2 F2 | D4 |",
+        "tenor": "B,4 | B,2 B,2 | B,2 B,2 | B,2 =A,2 | B,4 |",
+        "bass": "E,4 | E,2 G,2 | B,2 D,2 | E,2 F,2 | B,4 |"
+      },
+      "underlay": "And He that fash- ioned heart and mind",
+      "additionalUnderlay": [
+        "But God will save from death and shame",
+        "Our trust is in His ho- ly Name,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | e2 e2 | d2 B2 | c2 c2 | B4 |",
+        "alto": "E4 | G2 E2 | F2 G2 | G2 F E | D4 |",
+        "tenor": "B,4 | B,2 B,2 | B,2 D2 | C B, =A,2 | B,4 |",
+        "bass": "G,4 | E,2 G,2 | B,2 G,2 | E,2 F,2 | B,,4 |"
+      },
+      "underlay": "Looks ev- er down on all man- kind,",
+      "additionalUnderlay": [
+        "All those who fear and trust His Name,",
+        "Thy mer- cy, Lord, in faith we claim,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | F2 G2 | A2 G2 | (F4 | E4) |]",
+        "alto": "C4 | D2 E2 | E2 E2 | (E2 D2 | E4) |]",
+        "tenor": "G,4 | B,2 B,2 | C2 B,2 | (B,4 | G,4) |]",
+        "bass": "C,4 | B,,2 E,2 | A,,2 E,2 | (B,,4 | E,4) |]"
+      },
+      "underlay": "The works of men to know. _",
+      "additionalUnderlay": [
+        "And they no want shall know. _",
+        "As we have hoped in Thee. _"
+      ]
+    }
+  ]
+}

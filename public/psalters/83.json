@@ -1,0 +1,124 @@
+{
+  "identifier": "83",
+  "title": "Sin and Forgiveness",
+  "psalm": 32,
+  "tune": "Rutherford",
+  "composer": "Arranged from Chrétien Urhan",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 94,
+  "printPage": 73,
+  "scanLeaf": 78,
+  "stanzasInScore": 3,
+  "verses": [
+    "How blest is he whose trespass\nHath freely been forgiven,\nWhose sin is wholly covered\nBefore the sight of heaven.\nBlest he to whom Jehovah\nImputeth not his sin,\nWho hath a guileless spirit,\nWhose heart is true within.",
+    "While I kept guilty silence\nMy strength was spent with grief,\nThy hand was heavy on me,\nMy soul found no relief;\nBut when I owned my trespass,\nMy sin hid not from Thee,\nWhen I confessed transgression,\nThen Thou forgavest me.",
+    "So let the godly seek Thee\nIn times when Thou art near;\nNo whelming floods shall reach them,\nNor cause their hearts to fear.\nIn Thee, O Lord, I hide me,\nThou savest me from ill,\nAnd songs of Thy salvation\nMy heart with rapture thrill."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | A2 A2 G3 G | F4 F2 |",
+        "alto": "F2 | F2 F2 E3 E | D4 D2 |",
+        "tenor": "C2 | C2 C2 B,3 B, | A,4 A,2 |",
+        "bass": "F,2 | F,2 F,2 C,3 C, | D,4 D,2 |"
+      },
+      "underlay": "1.~How blest is he whose tres- pass",
+      "additionalUnderlay": [
+        "2.~While I kept guilt- y si- lence",
+        "3.~So let the god- ly seek Thee"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B3 B A2 B2 | G6 |",
+        "alto": "F2 | F3 F F2 F2 | E6 |",
+        "tenor": "A,2 | D3 D C2 D2 | C6 |",
+        "bass": "D,2 | B,,3 B,, F,2 B,,2 | C,6 |"
+      },
+      "underlay": "Hath free- ly been for- given,",
+      "additionalUnderlay": [
+        "My strength was spent with grief,",
+        "In times when Thou art near;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c3 c B2 B2 | A4 G2 |",
+        "alto": "E2 | F3 F E2 E2 | F4 D2 |",
+        "tenor": "C2 | C3 C C2 C2 | C4 B,2 |",
+        "bass": "B,2 | A,3 A, G,2 G,2 | F,4 B,,2 |"
+      },
+      "underlay": "Whose sin is whol- ly cov- ered",
+      "additionalUnderlay": [
+        "Thy hand was heav- y on me,",
+        "No whelm- ing floods shall reach them,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 F2 E F G E | F6 |",
+        "alto": "D2 | C2 C2 C2 C2 | C6 |",
+        "tenor": "B,2 | A,2 A,2 G, A, B, G, | A,6 |",
+        "bass": "B,,2 | C,2 C,2 C,2 C,2 | F,6 |"
+      },
+      "underlay": "Be- fore the sight _ of _ heaven.",
+      "additionalUnderlay": [
+        "My soul found no _ re- _ lief;",
+        "Nor cause their hearts _ to _ fear."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F3 F F2 G2 | A4 A2 |",
+        "alto": "C2 | D3 D F2 E2 | F4 F2 |",
+        "tenor": "A,2 | D3 D _D2 D2 | C4 C2 |",
+        "bass": "F,2 | B,3 B, B,2 B,2 | F,4 F,2 |"
+      },
+      "underlay": "Blest he to whom Je- ho- vah",
+      "additionalUnderlay": [
+        "But when I owned my tres- pass,",
+        "In Thee, O Lord, I hide me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F3 F F2 G2 | A6 |",
+        "alto": "C2 | D3 D F2 E2 | F6 |",
+        "tenor": "A,2 | D3 D _D2 D2 | C6 |",
+        "bass": "F,2 | B,3 B, B,2 B,2 | F,6 |"
+      },
+      "underlay": "Im- put- eth not his sin,",
+      "additionalUnderlay": [
+        "My sin hid not from Thee,",
+        "Thou sav- est me from ill,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A B | c2 c2 d3 c | c4 B2 |",
+        "alto": "F E | F2 F2 F3 F | F4 E2 |",
+        "tenor": "C2 | C2 C2 B,3 C | C4 C2 |",
+        "bass": "F, G, | A,2 A,2 B,3 A, | A,4 G,2 |"
+      },
+      "underlay": "Who _ hath a guile- less spir- it,",
+      "additionalUnderlay": [
+        "When _ I con- fessed trans- gres- sion,",
+        "And _ songs of Thy sal- va- tion"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 A2 G3 F | F6 |]",
+        "alto": "E2 | F2 F2 E3 C | C6 |]",
+        "tenor": "C2 | C2 C2 B,3 A, | A,6 |]",
+        "bass": "G,2 | F,2 F,2 C,3 [F,F,,] | [F,F,,]6 |]"
+      },
+      "underlay": "Whose heart is true with- in.",
+      "additionalUnderlay": [
+        "Then Thou for- gav- est me.",
+        "My heart with rap- ture thrill."
+      ]
+    }
+  ]
+}
