@@ -1,0 +1,98 @@
+{
+  "identifier": "95",
+  "title": "An Answer to Distrust",
+  "psalm": 37,
+  "tune": "Josephine",
+  "composer": "Ernest R. Kroeger",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 140,
+  "printPage": 83,
+  "scanLeaf": 88,
+  "stanzasInScore": 3,
+  "verses": [
+    "Fret not thyself, nor envious be,\nWhen wicked workers thou shalt see,\nWho prosper in their way;\nFor like the grass they perish soon,\nAnd, like the herb cut down at noon,\nThey wither in a day.",
+    "Trust in the Lord and still do well,\nWithin the land securely dwell,\nFeed on His faithfulness;\nDelight thee also in the Lord,\nAnd to thy heart He will accord\nThe good it would possess.",
+    "Yea, to the Lord thy way is known;\nConfide in Him Who on the throne\nAbides in power divine;\nThy righteousness He shall display;\nResplendent as the light of day,\nIt shall unclouded shine."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 | G6 G2 F2 E2 | B3 A A4 |",
+        "alto": "E4 | E6 E2 D2 E2 | E3 E E4 |",
+        "tenor": "B,4 | B,6 B,2 A,2 G,2 | C3 C C4 |",
+        "bass": "E,4 | E,6 E,2 E,2 E,2 | F,3 F, F,4 |"
+      },
+      "underlay": "1.~Fret not thy- self, nor en- vious be,",
+      "additionalUnderlay": [
+        "2.~Trust in the Lord and still do well,",
+        "3.~Yea, to the Lord thy way is known;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | A6 A2 G2 F2 | c3 B B4 |",
+        "alto": "E4 | D6 D2 D2 D2 | ^F3 G G4 |",
+        "tenor": "C4 | B,6 C2 B,2 A,2 | =A,3 B, B,4 |",
+        "bass": "F,4 | B,,6 B,,2 B,,2 B,,2 | E,3 E, E,4 |"
+      },
+      "underlay": "When wick- ed work- ers thou shalt see,",
+      "additionalUnderlay": [
+        "With- in the land se- cure- ly dwell,",
+        "Con- fide in Him Who on the throne"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | d2 B2 d4 c4 | B6 z2 |",
+        "alto": "(G2 _G2) | F2 D2 F4 E4 | D6 z2 |",
+        "tenor": "B,4 | B,2 B,2 =A,4 A,4 | B,6 z2 |",
+        "bass": "C,4 | F,2 F,2 F,4 F,4 | B,,6 z2 |"
+      },
+      "underlay": "Who pros- per in their way;",
+      "additionalUnderlay": [
+        "Feed on His faith- ful- ness;",
+        "A- bides in power di- vine;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | B6 B2 c2 G2 | B3 A A4 |",
+        "alto": "F4 | F6 F2 =E2 E2 | G3 F F4 |",
+        "tenor": "D4 | _D6 D2 C2 C2 | C3 C C4 |",
+        "bass": "B,4 | G,6 G,2 C,2 C,2 | F,3 F, F,4 |"
+      },
+      "underlay": "For like the grass they per- ish soon,",
+      "additionalUnderlay": [
+        "De- light thee al- so in the Lord,",
+        "Thy right- eous- ness He shall dis- play;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | A6 A2 B2 F2 | A3 G G4 |",
+        "alto": "E4 | D6 D2 D2 D2 | F3 E E4 |",
+        "tenor": "_C4 | B,6 B,2 B,2 B,2 | B,3 B, B,4 |",
+        "bass": "F,4 | F,6 F,2 B,,2 B,,2 | E,3 E, E,4 |"
+      },
+      "underlay": "And, like the herb cut down at noon,",
+      "additionalUnderlay": [
+        "And to thy heart He will ac- cord",
+        "Re- splen- dent as the light of day,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 F2 E4 D4 | E8 |]",
+        "alto": "_D4 | C2 _C2 B,4 B,4 | B,8 |]",
+        "tenor": "B,4 | A,2 A,2 G,4 (F,2 A,2) | G,8 |]",
+        "bass": "=E,4 | F,2 A,,2 B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "They with- er in a day.",
+      "additionalUnderlay": [
+        "The good it would pos- sess.",
+        "It shall un- cloud- ed shine."
+      ]
+    }
+  ]
+}

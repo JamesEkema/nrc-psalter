@@ -1,0 +1,145 @@
+{
+  "identifier": "92",
+  "title": "God Our Advocate and Judge",
+  "psalm": 35,
+  "tune": "Catherine",
+  "composer": "E. M. Clark",
+  "meter": "3/2",
+  "key": "Bb",
+  "bpm": 132,
+  "printPage": 80,
+  "scanLeaf": 85,
+  "stanzasInScore": 5,
+  "verses": [
+    "Be Thou my helper in the strife,\nO Lord, my strong defender be;\nThy mighty shield protect my life,\nThy spear confront the enemy.\nAmid the conflict, O my Lord,\nThy precious promise let me hear,\nThe faithful, reassuring word:\nI am thy Saviour, do not fear.",
+    "Ashamed, confounded let them be\nWho seek my ruin and disgrace;\nO let Thy angel fight for me,\nAnd drive my foes before his face.\nWithout a cause my life they sought,\nWithout a cause their plots they laid;\nThemselves within their snares be caught,\nAnd be my crafty foes dismayed.",
+    "My soul is joyful in the Lord,\nIn His salvation I rejoice;\nTo Him my heart will praise accord\nAnd bless His Name with thankful voice.\nFor who, O Lord, is like to Thee,\nDefender of the poor and meek?\nThe needy Thy salvation see\nWhen mighty foes their ruin seek.",
+    "Unrighteous witnesses have stood\nAnd told of crimes beyond belief;\nReturning evil for my good,\nThey overwhelm my soul with grief.\nWhen in affliction they were sad,\nI wept and made their grief my own;\nBut in my trouble they are glad\nAnd strive that I may be o’erthrown.",
+    "O Lord, how long wilt Thou delay?\nMy soul for Thy salvation waits;\nMy thankfulness I will display\nAmid the crowds that throng Thy gates.\nLet not my enemies rejoice\nAnd wrongfully exult o’er me;\nThey speak not peace, but lift their voice\nTo trouble those that peaceful be.",
+    "My foes with joy my woes survey,\nBut Thou, O Lord, hast seen it all;\nO be no longer far away,\nNor silent when on Thee I call.\nO haste to my deliverance now,\nO Lord, my righteous cause maintain;\nMy Lord and God alone art Thou;\nAwake, and make Thy justice plain.",
+    "O Lord my God, I look to Thee,\nBe Thou my righteous Judge, I pray;\nLet not my foes exult o’er me\nAnd laugh with joy at my dismay.\nWith shame and trouble those requite\nWho would my righteous cause destroy;\nBut those who in the good delight,\nLet them be glad and shout for joy.",
+    "Yea, let the Lord be magnified,\nBecause Thy servants Thou dost bless;\nAnd I, from morn till eventide,\nWill daily praise Thy righteousness.\nMy soul is joyful in the Lord,\nIn His salvation I rejoice;\nTo Him my heart will praise accord\nAnd bless His Name with thankful voice."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 | F6 F2 G2 F2 | B6 |",
+        "alto": "D2 D2 D2 | D6 D2 E2 D2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,6 B,2 B,2 B,2 | F,6 |",
+        "bass": "B,,2 B,,2 B,,2 | B,,6 B,,2 B,,2 B,,2 | B,,6 |"
+      },
+      "underlay": "1.~Be Thou my help- er in the strife,",
+      "additionalUnderlay": [
+        "2.~A- shamed, con- found- ed let them be",
+        "3.~My soul is joy- ful in the Lord,",
+        "4.~Un- right- eous wit- ness- es have stood",
+        "5.~O Lord, how long wilt Thou de- lay?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A2 B2 | c6 c2 B2 c2 | d6 |",
+        "alto": "F2 F2 F2 | F6 F2 F2 F2 | F6 |",
+        "tenor": "D2 C2 D2 | E6 A,2 B,2 A,2 | B,6 |",
+        "bass": "F,2 F,2 F,2 | F,6 E,2 D,2 C,2 | B,,6 |"
+      },
+      "underlay": "O Lord, my strong de- fend- er be;",
+      "additionalUnderlay": [
+        "Who seek my ru- in and dis- grace;",
+        "In His sal- va- tion I re- joice;",
+        "And told of crimes be- yond be- lief;",
+        "My soul for Thy sal- va- tion waits;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 | B6 B2 B2 B2 | G6 |",
+        "alto": "F2 F2 F2 | D6 D2 E2 F2 | E6 |",
+        "tenor": "B,2 B,2 B,2 | B,6 B,2 B,2 B,2 | B,6 |",
+        "bass": "B,,2 B,,2 B,,2 | B,,6 B,,2 C,2 D,2 | E,6 |"
+      },
+      "underlay": "Thy might- y shield pro- tect my life,",
+      "additionalUnderlay": [
+        "O let Thy an- gel fight for me,",
+        "To Him my heart will praise ac- cord",
+        "Re- turn- ing e- vil for my good,",
+        "My thank- ful- ness I will dis- play"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 F2 F2 | F6 F2 G2 A2 | B6 |",
+        "alto": "E2 F2 D2 | C6 F2 E2 E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | A,6 B,2 B,2 F,2 | F,6 |",
+        "bass": "E,2 D,2 B,,2 | F,6 D,2 E,2 F,2 | B,,6 |"
+      },
+      "underlay": "Thy spear con- front the en- e- my.",
+      "additionalUnderlay": [
+        "And drive my foes be- fore his face.",
+        "And bless His Name with thank- ful voice.",
+        "They o- ver- whelm my soul with grief.",
+        "A- mid the crowds that throng Thy gates."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 | A6 F2 F2 F2 | B6 |",
+        "alto": "C2 C2 C2 | E6 E2 E2 E2 | D6 |",
+        "tenor": "A,2 A,2 A,2 | C6 A,2 A,2 A,2 | B,6 |",
+        "bass": "F,2 F,2 F,2 | F,6 F,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "A- mid the con- flict, O my Lord,",
+      "additionalUnderlay": [
+        "With- out a cause my life they sought,",
+        "For who, O Lord, is like to Thee,",
+        "When in af- flic- tion they were sad,",
+        "Let not my en- e- mies re- joice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A2 B2 | c6 F2 G2 A2 | B6 |",
+        "alto": "D2 C2 D2 | E6 F2 E2 E2 | D6 |",
+        "tenor": "F,2 F,2 F,2 | A,6 A,2 B,2 F,2 | F,6 |",
+        "bass": "F,2 F,2 F,2 | F,6 F,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "Thy pre- cious prom- ise let me hear,",
+      "additionalUnderlay": [
+        "With- out a cause their plots they laid;",
+        "De- fend- er of the poor and meek?",
+        "I wept and made their grief my own;",
+        "And wrong- ful- ly ex- ult o’er me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 | B6 B2 B2 B2 | G6 |",
+        "alto": "F2 F2 F2 | D6 D2 E2 F2 | E6 |",
+        "tenor": "B,2 B,2 B,2 | B,6 B,2 B,2 B,2 | B,6 |",
+        "bass": "B,,2 B,,2 B,,2 | B,,6 B,,2 C,2 D,2 | E,6 |"
+      },
+      "underlay": "The faith- ful, re- as- sur- ing word:",
+      "additionalUnderlay": [
+        "Them- selves with- in their snares be caught,",
+        "The need- y Thy sal- va- tion see",
+        "But in my troub- le they are glad",
+        "They speak not peace, but lift their voice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A2 G2 | F2 B2 c4 A4 | B6 |]",
+        "alto": "G2 F2 E2 | F2 D2 E4 E4 | D6 |]",
+        "tenor": "B,2 B,2 B,2 | B,2 B,2 G,4 F,4 | F,6 |]",
+        "bass": "E,2 E,2 E,2 | D,2 B,,2 E,4 F,4 | B,,6 |]"
+      },
+      "underlay": "I am thy Sav- iour, do not fear.",
+      "additionalUnderlay": [
+        "And be my craft- y foes dis- mayed.",
+        "When might- y foes their ru- in seek.",
+        "And strive that I may be o’er- thrown.",
+        "To troub- le those that peace- ful be."
+      ]
+    }
+  ]
+}

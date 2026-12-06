@@ -1,0 +1,93 @@
+{
+  "identifier": "98",
+  "title": "The Rewards of the Righteous",
+  "psalm": 37,
+  "tune": "Lonsdale",
+  "composer": "Arthur H. D. Troyte",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 95,
+  "printPage": 85,
+  "scanLeaf": 90,
+  "stanzasInScore": 2,
+  "verses": [
+    "The good man’s steps are led aright,\nHis way is pleasing in God’s sight,\nEstablished it shall stand;\nHe shall not perish though he fall,\nThe mighty Lord who rules o’er all\nUpholds him with His hand.",
+    "Though I am old who young have been,\nNo saint have I forsaken seen,\nNor yet his home in need;\nHe ever lends in gracious ways,\nHis life true charity displays,\nHis sons are blest indeed.",
+    "Depart from evil, do thou well,\nAnd evermore securely dwell;\nJehovah loves the right.\nHis faithfulness His saints have proved,\nForever they shall stand unmoved,\nBut sinners God will smite.",
+    "The righteous, through His favoring hand,\nShall yet inherit all the land\nAnd dwell therein for aye;\nHe talks of wisdom and of right,\nIn God’s pure law is his delight,\nHis steps go not astray."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 A2 B2 G2 | c2 B2 A2 |",
+        "alto": "D2 | E2 F2 G2 G2 | G2 G2 F2 |",
+        "tenor": "B,2 | B,2 D2 D2 E2 | E2 D2 D2 |",
+        "bass": "G,2 | E,2 D,2 G,2 E,2 | C,2 G,2 D,2 |"
+      },
+      "underlay": "1.~The good man’s steps are led a- right,",
+      "additionalUnderlay": [
+        "2.~Though I am old who young have been,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 d2 c2 B2 | A2 G2 F2 |",
+        "alto": "F2 | G2 A2 G2 F2 | E2 B, ^C D2 |",
+        "tenor": "D2 | D2 D2 E2 B,2 | C2 G,2 A,2 |",
+        "bass": "D,2 | G,2 F,2 E,2 D,2 | C,2 E,2 D,2 |"
+      },
+      "underlay": "His way is pleas- ing in God’s sight,",
+      "additionalUnderlay": [
+        "No saint have I for- sak- en seen,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 G2 G2 F2 | G6 |",
+        "alto": "D2 | E2 E2 D2 D2 | D6 |",
+        "tenor": "B,2 | B,2 C2 B,2 A, C | B,6 |",
+        "bass": "G,2 | E,2 C,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "Es- tab- lished it shall stand;",
+      "additionalUnderlay": [
+        "Nor yet his home in need;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 A2 B2 G2 | c2 B2 A2 ||",
+        "alto": "D2 | E2 F2 G2 G2 | G2 G2 F2 ||",
+        "tenor": "B,2 | B,2 D2 D2 E2 | E2 D2 D2 ||",
+        "bass": "G,2 | E,2 D,2 G,2 E,2 | C,2 G,2 D,2 ||"
+      },
+      "underlay": "He shall not per- ish though he fall,",
+      "additionalUnderlay": [
+        "He ev- er lends in gra- cious ways,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 d2 c2 B2 | A2 G2 F2 ||",
+        "alto": "F2 | G2 A2 G2 F2 | E2 B, ^C D2 ||",
+        "tenor": "D2 | D2 D2 E2 B,2 | C2 G,2 A,2 ||",
+        "bass": "D,2 | G,2 F,2 E,2 D,2 | C,2 E,2 D,2 ||"
+      },
+      "underlay": "The might- y Lord who rules o’er all",
+      "additionalUnderlay": [
+        "His life true char- i- ty dis- plays,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 G2 G2 F2 | G6 |]",
+        "alto": "D2 | E2 E2 D2 D2 | D6 |]",
+        "tenor": "B,2 | B,2 C2 B,2 A, C | B,6 |]",
+        "bass": "G,2 | E,2 C,2 D,2 D,2 | G,6 |]"
+      },
+      "underlay": "Up- holds him with His hand.",
+      "additionalUnderlay": [
+        "His sons are blest in- deed."
+      ]
+    }
+  ]
+}

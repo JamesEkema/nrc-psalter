@@ -1,0 +1,124 @@
+{
+  "identifier": "82",
+  "title": "Security in God",
+  "psalm": 31,
+  "tune": "Lebanon",
+  "composer": "John Zundel",
+  "meter": "6/8",
+  "key": "F",
+  "bpm": 78,
+  "printPage": 72,
+  "scanLeaf": 77,
+  "stanzasInScore": 3,
+  "verses": [
+    "Defend me, Lord, from shame,\nFor still I trust in Thee;\nSince just and righteous is Thy Name,\nFrom trouble set me free.\nO Lord, in mercy hear,\nDeliver me with speed;\nBe my defense and refuge near,\nMy help in time of need.",
+    "Thee for my rock I take,\nMy fortress and my stay;\nO lead me for Thy own Name’s sake\nAnd guide me in Thy way.\nLord, Thou dost strength impart;\nThen free me from the snare\nWhich foes for me, with wicked art,\nDid secretly prepare.",
+    "My spirit unto Thee\nI trustfully commend;\nJehovah, God of truth, to me\nThou didst redemption send.\nI hate the false and vain,\nMy trust is in the Lord,\nAnd still my heart in joyous strain\nThy mercy will record."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C | F2 F F E F | G3- G2 |",
+        "alto": "C | C2 C C2 F | E3- E2 |",
+        "tenor": "A, | A,2 A, A,2 A, | C3- C2 |",
+        "bass": "F, | F,2 F, F,2 F, | C,3- C,2 |"
+      },
+      "underlay": "1.~De- fend me, Lord, _ from shame, _",
+      "additionalUnderlay": [
+        "2.~Thee for my rock _ I take, _",
+        "3.~My spir- it un- _ to Thee _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | G2 G G F G | A3- A2 |",
+        "alto": "C | E2 E E D E | F3- F2 |",
+        "tenor": "C | C2 C C2 C | C3- C2 |",
+        "bass": "C, | C,2 C, C,2 C, | F,3- F,2 |"
+      },
+      "underlay": "For still I trust _ in Thee; _",
+      "additionalUnderlay": [
+        "My for- tress and _ my stay; _",
+        "I trust- ful- ly _ com- mend; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | A2 A A2 A | A B c c2 |",
+        "alto": "C | F2 F F2 F | F G A A2 |",
+        "tenor": "A, | C2 C C2 C | C2 C C2 |",
+        "bass": "F, | F,2 F, F,2 F, | F,2 F, F,2 |"
+      },
+      "underlay": "Since just and right- eous is _ Thy Name,",
+      "additionalUnderlay": [
+        "O lead me for Thy own _ Name’s sake",
+        "Je- ho- vah, God of truth, _ to me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | A2 A A2 G | F3- F2 |",
+        "alto": "G | F2 F E2 E | F3- F2 |",
+        "tenor": "D | C2 C C2 B, | A,3- A,2 |",
+        "bass": "B,, | C,2 C, C,2 C, | F,3- F,2 |"
+      },
+      "underlay": "From troub- le set me free. _",
+      "additionalUnderlay": [
+        "And guide me in Thy way. _",
+        "Thou didst re- demp- tion send. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | G2 G G F G | A3- A2 |",
+        "alto": "C | E2 E E D E | F3- F2 |",
+        "tenor": "C | C2 C C2 C | C3- C2 |",
+        "bass": "C, | C,2 C, C,2 C, | C,3- C,2 |"
+      },
+      "underlay": "O Lord, in mer- _ cy hear, _",
+      "additionalUnderlay": [
+        "Lord, Thou dost strength _ im- part; _",
+        "I hate the false _ and vain, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | A2 A A G A | B3- B2 |",
+        "alto": "C | F2 F F E F | E3- E2 |",
+        "tenor": "C | C2 C C B, A, | G,3- G,2 |",
+        "bass": "C, | C,2 C, C,2 C, | C,3- C,2 |"
+      },
+      "underlay": "De- liv- er me _ with speed; _",
+      "additionalUnderlay": [
+        "Then free me from _ the snare _",
+        "My trust is in _ the Lord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C | A2 A A2 A | A B c c2 |",
+        "alto": "C | F2 F F2 F | F G A A2 |",
+        "tenor": "A, | C2 C C2 C | C2 C C2 |",
+        "bass": "F, | F,2 F, F,2 F, | F,2 F, F,2 |"
+      },
+      "underlay": "Be my de- fense and ref- _ uge near,",
+      "additionalUnderlay": [
+        "Which foes for me, with wick- _ ed art,",
+        "And still my heart in joy- _ ous strain"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | A2 A A2 G | F3- F2 |]",
+        "alto": "G | F2 F E2 E | F3- F2 |]",
+        "tenor": "D | C2 C C2 B, | A,3- A,2 |]",
+        "bass": "B,, | C,2 C, C,2 C, | F,3- F,2 |]"
+      },
+      "underlay": "My help in time of need. _",
+      "additionalUnderlay": [
+        "Did se- cret- ly pre- pare. _",
+        "Thy mer- cy will re- cord. _"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "identifier": "79",
+  "title": "Thoughts on God’s Loving-Kindness",
+  "psalm": 30,
+  "tune": "Clarksville",
+  "composer": "William B. Bradbury",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 99,
+  "printPage": 69,
+  "scanLeaf": 74,
+  "stanzasInScore": 3,
+  "verses": [
+    "My God, it was Thy grace\nThat did my strength supply;\nWhen Thou didst hide Thy face,\nSore troubled then was I.\nTo Thee I cried, O Lord; to Thee\nI made my supplicating plea.",
+    "What profit can it bring\nIf life Thou dost not spare?\nShall dust Thy praises sing,\nShall it Thy truth declare?\nJehovah hear, in mercy hear,\nMy Helper, Saviour, now appear.",
+    "With grief to gladness turned,\nWith sorrow changed to joy,\nThy praises I have learned,\nAnd songs my lips employ;\nSo shall my tongue through life adore\nAnd praise Thy Name for evermore."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B3 A G2 A2 | B4 |",
+        "alto": "G2 | G3 F E2 F2 | G4 |",
+        "tenor": "B,2 | B,3 B, B,2 B,2 | (B,2 E2) |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | E,4 |"
+      },
+      "underlay": "1.~My God, it was Thy grace",
+      "additionalUnderlay": [
+        "When Thou didst hide Thy face,",
+        "2.~What prof- it can it bring",
+        "Shall dust Thy prais- es sing,",
+        "3.~With grief to glad- ness turned,",
+        "Thy prais- es I have learned,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | B2 A G F2 G A | G6 :|",
+        "alto": "A4 | G2 F E D2 E F | E6 :|",
+        "tenor": "E4 | E2 B,2 B,2 B,2 | B,6 :|",
+        "bass": "A,,4 | B,,2 B,,2 B,,2 B,,2 | E,6 :|"
+      },
+      "underlay": "That did my _ strength sup- _ ply;",
+      "additionalUnderlay": [
+        "Sore troub- led _ then was _ I.",
+        "If life Thou _ dost not _ spare?",
+        "Shall it Thy _ truth de- _ clare?",
+        "With sor- row _ changed to _ joy,",
+        "And songs my _ lips em- _ ploy;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c3 d e2 d c | B2 A G F2 |",
+        "alto": "G2 | A3 B c2 B A | G2 F E D2 |",
+        "tenor": "E2 | E3 E E2 E2 | E2 B,2 B,2 |",
+        "bass": "E,2 | A,3 A, A,2 A,,2 | E,2 E,2 B,,2 |"
+      },
+      "underlay": "To Thee I cried, O _ Lord; to _ Thee",
+      "additionalUnderlay": [
+        "Je- ho- vah hear, in _ mer- cy _ hear,",
+        "So shall my tongue through _ life a- _ dore"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B6 c2 | B2 G2 F2 A2 | G6 |]",
+        "alto": "F2 | G2 F2 E2 A2 | G2 E2 D2 F2 | E6 |]",
+        "tenor": "D2 | E2 D2 E2 E2 | (E2 B,4) B,2 | B,6 |]",
+        "bass": "B,,2 | E,2 F,2 G,2 A,2 | B,4 B,,4 | E,6 |]"
+      },
+      "underlay": "I made my sup- pli- cat- ing plea.",
+      "additionalUnderlay": [
+        "My Help- er, Sav- iour, now ap- pear.",
+        "And praise Thy Name for ev- er- more."
+      ]
+    }
+  ]
+}

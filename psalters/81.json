@@ -1,0 +1,119 @@
+{
+  "identifier": "81",
+  "title": "The Riches of God’s Goodness",
+  "psalm": 31,
+  "tune": "Ariel",
+  "composer": "Arranged from Mozart",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 78,
+  "printPage": 71,
+  "scanLeaf": 76,
+  "stanzasInScore": 4,
+  "verses": [
+    "How great the goodness kept in store\nFor those who fear Thee and adore\nIn meek humility.\nHow great the deeds with mercy fraught\nWhich openly Thy hand hath wrought\nFor those who trust in Thee.\nFor those who trust in Thee.",
+    "Secured by Thy unfailing grace,\nIn Thee they find a hiding-place\nWhen foes their plots devise;\nA sure retreat Thou wilt prepare,\nAnd keep them safely sheltered there,\nWhen strife of tongues shall rise.\nWhen strife of tongues shall rise.",
+    "Blest be the Lord, for He hath showed,\nWhile giving me a safe abode,\nHis love beyond compare;\nAlthough His face He seemed to hide,\nHe ever heard me when I cried,\nAnd made my wants His care.\nAnd made my wants His care.",
+    "Ye saints, Jehovah love and serve,\nFor He the faithful will preserve,\nAnd shield from men of pride;\nBe strong and let your hearts be brave,\nAll ye that wait for Him to save,\nIn God the Lord confide.\nIn God the Lord confide."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B2 G2 G2 | (G2 E2) E2 | (E2 D2) E G | (G2 F2) |",
+        "alto": "G2 | (G2 E2) E2 | (E2 B,2) B,2 | B,4 B, E | (E2 D2) |",
+        "tenor": "E2 | (E2 B,2) B,2 | (B,2 G,2) B,2 | A,4 G, B, | B,4 |",
+        "bass": "E,2 | E,4 E,2 | E,4 G,2 | F,4 E,2 | B,,4 |"
+      },
+      "underlay": "1.~How great _ the good- _ ness kept _ in _ store _",
+      "additionalUnderlay": [
+        "2.~Se- cured _ by Thy _ un- fail- _ ing _ grace, _",
+        "3.~Blest be _ the Lord, _ for He _ hath _ showed, _",
+        "4.~Ye saints, _ Je- ho- _ vah love _ and _ serve, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G3/2 A1/2 B B c d | e4 |",
+        "alto": "D2 | E3/2 F1/2 G E E A | G4 |",
+        "tenor": "B,2 | B,3/2 B,1/2 B, E E B, | B,4 |",
+        "bass": "B,,2 | E,3/2 E,1/2 E, G, A, F, | E,4 |"
+      },
+      "underlay": "For those who fear Thee and a- dore",
+      "additionalUnderlay": [
+        "In Thee they find a hid- ing- place",
+        "While giv- ing me a safe a- bode,",
+        "For He the faith- ful will pre- serve,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d f | f e d2 c2 | B4 |",
+        "alto": "F2 | F F F2 E2 | D4 |",
+        "tenor": "B, D | D C B,2 =A,2 | B,4 |",
+        "bass": "B,,2 | F, F, F,2 F,2 | B,,4 |"
+      },
+      "underlay": "In _ meek hu- mil- i- ty.",
+      "additionalUnderlay": [
+        "When _ foes their plots de- vise;",
+        "His _ love be- yond com- pare;",
+        "And _ shield from men of pride;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3/2 A1/2 | B3/2 e1/2 e2 B2 | c3/2 c1/2 B2 |",
+        "alto": "E3/2 F1/2 | G3/2 G1/2 G2 G2 | A3/2 A1/2 G2 |",
+        "tenor": "B,2 | B,3/2 B,1/2 B,2 E2 | E3/2 E1/2 E2 |",
+        "bass": "E,2 | E,3/2 E,1/2 E,2 E,2 | A,3/2 A,1/2 E,2 |"
+      },
+      "underlay": "How _ great the deeds with mer- cy fraught",
+      "additionalUnderlay": [
+        "A _ sure re- treat Thou wilt pre- pare,",
+        "Al- _ though His face He seemed to hide,",
+        "Be _ strong and let your hearts be brave,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3/2 A1/2 | B3/2 e1/2 e2 B2 | c3/2 c1/2 B2 |",
+        "alto": "E3/2 F1/2 | G3/2 G1/2 G2 G2 | A3/2 A1/2 G2 |",
+        "tenor": "B,2 | B,3/2 B,1/2 B,2 E2 | E3/2 E1/2 E2 |",
+        "bass": "E,2 | E,3/2 E,1/2 E,2 E,2 | A,3/2 A,1/2 E,2 |"
+      },
+      "underlay": "Which _ o- pen- ly Thy hand hath wrought",
+      "additionalUnderlay": [
+        "And _ keep them safe- ly shel- tered there,",
+        "He _ ev- er heard me when I cried,",
+        "All _ ye that wait for Him to save,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G F | E3 E E E | F3 |",
+        "alto": "z2 | z6 | z3 |",
+        "tenor": "E B, | G,3 G, G, G, | B,3 |",
+        "bass": "z2 | z6 | z3 |"
+      },
+      "underlay": "For _ those who trust in Thee.",
+      "additionalUnderlay": [
+        "When _ strife of tongues shall rise.",
+        "And _ made my wants His care.",
+        "In _ God the Lord con- fide."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F F F | G4 F2 | E4 |]",
+        "alto": "D D D | E4 D2 | E4 |]",
+        "tenor": "B, B, B, | B,4 A,2 | G,4 |]",
+        "bass": "B,, B,, B,, | E, G, B,2 B,,2 | E,4 |]"
+      },
+      "underlay": "For those who trust in Thee.",
+      "additionalUnderlay": [
+        "When strife of tongues shall rise.",
+        "And made my wants His care.",
+        "In God the Lord con- fide."
+      ]
+    }
+  ]
+}

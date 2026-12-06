@@ -1,0 +1,115 @@
+{
+  "identifier": "84",
+  "title": "Gracious Guidance",
+  "psalm": 32,
+  "tune": "Modena",
+  "composer": "Isaac B. Woodbury",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 103,
+  "printPage": 74,
+  "scanLeaf": 79,
+  "stanzasInScore": 2,
+  "verses": [
+    "I graciously will teach thee\nThe way that thou shalt go,\nAnd with My eye upon thee\nMy counsel make thee know.\nBut be ye not unruly,\nOr slow to understand,\nBe not perverse, but willing\nTo heed My wise command.",
+    "The sorrows of the wicked\nIn number shall abound,\nBut those that trust Jehovah,\nHis mercy shall surround;\nThen in the Lord be joyful,\nIn song lift up your voice;\nBe glad in God, ye righteous,\nRejoice, ye saints, rejoice."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 e2 e2 c2 | c4 A2 |",
+        "alto": "E2 | E2 G2 G2 G2 | A4 F2 |",
+        "tenor": "C2 | C2 C2 C2 C2 | C4 C2 |",
+        "bass": "C,2 | C,2 C,2 C,2 E,2 | F,4 F,2 |"
+      },
+      "underlay": "1.~I gra- cious- ly will teach thee",
+      "additionalUnderlay": [
+        "2.~The sor- rows of the wick- ed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 e2 e2 c2 | d6 |",
+        "alto": "F2 | G2 G2 G2 G2 | G6 |",
+        "tenor": "C2 | C2 C2 C2 C2 | B,6 |",
+        "bass": "F,2 | E,2 C,2 C,2 E,2 | G,6 |"
+      },
+      "underlay": "The way that thou shalt go,",
+      "additionalUnderlay": [
+        "In num- ber shall a- bound,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 e2 e2 c2 | c4 A2 |",
+        "alto": "E2 | E2 G2 G2 G2 | A4 F2 |",
+        "tenor": "C2 | C2 C2 C2 C2 | C4 C2 |",
+        "bass": "C,2 | C,2 C,2 C,2 E,2 | F,4 F,2 |"
+      },
+      "underlay": "And with My eye up- on thee",
+      "additionalUnderlay": [
+        "But those that trust Je- ho- vah,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 c2 e2 d2 | c6 |",
+        "alto": "F2 | G2 E2 G2 F2 | E6 |",
+        "tenor": "C2 | C2 C2 C2 B,2 | C6 |",
+        "bass": "F,2 | E,2 C,2 G,2 G,2 | C,6 |"
+      },
+      "underlay": "My coun- sel make thee know.",
+      "additionalUnderlay": [
+        "His mer- cy shall sur- round;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 A2 G2 | G4 E2 |",
+        "alto": "E2 | E2 D2 F2 E2 | E4 C2 |",
+        "tenor": "C2 | C2 G,2 G,2 G,2 | G,4 G,2 |",
+        "bass": "C,2 | C,2 C,2 C,2 C,2 | C,4 C,2 |"
+      },
+      "underlay": "But be ye not un- ru- ly,",
+      "additionalUnderlay": [
+        "Then in the Lord be joy- ful,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 A2 G2 | G6 |",
+        "alto": "E2 | E2 D2 F2 E2 | E6 |",
+        "tenor": "C2 | C2 G,2 G,2 G,2 | G,6 |",
+        "bass": "C,2 | C,2 C,2 C,2 C,2 | C,6 |"
+      },
+      "underlay": "Or slow to un- der- stand,",
+      "additionalUnderlay": [
+        "In song lift up your voice;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 e2 e2 c2 | c4 A2 |",
+        "alto": "E2 | E2 G2 G2 G2 | A4 F2 |",
+        "tenor": "C2 | C2 C2 C2 C2 | C4 C2 |",
+        "bass": "C,2 | C,2 C,2 C,2 E,2 | F,4 F,2 |"
+      },
+      "underlay": "Be not per- verse, but will- ing",
+      "additionalUnderlay": [
+        "Be glad in God, ye right- eous,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 c2 e2 d2 | c6 |]",
+        "alto": "F2 | G2 E2 G2 F2 | E6 |]",
+        "tenor": "C2 | C2 C2 C2 B,2 | C6 |]",
+        "bass": "F,2 | E,2 C,2 G,2 G,2 | C,6 |]"
+      },
+      "underlay": "To heed My wise com- mand.",
+      "additionalUnderlay": [
+        "Re- joice, ye saints, re- joice."
+      ]
+    }
+  ]
+}
