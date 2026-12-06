@@ -1,0 +1,82 @@
+{
+  "identifier": "67",
+  "title": "Aspiration and Supplication",
+  "psalm": 25,
+  "tune": "Seymour",
+  "composer": "Arranged from von Weber",
+  "meter": "2/4",
+  "key": "F",
+  "bpm": 84,
+  "printPage": 60,
+  "scanLeaf": 65,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, to me Thy ways make known,\nGuide in truth and teach Thou me;\nThou my Saviour art alone,\nAll the day I wait for Thee.",
+    "Lord, remember in Thy love\nAll Thy mercies manifold,\nTender mercies from above,\nChangeless from the days of old.",
+    "Sins of youth remember not,\nNor my trespasses record;\nLet not mercy be forgot,\nFor Thy goodness’ sake, O Lord.",
+    "Just and good the Lord abides,\nHe His way will sinners show,\nHe the meek in justice guides,\nMaking them His way to know.",
+    "Grace and truth shall mark the way\nWhere the Lord His own will lead,\nIf His word they still obey\nAnd his testimonies heed."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 G2 | B2 A2 | d2 c A | G4 |",
+        "alto": "F2 F2 | F2 F2 | ^G2 A F | E4 |",
+        "tenor": "C2 B,2 | D2 C2 | =B,2 C2 | B,4 |",
+        "bass": "F,2 F,2 | F,2 F,2 | F,2 F,2 | C,4 |"
+      },
+      "underlay": "1.~Lord, to me Thy ways make _ known,",
+      "additionalUnderlay": [
+        "2.~Lord, re- mem- ber in Thy _ love",
+        "3.~Sins of youth re- mem- ber _ not,",
+        "4.~Just and good the Lord a- _ bides,",
+        "5.~Grace and truth shall mark the _ way"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 | A2 A2 | B2 E2 | F4 |",
+        "alto": "F2 F2 | E2 _E2 | D2 C2 | C4 |",
+        "tenor": "A,2 D2 | ^C2 =C2 | B,2 B,2 | A,4 |",
+        "bass": "F,2 D,2 | A,2 ^F,2 | G,2 C,2 | F,4 |"
+      },
+      "underlay": "Guide in truth and teach Thou me;",
+      "additionalUnderlay": [
+        "All Thy mer- cies man- i- fold,",
+        "Nor my tres- pass- es re- cord;",
+        "He His way will sin- ners show,",
+        "Where the Lord His own will lead,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 G2 | B2 A2 | d2 c A | G4 |",
+        "alto": "F2 F2 | F2 F2 | ^G2 A F | E4 |",
+        "tenor": "C2 B,2 | D2 C2 | =B,2 C2 | B,4 |",
+        "bass": "F,2 F,2 | F,2 F,2 | F,2 F,2 | C,4 |"
+      },
+      "underlay": "Thou my Sav- iour art a- _ lone,",
+      "additionalUnderlay": [
+        "Ten- der mer- cies from a- _ bove,",
+        "Let not mer- cy be for- _ got,",
+        "He the meek in jus- tice _ guides,",
+        "If His word they still o- _ bey"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 c2 | c B A G | F2 E2 | F4 |]",
+        "alto": "F2 A2 | G2 D2 | C2 C2 | C4 |]",
+        "tenor": "A, C _E2 | D2 B,2 | A,2 G,2 | A,4 |]",
+        "bass": "F,2 ^F,2 | G,2 B,,2 | C,2 C,2 | F,4 |]"
+      },
+      "underlay": "All the day _ I _ wait for Thee.",
+      "additionalUnderlay": [
+        "Change- less from _ the _ days of old.",
+        "For Thy good- _ ness’ _ sake, O Lord.",
+        "Mak- ing them _ His _ way to know.",
+        "And his tes- _ ti- _ mo- nies heed."
+      ]
+    }
+  ]
+}

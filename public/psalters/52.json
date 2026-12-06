@@ -1,0 +1,105 @@
+{
+  "identifier": "52",
+  "title": "The Guardian Care of God",
+  "psalm": 23,
+  "tune": "Coronæ",
+  "composer": "William H. Monk",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 96,
+  "printPage": 50,
+  "scanLeaf": 55,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou, Jehovah, art my Shepherd,\nTherefore I no want shall know;\nIn green pastures Thou dost rest me,\nLeadest where still waters flow,\nAnd, when fainting,\nSweet refreshment dost bestow.",
+    "For Thy Name’s sake Thou dost guide me\nIn the paths of righteousness;\nThough I walk the vale of shadows,\nFears no more my soul oppress;\nThou art with me,\nWith Thy rod and staff to bless.",
+    "Thou preparest me a table\nIn the presence of the foe;\nThou my head with oil anointest,\nYea, my cup doth overflow.\nO my Saviour,\nHaving Thee, no want I know.",
+    "Surely grace and lovingkindness\nShall forever follow me,\nTill, my days of life all ended,\nEvermore my home shall be,\nO Jehovah,\nIn Thy holy house with Thee."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B2 d2 d2 | G2 G2 B2 B2 |",
+        "alto": "G2 G2 F2 D2 | D2 E2 F2 D2 |",
+        "tenor": "D2 G,2 A,2 A,2 | B,2 B,2 D2 F,2 |",
+        "bass": "G,2 E,2 D,2 F,2 | G,2 E,2 B,,2 D,2 |"
+      },
+      "underlay": "1.~Thou, Je- ho- vah, art my Shep- herd,",
+      "additionalUnderlay": [
+        "2.~For Thy Name’s sake Thou dost guide me",
+        "3.~Thou pre- par- est me a ta- ble",
+        "4.~Sure- ly grace and lov- ing- kind- ness"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 A2 | B2 d2 A4 |",
+        "alto": "E2 D2 D2 D2 | D2 D2 D4 |",
+        "tenor": "G,2 A,2 G,2 F,2 | G,2 G,2 F,4 |",
+        "bass": "C,2 C,2 B,,2 A,,2 | G,,2 B,,2 D,4 |"
+      },
+      "underlay": "There- fore I no want shall know;",
+      "additionalUnderlay": [
+        "In the paths of right- eous- ness;",
+        "In the pres- ence of the foe;",
+        "Shall for- ev- er fol- low me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 d2 d2 | G2 G2 B2 B2 |",
+        "alto": "G2 G2 A2 A2 | G2 E2 F2 D2 |",
+        "tenor": "D2 D2 D2 D2 | B,2 B,2 B,2 F,2 |",
+        "bass": "G,2 G,2 F,2 F,2 | E,2 E,2 D,2 D,2 |"
+      },
+      "underlay": "In green pas- tures Thou dost rest me,",
+      "additionalUnderlay": [
+        "Though I walk the vale of shad- ows,",
+        "Thou my head with oil a- noint- est,",
+        "Till, my days of life all end- ed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 c2 | A2 d2 B4 |",
+        "alto": "E2 D2 G2 G2 | G2 F2 G4 |",
+        "tenor": "G,2 A,2 D2 E2 | D2 D2 D4 |",
+        "bass": "C,2 C,2 B,,2 A,,2 | D,2 D,2 G,4 |"
+      },
+      "underlay": "Lead- est where still wa- ters flow,",
+      "additionalUnderlay": [
+        "Fears no more my soul op- press;",
+        "Yea, my cup doth o- ver- flow.",
+        "Ev- er- more my home shall be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 d4 | e4 d4 |",
+        "alto": "G4 G4 | G4 G4 |",
+        "tenor": "D4 B,4 | C4 B,4 |",
+        "bass": "G,4 G,4 | C,4 G,,4 |"
+      },
+      "underlay": "And, when faint- ing,",
+      "additionalUnderlay": [
+        "Thou art with me,",
+        "O my Sav- iour,",
+        "O Je- ho- vah,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 d2 G2 c2 | B6 A2 | G8 |]",
+        "alto": "G2 A2 G2 G2 | G6 F2 | G8 |]",
+        "tenor": "D2 D2 B,2 C2 | D6 C2 | B,8 |]",
+        "bass": "G,2 F,2 E,2 A,,2 | B,,3 C, D,2 D,2 | G,,8 |]"
+      },
+      "underlay": "Sweet re- fresh- ment dost be- stow.",
+      "additionalUnderlay": [
+        "With Thy rod and staff to bless.",
+        "Hav- ing Thee, no want I know.",
+        "In Thy ho- ly house with Thee."
+      ]
+    }
+  ]
+}

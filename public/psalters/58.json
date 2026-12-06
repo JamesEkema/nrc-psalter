@@ -1,0 +1,72 @@
+{
+  "identifier": "58",
+  "title": "The Triumphal Ascension of Christ",
+  "psalm": 24,
+  "tune": "Lansing",
+  "composer": "Charles H. Gabriel",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 105,
+  "printPage": 54,
+  "scanLeaf": 59,
+  "stanzasInScore": 3,
+  "verses": [
+    "Ye gates, lift your heads, the glad summons obey,\nYe doors everlasting, wide open the way;\nThe King of all glory high honors await,\nThe King of all glory shall enter in state.",
+    "What King of all glory is this that ye sing?\nThe Lord, strong and mighty, the conquering King.\nYe gates, lift your heads, and His summons obey,\nYe doors everlasting, wide open the way.",
+    "The King of all glory high honors await,\nThe King of all glory shall enter in state.\nWhat King of all glory is this that ye sing?\nJehovah of Hosts, He of glory is King."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | d2 c2 B2 | D2 E2 F2 | G2 A2 B2 | F4 |",
+        "alto": "D2 | F2 E2 D2 | B,2 A,2 B,2 | E2 E2 E2 | D4 |",
+        "tenor": "B,2 | B,2 F,2 F,2 | F,2 F,2 B,2 | B,2 B,2 B,2 | B,4 |",
+        "bass": "B,,2 | B,,2 B,,2 B,,2 | B,,2 C,2 D,2 | E,2 F,2 G,2 | B,4 |"
+      },
+      "underlay": "1.~Ye gates, lift your heads, the glad sum- mons o- bey,",
+      "additionalUnderlay": [
+        "2.~What King of all glo- ry is this that ye sing?",
+        "3.~The King of all glo- ry high hon- ors a- wait,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 F2 c2 | B2 F2 d2 | c2 G2 c2 | c4 |",
+        "alto": "F2 | F2 F2 F2 | F2 F2 F2 | =E2 E2 E2 | F4 |",
+        "tenor": "B,2 | C2 A,2 A,2 | B,2 B,2 B,2 | B,2 C2 B,2 | A,4 |",
+        "bass": "D,2 | F,2 F,2 E,2 | D,2 D,2 B,,2 | C,2 C,2 C,2 | F,4 |"
+      },
+      "underlay": "Ye doors ev- er- last- ing, wide o- pen the way;",
+      "additionalUnderlay": [
+        "The Lord, strong and might- y, the con- quer- ing King.",
+        "The King of all glo- ry shall en- ter in state."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | e2 d2 c2 | d2 c2 B2 | c2 G2 B2 | A4 |",
+        "alto": "F2 | F2 F2 F2 | F2 F2 F2 | =E2 E2 G2 | F4 |",
+        "tenor": "B,2 | C2 B,2 A,2 | B,2 A,2 B,2 | B,2 C2 C2 | C4 |",
+        "bass": "F,2 | F,2 F,2 F,2 | B,,2 C,2 D,2 | C,2 C,2 =E,2 | F,4 |"
+      },
+      "underlay": "The King of all glo- ry high hon- ors a- wait,",
+      "additionalUnderlay": [
+        "Ye gates, lift your heads, and His sum- mons o- bey,",
+        "What King of all glo- ry is this that ye sing?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G F | B2 B2 c2 | d2 f2 e2 | d2 d2 c2 | B4 |]",
+        "alto": "F2 | F2 F2 F2 | F2 F2 G2 | F2 F2 E2 | D4 |]",
+        "tenor": "A,2 | B,2 B,2 A,2 | B,2 B,2 B,2 | B,2 G,2 A,2 | B,4 |]",
+        "bass": "E,2 | D,2 D,2 F,2 | B,2 D,2 E,2 | F,2 F,2 F,2 | B,,4 |]"
+      },
+      "underlay": "The _ King of all glo- ry shall en- ter in state.",
+      "additionalUnderlay": [
+        "Ye _ doors ev- er- last- ing, wide o- pen the way.",
+        "Je- _ ho- vah of Hosts, He of glo- ry is King."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "identifier": "51",
+  "title": "Witness-Bearing and Grateful Praise",
+  "psalm": 22,
+  "tune": "Bovina",
+  "composer": "Laura A. Tate",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 96,
+  "printPage": 49,
+  "scanLeaf": 54,
+  "stanzasInScore": 3,
+  "verses": [
+    "Amid the thronging worshipers\nJehovah will I bless;\nBefore my brethren, gathered there,\nHis Name will I confess.\nCome, praise Him, ye that fear the Lord,\nYe children of His grace;\nWith reverence sound His glories forth\nAnd bow before His face.",
+    "The burden of the sorrowful\nThe Lord will not despise;\nHe has not turned from those that mourn,\nHe hearkens to their cries.\nHis goodness makes me join the throng\nWhere saints His praise proclaim,\nAnd there will I fulfill my vows\n’Mid those who fear His Name.",
+    "He feeds with good the humble soul\nAnd satisfies the meek,\nAnd they shall live and praise the Lord\nWho for His mercy seek.\nThe ends of all the earth take thought,\nThe nations seek the Lord;\nThey worship Him, the King of kings,\nIn earth and heaven adored."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 | C2 E D C2 D2 | E2 G F E2 |",
+        "alto": "C2 | C2 B,2 C2 B,2 | C2 B,2 C2 |",
+        "tenor": "E,2 | E,2 G, F, E,2 G,2 | G,2 G,2 G,2 |",
+        "bass": "C,2 | C,2 G,,2 C,2 G,,2 | C,2 G,,2 C,2 |"
+      },
+      "underlay": "1.~A- mid the _ throng- ing wor- ship- _ ers",
+      "additionalUnderlay": [
+        "2.~The bur- den _ of the sor- row- _ ful",
+        "3.~He feeds with _ good the hum- ble _ soul"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c3 A G2 E2 | D6 |",
+        "alto": "E2 | E3 F E2 C2 | B,6 |",
+        "tenor": "C2 | G,3 C C2 G,2 | G,6 |",
+        "bass": "C,2 | C,3 C, C,2 C,2 | G,,6 |"
+      },
+      "underlay": "Je- ho- vah will I bless;",
+      "additionalUnderlay": [
+        "The Lord will not de- spise;",
+        "And sat- is- fies the meek,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B,2 | C2 E D C2 D2 | E2 G F E2 |",
+        "alto": "G,2 | C2 B,2 C2 B,2 | C2 B,2 C2 |",
+        "tenor": "G,2 | E,2 G, F, E,2 G,2 | G,2 G,2 G,2 |",
+        "bass": "G,,2 | C,2 G,,2 C,2 G,,2 | C,2 G,,2 C,2 |"
+      },
+      "underlay": "Be- fore my _ breth- ren, gath- ered _ there,",
+      "additionalUnderlay": [
+        "He has not _ turned from those that _ mourn,",
+        "And they shall _ live and praise the _ Lord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A3 c c2 B2 | c6 |",
+        "alto": "E2 | F3 F E2 D2 | E6 |",
+        "tenor": "C2 | C3 A, G,2 G,2 | G,6 |",
+        "bass": "C,2 | F,3 F, G,2 G,2 | C,6 |"
+      },
+      "underlay": "His Name will I con- fess.",
+      "additionalUnderlay": [
+        "He heark- ens to their cries.",
+        "Who for His mer- cy seek."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c B | A2 c2 G2 F E | D2 G2 E2 |",
+        "alto": "E2 | F2 F2 E2 D C | B,2 D2 C2 |",
+        "tenor": "C2 | C2 C2 C2 G,2 | G,2 G,2 G,2 |",
+        "bass": "C,2 | F,2 A,2 C2 C,2 | G,,2 B,,2 C,2 |"
+      },
+      "underlay": "Come, _ praise Him, ye that _ fear the Lord,",
+      "additionalUnderlay": [
+        "His _ good- ness makes me _ join the throng",
+        "The _ ends of all the _ earth take thought,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A3 A G2 ^F2 | G6 |",
+        "alto": "E2 | E3 E D2 C2 | B,6 |",
+        "tenor": "C2 | C3 C B,2 A,2 | G,6 |",
+        "bass": "C,2 | C,3 C, D,2 D,2 | G,,6 |"
+      },
+      "underlay": "Ye chil- dren of His grace;",
+      "additionalUnderlay": [
+        "Where saints His praise pro- claim,",
+        "The na- tions seek the Lord;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A B | c2 B A G2 G2 | A2 G F E2 |",
+        "alto": "F2 | E A G F E2 E2 | F2 C2 C2 |",
+        "tenor": "G,2 | G,2 C2 C2 C2 | C2 B, A, G,2 |",
+        "bass": "G,,2 | C,2 C,2 C,2 C,2 | C,2 C,2 C,2 |"
+      },
+      "underlay": "With _ rev- ’rence _ sound His glo- ries _ forth",
+      "additionalUnderlay": [
+        "And _ there will _ I ful- fill my _ vows",
+        "They _ wor- ship _ Him, the King of _ kings,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A3 c c2 B2 | c6 |]",
+        "alto": "E2 | F3 F E2 D2 | E6 |]",
+        "tenor": "C2 | C3 A, G,2 G,2 | G,6 |]",
+        "bass": "C,2 | F,3 F, G,2 G,2 | C,6 |]"
+      },
+      "underlay": "And bow be- fore His face.",
+      "additionalUnderlay": [
+        "’Mid those who fear His Name.",
+        "In earth and heaven a- dored."
+      ]
+    }
+  ]
+}

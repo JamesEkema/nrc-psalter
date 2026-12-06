@@ -1,0 +1,87 @@
+{
+  "identifier": "75",
+  "title": "Invocation and Confident Petition",
+  "psalm": 28,
+  "tune": "Wood",
+  "composer": "Darius E. Jones",
+  "meter": "3/2",
+  "key": "F",
+  "bpm": 148,
+  "printPage": 66,
+  "scanLeaf": 71,
+  "stanzasInScore": 6,
+  "verses": [
+    "O Lord, to Thee I cry;\nThou art my rock and trust;\nO be not silent, lest I die\nAnd slumber in the dust.",
+    "O hear me when in prayer\nThy favor I entreat;\nHear, while I lift imploring hands\nBefore Thy mercy-seat.",
+    "O let me have no part\nWith those that hate the right;\nFor as their works, so their reward:\nJehovah will requite.",
+    "But blessed be the Lord\nWho hearkens when I cry;\nThe Lord, my strength, my help, my shield,\nOn Him will I rely.",
+    "His help makes glad my heart,\nAnd songs of praise I sing;\nJehovah is His people’s strength,\nThe stronghold of their king.",
+    "Bless Thy inheritance,\nOur Saviour be, I pray;\nSupply Thou all Thy people’s need,\nAnd be their constant stay."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 | G2 F2 D4 F4 | G8 |",
+        "alto": "F4 | E2 D2 D4 D4 | E8 |",
+        "tenor": "C4 | C2 A,2 B,4 A,4 | C8 |",
+        "bass": "F,4 | C,2 D,2 B,,4 D,4 | C,8 |"
+      },
+      "underlay": "1.~O Lord, to Thee I cry;",
+      "additionalUnderlay": [
+        "2.~O hear me when in prayer",
+        "3.~O let me have no part",
+        "4.~But bless- ed be the Lord",
+        "5.~His help makes glad my heart,",
+        "6.~Bless Thy in- her- it- ance,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | c2 A2 F4 G4 | A8 |",
+        "alto": "F4 | G2 F2 F4 E4 | F8 |",
+        "tenor": "C4 | G,2 A,2 A,4 C4 | C8 |",
+        "bass": "F,4 | E,2 F,2 D,4 C,4 | F,8 |"
+      },
+      "underlay": "Thou art my rock and trust;",
+      "additionalUnderlay": [
+        "Thy fa- vor I en- treat;",
+        "With those that hate the right;",
+        "Who heark- ens when I cry;",
+        "And songs of praise I sing;",
+        "Our Sav- iour be, I pray;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | F2 G2 A4 c4 | F2 A2 G4 |",
+        "alto": "E4 | D2 E2 F4 F4 | F2 F2 E4 |",
+        "tenor": "C4 | A,2 C2 C4 A,4 | C2 C2 C4 |",
+        "bass": "C,4 | D,2 C,2 F,4 F,4 | A,2 F,2 C,4 |"
+      },
+      "underlay": "O be not si- lent, lest I die",
+      "additionalUnderlay": [
+        "Hear, while I lift im- plor- ing hands",
+        "For as their works, so their re- ward:",
+        "The Lord, my strength, my help, my shield,",
+        "Je- ho- vah is His peo- ple’s strength,",
+        "Sup- ply Thou all Thy peo- ple’s need,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | G2 F2 D4 E4 | F8 |]",
+        "alto": "F4 | E2 D2 D4 C4 | C8 |]",
+        "tenor": "C4 | B,2 A,2 B,4 G,4 | A,8 |]",
+        "bass": "F,4 | C,2 D,2 B,,4 C,4 | [F,F,,]8 |]"
+      },
+      "underlay": "And slum- ber in the dust.",
+      "additionalUnderlay": [
+        "Be- fore Thy mer- cy- seat.",
+        "Je- ho- vah will re- quite.",
+        "On Him will I re- ly.",
+        "The strong- hold of their king.",
+        "And be their con- stant stay."
+      ]
+    }
+  ]
+}

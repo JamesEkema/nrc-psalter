@@ -1,0 +1,77 @@
+{
+  "identifier": "68",
+  "title": "The Paths of the Lord",
+  "psalm": 25,
+  "tune": "Dallas",
+  "composer": "Arranged from Cherubini",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 101,
+  "printPage": 61,
+  "scanLeaf": 66,
+  "stanzasInScore": 4,
+  "verses": [
+    "Grace and truth shall mark the way\nWhere the Lord His own will lead,\nIf His word they still obey\nAnd His testimonies heed.",
+    "For Thy Name’s sake hear Thou me,\nFor Thy mercy, Lord, I wait;\nPardon my iniquity,\nFor my sin is very great.",
+    "He who walks in godly fear\nIn the path of truth shall go;\nPeace shall be his portion here,\nAnd his sons all good shall know.",
+    "They that fear and love the Lord\nShall Jehovah’s friendship know;\nHe will grace to them accord,\nAnd His faithful covenant show."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "(A2 B2) A2 | c4 d2 | (B2 A2) G2 | (G2 F2) z2 |",
+        "alto": "(F2 G2) F2 | G4 F2 | (G2 F2) E2 | (E2 D2) z2 |",
+        "tenor": "D4 D2 | E4 D2 | (D3 A,) A,2 | A,4 z2 |",
+        "bass": "D,4 D,2 | A,,4 B,,2 | (G,,2 A,,2) A,,2 | D,4 z2 |"
+      },
+      "underlay": "1.~Grace _ and truth shall mark _ the way _",
+      "additionalUnderlay": [
+        "2.~For _ Thy Name’s sake hear _ Thou me, _",
+        "3.~He _ who walks in god- _ ly fear _",
+        "4.~They _ that fear and love _ the Lord _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(A2 B2) A2 | c4 d2 | A4 ^G2 | A4 z2 |",
+        "alto": "(F2 G2) F2 | G4 F2 | E4 E2 | E4 z2 |",
+        "tenor": "D4 D2 | E4 D2 | C4 B,2 | C4 z2 |",
+        "bass": "D,4 D,2 | A,,4 B,,2 | E,4 E,2 | A,,4 z2 |"
+      },
+      "underlay": "Where _ the Lord His own will lead,",
+      "additionalUnderlay": [
+        "For _ Thy mer- cy, Lord, I wait;",
+        "In _ the path of truth shall go;",
+        "Shall _ Je- ho- vah’s friend- ship know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 | A4 d2 | (c2 e2) d2 | (d2 c2) z2 |",
+        "alto": "(E2 F2) G2 | (F2 E2) D2 | G4 F2 | (F2 E2) z2 |",
+        "tenor": "(C2 D2) E2 | (D2 C2) A,2 | A,4 A,2 | A,4 z2 |",
+        "bass": "A,4 A,2 | (A,3 G,) F,2 | (E,2 C,2) D,2 | A,4 z2 |"
+      },
+      "underlay": "If His word they still _ o- bey _",
+      "additionalUnderlay": [
+        "Par- don my in- iq- _ ui- ty, _",
+        "Peace shall be his por- _ tion here, _",
+        "He will grace to them _ ac- cord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(A2 B2) A2 | c4 d2 | F4 E2 | D6 |]",
+        "alto": "(F2 G2) F2 | G4 F2 | D4 C2 | D6 |]",
+        "tenor": "D4 D2 | E4 D2 | (D2 A,2) G,2 | F,6 |]",
+        "bass": "D,4 D,2 | A,,4 B,,2 | A,,4 A,,2 | D,6 |]"
+      },
+      "underlay": "And _ His tes- ti- mo- nies heed.",
+      "additionalUnderlay": [
+        "For _ my sin is ver- y great.",
+        "And _ his sons all good shall know.",
+        "And _ His faith- ful cov- enant show."
+      ]
+    }
+  ]
+}

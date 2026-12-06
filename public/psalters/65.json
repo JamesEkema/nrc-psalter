@@ -1,0 +1,77 @@
+{
+  "identifier": "65",
+  "title": "The Blessings of the God-Fearing",
+  "psalm": 25,
+  "tune": "Evening Prayer",
+  "composer": "Alberto Randegger",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 78,
+  "printPage": 59,
+  "scanLeaf": 64,
+  "stanzasInScore": 4,
+  "verses": [
+    "Grace and truth shall mark the way\nWhere the Lord His own will lead,\nIf His word they still obey\nAnd His testimonies heed.",
+    "For Thy name’s sake hear Thou me,\nFor Thy mercy, Lord, I wait;\nPardon my iniquity,\nFor my sin is very great.",
+    "He who walks in godly fear\nIn the path of truth shall go;\nPeace shall be his portion here,\nAnd  his sons all good shall know.",
+    "They that fear and love the Lord\nShall Jehovah’s friendship know;\nHe will grace to them accord,\nAnd His faithful covenant show."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3 F F F E F | (A4 G4) |",
+        "alto": "C3 C C C C C | (F4 E4) |",
+        "tenor": "A,3 A, A, C B, A, | C8 |",
+        "bass": "F,3 F, F, A, G, F, | C,8 |"
+      },
+      "underlay": "1.~Grace and truth shall mark the way _",
+      "additionalUnderlay": [
+        "2.~For Thy name’s sake hear Thou me, _",
+        "3.~He who walks in god- ly fear _",
+        "4.~They that fear and love the Lord _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3 G G G F G | A8 |",
+        "alto": "E3 E E E F E | F8 |",
+        "tenor": "C3 C C C C C | C8 |",
+        "bass": "C,3 C, C, B, A, G, | F,8 |"
+      },
+      "underlay": "Where the Lord His own will lead,",
+      "additionalUnderlay": [
+        "For Thy mer- cy, Lord, I wait;",
+        "In the path of truth shall go;",
+        "Shall Je- ho- vah’s friend- ship know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3 A G F E F | (D4 B4) |",
+        "alto": "F3 F C C C C | (B,4 D4) |",
+        "tenor": "A,3 C C C B, A, | F,8 |",
+        "bass": "F,3 F, A, A, G, F, | B,,8 |"
+      },
+      "underlay": "If His word they still o- bey _",
+      "additionalUnderlay": [
+        "Par- don my in- iq- ui- ty, _",
+        "Peace shall be his por- tion here, _",
+        "He will grace to them ac- cord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3 F A G F E | F8 |]",
+        "alto": "C3 C C C C C | C8 |]",
+        "tenor": "F,3 A, C B, A, G, | A,8 |]",
+        "bass": "C,3 C, C, C, C, C, | F,8 |]"
+      },
+      "underlay": "And His tes- ti- mo- nies heed.",
+      "additionalUnderlay": [
+        "For my sin is ver- y great.",
+        "And his sons all good shall know.",
+        "And His faith- ful cov- enant show."
+      ]
+    }
+  ]
+}

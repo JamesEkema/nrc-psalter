@@ -1,0 +1,77 @@
+{
+  "identifier": "63",
+  "title": "Forgiveness and Deliverance",
+  "psalm": 25,
+  "tune": "Palmer",
+  "composer": "Israel B. Sweezy",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 99,
+  "printPage": 58,
+  "scanLeaf": 63,
+  "stanzasInScore": 4,
+  "verses": [
+    "My griefs of heart abound,\nRelieve my sore distress,\nSee my affliction and my pain,\nForgive my sinfulness.",
+    "Consider Thou my foes,\nSo many and so bold,\nFor cruel is the hatred, Lord,\nWhich they against me hold.",
+    "Defend and keep my soul,\nFrom foes deliver me,\nAnd let me not be brought to shame:\nI put my trust in Thee.",
+    "Be truth and right my shield,\nBecause I wait for Thee;\nThy Church, O God, do Thou redeem\nFrom all adversity."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A2 c2 | (B2 A2) G2 | A4 z2 |",
+        "alto": "E2 E2 E2 | (F2 E2) E2 | E4 z2 |",
+        "tenor": "C2 C2 E2 | (D2 C2) B,2 | C4 z2 |",
+        "bass": "A,2 A,2 A,2 | (D,2 E,2) E,2 | A,4 z2 |"
+      },
+      "underlay": "1.~My griefs of heart _ a- bound,",
+      "additionalUnderlay": [
+        "2.~Con- sid- er Thou _ my foes,",
+        "3.~De- fend and keep _ my soul,",
+        "4.~Be truth and right _ my shield,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 e2 | (d2 c2) B2 | c4 |",
+        "alto": "E2 E2 A2 | (F2 E2) E2 | E4 |",
+        "tenor": "A,2 A,2 A,2 | A,4 G,2 | A,4 |",
+        "bass": "A,2 A,2 C,2 | (D,2 E,2) E,2 | A,4 |"
+      },
+      "underlay": "Re- lieve my sore _ dis- tress,",
+      "additionalUnderlay": [
+        "So man- y and _ so bold,",
+        "From foes de- liv- _ er me,",
+        "Be- cause I wait _ for Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e4 c2 | c4 B2 | (A2 B2) c2 | d4 |",
+        "alto": "A2 | A4 E2 | E4 D2 | (C2 E2) E2 | F4 |",
+        "tenor": "C2 | C4 A,2 | A,4 G,2 | (A,2 G,2) A,2 | A,4 |",
+        "bass": "A,2 | A,4 A,2 | A,4 E,2 | (F,2 E,2) A,2 | D,4 |"
+      },
+      "underlay": "See my af- flic- tion and _ my pain,",
+      "additionalUnderlay": [
+        "For cru- el is the ha- _ tred, Lord,",
+        "And let me not be brought _ to shame:",
+        "Thy Church, O God, do Thou _ re- deem"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | (E2 A2) B2 | (c2 A2) B2 | A4 z2 |]",
+        "alto": "D2 | E4 F2 | (E2 C2) D2 | C4 z2 |]",
+        "tenor": "A,2 | A,4 A,2 | A,4 G,2 | A,4 z2 |]",
+        "bass": "D,2 | C,4 D,2 | E,4 E,2 | A,,4 z2 |]"
+      },
+      "underlay": "For- give _ my sin- _ ful- ness.",
+      "additionalUnderlay": [
+        "Which they _ a- gainst _ me hold.",
+        "I put _ my trust _ in Thee.",
+        "From all _ ad- ver- _ si- ty."
+      ]
+    }
+  ]
+}

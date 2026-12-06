@@ -1,0 +1,112 @@
+{
+  "identifier": "71",
+  "title": "The Fearlessness of Faith",
+  "psalm": 27,
+  "tune": "Millennium",
+  "composer": "Anonymous",
+  "meter": "4/4",
+  "key": "A",
+  "bpm": 111,
+  "printPage": 63,
+  "scanLeaf": 68,
+  "stanzasInScore": 5,
+  "verses": [
+    "Jehovah is my light,\nAnd my salvation near;\nWho shall my soul affright,\nOr cause my heart to fear?\nWhile God my strength, my life sustains,\nSecure from fear my soul remains.",
+    "When evildoers came\nTo make my life their prey,\nThey stumbled in their shame\nAnd fell in sore dismay;\nThough hosts make war on every side,\nStill fearless I in God confide.",
+    "My one request has been,\nAnd still this prayer I raise,\nThat I may dwell within\nGod’s house through all my days,\nJehovah’s beauty to admire,\nAnd in His temple to inquire.",
+    "When troubles round me swell,\nWhen fears and dangers throng,\nSecurely I will dwell\nIn His pavilion strong;\nWithin the covert of His tent\nHe hides me till the storm is spent.",
+    "Uplifted on a rock\nAbove my foes around,\nAmid the battle shock\nMy song shall still resound;\nThen joyful offerings I will bring,\nJehovah’s praise my heart shall sing."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A2 A2 A2 G F | E6 |",
+        "alto": "E D | C2 C2 E2 E D | C6 |",
+        "tenor": "G,2 | A,2 A,2 A,2 A,2 | A,6 |",
+        "bass": "E,2 | A,,2 A,,2 C,2 D,2 | A,,6 |"
+      },
+      "underlay": "1.~Je- ho- vah is my _ light,",
+      "additionalUnderlay": [
+        "2.~When e- vil- do- ers _ came",
+        "3.~My one re- quest has _ been,",
+        "4.~When troub- les round me _ swell,",
+        "5.~Up- lift- ed on a _ rock"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 A2 G2 B2 | A6 |",
+        "alto": "E2 | D2 F2 E2 D2 | C6 |",
+        "tenor": "C2 | D2 D2 B,2 G,2 | A,6 |",
+        "bass": "A,,2 | D,2 B,,2 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "And my sal- va- tion near;",
+      "additionalUnderlay": [
+        "To make my life their prey,",
+        "And still this prayer I raise,",
+        "When fears and dan- gers throng,",
+        "A- bove my foes a- round,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A B | c2 c2 c2 c2 | e6 |",
+        "alto": "C E | E2 E2 E2 E2 | A6 |",
+        "tenor": "A, G, | A,2 A,2 A,2 A,2 | C6 |",
+        "bass": "A, E, | A,,2 A,,2 A,,2 A,,2 | (A,,2 C,2) E,2 |"
+      },
+      "underlay": "Who _ shall my soul af- fright,",
+      "additionalUnderlay": [
+        "They _ stum- bled in their shame",
+        "That _ I may dwell with- in",
+        "Se- _ cure- ly I will dwell",
+        "A- _ mid the bat- tle shock"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 G2 F2 | E6 |",
+        "alto": "A2 | G2 F2 E2 ^D2 | E6 |",
+        "tenor": "E2 | E2 C ^D E2 B, A, | G,6 |",
+        "bass": "A,2 | B,2 B,2 B,2 B,,2 | E,6 |"
+      },
+      "underlay": "Or cause my heart to fear?",
+      "additionalUnderlay": [
+        "And fell in sore dis- may;",
+        "God’s house through all my days,",
+        "In His pa- vil- ion strong;",
+        "My song shall still re- sound;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | B4 (c3 B) | A4 E4 | d4 (e3 d) | c6 |",
+        "alto": "E2 | D4 (E3 D) | C4 E4 | E4 E4 | E6 |",
+        "tenor": "G,2 | G,4 G,4 | A,4 C4 | B,4 G,4 | A,6 |",
+        "bass": "E,2 | E,4 E,4 | A,,4 A,4 | G,4 E,4 | A,6 |"
+      },
+      "underlay": "While God my _ strength, my life sus- _ tains,",
+      "additionalUnderlay": [
+        "Though hosts make _ war on ev- ery _ side,",
+        "Je- ho- vah’s _ beau- ty to ad- _ mire,",
+        "With- in the _ cov- ert of His _ tent",
+        "Then joy- ful _ of- f’rings I will _ bring,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (F2 G2) (A2 B2) | c4 (e2 d2) | c4 B4 | A6 |]",
+        "alto": "E2 | D4 (C2 E2) | E4 (E2 F2) | E4 E2 D2 | C6 |]",
+        "tenor": "A,2 | A,2 G,2 C2 B,2 | A,4 A,4 | A,4 G,4 | A,6 |]",
+        "bass": "C,2 | (D,2 E,2) (F,2 G,2) | A,4 (C,2 D,2) | E,4 E,4 | A,,6 |]"
+      },
+      "underlay": "Se- cure _ from _ fear my _ soul re- mains.",
+      "additionalUnderlay": [
+        "Still fear- _ less _ I in _ God con- fide.",
+        "And in _ His _ tem- ple _ to in- quire.",
+        "He hides _ me _ till the _ storm is spent.",
+        "Je- ho- _ vah’s _ praise my _ heart shall sing."
+      ]
+    }
+  ]
+}

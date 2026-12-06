@@ -1,0 +1,77 @@
+{
+  "identifier": "61",
+  "title": "The Sins of Youth",
+  "psalm": 25,
+  "tune": "Dedication",
+  "composer": "J. Baptiste Calkin",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 93,
+  "printPage": 56,
+  "scanLeaf": 61,
+  "stanzasInScore": 4,
+  "verses": [
+    "My sins and faults of youth,\nLet them forgotten be,\nAnd for Thy tender mercies’ sake,\nO Lord, remember me.",
+    "The Lord is just and good,\nInstructing those that stray;\nThe meek He will in judgment guide\nAnd make them know His way.",
+    "The pathways of the Lord\nAre truth and mercy sure\nTo such as keep His covenant\nAnd testimonies pure.",
+    "For Thy Name’s sake, O Lord,\nWith Thee I humbly plead\nTo pardon my iniquity,\nFor it is great indeed."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 A2 G2 | G3 F F4 |",
+        "alto": "G4 D2 D2 | D3 D D4 |",
+        "tenor": "D4 C2 B,2 | B,3 A, A,4 |",
+        "bass": "G,4 G,2 G,2 | D,3 D, D,4 |"
+      },
+      "underlay": "1.~My sins and faults of youth,",
+      "additionalUnderlay": [
+        "2.~The Lord is just and good,",
+        "3.~The path- ways of the Lord",
+        "4.~For Thy Name’s sake, O Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 B2 A2 | A3 G G2 |",
+        "alto": "F4 F2 F2 | F3 G G2 |",
+        "tenor": "A,4 D2 C2 | C3 B, B,2 |",
+        "bass": "D,4 D,2 D,2 | E,3 E, E,2 |"
+      },
+      "underlay": "Let them for- got- ten be,",
+      "additionalUnderlay": [
+        "In- struct- ing those that stray;",
+        "Are truth and mer- cy sure",
+        "With Thee I hum- bly plead"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e2 e2 e2 e2 | e2 d2 c2 |",
+        "alto": "G2 | E2 F2 G2 A2 | G2 G2 G2 |",
+        "tenor": "B,2 | C2 C2 C2 C2 | C2 B,2 C2 |",
+        "bass": "E,2 | C,2 D,2 E,2 F,2 | G,2 G,2 E,2 |"
+      },
+      "underlay": "And for Thy ten- der mer- cies’ sake,",
+      "additionalUnderlay": [
+        "The meek He will in judg- ment guide",
+        "To such as keep His cov- e- nant",
+        "To par- don my in- iq- ui- ty,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A3 B c2 A2 | G6 |]",
+        "alto": "G2 | G3 G G2 F2 | G6 |]",
+        "tenor": "D2 | E3 D C2 C2 | B,6 |]",
+        "bass": "D,2 | C,3 B,, A,,2 D,2 | G,,6 |]"
+      },
+      "underlay": "O Lord, re- mem- ber me.",
+      "additionalUnderlay": [
+        "And make them know His way.",
+        "And tes- ti- mo- nies pure.",
+        "For it is great in- deed."
+      ]
+    }
+  ]
+}

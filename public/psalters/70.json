@@ -1,0 +1,82 @@
+{
+  "identifier": "70",
+  "title": "Integrity of Character",
+  "psalm": 26,
+  "tune": "Elizabeth",
+  "composer": "Ernest R. Kroeger",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 63,
+  "printPage": 62,
+  "scanLeaf": 67,
+  "stanzasInScore": 5,
+  "verses": [
+    "Judge my integrity,\nThe righteous judge Thou art;\nProve me, O Lord, examine me,\nAnd try my inmost heart.",
+    "Thy mercy and Thy grace\nI love to contemplate;\nThy paths of truth my footsteps trace,\nAnd wicked men I hate.",
+    "Clean hands, O Lord, I raise\nAs I Thy altars seek,\nWhere I may sing in grateful praise,\nAnd of Thy wonders speak.",
+    "O Lord, Thy house I love,\nWhere glory dwells within;\nO keep my heart secure above\nAll fellowship with sin.",
+    "Redeeming love and grace\nBestow, O Lord, on me;\nAmong Thy saints how blest my place,\nForever praising Thee."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E3 E G F | E3 |",
+        "alto": "C2 | C3 C E D | C3 |",
+        "tenor": "A,2 | A,3 A, A, A, | A,3 |",
+        "bass": "A,,2 | A,,3 A,, D, D, | A,,3 |"
+      },
+      "underlay": "1.~Judge my in- teg- ri- ty,",
+      "additionalUnderlay": [
+        "2.~Thy mer- cy and Thy grace",
+        "3.~Clean hands, O Lord, I raise",
+        "4.~O Lord, Thy house I love,",
+        "5.~Re- deem- ing love and grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A3 A B B | A3 |",
+        "alto": "E2 | E3 =D _D D | C3 |",
+        "tenor": "B,2 | B,3 B, A, G, | A,3 |",
+        "bass": "G,2 | F,3 F, _F, E, | A,,3 |"
+      },
+      "underlay": "The right- eous judge Thou art;",
+      "additionalUnderlay": [
+        "I love to con- tem- plate;",
+        "As I Thy al- tars seek,",
+        "Where glo- ry dwells with- in;",
+        "Be- stow, O Lord, on me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | e3 c A E | F F A2 |",
+        "alto": "E2 | A3 E C C | D D F2 |",
+        "tenor": "A,2 | C3 A, E, A, | A, A, A,2 |",
+        "bass": "A,,2 | A,,3 A,, A,, A,, | D, D, D,2 |"
+      },
+      "underlay": "Prove me, O Lord, ex- am- ine me,",
+      "additionalUnderlay": [
+        "Thy paths of truth my foot- steps trace,",
+        "Where I may sing in grate- ful praise,",
+        "O keep my heart se- cure a- bove",
+        "A- mong Thy saints how blest my place,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E3 E E E | E4 |]",
+        "alto": "D2 | C3 C B, D | C4 |]",
+        "tenor": "A,2 | A,3 A, G, B, | A,4 |]",
+        "bass": "D,2 | E,3 E, E, E, | A,,4 |]"
+      },
+      "underlay": "And try my in- most heart.",
+      "additionalUnderlay": [
+        "And wick- ed men I hate.",
+        "And of Thy won- ders speak.",
+        "All fel- low- ship with sin.",
+        "For- ev- er prais- ing Thee."
+      ]
+    }
+  ]
+}
