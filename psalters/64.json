@@ -1,0 +1,104 @@
+{
+  "identifier": "64",
+  "title": "Spiritual Aspirations",
+  "psalm": 25,
+  "tune": "Spanish Hymn",
+  "composer": "Arranged by Benjamin Carr",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 100,
+  "printPage": 58,
+  "scanLeaf": 63,
+  "stanzasInScore": 3,
+  "verses": [
+    "Lord, I lift my soul to Thee,\nO my God, I trust Thy might;\nLet not foes exult o’er me,\nShame me not before their sight.\nYea, may none be put to shame,\nNone who wait for Thee to bless;\nBut dishonored be their name\nWho without a cause transgress.",
+    "Lord, to me Thy ways make known,\nGuide in truth and teach Thou me;\nThou my Saviour art alone,\nAll the day I wait for Thee.\nLord, remember in Thy love\nAll Thy mercies manifold,\nTender mercies from above,\nChangeless from the days of old.",
+    "Sins of youth remember not,\nNor my trespasses record;\nLet not mercy be forgot,\nFor Thy goodness’ sake, O Lord.\nJust and good the Lord abides,\nHe His way will sinners show,\nHe the meek in justice guides,\nMaking them His way to know."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A3 A G2 A2 | F2 A2 E4 |",
+        "alto": "E3 E E2 E2 | D2 D2 C4 |",
+        "tenor": "C3 C B,2 A,2 | A,2 A,2 A,4 |",
+        "bass": "A,,3 A,, B,,2 C,2 | D,2 F,2 A,4 |"
+      },
+      "underlay": "1.~Lord, I lift my soul to Thee,",
+      "additionalUnderlay": [
+        "Let not foes ex- ult o’er me,",
+        "2.~Lord, to me Thy ways make known,",
+        "Thou my Sav- iour art a- lone,",
+        "3.~Sins of youth re- mem- ber not,",
+        "Let not mer- cy be for- got,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 A2 d2 B2 | A2 G2 A4 :|",
+        "alto": "E2 E2 F2 F2 | E2 D2 C4 :|",
+        "tenor": "A,2 A,2 A,2 D2 | C2 B,2 A,4 :|",
+        "bass": "A,,2 C,2 D,2 D,2 | E,2 E,2 A,,4 :|"
+      },
+      "underlay": "O my God, I trust Thy might;",
+      "additionalUnderlay": [
+        "Shame me not be- fore their sight.",
+        "Guide in truth and teach Thou me;",
+        "All the day I wait for Thee.",
+        "Nor my tres- pass- es re- cord;",
+        "For Thy good- ness’ sake, O Lord."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3 c B2 c2 | d2 c2 B4 |",
+        "alto": "E3 E E2 E2 | E2 E2 E4 |",
+        "tenor": "A,3 A, G,2 A,2 | B,2 A,2 G,4 |",
+        "bass": "A,3 A, E,2 A,2 | G,2 A,2 E,4 |"
+      },
+      "underlay": "Yea, may none be put to shame,",
+      "additionalUnderlay": [
+        "Lord, re- mem- ber in Thy love",
+        "Just and good the Lord a- bides,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3 c B2 c2 | d2 c2 B4 |",
+        "alto": "E3 E E2 E2 | E2 E2 E4 |",
+        "tenor": "A,3 A, G,2 A,2 | B,2 A,2 G,4 |",
+        "bass": "A,3 A, E,2 A,2 | G,2 A,2 E,4 |"
+      },
+      "underlay": "None who wait for Thee to bless;",
+      "additionalUnderlay": [
+        "All Thy mer- cies man- i- fold,",
+        "He His way will sin- ners show,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3 A G2 A2 | F2 A2 E4 |",
+        "alto": "E3 E E2 E2 | D2 D2 C4 |",
+        "tenor": "C3 C B,2 A,2 | A,2 A,2 A,4 |",
+        "bass": "A,,3 A,, B,,2 C,2 | D,2 F,2 A,4 |"
+      },
+      "underlay": "But dis- hon- ored be their name",
+      "additionalUnderlay": [
+        "Ten- der mer- cies from a- bove,",
+        "He the meek in jus- tice guides,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 A2 d2 B2 | A2 G2 A4 |]",
+        "alto": "E2 E2 F2 F2 | E2 D2 C4 |]",
+        "tenor": "A,2 A,2 A,2 D2 | C2 B,2 A,4 |]",
+        "bass": "A,,2 C,2 D,2 D,2 | E,2 E,2 A,,4 |]"
+      },
+      "underlay": "Who with- out a cause trans- gress.",
+      "additionalUnderlay": [
+        "Change- less from the days of old.",
+        "Mak- ing them His way to know."
+      ]
+    }
+  ]
+}

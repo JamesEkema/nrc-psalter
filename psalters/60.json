@@ -1,0 +1,82 @@
+{
+  "identifier": "60",
+  "title": "Prayer for Defense and Guidance",
+  "psalm": 25,
+  "tune": "Dennis",
+  "composer": "Arranged from Hans G. Nägeli",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 94,
+  "printPage": 56,
+  "scanLeaf": 61,
+  "stanzasInScore": 5,
+  "verses": [
+    "To Thee I lift my soul,\nIn Thee my trust repose;\nMy God, O put me not to shame\nBefore triumphant foes.",
+    "None shall be put to shame\nThat humbly wait for Thee,\nBut those that wilfully transgress,\nOn them the shame shall be.",
+    "Show me Thy paths, O Lord,\nTeach me Thy perfect way,\nO guide me in Thy truth divine,\nAnd lead me day by day.",
+    "For Thou art God that dost\nTo me salvation send,\nAnd patiently through all the day\nUpon Thee I attend.",
+    "Recall Thy mercies, Lord,\nTheir tenderness untold,\nAnd all Thy loving-kindnesses,\nFor they have been of old."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | (A2 F2) A2 | (G2 E2) G2 | F4 |",
+        "alto": "F2 | (F2 C2) F2 | (E2 C2) C2 | C4 |",
+        "tenor": "C2 | (C2 A,2) C2 | (C2 G,2) B,2 | A,4 |",
+        "bass": "F,2 | F,4 F,2 | C,4 C,2 | F,4 |"
+      },
+      "underlay": "1.~To Thee _ I lift _ my soul,",
+      "additionalUnderlay": [
+        "2.~None shall _ be put _ to shame",
+        "3.~Show me _ Thy paths, _ O Lord,",
+        "4.~For Thou _ art God _ that dost",
+        "5.~Re- call _ Thy mer- _ cies, Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | (F2 D2) F2 | (F2 C2) F2 | E4 |",
+        "alto": "_E2 | (D2 B,2) D2 | (C2 A,2) C2 | C4 |",
+        "tenor": "A,2 | (B,2 F,2) B,2 | (A,2 F,2) A,2 | G,4 |",
+        "bass": "F,2 | B,,4 B,,2 | F,4 F,2 | C,4 |"
+      },
+      "underlay": "In Thee _ my trust _ re- pose;",
+      "additionalUnderlay": [
+        "That hum- _ bly wait _ for Thee,",
+        "Teach me _ Thy per- _ fect way,",
+        "To me _ sal- va- _ tion send,",
+        "Their ten- _ der- ness _ un- told,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | (G2 E2) G2 | (F2 A2) c2 | (c2 G2) B2 | (A2 c2) |",
+        "alto": "E2 | (E2 C2) C2 | (C2 F2) F2 | E4 G2 | F4 |",
+        "tenor": "C2 | (C2 G,2) B,2 | (A,2 C2) A,2 | (G,2 C2) C2 | (C2 A,2) |",
+        "bass": "C,2 | C,4 C,2 | F,4 F,2 | C,4 C,2 | F,4 |"
+      },
+      "underlay": "My God, _ O put _ me not _ to shame _",
+      "additionalUnderlay": [
+        "But those _ that wil- _ ful- ly _ trans- gress, _",
+        "O guide _ me in _ Thy truth _ di- vine, _",
+        "And pa- _ tient- ly _ through all _ the day _",
+        "And all _ Thy lov- _ ing- kind- _ ness- es, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (c2 A2) B2 | (A2 F2) G2 | F4 |]",
+        "alto": "F2 | F4 F2 | (F2 C2) C2 | C4 |]",
+        "tenor": "B,2 | (A,2 C2) D2 | (C2 A,2) B,2 | A,4 |]",
+        "bass": "F,2 | F,4 B,,2 | C,4 C,2 | [F,F,,]4 |]"
+      },
+      "underlay": "Be- fore _ tri- um- _ phant foes.",
+      "additionalUnderlay": [
+        "On them _ the shame _ shall be.",
+        "And lead _ me day _ by day.",
+        "Up- on _ Thee I _ at- tend.",
+        "For they _ have been _ of old."
+      ]
+    }
+  ]
+}

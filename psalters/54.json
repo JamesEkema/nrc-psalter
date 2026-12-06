@@ -1,0 +1,82 @@
+{
+  "identifier": "54",
+  "title": "Jesus Our Shepherd",
+  "psalm": 23,
+  "tune": "Hermon",
+  "composer": "Lowell Mason",
+  "meter": "3/2",
+  "key": "A",
+  "bpm": 128,
+  "printPage": 51,
+  "scanLeaf": 56,
+  "stanzasInScore": 5,
+  "verses": [
+    "My faithful Shepherd is the Lord,\nSupplying all my needs;\nIn pastures green He makes me rest,\nBy quiet waters leads.",
+    "He tenderly restores my soul\nWhen I am in distress,\nAnd for His Name’s sake guides my feet\nIn paths of righteousness.",
+    "Through death’s dark valley though I walk,\nNo evil will I fear;\nThy rod and staff will comfort me,\nFor Thou art ever near.",
+    "A table Thou dost spread for me\nIn presence of my foes;\nThou hast anointed me with oil,\nMy cup of joy o’erflows.",
+    "Through life Thy goodness and Thy grace\nShall daily follow me;\nAnd I, within Thy house, O Lord,\nShall ever dwell with Thee."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | C2 D2 E2 A2 F2 A2 | E6 |",
+        "alto": "C4 | A,2 B,2 C2 C2 D2 F2 | C6 |",
+        "tenor": "A,4 | A,2 A,2 A,2 A,2 A,2 A,2 | A,6 |",
+        "bass": "A,,4 | A,,2 A,,2 A,,2 A,,2 A,,2 A,,2 | A,,6 |"
+      },
+      "underlay": "1.~My faith- ful Shep- herd is the Lord,",
+      "additionalUnderlay": [
+        "2.~He ten- der- ly re- stores my soul",
+        "3.~Through death’s dark val- ley though I walk,",
+        "4.~A ta- ble Thou dost spread for me",
+        "5.~Through life Thy good- ness and Thy grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | G3 A B4 G4 | A8 |",
+        "alto": "E2 E2 E2 | E8 E4 | E8 |",
+        "tenor": "C2 E2 C2 | (B,3 C D4) B,4 | C8 |",
+        "bass": "A,,2 C,2 A,,2 | E,8 E,4 | A,,8 |"
+      },
+      "underlay": "Sup- ply- ing all _ _ my needs;",
+      "additionalUnderlay": [
+        "When I am in _ _ dis- tress,",
+        "No e- vil will _ _ I fear;",
+        "In pres- ence of _ _ my foes;",
+        "Shall dai- ly fol- _ _ low me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | c2 c2 c4 c4 | c2 B2 B2 |",
+        "alto": "E4 | E2 E2 F4 F4 | F2 F2 E2 |",
+        "tenor": "A,4 | A,2 A,2 A,4 A,4 | A,2 A,2 G,2 |",
+        "bass": "A,4 | A,2 A,2 F,4 F,4 | ^D,2 D,2 E,2 |"
+      },
+      "underlay": "In pas- tures green He makes me rest,",
+      "additionalUnderlay": [
+        "And for His Name’s sake guides my feet",
+        "Thy rod and staff will com- fort me,",
+        "Thou hast a- noint- ed me with oil,",
+        "And I, with- in Thy house, O Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 E2 | F8 F4 | E8 |]",
+        "alto": "E2 E2 C2 | D8 D4 | C8 |]",
+        "tenor": "B,2 A,2 A,2 | A,8 A,4 | A,8 |]",
+        "bass": "D,2 C,2 A,,2 | D,8 D,4 | A,,8 |]"
+      },
+      "underlay": "By qui- et wa- ters leads.",
+      "additionalUnderlay": [
+        "In paths of right- eous- ness.",
+        "For Thou art ev- er near.",
+        "My cup of joy o’er- flows.",
+        "Shall ev- er dwell with Thee."
+      ]
+    }
+  ]
+}

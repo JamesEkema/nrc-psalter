@@ -1,0 +1,82 @@
+{
+  "identifier": "53",
+  "title": "The Lord Our Shepherd",
+  "psalm": 23,
+  "tune": "Evan",
+  "composer": "William H. Havergal",
+  "meter": "3/2",
+  "key": "Ab",
+  "bpm": 127,
+  "printPage": 50,
+  "scanLeaf": 55,
+  "stanzasInScore": 5,
+  "verses": [
+    "The Lord’s my Shepherd, I’ll not want;\nHe makes me down to lie\nIn pastures green; He leadeth me\nThe quiet waters by.",
+    "My soul He doth restore again,\nAnd me to walk doth make\nWithin the paths of righteousness,\nE’en for His own Name’s sake.",
+    "Yea, though I walk through death’s dark vale,\nYet will I fear no ill,\nFor Thou art with me, and Thy rod\nAnd staff me comfort still.",
+    "A table Thou hast furnished me\nIn presence of my foes;\nMy head Thou dost with oil anoint,\nAnd my cup overflows.",
+    "Goodness and mercy all my life\nShall surely follow me,\nAnd in God’s house forevermore\nMy dwellingplace shall be."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | E2 A2 c4 B4 | A2 F2 E4 |",
+        "alto": "C4 | C2 C2 E4 D4 | C2 D2 C4 |",
+        "tenor": "A,4 | A,2 A,2 A,4 G,4 | A,2 A,2 A,4 |",
+        "bass": "A,,4 | A,,2 A,,2 A,,4 E,4 | F,2 D,2 A,,4 |"
+      },
+      "underlay": "1.~The Lord’s my Shep- herd, I’ll not want;",
+      "additionalUnderlay": [
+        "2.~My soul He doth re- store a- gain,",
+        "3.~Yea, though I walk through death’s dark vale,",
+        "4.~A ta- ble Thou hast fur- nished me",
+        "5.~Good- ness and mer- cy all my life"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | E2 A2 c4 A4 | B8 |",
+        "alto": "C4 | C2 C2 C4 C4 | E8 |",
+        "tenor": "A,4 | A,2 A,2 A,4 A,4 | G,8 |",
+        "bass": "A,,4 | A,,2 A,2 F,4 F,4 | E,8 |"
+      },
+      "underlay": "He makes me down to lie",
+      "additionalUnderlay": [
+        "And me to walk doth make",
+        "Yet will I fear no ill,",
+        "In pres- ence of my foes;",
+        "Shall sure- ly fol- low me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | c2 B2 A4 B4 | c2 A2 F4 |",
+        "alto": "E4 | E2 E2 C4 E4 | E2 E2 D4 |",
+        "tenor": "B,4 | A,2 G,2 A,4 G,4 | A,2 A,2 A,4 |",
+        "bass": "E,4 | A,2 E,2 F,4 E,4 | A,2 C,2 D,4 |"
+      },
+      "underlay": "In pas- tures green; He lead- eth me",
+      "additionalUnderlay": [
+        "With- in the paths of right- eous- ness,",
+        "For Thou art with me, and Thy rod",
+        "My head Thou dost with oil a- noint,",
+        "And in God’s house for- ev- er- more"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | E2 A2 c4 B4 | A8 |]",
+        "alto": "B,4 | C2 C2 E4 D4 | C8 |]",
+        "tenor": "G,4 | A,2 A,2 A,4 G,4 | A,8 |]",
+        "bass": "E,4 | A,,2 F,2 E,4 E,4 | A,,8 |]"
+      },
+      "underlay": "The qui- et wa- ters by.",
+      "additionalUnderlay": [
+        "E’en for His own Name’s sake.",
+        "And staff me com- fort still.",
+        "And my cup o- ver- flows.",
+        "My dwell- ing\\- place shall be."
+      ]
+    }
+  ]
+}

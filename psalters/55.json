@@ -1,0 +1,124 @@
+{
+  "identifier": "55",
+  "title": "The Good Shepherd",
+  "psalm": 23,
+  "tune": "Ewing",
+  "composer": "Alexander Ewing",
+  "meter": "4/4",
+  "key": "Db",
+  "bpm": 98,
+  "printPage": 52,
+  "scanLeaf": 57,
+  "stanzasInScore": 3,
+  "verses": [
+    "The Lord my Shepherd holds me\nWithin His tender care,\nAnd with His flock He folds me,\nNo want shall find me there.\nIn pastures green He feeds me,\nWith plenty I am blest;\nBy quiet streams He leads me\nAnd makes me safely rest.",
+    "Whatever ill betides me,\nHe will restore and bless;\nFor His Name’s sake He guides me\nIn paths of righteousness.\nThy rod and staff shall cheer me\nIn death’s dark vale and shade,\nFor Thou wilt then be near me:\nI shall not be afraid.",
+    "My food Thou dost appoint me,\nSupplied before my foes;\nWith oil Thou dost anoint me,\nMy cup of bliss o’erflows.\nThy goodness, Lord, shall guide me,\nThy mercy cheer my way;\nA home Thou wilt provide me\nWithin Thy house for aye."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | E2 D2 G2 F2 | E4 D2 |",
+        "alto": "A,2 | A,2 A,2 D2 D2 | (D2 C2) D2 |",
+        "tenor": "F,2 | G,2 F,2 B,2 A,2 | G,4 F,2 |",
+        "bass": "D,2 | D,2 D,2 D,2 D,2 | A,,4 D,2 |"
+      },
+      "underlay": "1.~The Lord my Shep- herd holds me",
+      "additionalUnderlay": [
+        "2.~What- ev- er ill be- tides me,",
+        "3.~My food Thou dost ap- point me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | A2 d2 c2 =A2 | B6 |",
+        "alto": "D2 | D2 F2 F2 E2 | D6 |",
+        "tenor": "A,2 | F,2 A,2 =A,2 C2 | B,6 |",
+        "bass": "D,2 | D,2 D,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "With- in His ten- der care,",
+      "additionalUnderlay": [
+        "He will re- store and bless;",
+        "Sup- plied be- fore my foes;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 F2 F2 E2 | D4 E2 |",
+        "alto": "G2 | F2 D2 C2 =A,2 | B,4 C2 |",
+        "tenor": "D2 | D2 A,2 =A,2 F,2 | F,4 A,2 |",
+        "bass": "G,,2 | D,2 D,2 F,2 F,,2 | B,,4 A,,2 |"
+      },
+      "underlay": "And with His flock He folds me,",
+      "additionalUnderlay": [
+        "For His Name’s sake He guides me",
+        "With oil Thou dost a- noint me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F2 F2 E2 D2 | E6 |",
+        "alto": "D2 | D2 D2 B,2 B,2 | C6 |",
+        "tenor": "A,2 | A,2 A,2 G,2 F,2 | A,6 |",
+        "bass": "D,2 | D,2 D,2 G,,2 B,,2 | A,,6 |"
+      },
+      "underlay": "No want shall find me there.",
+      "additionalUnderlay": [
+        "In paths of right- eous- ness.",
+        "My cup of bliss o’er- flows."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G2 F2 B2 c2 | d4 e2 |",
+        "alto": "C2 | D2 D2 D2 F2 | F4 A2 |",
+        "tenor": "A,2 | B,2 A,2 B,2 =A,2 | B,4 C2 |",
+        "bass": "A,,2 | G,,2 D,2 G,2 F,2 | B,4 A,2 |"
+      },
+      "underlay": "In pas- tures green He feeds me,",
+      "additionalUnderlay": [
+        "Thy rod and staff shall cheer me",
+        "Thy good- ness, Lord, shall guide me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | f3 f e2 d2 | c6 |",
+        "alto": "A2 | A2 A2 B2 G2 | A6 |",
+        "tenor": "C2 | D2 D2 B,2 D2 | E6 |",
+        "bass": "A,2 | D,2 F,2 G,2 B,2 | A,6 |"
+      },
+      "underlay": "With plen- ty I am blest;",
+      "additionalUnderlay": [
+        "In death’s dark vale and shade,",
+        "Thy mer- cy cheer my way;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 F2 F2 E2 | D4 E2 |",
+        "alto": "C2 | D2 D2 C2 =A,2 | B,4 C2 |",
+        "tenor": "E2 | A,2 A,2 =A,2 F,2 | F,4 A,2 |",
+        "bass": "G,2 | F,2 D,2 F,2 F,,2 | B,,4 A,,2 |"
+      },
+      "underlay": "By qui- et streams He leads me",
+      "additionalUnderlay": [
+        "For Thou wilt then be near me:",
+        "A home Thou wilt pro- vide me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F2 F2 E3 D | D6 |]",
+        "alto": "D2 | D2 D2 C3 D | D6 |]",
+        "tenor": "A,2 | A,2 A,2 G,3 F, | F,6 |]",
+        "bass": "D,2 | D,2 F,,2 A,,3 D, | D,6 |]"
+      },
+      "underlay": "And makes me safe- ly rest.",
+      "additionalUnderlay": [
+        "I shall not be a- fraid.",
+        "With- in Thy house for aye."
+      ]
+    }
+  ]
+}

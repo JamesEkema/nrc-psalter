@@ -1,0 +1,93 @@
+{
+  "identifier": "73",
+  "title": "The Confidence of Faith",
+  "psalm": 27,
+  "tune": "St. Margaret",
+  "composer": "Albert L. Peace",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 78,
+  "printPage": 65,
+  "scanLeaf": 70,
+  "stanzasInScore": 4,
+  "verses": [
+    "The Lord Almighty is my light,\nHe is my Saviour ever near,\nAnd, since my strength is in His might\nWho can distress me or affright?\nWhat evil shall I fear?",
+    "O Lord, regard me when I cry,\nIn mercy hear me when I speak;\nThou bidst me seek Thy face, and I,\nO Lord, with willing heart reply,\nThy face, Lord, will I seek.",
+    "Hide not Thy face afar from me,\nFor Thou alone canst help afford;\nO cast me not away from Thee\nNor let my soul forsaken be,\nMy Saviour and my Lord.",
+    "Though earthly friends no pity take,\nYet Thy compassion knows no end;\nE’en though my father shall forsake,\nE’en though my mother’s love shall break,\nThe Lord will be my friend.",
+    "My heart had failed in fear and woe\nUnless in God I had believed,\nAssured that He would mercy show\nAnd that my life His grace should know,\nNor was my hope deceived.",
+    "Fear not, though succor be delayed,\nStill wait for God, and He will hear;\nBe strong, nor be thy heart dismayed,\nWait, and the Lord shall bring thee aid,\nYea, trust and never fear."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E3 E E F G A | (A4 G2) |",
+        "alto": "C2 | E3 E E E =D D | E4- E2 |",
+        "tenor": "A,2 | C3 C C C A, A, | (C4 B,2) |",
+        "bass": "A,,2 | A,3 A, A, A, F, F, | E,4- E,2 |"
+      },
+      "underlay": "1.~The Lord Al- might- y is my light, _",
+      "additionalUnderlay": [
+        "2.~O Lord, re- gard me when I cry, _",
+        "3.~Hide not Thy face a- far from me, _",
+        "4.~Though earth- ly friends no pit- y take, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G3 G G A B c | (e4 d2) |",
+        "alto": "E2 | E3 E E E G A | B4- B2 |",
+        "tenor": "B,2 | D3 D D E E E | E4- E2 |",
+        "bass": "E,2 | D3 D D C B, A, | G,4- G,2 |"
+      },
+      "underlay": "He is my Sav- iour ev- er near, _",
+      "additionalUnderlay": [
+        "In mer- cy hear me when I speak; _",
+        "For Thou a- lone canst help af- ford; _",
+        "Yet Thy com- pas- sion knows no end; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c3 c c B A G | (B4 A2) |",
+        "alto": "E2 | E3 E =E E E E | F4- F2 |",
+        "tenor": "B,2 | C3 C C C C C | C4- C2 |",
+        "bass": "G,2 | A,3 A, G, G, C, C, | F,4- F,2 |"
+      },
+      "underlay": "And, since my strength is in His might _",
+      "additionalUnderlay": [
+        "Thou bidst me seek Thy face, and I, _",
+        "O cast me not a- way from Thee _",
+        "E’en though my fa- ther shall for- sake, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A3 A A A G F | E3 |",
+        "alto": "C2 | =D3 D D D D D | E3 |",
+        "tenor": "A,2 | F,3 F, F, F, G, A, | C3 |",
+        "bass": "F,2 | B,,3 B,, B,, B,, B,, B,, | [A,E,]3 |"
+      },
+      "underlay": "Who can dis- tress me or af- fright?",
+      "additionalUnderlay": [
+        "O Lord, with will- ing heart re- ply,",
+        "Nor let my soul for- sak- en be,",
+        "E’en though my moth- er’s love shall break,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F G2 A2 | c6 B2 | A6 |]",
+        "alto": "E E2 E2 | A4 G4 | A6 |]",
+        "tenor": "A, B,2 C2 | E4 D4 | C6 |]",
+        "bass": "E, E,2 E,2 | E,4 E,4 | A,,6 |]"
+      },
+      "underlay": "What e- vil shall I fear?",
+      "additionalUnderlay": [
+        "Thy face, Lord, will I seek.",
+        "My Sav- iour and my Lord.",
+        "The Lord will be my friend."
+      ]
+    }
+  ]
+}

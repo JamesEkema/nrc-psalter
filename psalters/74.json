@@ -1,0 +1,77 @@
+{
+  "identifier": "74",
+  "title": "Desire After God",
+  "psalm": 27,
+  "tune": "Naomi",
+  "composer": "Arranged from Hans G. Nägeli",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 78,
+  "printPage": 66,
+  "scanLeaf": 71,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Lord, give ear when with my voice\nI cry aloud to Thee;\nHave mercy also, I entreat,\nGive answer unto me.",
+    "When Thou didst say, Seek ye my face,\nMy answering heart replied,\nThy face, Jehovah, will I seek\nAbove all else beside.",
+    "Hide not Thy face, nor in Thy wrath\nThy servant put away;\nThou hast a helper been to me\nIn every troublous day.",
+    "O God, my Saviour, leave me not;\nThough parents should forsake,\nThe Lord, within His arms of love,\nHis child will surely take."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F F A2 G F | E F G2 F2 |",
+        "alto": "D2 D D F2 E D | C D E2 D2 |",
+        "tenor": "A,2 A, A, A,2 A,2 | A,2 A,2 A,2 |",
+        "bass": "D,2 D, D, D,2 D,2 | A,2 A,,2 D,2 |"
+      },
+      "underlay": "1.~O Lord, give ear when _ with _ my voice",
+      "additionalUnderlay": [
+        "2.~When Thou didst say, Seek _ ye _ my face,",
+        "3.~Hide not Thy face, nor _ in _ Thy wrath",
+        "4.~O God, my Sav- iour, _ leave _ me not;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B3 B A2 ^G2 | A6 z2 |",
+        "alto": "D2 | F3 F E2 E2 | E6 z2 |",
+        "tenor": "A,2 | D3 D C2 B,2 | C6 z2 |",
+        "bass": "D,2 | B,,3 B,, E,2 E,2 | A,,6 z2 |"
+      },
+      "underlay": "I cry a- loud to Thee;",
+      "additionalUnderlay": [
+        "My an- swering heart re- plied,",
+        "Thy serv- ant put a- way;",
+        "Though par- ents should for- sake,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F F A2 G F | E F G2 F2 |",
+        "alto": "D2 D D F2 E D | C D E2 D2 |",
+        "tenor": "A,2 A, A, A,2 A,2 | A,2 A,2 A,2 |",
+        "bass": "D,2 D, D, D,2 D,2 | A,2 A,,2 D,2 |"
+      },
+      "underlay": "Have mer- cy al- so, _ I _ en- treat,",
+      "additionalUnderlay": [
+        "Thy face, Je- ho- vah, _ will _ I seek",
+        "Thou hast a help- er _ been _ to me",
+        "The Lord, with- in His _ arms _ of love,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B3 B A F E2 | F6 z2 |]",
+        "alto": "D2 | G3 G F D C2 | D6 z2 |]",
+        "tenor": "A,2 | D3 D D A, A,2 | A,6 z2 |]",
+        "bass": "D,2 | G,,3 G,, A,,2 A,,2 | D,6 z2 |]"
+      },
+      "underlay": "Give an- swer un- _ to me.",
+      "additionalUnderlay": [
+        "A- bove all else _ be- side.",
+        "In ev- ery troub- _ lous day.",
+        "His child will sure- _ ly take."
+      ]
+    }
+  ]
+}

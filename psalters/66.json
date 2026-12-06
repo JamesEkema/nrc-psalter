@@ -1,0 +1,77 @@
+{
+  "identifier": "66",
+  "title": "The Look of Faith",
+  "psalm": 25,
+  "tune": "Holley",
+  "composer": "George Hews",
+  "meter": "2/2",
+  "key": "Eb",
+  "bpm": 125,
+  "printPage": 60,
+  "scanLeaf": 65,
+  "stanzasInScore": 4,
+  "verses": [
+    "Ever are my longing eyes\nToward the Lord, Whose watchful care,\nWhen my foes their plots devise,\nKeeps my feet from every snare.",
+    "Turn to me, Thy grace impart,\nI am desolate indeed;\nGreat the troubles of my heart;\nSave Thou me, O Lord, I plead.",
+    "Look on my afflicted state,\nFreely all my sins forgive,\nMark my foes, their cruel hate,\nKeep my soul and let me live.",
+    "Shame me not, I hide in Thee;\nTruth and right preserve me still;\nLet, O God, Thy people be\nNow redeemed from every ill."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 (^F2 G2) | E4 G4 | (F2 G2) (A2 B2) | G8 |",
+        "alto": "E4 (C2 B,2) | B,4 E4 | (D2 E2) (F2 D2) | E8 |",
+        "tenor": "B,4 (=A,2 B,2) | G,4 B,4 | B,4 B,4 | B,8 |",
+        "bass": "E,4 E,4 | E,4 E,4 | B,4 B,,4 | E,8 |"
+      },
+      "underlay": "1.~Ev- er _ are my long- _ ing _ eyes",
+      "additionalUnderlay": [
+        "2.~Turn to _ me, Thy grace _ im- _ part,",
+        "3.~Look on _ my af- flict- _ ed _ state,",
+        "4.~Shame me _ not, I hide _ in _ Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 (=A2 B2) | G4 (G2 B2) | (B2 A2) (A2 G2) | F8 |",
+        "alto": "G4 (^F2 G2) | E4 (E2 G2) | (G2 F2) (F2 E2) | D8 |",
+        "tenor": "E4 E4 | B,4 B,4 | B,4 B,4 | B,8 |",
+        "bass": "E,4 E,4 | E,4 E,4 | D,4 E,4 | B,,8 |"
+      },
+      "underlay": "Toward the _ Lord, Whose _ watch- _ ful _ care,",
+      "additionalUnderlay": [
+        "I am _ des- o- _ late _ in- _ deed;",
+        "Free- ly _ all my _ sins _ for- _ give,",
+        "Truth and _ right pre- _ serve _ me _ still;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 F4 | E4 F4 | (G2 A2) (B2 c2) | F8 |",
+        "alto": "E4 D4 | E4 D4 | E4 E4 | D8 |",
+        "tenor": "B,4 A,4 | G,4 B,4 | (B,2 C2) (E2 C2) | B,8 |",
+        "bass": "E,4 B,,4 | C,4 B,,4 | (E,2 C,2) (G,,2 A,,2) | B,,8 |"
+      },
+      "underlay": "When my foes their plots _ de- _ vise,",
+      "additionalUnderlay": [
+        "Great the troub- les of _ my _ heart;",
+        "Mark my foes, their cru- _ el _ hate,",
+        "Let, O God, Thy peo- _ ple _ be"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 B4 | A6 F2 | E4 D4 | E8 |]",
+        "alto": "E4 =E4 | F6 C2 | B,4 B,4 | B,8 |]",
+        "tenor": "B,4 C4 | C6 A,2 | G,4 F,4 | G,8 |]",
+        "bass": "E,4 C,4 | F,6 A,,2 | B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "Keeps my feet from ev- ery snare.",
+      "additionalUnderlay": [
+        "Save Thou me, O Lord, I plead.",
+        "Keep my soul and let me live.",
+        "Now re- deemed from ev- ery ill."
+      ]
+    }
+  ]
+}

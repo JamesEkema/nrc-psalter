@@ -1,0 +1,84 @@
+{
+  "identifier": "69",
+  "title": "The Petition of a Good Conscience",
+  "psalm": 26,
+  "tune": "Belief",
+  "composer": "English Melody",
+  "meter": "3/2",
+  "key": "F",
+  "bpm": 125,
+  "printPage": 62,
+  "scanLeaf": 67,
+  "stanzasInScore": 5,
+  "verses": [
+    "Be Thou my judge, O righteous Lord,\nTry Thou my inmost heart;\nI walk with steadfast trust in Thee,\nNor from Thy ways depart.",
+    "O search me, Lord, and prove me now;\nThy mercy I adore;\nI choose Thy truth to be my guide,\nAnd sinful ways abhor.",
+    "My hands I wash in innocence\nAnd seek Thy altar, Lord,\nThat there I may with thankful voice\nThy wondrous works record.",
+    "The habitation of Thy house\nIs ever my delight;\nThe place where dwells Thy glory, Lord,\nIs lovely in my sight.",
+    "Let not the judgment fall on me\nFor evil men decreed,\nFor cruel men and violent,\nInspired by bribes and greed.",
+    "But I in my integrity\nWill humbly walk with Thee;\nO my Redeemer and my Lord,\nBe merciful to me.",
+    "Redeemed by Thee, I stand secure\nIn peace and happiness;\nAnd in the Church, among Thy saints,\nJehovah I will bless."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 | E2 G2 G4 G4 | F2 A2 A4 |",
+        "alto": "C4 | C2 E2 E4 C4 | C2 F2 F4 |",
+        "tenor": "A,4 | G,2 C2 C4 B,4 | A,2 C2 C4 |",
+        "bass": "F,4 | C,2 C,2 C,4 E,4 | F,2 F,2 F,4 |"
+      },
+      "underlay": "1.~Be Thou my judge, O right- eous Lord,",
+      "additionalUnderlay": [
+        "2.~O search me, Lord, and prove me now;",
+        "3.~My hands I wash in in- no- cence",
+        "4.~The hab- i- ta- tion of Thy house",
+        "5.~Let not the judg- ment fall on me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | G2 A2 B4 d4 | c8 |",
+        "alto": "F4 | G2 F2 F4 F4 | F8 |",
+        "tenor": "C4 | C2 C2 B,4 B,4 | A,8 |",
+        "bass": "F,4 | E,2 _E,2 D,4 B,,4 | F,8 |"
+      },
+      "underlay": "Try Thou my in- most heart;",
+      "additionalUnderlay": [
+        "Thy mer- cy I a- dore;",
+        "And seek Thy al- tar, Lord,",
+        "Is ev- er my de- light;",
+        "For e- vil men de- creed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(A2 c2) | c2 B2 B4 (G2 B2) | B2 A2 A4 |",
+        "alto": "F4 | ^D2 E2 E4 C4 | D2 C2 C4 |",
+        "tenor": "C4 | C2 C2 C4 G,4 | F,2 F,2 F,4 |",
+        "bass": "F,4 | ^F,2 G,2 G,4 E,4 | F,2 F,2 F,4 |"
+      },
+      "underlay": "I _ walk with stead- fast _ trust in Thee,",
+      "additionalUnderlay": [
+        "I _ choose Thy truth to _ be my guide,",
+        "That _ there I may with _ thank- ful voice",
+        "The _ place where dwells Thy _ glo- ry, Lord,",
+        "For _ cru- el men and _ vi- o- lent,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(F2 A2) | A2 G2 B4 (E2 G2) | F8 |]",
+        "alto": "C4 | D2 D2 D4 C4 | C8 |]",
+        "tenor": "F,4 | F,2 F,2 G,4 B,4 | A,8 |]",
+        "bass": "A,,4 | B,,2 B,,2 G,,4 C,4 | [F,F,,]8 |]"
+      },
+      "underlay": "Nor _ from Thy ways de- _ part.",
+      "additionalUnderlay": [
+        "And _ sin- ful ways ab- _ hor.",
+        "Thy _ won- drous works re- _ cord.",
+        "Is _ love- ly in my _ sight.",
+        "In- _ spired by bribes and _ greed."
+      ]
+    }
+  ]
+}

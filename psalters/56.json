@@ -1,0 +1,98 @@
+{
+  "identifier": "56",
+  "title": "The Saviour’s Constant Presence",
+  "psalm": 23,
+  "tune": "Lux Benigna",
+  "composer": "John B. Dykes",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 68,
+  "printPage": 53,
+  "scanLeaf": 58,
+  "stanzasInScore": 3,
+  "verses": [
+    "My Shepherd is the Lord Who knows my needs,\nAnd I am blest;\nBy quiet streams, in pastures green, He leads\nAnd makes me rest.\nMy soul He saves and for His own Name’s sake\nHe guides my feet the paths of right to take.",
+    "Though in death’s vale and shadow be my way\nI fear no ill,\nFor Thou art near, Thy rod and staff my stay\nAnd comfort still.\nMy table Thou dost spread before my foes,\nMy head Thou dost anoint, my cup o’erflows.",
+    "The goodness and the mercy that have aye\nUpon me shone\nShall surely follow me through all the way\nTill life is done;\nAnd evermore Jehovah’s house shall be\nMy dwelling-place through all eternity."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E A B | c3/2 c1/2 B A F A | (F2 E4) |",
+        "alto": "E E E | E3/2 C1/2 D E E D | (D2 E4) |",
+        "tenor": "C C D | C3/2 A,1/2 A, A, A, A, | (A,2 C2 D2) |",
+        "bass": "A, A, A, | A,3/2 A,,1/2 B,, C, D, F, | (A,4 B,2) |"
+      },
+      "underlay": "1.~My Shep- herd is the Lord Who knows my needs, _",
+      "additionalUnderlay": [
+        "2.~Though in death’s vale and shad- ow be my way _",
+        "3.~The good- ness and the mer- cy that have aye _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 G2 A2 | B3 |",
+        "alto": "E2 E2 E C | D3 |",
+        "tenor": "E2 D2 C A, | (A,2 G,) |",
+        "bass": "C2 B,2 A,2 | E,3 |"
+      },
+      "underlay": "And I am blest;",
+      "additionalUnderlay": [
+        "I fear no ill,",
+        "Up- on me shone"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E A B | c3/2 c1/2 B A F A | (F2 E4) |",
+        "alto": "E E E | E3/2 C1/2 D E E D | (D2 C4) |",
+        "tenor": "D D D | C3/2 A,1/2 A, A, A, A, | A,6 |",
+        "bass": "E, F, G, | A,3/2 A,,1/2 B,, C, D, F, | (A,2 A,,2 C,2) |"
+      },
+      "underlay": "By qui- et streams, in pas- tures green, He leads _",
+      "additionalUnderlay": [
+        "For Thou art near, Thy rod and staff my stay _",
+        "Shall sure- ly fol- low me through all the way _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 A3 G | (G2 A4) |",
+        "alto": "C2 E3 E | E6 |",
+        "tenor": "A,2 C3 B, | (D2 C4) |",
+        "bass": "E,2 E,3 E, | (E,2 A,4) |"
+      },
+      "underlay": "And makes me rest. _",
+      "additionalUnderlay": [
+        "And com- fort still. _",
+        "Till life is done; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | B4 B2 | B c B A G F | E6 |",
+        "alto": "E2 =D2 E2 | F4 E2 | E E =D2 D2 | (E2 C2 D2) |",
+        "tenor": "B,2 A,2 G, C | (B,2 A,2) G,2 | G, G, A,2 A,2 | (G,2 A,2 B,2) |",
+        "bass": "G,2 F,2 E,2 | =D,4 E,2 | B,, B,, B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "My soul He saves and for His own _ Name’s _ sake",
+      "additionalUnderlay": [
+        "My ta- ble Thou dost spread be- fore _ my _ foes,",
+        "And ev- er- more Je- ho- vah’s house _ shall _ be"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 | A3 A G F | (E2 A3) G | (G2 A) |]",
+        "alto": "C2 D2 E =E | F3 F E D | (C2 E3) D | (D2 C) |]",
+        "tenor": "A,2 F, G, A,2 | A,3 F, G, A, | (A,2 C3) B, | (B,2 A,) |]",
+        "bass": "A,,2 B,,2 C,2 | D,3 D, D, D, | E,4 E,2 | (E,2 A,,) |]"
+      },
+      "underlay": "He guides my feet the paths of right _ to take. _",
+      "additionalUnderlay": [
+        "My head Thou dost a- noint, my cup _ o’er- flows. _",
+        "My dwell- ing\\- place through all e- ter- _ ni- ty. _"
+      ]
+    }
+  ]
+}
