@@ -1,0 +1,112 @@
+{
+  "identifier": "38",
+  "title": "The Perfect Law of God",
+  "psalm": 19,
+  "tune": "Haddam",
+  "composer": "Arranged by Lowell Mason",
+  "meter": "2/2",
+  "key": "C",
+  "bpm": 114,
+  "printPage": 38,
+  "scanLeaf": 43,
+  "stanzasInScore": 5,
+  "verses": [
+    "Jehovah’s perfect law\nRestores the soul again;\nHis testimony sure\nGives wisdom unto men;\nThe precepts of the Lord are right,\nAnd fill the heart with great delight.",
+    "The Lord’s commands are pure,\nThey light and joy restore;\nJehovah’s fear is clean,\nEnduring evermore;\nHis statutes, let the world confess,\nAre wholly truth and righteousness.",
+    "They are to be desired\nAbove the finest gold;\nThan honey from the comb\nMore sweetness far they hold;\nWith warnings they Thy servant guard,\nIn keeping them is great reward.",
+    "His errors who can know?\nCleanse me from hidden stain;\nKeep me from willful sins,\nNor let them o’er me reign;\nAnd then I upright shall appear\nAnd be from great transgressions clear.",
+    "When Thou dost search my life,\nMay all my thoughts within\nAnd all the words I speak\nThy full approval win.\nO Lord, Thou art a rock to me,\nAnd my Redeemer Thou shalt be."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 | c2 G2 A2 B2 | c4 |",
+        "alto": "C4 | C2 E2 F2 D2 | E4 |",
+        "tenor": "E,4 | G,2 C2 C2 G,2 | G,4 |",
+        "bass": "C,4 | E,2 C,2 F,2 G,2 | C,4 |"
+      },
+      "underlay": "1.~Je- ho- vah’s per- fect law",
+      "additionalUnderlay": [
+        "2.~The Lord’s com- mands are pure,",
+        "3.~They are to be de- sired",
+        "4.~His er- rors who can know?",
+        "5.~When Thou dost search my life,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 G2 F2 E2 | D4 |",
+        "alto": "C4 | C2 C2 B,2 C2 | B,4 |",
+        "tenor": "G,4 | F,2 G,2 G,2 G,2 | G,4 |",
+        "bass": "E,4 | F,2 E,2 D,2 C,2 | G,,4 |"
+      },
+      "underlay": "Re- stores the soul a- gain;",
+      "additionalUnderlay": [
+        "They light and joy re- store;",
+        "A- bove the fin- est gold;",
+        "Cleanse me from hid- den stain;",
+        "May all my thoughts with- in"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | c2 G2 A2 B2 | c4 |",
+        "alto": "D4 | G2 E2 F2 F2 | E4 |",
+        "tenor": "B,4 | C2 C2 C2 G,2 | G,4 |",
+        "bass": "G,4 | E,2 C,2 F,2 G,2 | C,4 |"
+      },
+      "underlay": "His tes- ti- mo- ny sure",
+      "additionalUnderlay": [
+        "Je- ho- vah’s fear is clean,",
+        "Than hon- ey from the comb",
+        "Keep me from will- ful sins,",
+        "And all the words I speak"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | D2 G2 G2 ^F2 | G4 |",
+        "alto": "C4 | B,2 E2 E2 D2 | D4 |",
+        "tenor": "G,4 | G,2 B,2 C2 A,2 | B,4 |",
+        "bass": "C,4 | G,2 E,2 C,2 D,2 | G,,4 |"
+      },
+      "underlay": "Gives wis- dom un- to men;",
+      "additionalUnderlay": [
+        "En- dur- ing ev- er- more;",
+        "More sweet- ness far they hold;",
+        "Nor let them o’er me reign;",
+        "Thy full ap- prov- al win."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(E3 F) | G4 (G3 A) | G4 (E3 F) | (G2 c2) (B2 A2) | G4 |",
+        "alto": "(C3 D) | E4 (E3 F) | E4 (C3 D) | (E2 A2) (G2 F2) | E4 |",
+        "tenor": "G,4 | G,4 C4 | C4 G,4 | G,4 C4 | C4 |",
+        "bass": "C,4 | C,4 C,4 | C,4 C,4 | C,4 C,4 | C,4 |"
+      },
+      "underlay": "The _ pre- cepts _ of the _ Lord _ are _ right,",
+      "additionalUnderlay": [
+        "His _ stat- utes, _ let the _ world _ con- _ fess,",
+        "With _ warn- ings _ they Thy _ serv- _ ant _ guard,",
+        "And _ then I _ up- right _ shall _ ap- _ pear",
+        "O _ Lord, Thou _ art a _ rock _ to _ me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(E3 F) | (G2 e2) (d2 c2) | (B2 A2) (G2 F2) | E4 D4 | C4 |]",
+        "alto": "(C3 D) | (E2 c2) (B2 A2) | (G2 F2) (E2 D2) | C4 B,4 | C4 |]",
+        "tenor": "C4 | C4 C4 | C4 A,4 | G,4 F,4 | E,4 |]",
+        "bass": "C,4 | C,4 C,4 | F,4 F,,4 | G,,4 G,,4 | C,4 |]"
+      },
+      "underlay": "And _ fill _ the _ heart _ with _ great de- light.",
+      "additionalUnderlay": [
+        "Are _ whol- _ ly _ truth _ and _ right- eous- ness.",
+        "In _ keep- _ ing _ them _ is _ great re- ward.",
+        "And _ be _ from _ great _ trans- _ gres- sions clear.",
+        "And _ my _ Re- _ deem- _ er _ Thou shalt be."
+      ]
+    }
+  ]
+}

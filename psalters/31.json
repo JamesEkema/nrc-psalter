@@ -1,0 +1,114 @@
+{
+  "identifier": "31",
+  "title": "The Prayer of the Righteous",
+  "psalm": 17,
+  "tune": "Calm",
+  "composer": "Thomas Hastings",
+  "meter": "6/4",
+  "key": "C",
+  "bpm": 120,
+  "printPage": 31,
+  "scanLeaf": 36,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, hear the right, regard my cry,\nMy prayer from lips sincere;\nSend Thy approval from on high,\nMy righteousness make clear.\nThou in the night my heart hast tried,\nNor found it turned from Thee aside.",
+    "With steadfast courage I design\nNo wrong to speak or do;\nThy path of life I choose for mine\nAnd walk with purpose true.\nFor help, O God, I cry to Thee,\nAssured that Thou wilt answer me.",
+    "O Thou that ever savest those\nWhose trust on Thee is stayed,\nPreserving them from all their foes\nBy Thy almighty aid,\nLet me Thy loving-kindness see,\nThy wondrous mercy, full and free.",
+    "O guard me well as one doth guard\nThe apple of the eye;\nWhile deadly foes are pressing hard,\nTo Thee, to Thee I cry.\nDo Thou my rest and refuge be,\nO let Thy wings o’ershadow me.",
+    "My enemy, grown strong in pride,\nWould take my life away,\nA lion lurking by my side,\nMost greedy for his prey.\nConfront and cast him down, O Lord,\nFrom evil save me by Thy sword.",
+    "Defend me from the men of pride,\nWhose portion is below,\nWho, with life’s treasures satisfied,\nNo better portion know;\nThey, with earth’s joys and wealth content,\nMust leave them all when life is spent.",
+    "When I in righteousness at last\nThy glorious face shall see,\nWhen all the weary night is past,\nAnd I awake with Thee\nTo view the glories that abide,\nThen, then I shall be satisfied."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E F | G4 G2 e4 d2 | (c2 B2) A2 (G2 F2) |",
+        "alto": "C D | E4 E2 G4 F2 | (E2 G2) F2 (E2 D2) |",
+        "tenor": "C2 | C4 C2 C4 G,2 | G,4 C2 (C2 G,2) |",
+        "bass": "C,2 | C,4 C,2 C,4 C,2 | C,4 C,2 C,4 |"
+      },
+      "underlay": "1.~Lord, _ hear the right, re- gard _ my cry, _",
+      "additionalUnderlay": [
+        "2.~With _ stead- fast cour- age I _ de- sign _",
+        "3.~O _ Thou that ev- er sav- _ est those _",
+        "4.~O _ guard me well as one _ doth guard _",
+        "5.~My _ en- e- my, grown strong _ in pride, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 G2 (G2 F2) E2 | (E6 D4) |",
+        "alto": "C2 | C4 C2 B,4 C2 | (C6 B,4) |",
+        "tenor": "G,2 | F,4 G,2 G,4 G,2 | G,6- G,4 |",
+        "bass": "C,2 | F,4 E,2 D,4 C,2 | G,,6- G,,4 |"
+      },
+      "underlay": "My prayer from lips _ sin- cere; _",
+      "additionalUnderlay": [
+        "No wrong to speak _ or do; _",
+        "Whose trust on Thee _ is stayed, _",
+        "The ap- ple of _ the eye; _",
+        "Would take my life _ a- way, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E F | G4 G2 e4 d2 | (c2 B2) A2 (G2 E2) |",
+        "alto": "C D | E4 E2 G4 F2 | (E2 G2) F2 (E2 C2) |",
+        "tenor": "G,2 | C4 C2 C4 G,2 | G,4 C2 C4 |",
+        "bass": "C,2 | C,4 C,2 C,4 C,2 | C,4 C,2 C,4 |"
+      },
+      "underlay": "Send _ Thy ap- prov- al from _ on high, _",
+      "additionalUnderlay": [
+        "Thy _ path of life I choose _ for mine _",
+        "Pre- _ serv- ing them from all _ their foes _",
+        "While _ dead- ly foes are press- _ ing hard, _",
+        "A _ li- on lurk- ing by _ my side, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A4 d2 c4 B2 | c6- c4 |",
+        "alto": "C2 | C4 F2 E4 D2 | E6- E4 |",
+        "tenor": "G,2 | F,4 A,2 G,4 G,2 | G,6- G,4 |",
+        "bass": "E,2 | F,4 D,2 G,4 G,2 | C,6- C,4 |"
+      },
+      "underlay": "My right- eous- ness make clear. _",
+      "additionalUnderlay": [
+        "And walk with pur- pose true. _",
+        "By Thy al- might- y aid, _",
+        "To Thee, to Thee I cry. _",
+        "Most greed- y for his prey. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B4 c2 d4 c2 | (c2 B2) c2 d4 |",
+        "alto": "E2 | D4 E2 F4 E2 | (E2 D2) E2 F4 |",
+        "tenor": "C2 | G,4 G,2 G,4 C2 | G,4 G,2 G,4 |",
+        "bass": "z2 | z12 | z4 z2 z4 |"
+      },
+      "underlay": "Thou in the night my heart _ hast tried,",
+      "additionalUnderlay": [
+        "For help, O God, I cry _ to Thee,",
+        "Let me Thy lov- ing- kind- _ ness see,",
+        "Do Thou my rest and ref- _ uge be,",
+        "Con- front and cast him down, _ O Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c B | A4 A2 G4 c d | e6 d6 | c6- c4 |]",
+        "alto": "E2 | F4 F2 E4 G A | G6 F6 | E6- E4 |]",
+        "tenor": "C2 | C4 C2 C4 C2 | C6 B,6 | C6- C4 |]",
+        "bass": "C,2 | F,4 F,2 C4 E, F, | G,6 G,,6 | C,6- C,4 |]"
+      },
+      "underlay": "Nor _ found it turned from _ Thee a- side. _",
+      "additionalUnderlay": [
+        "As- _ sured that Thou wilt _ an- swer me. _",
+        "Thy _ won- drous mer- cy, _ full and free. _",
+        "O _ let Thy wings o’er- _ shad- ow me. _",
+        "From _ e- vil save me _ by Thy sword. _"
+      ]
+    }
+  ]
+}

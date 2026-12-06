@@ -1,0 +1,57 @@
+{
+  "identifier": "46b",
+  "title": "The Coronation of Jesus Christ",
+  "psalm": 21,
+  "tune": "St. Drostane",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 90,
+  "printPage": 44,
+  "scanLeaf": 49,
+  "stanzasInScore": 1,
+  "verses": [
+    "The King rejoiceth in Thy strength,\nIn Thy salvation, Lord Most High,\nFor Thou hast filled His heart’s desire\nHis prayer Thy love doth not deny.",
+    "A kingly crown Thou givest Him,\nThy blessings meet Him on His ways;\nHe asked for life, and unto Him\nThou gavest endless length of days.",
+    "With majesty and honor crowned,\nHow great His glory in Thy grace!\nForever blest, Thou makest Him\nWith joy to live before Thy face.",
+    "The King doth in Jehovah trust,\nHis lovingkindness He hath proved;\nConfiding in the Lord Most High\nHe standeth evermore unmoved."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | B2 F2 B2 c2 | d3 c B2 |",
+        "alto": "F2 | B2 F2 G F E2 | D3 E D2 |",
+        "tenor": "F,2 | B,2 B,2 E, F, G, A, | B,3 F, F,2 |",
+        "bass": "F,2 | B,2 D,2 E, D, C,2 | B,,3 B,, B,,2 |"
+      },
+      "underlay": "1.~The King re- joic- eth in Thy strength,"
+    },
+    {
+      "notes": {
+        "soprano": "F2 | e2 d2 c2 c2 | c3 =E F2 |",
+        "alto": "F2 | F2 F2 F2 F2 | =E3 C C2 |",
+        "tenor": "B,2 | C2 B,2 A,2 G, A, | B,3 G, A,2 |",
+        "bass": "D,2 | A,,2 B,,2 C,2 C,2 | C,3 C, F,2 |"
+      },
+      "underlay": "In Thy sal- va- tion, Lord Most High,"
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F2 F2 E2 G2 | G2 G2 F2 |",
+        "alto": "C2 | B,2 B,2 B,2 B,2 | C2 C2 C2 |",
+        "tenor": "A,2 | F,2 _A,2 G,2 G,2 | G,2 B,2 A,2 |",
+        "bass": "F,2 | D,2 D,2 E,2 E,2 | =E,2 E,2 F,2 |"
+      },
+      "underlay": "For Thou hast filled His heart’s de- sire"
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 F2 G2 D2 | F3 E D2 |]",
+        "alto": "F2 | F E D C B,2 B,2 | D2 C2 B,2 |]",
+        "tenor": "C2 | B,3 _A, G,2 B,2 | B,2 A, F, F,2 |]",
+        "bass": "F, E, | D, C, B,,2 E,2 G,2 | F,2 F,2 B,,2 |]"
+      },
+      "underlay": "His prayer Thy love doth not de- ny."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "identifier": "44",
+  "title": "The Safeguards of Prayer",
+  "psalm": 20,
+  "tune": "Wirth",
+  "composer": "William B. Bradbury",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 65,
+  "printPage": 42,
+  "scanLeaf": 47,
+  "stanzasInScore": 4,
+  "verses": [
+    "Jehovah hear thee in the day\nWhen trouble He doth send;\nAnd let our covenant-keeping God\nFrom every ill defend.",
+    "O let Him send His help to thee\nForth from His holy place;\nLet Him from Zion, His own hill,\nSustain thee by His grace.",
+    "May He remember all thy gifts.\nAccept thy sacrifice,\nAnd, granting thee thy heart’s desire\nFulfill thy counsels wise.",
+    "In thy salvation we will joy;\nWhen thou to God dost pray,\nMay He give answer, in Whose Name\nOur banners we display."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E A c A A F | E4 |",
+        "alto": "C2 | C E E E D D | C4 |",
+        "tenor": "A,2 | A, C A, A, F, A, | A,4 |",
+        "bass": "A,,2 | A,, A,, A,, C, D, D, | A,,4 |"
+      },
+      "underlay": "1.~Je- ho- vah hear thee in the day",
+      "additionalUnderlay": [
+        "2.~O let Him send His help to thee",
+        "3.~May He re- mem- ber all thy gifts.",
+        "4.~In thy sal- va- tion we will joy;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G A B2 A2 | (A2 G2) |",
+        "alto": "E2 | E E E2 E2 | E4 |",
+        "tenor": "C2 | B, C D2 C2 | (C2 B,2) |",
+        "bass": "A,,2 | E, E, E,2 E,2 | E,4 |"
+      },
+      "underlay": "When troub- le He doth send; _",
+      "additionalUnderlay": [
+        "Forth from His ho- ly place; _",
+        "Ac- cept thy sac- ri- fice, _",
+        "When thou to God dost pray, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c c d d c A | (A G) B A |",
+        "alto": "E2 | E E F F E E | (F E) G F |",
+        "tenor": "G,2 | A, A, A, A, A, A, | A,4 |",
+        "bass": "E,2 | A, A, A, A, A, C, | D,4 |"
+      },
+      "underlay": "And let our cove- nant- keep- ing God _ _ _",
+      "additionalUnderlay": [
+        "Let Him from Zi- on, His own hill, _ _ _",
+        "And, grant- ing thee thy heart’s de- sire _ _ _",
+        "May He give an- swer, in Whose Name _ _ _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G F | E A A2 G2 | A4 |]",
+        "alto": "E D | E C E2 D2 | C4 |]",
+        "tenor": "A,2 | A, E, C2 B,2 | A,4 |]",
+        "bass": "D,2 | C, A,, E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "From _ ev- ery ill de- fend.",
+      "additionalUnderlay": [
+        "Sus- _ tain thee by His grace.",
+        "Ful- _ fill thy coun- sels wise.",
+        "Our _ ban- ners we dis- play."
+      ]
+    }
+  ]
+}

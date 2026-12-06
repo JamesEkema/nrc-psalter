@@ -1,0 +1,77 @@
+{
+  "identifier": "46",
+  "title": "The Coronation of Jesus Christ",
+  "psalm": 21,
+  "tune": "Falconer",
+  "composer": "Alexander B. Morton",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 96,
+  "printPage": 44,
+  "scanLeaf": 49,
+  "stanzasInScore": 4,
+  "verses": [
+    "The King rejoiceth in Thy strength,\nIn Thy salvation, Lord Most High,\nFor Thou hast filled His heart’s desire\nHis prayer Thy love doth not deny.",
+    "A kingly crown Thou givest Him,\nThy blessings meet Him on His ways;\nHe asked for life, and unto Him\nThou gavest endless length of days.",
+    "With majesty and honor crowned,\nHow great His glory in Thy grace!\nForever blest, Thou makest Him\nWith joy to live before Thy face.",
+    "The King doth in Jehovah trust,\nHis lovingkindness He hath proved;\nConfiding in the Lord Most High\nHe standeth evermore unmoved."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E3 A G E C D | E4- E |",
+        "alto": "C2 | C3 F E C C C | C4- C |",
+        "tenor": "G,2 | G,3 G, G, G, E, F, | G,4- G, |",
+        "bass": "C,2 | C,3 C, C, C, C, C, | C,4- C, |"
+      },
+      "underlay": "1.~The King re- joic- eth in Thy strength, _",
+      "additionalUnderlay": [
+        "2.~A king- ly crown Thou giv- est Him, _",
+        "3.~With maj- es- ty and hon- or crowned, _",
+        "4.~The King doth in Je- ho- vah trust, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E E E | E3 c A E ^F2 | G4- G |",
+        "alto": "C D D | C3 E E2 D2 | D4- D |",
+        "tenor": "G, ^G, G, | A,3 A, C2 C2 | B,4- B, |",
+        "bass": "C, B,, B,, | A,,3 A,, A,,2 D,2 | G,4- G, |"
+      },
+      "underlay": "In Thy sal- va- tion, Lord _ Most High, _",
+      "additionalUnderlay": [
+        "Thy bless- ings meet Him on _ His ways; _",
+        "How great His glo- ry in _ Thy grace! _",
+        "His lov- ing- kind- ness He _ hath proved; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G A B | c4- c e e d | c4- c |",
+        "alto": "G ^F =F | E4- E G G F | E4- E |",
+        "tenor": "B, C D | C4- C C C B, | C4- C |",
+        "bass": "G, G, G, | C4- C C G, G, | C,4- C, |"
+      },
+      "underlay": "For Thou hast filled _ His heart’s de- sire _",
+      "additionalUnderlay": [
+        "He asked for life, _ and un- to Him _",
+        "For- ev- er blest, _ Thou mak- est Him _",
+        "Con- fid- ing in _ the Lord Most High _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c B A | c2 G2 G3 F | E6 |]",
+        "alto": "E G F | G2 E2 D3 B, | C6 |]",
+        "tenor": "C C C | C2 C2 B,3 G, | G,6 |]",
+        "bass": "C, E, F, | E,2 C,2 [G,G,,]3 G,, | C,6 |]"
+      },
+      "underlay": "His prayer Thy love doth not de- ny.",
+      "additionalUnderlay": [
+        "Thou gav- est end- less length of days.",
+        "With joy to live be- fore Thy face.",
+        "He stand- eth ev- er- more un- moved."
+      ]
+    }
+  ]
+}

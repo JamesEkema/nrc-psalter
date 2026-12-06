@@ -1,0 +1,58 @@
+{
+  "identifier": "33b",
+  "title": "Our Refuge in the Lord",
+  "psalm": 17,
+  "tune": "Hermann",
+  "composer": "Arranged from Nicolaus Hermann",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 93,
+  "printPage": 33,
+  "scanLeaf": 38,
+  "stanzasInScore": 1,
+  "verses": [
+    "Lord, hear the right, attend my cry,\nAnd to my prayer give ear,\nMy prayer that riseth unto Thee\nFrom heart and lips sincere.",
+    "I shunned the ways of wicked men,\nFor I Thy word obey;\nUpon Thy paths my steps held fast,\nMy feet slipped not away.",
+    "On Thee, O God, again I call,\nFor Thou wilt answer me;\nIncline Thy ear and hear the prayer\nThat I direct to Thee.",
+    "Thy wondrous loving-kindness show,\nThou Who by Thy right hand\nDefendest those who trust in Thee\nFrom all who them withstand.",
+    "Soon I in glorious righteousness\nShall see Thee as Thou art;\nThy likeness, Lord, when I awake\nShall satisfy my heart."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | c2 c2 c2 A2 | d2 c B A2 |",
+        "alto": "C2 | C D E2 F2 F2 | F2 E2 F2 |",
+        "tenor": "A,2 | G,2 C B, A,2 C2 | B,2 G,2 F,2 |",
+        "bass": "F,2 | E,2 C,2 F,2 F,2 | B,,2 C,2 F,2 |"
+      },
+      "underlay": "1.~Lord, hear the right, at- tend my _ cry,"
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A =B c2 d2 d2 | c6 |",
+        "alto": "G2 | F2 E2 D A G F | E6 |",
+        "tenor": "C2 | F,2 G,2 A,2 =B,2 | G,6 |",
+        "bass": "E,2 | D,2 C,2 F,2 G,2 | C,6 |"
+      },
+      "underlay": "And to _ my prayer give ear,"
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 c2 c2 A2 | c2 B A G2 |",
+        "alto": "E2 | F2 E2 F2 F2 | G2 F2 E2 |",
+        "tenor": "C B, | A,2 B,2 C2 C2 | C2 F,2 G,2 |",
+        "bass": "C,2 | F,2 G,2 A,2 F,2 | E,2 F,2 C,2 |"
+      },
+      "underlay": "My prayer that ris- eth un- to _ Thee"
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 G2 G2 | F6 |]",
+        "alto": "F2 | F2 F2 F2 E2 | F6 |]",
+        "tenor": "A,2 | B, C D2 G, A, B,2 | A,6 |]",
+        "bass": "A,,2 | D,2 B,,2 C,2 C,2 | F,,6 |]"
+      },
+      "underlay": "From heart and lips sin- cere."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "identifier": "50",
+  "title": "The Dominion of Jesus Christ",
+  "psalm": 22,
+  "tune": "Tours",
+  "composer": "Berthold Tours",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 92,
+  "printPage": 48,
+  "scanLeaf": 53,
+  "stanzasInScore": 3,
+  "verses": [
+    "Come ye that fear Jehovah,\nYe saints, your voices raise;\nCome, stand in awe before Him,\nAnd sing His glorious praise.\nYe lowly and afflicted\nWho on His word rely,\nYour heart shall live forever,\nThe Lord will satisfy.",
+    "All kindreds of the nations\nTo Christ the Lord shall turn,\nThrough earth’s remotest regions\nHis altar-fires shall burn.\nAll kingdom, power, and glory\nBelong to Him alone;\nHe ruleth o’er the nations,\nKings bow before His throne.",
+    "Both high and low shall worship,\nBoth strong and weak shall bend,\nA faithful Church shall serve Him\nTill generations end.\nHis praise shall be recounted\nTo nations yet to be,\nThe triumphs of His justice\nA newborn world shall see."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G A | B2 e2 d2 c2 | B4 G2 |",
+        "alto": "G2 | F2 E2 E2 E2 | E4 E2 |",
+        "tenor": "E2 | D2 C2 B,2 A,2 | G,4 E,2 |",
+        "bass": "E,2 | E,2 E,2 A,,2 C, D, | E,4 E,2 |"
+      },
+      "underlay": "1.~Come _ ye that fear Je- ho- vah,",
+      "additionalUnderlay": [
+        "2.~All _ kin- dreds of the na- tions",
+        "3.~Both _ high and low shall wor- ship,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E F | G2 E F G2 F2 | E6 |",
+        "alto": "E2 | D2 E2 E2 D2 | E6 |",
+        "tenor": "G,2 | G,2 G, A, B,2 A,2 | G,6 |",
+        "bass": "C,2 | =B,,2 C,2 _B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "Ye _ saints, your _ voi- ces raise;",
+      "additionalUnderlay": [
+        "To _ Christ the _ Lord shall turn,",
+        "Both _ strong and _ weak shall bend,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G =A | B2 e2 d2 c2 | B4 G2 |",
+        "alto": "E2 | F2 ^F2 G2 D2 | D4 D2 |",
+        "tenor": "B,2 | B,2 =A,2 D2 ^F,2 | G,4 B,2 |",
+        "bass": "E,2 | D,2 C,2 B,,2 =A,,2 | G,,4 G,2 |"
+      },
+      "underlay": "Come, _ stand in awe be- fore Him,",
+      "additionalUnderlay": [
+        "Through _ earth’s re- mot- est re- gions",
+        "A _ faith- ful Church shall serve Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G =A | B2 G =A B2 A2 | G6 |",
+        "alto": "G2 | F2 E2 D2 D2 | D6 |",
+        "tenor": "E2 | D2 C2 G,2 ^F, C | B,6 |",
+        "bass": "E,2 | B,,2 C,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "And _ sing His _ glo- rious praise.",
+      "additionalUnderlay": [
+        "His _ al- tar- _ fires shall burn.",
+        "Till _ gen- er- _ a- tions end."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 c2 e2 | d4 B2 |",
+        "alto": "D2 | A2 G2 G2 _G2 | F4 F2 |",
+        "tenor": "B, C | D2 E2 E D C2 | D4 D2 |",
+        "bass": "G,2 | F,2 E, D, C, B,, =A,,2 | B,,4 B,2 |"
+      },
+      "underlay": "Ye low- ly and af- flict- ed",
+      "additionalUnderlay": [
+        "All king- dom, power, and glo- ry",
+        "His praise shall be re- count- ed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B c | d2 B c d2 c2 | B6 |",
+        "alto": "E2 | D2 G2 F2 E2 | D6 |",
+        "tenor": "B,2 | B,2 D C B, G, =A,2 | B,6 |",
+        "bass": "G,2 | F,2 =E,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "Who _ on His _ word re- ly,",
+      "additionalUnderlay": [
+        "Be- _ long to _ Him a- lone;",
+        "To _ na- tions _ yet to be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e2 B2 B2 A2 | G4 E2 |",
+        "alto": "D2 | E2 E D C2 D C | =B,4 C2 |",
+        "tenor": "A,2 | G,2 E,2 E,2 F, E, | D,4 E,2 |",
+        "bass": "B,,2 | C,2 G,,2 A,,2 F,,2 | G,,4 C,2 |"
+      },
+      "underlay": "Your heart shall live for- ev- er,",
+      "additionalUnderlay": [
+        "He rul- eth o’er the na- tions,",
+        "The tri- umphs of His jus- tice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E F | G2 E F G2 F2 | E6 |]",
+        "alto": "C2 | B,2 =A,2 B,2 B,2 | B,6 |]",
+        "tenor": "E,2 | E,2 E,2 E,2 D, A, | G,6 |]",
+        "bass": "A,,2 | G,,2 F,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "The _ Lord will _ sat- is- fy.",
+      "additionalUnderlay": [
+        "Kings _ bow be- _ fore His throne.",
+        "A _ new- born _ world shall see."
+      ]
+    }
+  ]
+}

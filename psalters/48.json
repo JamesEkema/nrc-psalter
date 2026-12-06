@@ -1,0 +1,105 @@
+{
+  "identifier": "48",
+  "title": "A Call to Praise",
+  "psalm": 22,
+  "tune": "Park Street",
+  "composer": "Frederick M. A. Venua",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 105,
+  "printPage": 46,
+  "scanLeaf": 51,
+  "stanzasInScore": 6,
+  "verses": [
+    "All ye that fear Jehovah’s Name,\nHis glory tell, His praise proclaim;\nYe children of His chosen race,\nStand ye in awe before His face.\nStand ye in awe before His face.",
+    "The suffering one He has not spurned\nWho unto Him for succor turned;\nFrom him He has not hid His face,\nBut answered his request in grace.\nBut answered his request in grace.",
+    "O Lord, Thy goodness makes me raise\nAmid Thy people songs of praise;\nBefore all them that fear Thee, now\nI worship Thee and pay my vow.\nI worship Thee and pay my vow.",
+    "For all the meek Thou wilt provide,\nThey shall be fed and satisfied;\nAll they that seek the Lord shall live\nAnd never-ending praises give.\nAnd never-ending praises give.",
+    "The ends of all the earth shall hear\nAnd turn unto the Lord in fear;\nAll kindreds of the earth shall own\nAnd worship Him as God alone.\nAnd worship Him as God alone.",
+    "For His the kingdom, His of right,\nHe rules the nations by His might;\nAll earth to Him her homage brings,\nThe Lord of lords, the King of kings.\nThe Lord of lords, the King of kings.",
+    "Both rich and poor, both bond and free,\nShall worship Him with bended knee,\nAnd children’s children shall proclaim\nThe glorious honor of His Name.\nThe glorious honor of His Name.",
+    "The Lord’s unfailing righteousness\nAll generations shall confess,\nFrom age to age shall men be taught\nWhat wondrous works the Lord has wrought.\nWhat wondrous works the Lord has wrought."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | (G3 A) B2 | (A2 G2) F2 | G6 |",
+        "alto": "B,2 D2 D2 | D4 D2 | (E2 D2) D2 | D6 |",
+        "tenor": "G,2 G,2 B,2 | (B,3 C) D2 | (C2 B,2) A,2 | B,6 |",
+        "bass": "G,,2 B,,2 D,2 | G,4 G,2 | (C,2 D,2) D,2 | G,,6 |"
+      },
+      "underlay": "1.~All ye that fear _ Je- ho- _ vah’s Name,",
+      "additionalUnderlay": [
+        "2.~The suf- f’ring one _ He has _ not spurned",
+        "3.~O Lord, Thy good- _ ness makes _ me raise",
+        "4.~For all the meek _ Thou wilt _ pro- vide,",
+        "5.~The ends of all _ the earth _ shall hear",
+        "6.~For His the king- _ dom, His _ of right,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | B4 d2 | (A3 F) G E | D4 |",
+        "alto": "D2 D2 G2 | G4 A G | (F3 D) E ^C | D4 |",
+        "tenor": "G,2 G,2 B,2 | D4 A, B, | A,4 A, G, | F,4 |",
+        "bass": "G,,2 B,,2 D,2 | G,4 F, G, | A,4 A,,2 | D,4 |"
+      },
+      "underlay": "His glo- ry tell, His praise _ pro- _ claim;",
+      "additionalUnderlay": [
+        "Who un- to Him for suc- _ cor _ turned;",
+        "A- mid Thy peo- ple songs _ of _ praise;",
+        "They shall be fed and sat- _ is- _ fied;",
+        "And turn un- to the Lord _ in _ fear;",
+        "He rules the na- tions by _ His _ might;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | A4 A2 | B4 B2 | c4 c2 | B6 |",
+        "alto": "D2 | D4 D2 | D4 D2 | D4 D2 | D6 |",
+        "tenor": "D,2 | F,4 F,2 | G,4 G,2 | A,4 A,2 | G,6 |",
+        "bass": "D,2 | D,4 D,2 | D,4 D,2 | D,4 D,2 | G,6 |"
+      },
+      "underlay": "Ye chil- dren of His cho- sen race,",
+      "additionalUnderlay": [
+        "From him He has not hid His face,",
+        "Be- fore all them that fear Thee, now",
+        "All they that seek the Lord shall live",
+        "All kin- dreds of the earth shall own",
+        "All earth to Him her hom- age brings,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 B2 e2 | c4 c2 | (c2 A2) d2 | B6 |",
+        "alto": "E2 E2 E2 | E4 E2 | D4 D2 | D6 |",
+        "tenor": "B,2 ^G,2 G,2 | A,4 A,2 | (A,2 F,2) F,2 | G,6 |",
+        "bass": "E,2 E,2 E,2 | A,4 A,2 | D,4 D,2 | G,6 |"
+      },
+      "underlay": "Stand ye in awe be- fore _ His face.",
+      "additionalUnderlay": [
+        "But an- swered his re- quest _ in grace.",
+        "I wor- ship Thee and pay _ my vow.",
+        "And nev- er- end- ing prais- _ es give.",
+        "And wor- ship Him as God _ a- lone.",
+        "The Lord of lords, the King _ of kings."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | (G2 F2) G2 | (A2 G2) F2 | G6 |]",
+        "alto": "D2 D2 D2 | C4 B,2 | (E2 D2) D2 | D6 |]",
+        "tenor": "B,2 G,2 B,2 | A,4 G,2 | (C2 B,2) A,2 | B,6 |]",
+        "bass": "G,,2 B,,2 G,,2 | D,4 E,2 | (C,2 D,2) D,2 | G,,6 |]"
+      },
+      "underlay": "Stand ye in awe _ be- fore _ His face.",
+      "additionalUnderlay": [
+        "But an- swered his _ re- quest _ in grace.",
+        "I wor- ship Thee _ and pay _ my vow.",
+        "And nev- er- end- _ ing prais- _ es give.",
+        "And wor- ship Him _ as God _ a- lone.",
+        "The Lord of lords, _ the King _ of kings."
+      ]
+    }
+  ]
+}

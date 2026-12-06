@@ -1,0 +1,105 @@
+{
+  "identifier": "37",
+  "title": "Nature’s Tribute to God",
+  "psalm": 19,
+  "tune": "Arthur’s Seat",
+  "composer": "Arranged from John Goss",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 108,
+  "printPage": 37,
+  "scanLeaf": 42,
+  "stanzasInScore": 4,
+  "verses": [
+    "The spacious heavens declare\nThe glory of our God,\nThe firmament displays\nHis handiwork abroad;\nDay unto day proclaims His might,\nAnd night His wisdom tells to night.",
+    "Aloud they do not speak,\nThey utter forth no word,\nNor into language break,\nTheir voice is never heard;\nYet through the world the truth they bear\nAnd their Creator’s power declare.",
+    "The clouds of heaven are spread,\nA tent to hold the sun,\nAnd like a bridegroom fair\nComes forth the mighty one,\nRejoicing in his strength and grace\nTo run his wondrous daily race.",
+    "His daily going forth\nIs from the end of heaven;\nThe firmament to him\nIs for his circuit given;\nHis journey reaches to its ends,\nAnd everywhere his heat extends."
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | B3 B A2 G2 | F6 |",
+        "alto": "F2 | B3 B A2 G2 | F6 |",
+        "tenor": "F,2 | B,3 B, A,2 G,2 | F,6 |",
+        "bass": "F,2 | B,3 B, A,2 G,2 | F,6 |"
+      },
+      "underlay": "1.~The spa- cious heavens de- clare",
+      "additionalUnderlay": [
+        "2.~A- loud they do not speak,",
+        "3.~The clouds of heaven are spread,",
+        "4.~His dai- ly go- ing forth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G A | B2 c2 d2 c B | c6 |",
+        "alto": "E2 | F2 F2 F2 F2 | F6 |",
+        "tenor": "B,2 | B,2 A,2 B,2 B,2 | A,6 |",
+        "bass": "E,2 | D,2 F,2 B,2 D,2 | F,6 |"
+      },
+      "underlay": "The _ glo- ry of our _ God,",
+      "additionalUnderlay": [
+        "They _ ut- ter forth no _ word,",
+        "A _ tent to hold the _ sun,",
+        "Is _ from the end of _ heaven;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | d3 c B2 A2 | (G2 A2 B2) |",
+        "alto": "F2 | F3 F F2 F2 | (E4 F2) |",
+        "tenor": "A,2 | B,3 A, B,2 B,2 | (B,2 C2 B,2) |",
+        "bass": "F,2 | B,,3 C, D,2 D,2 | (E,4 D,2) |"
+      },
+      "underlay": "The fir- ma- ment dis- plays _ _",
+      "additionalUnderlay": [
+        "Nor in- to lan- guage break, _ _",
+        "And like a bride- groom fair _ _",
+        "The firm- a- ment to him _ _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c3 c d2 c2 | F6 |",
+        "alto": "F2 | F3 F =E2 E2 | F6 |",
+        "tenor": "B,2 | A,3 A, B,2 B,2 | A,6 |",
+        "bass": "B,,2 | C,3 C, C,2 C,2 | F,6 |"
+      },
+      "underlay": "His hand- i- work a- broad;",
+      "additionalUnderlay": [
+        "Their voice is nev- er heard;",
+        "Comes forth the might- y one,",
+        "Is for his cir- cuit giv’n;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G3 G G2 G2 | A3 A A2 |",
+        "alto": "C2 | D3 D D2 D2 | E3 E E2 |",
+        "tenor": "A,2 | B,3 B, B,2 B,2 | C3 C C2 |",
+        "bass": "F,2 | F,3 F, F,2 F,2 | F,3 F, F,2 |"
+      },
+      "underlay": "Day un- to day pro- claims His might,",
+      "additionalUnderlay": [
+        "Yet through the world the truth they bear",
+        "Re- joic- ing in his strength and grace",
+        "His journ- ey reach- es to its ends,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B4 =B4 | c2 d2 e2 c2 | B4 A4 | B6 |]",
+        "alto": "E2 | D4 G4 | G6 E2 | D4 C4 | D6 |]",
+        "tenor": "C2 | B,4 D4 | C2 =B,2 C2 G,2 | F,4 F,4 | F,6 |]",
+        "bass": "^F,2 | G,4 F,4 | (E,2 D,2 C,2) E,2 | F,4 F,,4 | B,,6 |]"
+      },
+      "underlay": "And night His wis- _ _ dom tells to night.",
+      "additionalUnderlay": [
+        "And their Cre- a- _ _ tor’s power de- clare.",
+        "To run his won- _ _ drous dai- ly race.",
+        "And ev- ery- where _ _ his heat ex- tends."
+      ]
+    }
+  ]
+}
