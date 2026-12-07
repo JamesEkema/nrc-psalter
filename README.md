@@ -6,7 +6,7 @@ On a phone, the reader opens directly to the last selection. Swipe across the sc
 
 ## Development and release branches
 
-`release` is the default source branch. Commit directly to it through v1. A demo publish can build directly from a `release` commit using `npm run build -- --base-href /nrc-psalter/` and publish the contents of `dist/browser` to `gh-pages`.
+`release` is the source branch for published builds. Commit directly to it through v1. A demo publish can build directly from a `release` commit using `npm run build -- --base-href /nrc-psalter/` and publish the contents of `dist/browser` to `gh-pages`.
 
 After v1, start feature branches from `dev`, merge tested changes into `dev`, and merge `dev` into `release` when ready to publish. Build a feature branch or `dev` on demand using the commands below. GitHub Pages serves `gh-pages`, so pushing a source branch by itself leaves the published demo on its current build.
 
