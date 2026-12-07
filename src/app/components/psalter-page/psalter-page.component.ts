@@ -5,7 +5,7 @@ import { filterScoreVoices, readVerse, transpositionOptions } from '../../servic
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { clampScoreZoom, StorageService } from '../../services/storage.service';
-import { measureScore, wrapScore } from './score-layout';
+import { markScoreBarlines, measureScore, wrapScore } from './score-layout';
 import { alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
 
@@ -104,6 +104,7 @@ export class PsalterPageComponent {
         lineBreaks: [breaks.map(end => end - 1)] as unknown as number[],
       });
       alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
+      markScoreBarlines(score, music, breaks);
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
         if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
       }

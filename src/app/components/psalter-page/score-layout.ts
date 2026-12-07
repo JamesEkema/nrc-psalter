@@ -26,22 +26,46 @@ export function wrapScore(music: VerseMusic, size: ScoreMeasurements, staffWidth
     return music.printSystemBreaks;
   }
 
-  const breaks: number[] = [];
-  let start = 0;
-  // Keep each printed system intact until it gets too wide. Measures stay whole.
-  for (const end of [...music.printSystemBreaks, size.barWidths.length]) {
-    let width = size.margins;
-    for (let bar = start; bar < end; bar++) {
-      const next = size.barWidths[bar];
-      if (bar > start && width + next > staffWidth) {
-        breaks.push(bar);
-        start = bar;
-        width = size.margins;
+  const barCount = size.barWidths.length;
+  const availableWidth = Math.max(1, staffWidth - size.margins);
+  const costs = Array<number>(barCount + 1).fill(Infinity);
+  const nextBreak = Array<number>(barCount);
+  costs[barCount] = 0;
+
+  // Use the fewest lines that fit, then distribute their spare width evenly.
+  for (let start = barCount - 1; start >= 0; start--) {
+    let width = 0;
+    for (let end = start + 1; end <= barCount; end++) {
+      const bar = end - 1;
+      if (music.repeatMeasures[bar] !== music.repeatMeasures[start]) break;
+      width += size.barWidths[bar];
+      if (bar > start && width > availableWidth) break;
+
+      const spare = Math.max(0, 1 - width / availableWidth);
+      const cost = barCount + spare ** 2 + costs[end];
+      if (cost < costs[start]) {
+        costs[start] = cost;
+        nextBreak[start] = end;
       }
-      width += next;
     }
-    if (end < size.barWidths.length) breaks.push(end);
-    start = end;
   }
+
+  const breaks: number[] = [];
+  for (let end = nextBreak[0]; end < barCount; end = nextBreak[end]) breaks.push(end);
   return breaks;
+}
+
+export function markScoreBarlines(score: HTMLElement, music: VerseMusic, breaks: readonly number[]): void {
+  const ends = [...breaks, music.repeatMeasures.length];
+  const phraseBreaks = new Set(music.phraseBreaks);
+  score.querySelectorAll('.abcjs-staff-wrapper').forEach((system, index) => {
+    const start = ends[index - 1] ?? 0;
+    const end = ends[index];
+    for (let measure = start; measure < end; measure++) {
+      if (measure + 1 !== end && !phraseBreaks.has(measure + 1)) continue;
+      for (const bar of system.querySelectorAll(`.abcjs-bar.abcjs-m${measure - start} > [data-name="bar"]:only-child`)) {
+        bar.classList.add('score-bar-emphasis');
+      }
+    }
+  });
 }

@@ -44,6 +44,7 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .notation-viewport { margin: 4px auto 0; max-width: 700px; overflow: clip; touch-action: pan-y; }
 .notation-frame { margin-inline: auto; }
 .notation ::ng-deep .is-playing { fill: #a43f22; }
+.notation ::ng-deep .score-bar-emphasis { stroke: #292c25; stroke-width: 1.15; }
 .scan-link { display: block; width: fit-content; margin-left: auto; font-size: .81rem; color: var(--muted); }
 .lyrics {
   columns: 2;

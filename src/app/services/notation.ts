@@ -7,6 +7,7 @@ export interface VerseMusic {
   readonly notes: readonly AudioTrackNoteItem[];
   readonly duration: number;
   readonly printSystemBreaks: readonly number[];
+  readonly phraseBreaks: readonly number[];
   readonly repeatMeasures: readonly boolean[];
 }
 
@@ -74,6 +75,7 @@ export function readVerse(
     ),
     duration: audio.totalDuration,
     printSystemBreaks: [...systemBreaks].filter(end => end > 0 && end < repeatMeasures.length).sort((a, b) => a - b),
+    phraseBreaks,
     repeatMeasures,
   };
 }
