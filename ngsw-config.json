@@ -7,7 +7,7 @@
       "installMode": "prefetch",
       "resources": {
         "files": [
-          "/index.html", "/manifest.webmanifest", "/*.css", "/*.js", "/icons/*.png",
+          "/index.html", "/manifest.webmanifest", "/build.txt", "/*.css", "/*.js", "/icons/*.png",
           "/media/*.woff2", "/valley.webp", "/instruments/*.bin", "/psalters/*.json"
         ]
       }

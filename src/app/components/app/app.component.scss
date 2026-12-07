@@ -151,6 +151,9 @@ footer {
   color: var(--muted);
   font-size: .82rem;
 }
+.update-banner, .build-info { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+.update-banner { padding: 8px 16px; background: var(--accent-soft); color: var(--accent); }
+.build-info { width: 100%; }
 
 @media (max-width: 940px) {
   .container { width: calc(100% - 44px); }

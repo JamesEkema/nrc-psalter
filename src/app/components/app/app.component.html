@@ -29,6 +29,12 @@
 </header>
 
 <div class="container content-shell">
+  @if (updateReady()) {
+    <div class="update-banner">
+      <span role="status">Update ready</span>
+      <button type="button" class="quiet-button" (click)="reloadForUpdate()">Reload to update</button>
+    </div>
+  }
   @if (!compact()) {
     <section class="hero" style="--hero-image: url('valley.webp')" aria-labelledby="page-title">
       <div class="hero-content">
@@ -89,6 +95,15 @@
   <footer>
     <span>NRC Psalter demo · Based on <a href="https://github.com/jrvermeer/Psalter2025">Jonathan Vermeer’s Psalter2025</a></span>
     <a href="https://archive.org/details/psalterwithrespo00unit">Original 1912 edition</a>
+    @if (updatesEnabled) {
+      <div class="build-info">
+        @if (buildId()) { <span>Build {{ buildId() }}</span> }
+        <button type="button" class="quiet-button" (click)="checkForUpdates()" [disabled]="checkingUpdate() || updateReady()">
+          {{ checkingUpdate() ? 'Checking for updates…' : 'Check for updates' }}
+        </button>
+        <span role="status">{{ updateMessage() }}</span>
+      </div>
+    }
   </footer>
 </div>
 

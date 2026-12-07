@@ -2,7 +2,7 @@ import {
   afterRenderEffect, ChangeDetectorRef, Component, computed, DestroyRef, ElementRef, HostListener,
   inject, linkedSignal, resource, signal, viewChild,
 } from '@angular/core';
-import { toSignal } from '@angular/core/rxjs-interop';
+import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { FormControl } from '@angular/forms';
 import { SwUpdate } from '@angular/service-worker';
 import { AudioService } from '../../services/audio.service';
@@ -37,11 +37,17 @@ export class AppComponent {
   private readonly findDialog = viewChild<ElementRef<HTMLDialogElement>>('findDialog');
   private readonly focusSelection = signal<string | null>(null);
   private installPrompt?: InstallPrompt;
+  private lastUpdateCheck = 0;
 
   readonly installed = signal(matchMedia('(display-mode: standalone)').matches ||
     (navigator as Navigator & { standalone?: boolean }).standalone === true);
   readonly online = signal(navigator.onLine);
   readonly offlineReady = signal(false);
+  readonly buildId = signal('');
+  readonly updateReady = signal(false);
+  readonly checkingUpdate = signal(false);
+  readonly updateMessage = signal('');
+  readonly updatesEnabled = this.updates.isEnabled;
   readonly showInstallHelp = signal(false);
   readonly compact = signal(matchMedia('(max-width: 760px)').matches);
   readonly readerView = signal<'score' | 'lyrics'>('score');
@@ -92,9 +98,19 @@ export class AppComponent {
     });
     if (!this.updates.isEnabled) return;
 
+    this.updates.versionUpdates.pipe(takeUntilDestroyed()).subscribe(event => {
+      if (event.type === 'VERSION_READY') this.updateReady.set(true);
+    });
+
     const controller = navigator.serviceWorker;
     const checkOffline = () => {
       if (!controller.controller || this.offlineReady()) return;
+
+      // Read the build ID through the worker, from the version assigned to this page.
+      fetch('build.txt').then(response => response.ok ? response.text() : '')
+        .then(build => this.buildId.set(build.trim()))
+        .catch(() => {});
+      void this.checkForUpdates(false);
 
       // Angular serves this endpoint from the cache assigned to the current client.
       fetch('offline-ready.txt', { cache: 'no-store' })
@@ -106,6 +122,37 @@ export class AppComponent {
     controller.addEventListener('controllerchange', checkOffline);
     inject(DestroyRef).onDestroy(() => controller.removeEventListener('controllerchange', checkOffline));
     void controller.ready.then(checkOffline);
+  }
+
+  @HostListener('document:visibilitychange')
+  @HostListener('window:online')
+  checkForUpdatesWhenVisible(): void {
+    if (document.visibilityState === 'visible') void this.checkForUpdates(false);
+  }
+
+  async checkForUpdates(manual = true): Promise<void> {
+    if (!this.updatesEnabled || this.updateReady() || this.checkingUpdate()) return;
+    if (!navigator.onLine || !navigator.serviceWorker.controller) {
+      if (manual) this.updateMessage.set(navigator.onLine ? 'Update service is starting. Try again shortly.' : 'Connect to check for updates.');
+      return;
+    }
+    const now = Date.now();
+    if (!manual && now - this.lastUpdateCheck < 60_000) return;
+    this.lastUpdateCheck = now;
+    this.checkingUpdate.set(true);
+    this.updateMessage.set('');
+    try {
+      if (await this.updates.checkForUpdate()) this.updateReady.set(true);
+      else if (manual && !this.updateReady()) this.updateMessage.set('No update found.');
+    } catch {
+      if (manual) this.updateMessage.set('Could not check for updates. Try again shortly.');
+    } finally {
+      this.checkingUpdate.set(false);
+    }
+  }
+
+  reloadForUpdate(): void {
+    window.location.reload();
   }
 
   select(entry: PsalterIndexEntry): void {

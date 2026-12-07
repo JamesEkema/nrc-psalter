@@ -6,6 +6,7 @@
 /out-tsc
 /bazel-out
 /public/psalters/index.json
+/public/build.txt
 
 # Node
 /node_modules

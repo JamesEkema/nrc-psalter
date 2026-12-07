@@ -6,7 +6,7 @@
     "ng": "ng",
     "prestart": "npm run catalog",
     "start": "ng serve --host=127.0.0.1",
-    "prebuild": "npm run catalog",
+    "prebuild": "npm run catalog && node scripts/write-build-id.mjs",
     "build": "ng build",
     "prewatch": "npm run catalog",
     "watch": "ng build --watch --configuration development",
