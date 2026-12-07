@@ -32,8 +32,8 @@
     {
       "notes": {
         "soprano": "A2 G2 A2 | B3 |",
-        "alto": "E2 E2 E C | D3 |",
-        "tenor": "E2 D2 C A, | (A,2 G,) |",
+        "alto": "E2 E2 EC | D3 |",
+        "tenor": "E2 D2 CA, | (A,2 G,) |",
         "bass": "C2 B,2 A,2 | E,3 |"
       },
       "underlay": "And I am blest;",
@@ -70,9 +70,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 B2 B2 | B4 B2 | B c B A G F | E6 |",
+        "soprano": "B2 B2 B2 | B4 B2 | B c BA GF | E6 |",
         "alto": "E2 =D2 E2 | F4 E2 | E E =D2 D2 | (E2 C2 D2) |",
-        "tenor": "B,2 A,2 G, C | (B,2 A,2) G,2 | G, G, A,2 A,2 | (G,2 A,2 B,2) |",
+        "tenor": "B,2 A,2 G,C | (B,2 A,2) G,2 | G, G, A,2 A,2 | (G,2 A,2 B,2) |",
         "bass": "G,2 F,2 E,2 | =D,4 E,2 | B,, B,, B,,2 B,,2 | E,6 |"
       },
       "underlay": "My soul He saves and for His own _ Name’s _ sake",
@@ -84,8 +84,8 @@
     {
       "notes": {
         "soprano": "c2 B2 A2 | A3 A G F | (E2 A3) G | (G2 A) |]",
-        "alto": "C2 D2 E =E | F3 F E D | (C2 E3) D | (D2 C) |]",
-        "tenor": "A,2 F, G, A,2 | A,3 F, G, A, | (A,2 C3) B, | (B,2 A,) |]",
+        "alto": "C2 D2 E=E | F3 F E D | (C2 E3) D | (D2 C) |]",
+        "tenor": "A,2 F,G, A,2 | A,3 F, G, A, | (A,2 C3) B, | (B,2 A,) |]",
         "bass": "A,,2 B,,2 C,2 | D,3 D, D, D, | E,4 E,2 | (E,2 A,,) |]"
       },
       "underlay": "He guides my feet the paths of right _ to take. _",

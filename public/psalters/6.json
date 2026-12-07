@@ -56,7 +56,7 @@
         "soprano": "B B B | B2 G2 A B | c3 |",
         "alto": "E E E | E2 E2 E E | E3 |",
         "tenor": "G, G, G, | G,2 B,2 A, G, | A,3 |",
-        "bass": "E, E, E, | E,2 E, _D, C, B,, | A,,3 |"
+        "bass": "E, E, E, | E,2 E,_D, C, B,, | A,,3 |"
       },
       "underlay": "Give an- swer when I call to Thee,",
       "additionalUnderlay": [

@@ -20,9 +20,9 @@
     {
       "notes": {
         "soprano": "F2 | B2 F2 B2 c2 | d3 c B2 |",
-        "alto": "F2 | B2 F2 G F E2 | D3 E D2 |",
-        "tenor": "F,2 | B,2 B,2 E, F, G, A, | B,3 F, F,2 |",
-        "bass": "F,2 | B,2 D,2 E, D, C,2 | B,,3 B,, B,,2 |"
+        "alto": "F2 | B2 F2 GF E2 | D3 E D2 |",
+        "tenor": "F,2 | B,2 B,2 E,F, G,A, | B,3 F, F,2 |",
+        "bass": "F,2 | B,2 D,2 E,D, C,2 | B,,3 B,, B,,2 |"
       },
       "underlay": "1.~The King re- joic- eth in Thy strength,"
     },
@@ -30,7 +30,7 @@
       "notes": {
         "soprano": "F2 | e2 d2 c2 c2 | c3 =E F2 |",
         "alto": "F2 | F2 F2 F2 F2 | =E3 C C2 |",
-        "tenor": "B,2 | C2 B,2 A,2 G, A, | B,3 G, A,2 |",
+        "tenor": "B,2 | C2 B,2 A,2 G,A, | B,3 G, A,2 |",
         "bass": "D,2 | A,,2 B,,2 C,2 C,2 | C,3 C, F,2 |"
       },
       "underlay": "In Thy sal- va- tion, Lord Most High,"
@@ -47,9 +47,9 @@
     {
       "notes": {
         "soprano": "A2 | B2 F2 G2 D2 | F3 E D2 |]",
-        "alto": "F2 | F E D C B,2 B,2 | D2 C2 B,2 |]",
+        "alto": "F2 | FE DC B,2 B,2 | D2 C2 B,2 |]",
         "tenor": "C2 | B,3 _A, G,2 B,2 | B,2 A, F, F,2 |]",
-        "bass": "F, E, | D, C, B,,2 E,2 G,2 | F,2 F,2 B,,2 |]"
+        "bass": "F,E, | D,C, B,,2 E,2 G,2 | F,2 F,2 B,,2 |]"
       },
       "underlay": "His prayer Thy love doth not de- ny."
     }

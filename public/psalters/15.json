@@ -18,7 +18,7 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "c3 B c2 G2 | A2 G F E4 |",
+        "soprano": "c3 B c2 G2 | A2 GF E4 |",
         "alto": "E3 F G2 E2 | F2 D2 C4 |",
         "tenor": "G,3 G, G,2 C2 | C2 B,2 C4 |",
         "bass": "C,3 D, E,2 C,2 | F,2 G,2 C,4 |"
@@ -44,7 +44,7 @@
     },
     {
       "notes": {
-        "soprano": "c3 B c2 G2 | A2 G F E4 |",
+        "soprano": "c3 B c2 G2 | A2 GF E4 |",
         "alto": "E3 F G2 E2 | F2 D2 D4 |",
         "tenor": "G,3 D C2 C2 | C2 B,2 B,4 |",
         "bass": "C,3 D, E,2 C,2 | F,2 G,2 ^G,4 |"
@@ -59,7 +59,7 @@
       "notes": {
         "soprano": "E2 ^F2 G2 A2 | B2 A2 G4 |",
         "alto": "C2 D2 D2 G2 | G2 ^F2 G4 |",
-        "tenor": "C2 A,2 B,2 ^C2 | D2 D C B,4 |",
+        "tenor": "C2 A,2 B,2 ^C2 | D2 DC B,4 |",
         "bass": "A,2 C,2 B,,2 E,2 | D,2 D,2 G,4 |"
       },
       "underlay": "Ev- er- more Thy glo- ry shines.",
@@ -70,7 +70,7 @@
     },
     {
       "notes": {
-        "soprano": "G2 G2 e2 d2 | c2 B A G4 |",
+        "soprano": "G2 G2 e2 d2 | c2 BA G4 |",
         "alto": "E2 E2 G2 G2 | G2 F2 E4 |",
         "tenor": "C2 C2 C2 B,2 | C2 C2 C4 |",
         "bass": "C,2 C,2 C,2 D,2 | E,2 F,2 C,4 |"
@@ -96,7 +96,7 @@
     },
     {
       "notes": {
-        "soprano": "c3 B c2 G2 | A2 G F E4 |",
+        "soprano": "c3 B c2 G2 | A2 GF E4 |",
         "alto": "E3 F G2 E2 | F2 D2 C4 |",
         "tenor": "C3 G, G,2 C2 | C2 B,2 C4 |",
         "bass": "C,3 D, E,2 C,2 | F,2 G,2 A,4 |"

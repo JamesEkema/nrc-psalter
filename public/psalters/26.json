@@ -5,7 +5,7 @@
   "tune": "Innocents",
   "composer": "The Parish Choir",
   "meter": "4/4",
-  "key": "E",
+  "key": "Eb",
   "bpm": 94,
   "printPage": 27,
   "scanLeaf": 32,
@@ -21,9 +21,9 @@
     {
       "notes": {
         "soprano": "G3 A | B2 e2 d2 c2 | B4 |",
-        "alto": "E3 D | E2 G2 F2 E F | G4 |",
-        "tenor": "B,3 A, | G,2 B,2 A, B, C D | E4 |",
-        "bass": "E,3 F, | G,2 E,2 F, G, A,2 | E,4 |"
+        "alto": "E3 D | E2 G2 F2 EF | G4 |",
+        "tenor": "B,3 A, | G,2 B,2 A,B, CD | E4 |",
+        "bass": "E,3 F, | G,2 E,2 F,G, A,2 | E,4 |"
       },
       "underlay": "1.~Who, O Lord, shall dwell with Thee",
       "additionalUnderlay": [
@@ -52,8 +52,8 @@
       "notes": {
         "soprano": "G3 A | B2 e2 d2 c2 | B4 |",
         "alto": "E3 D | E2 G2 F3 E | D4 |",
-        "tenor": "B,3 A, | G,2 G,2 B,2 ^A,2 | B,4 |",
-        "bass": "E,3 F, | G,2 C,2 D, E, F,2 | (B,2 A,2) |"
+        "tenor": "B,3 A, | G,2 G,2 B,2 =A,2 | B,4 |",
+        "bass": "E,3 F, | G,2 C,2 D,E, F,2 | (B,2 A,2) |"
       },
       "underlay": "Who Thy con- stant guest shall be",
       "additionalUnderlay": [

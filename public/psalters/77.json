@@ -20,9 +20,9 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "E F | G2 G2 G2 G2 | G4 E2 |",
+        "soprano": "EF | G2 G2 G2 G2 | G4 E2 |",
         "alto": "E2 | E2 E2 E2 E2 | E4 B,2 |",
-        "tenor": "G, A, | B,2 B,2 B,2 B,2 | B,4 G,2 |",
+        "tenor": "G,A, | B,2 B,2 B,2 B,2 | B,4 G,2 |",
         "bass": "E,2 | E,2 E,2 E,2 E,2 | E,4 E,2 |"
       },
       "underlay": "1.~O _ Lord, by Thee de- liv- ered,",
@@ -75,7 +75,7 @@
     },
     {
       "notes": {
-        "soprano": "G2 | A2 B A G2 A G | F6 |",
+        "soprano": "G2 | A2 BA G2 AG | F6 |",
         "alto": "E2 | F2 G F E2 F E | D6 |",
         "tenor": "B,2 | B,2 B,2 B,2 B,2 | B,6 |",
         "bass": "E,2 | B,,2 B,,2 B,,2 B,,2 | B,,6 |"
@@ -90,9 +90,9 @@
     },
     {
       "notes": {
-        "soprano": "G A | B2 B2 B2 B2 | (c2 d2) e2 |",
+        "soprano": "GA | B2 B2 B2 B2 | (c2 d2) e2 |",
         "alto": "E2 | E2 E2 E2 E2 | E4 E2 |",
-        "tenor": "B, A, | G,2 G,2 G,2 G,2 | (A,2 B,2) C2 |",
+        "tenor": "B,A, | G,2 G,2 G,2 G,2 | (A,2 B,2) C2 |",
         "bass": "E,2 | E,2 E,2 E,2 E,2 | A,,4 A,,2 |"
       },
       "underlay": "Thou, _ Lord, from death didst ran- _ som",

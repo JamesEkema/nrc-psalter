@@ -6,6 +6,7 @@ export interface VerseMusic {
   readonly key: string;
   readonly notes: readonly AudioTrackNoteItem[];
   readonly duration: number;
+  readonly repeatLyricSystems: readonly boolean[];
 }
 
 function keyName(tune: TuneObject): string {
@@ -68,6 +69,9 @@ export function readVerse(
       enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
     ),
     duration: audio.totalDuration,
+    // A written repeat carries two underlay rows per stanza, in singing order.
+    repeatLyricSystems: groups.map(group =>
+      (group[0].additionalUnderlay?.length ?? 0) + 1 === psalter.stanzasInScore * 2),
   };
 }
 

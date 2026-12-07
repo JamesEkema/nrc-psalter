@@ -18,9 +18,9 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "C2 | C3/2 F1/2 B3 A | A3/2 G1/2 F2 |",
+        "soprano": "C2 | C3/2 F1/2 B3 A | A3/2G1/2 F2 |",
         "alto": "C2 | C3/2 C1/2 F3 F | E2 D2 |",
-        "tenor": "A,2 | A,3/2 A,1/2 D3 C | C3/2 B,1/2 A,2 |",
+        "tenor": "A,2 | A,3/2 A,1/2 D3 C | C3/2B,1/2 A,2 |",
         "bass": "F,2 | F,3/2 F,1/2 F,3 F, | C,2 D,2 |"
       },
       "underlay": "1.~How long wilt Thou for- get _ me,",
@@ -44,7 +44,7 @@
     },
     {
       "notes": {
-        "soprano": "C2 | C3/2 F1/2 B3 A | c3/2 B1/2 A2 |",
+        "soprano": "C2 | C3/2 F1/2 B3 A | c3/2B1/2 A2 |",
         "alto": "C2 | C3/2 C1/2 F3 F | A3/2 G1/2 F2 |",
         "tenor": "A,2 | A,3/2 A,1/2 D3 C | C2 C2 |",
         "bass": "F,2 | F,3/2 F,1/2 F,3 F, | C,2 F,2 |"
@@ -70,9 +70,9 @@
     },
     {
       "notes": {
-        "soprano": "c2 | c3 E F G | A3/2 B1/2 c2 |",
+        "soprano": "c2 | c3 E F G | A3/2B1/2 c2 |",
         "alto": "E2 | E3 C C E | F2 F2 |",
-        "tenor": "G,2 | G,3 B, A, G, | F,3/2 G,1/2 A,2 |",
+        "tenor": "G,2 | G,3 B, A, G, | F,3/2G,1/2 A,2 |",
         "bass": "C,2 | C,3 C, C, C, | F,2 F,2 |"
       },
       "underlay": "How long shall griefs dis- tress _ me",
@@ -96,7 +96,7 @@
     },
     {
       "notes": {
-        "soprano": "c2 | f3 c B A | G3/2 B1/2 d2 |",
+        "soprano": "c2 | f3 c B A | G3/2B1/2 d2 |",
         "alto": "E2 | F3 F F F | F2 F2 |",
         "tenor": "B,2 | A,3 A, B, C | D2 B,2 |",
         "bass": "G,2 | F,3 _E, D, C, | B,,2 B,,2 |"

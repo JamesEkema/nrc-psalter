@@ -36,7 +36,7 @@
     {
       "notes": {
         "soprano": "G2 | F2 E2 A2 G2 | F6 |",
-        "alto": "E2 | C D E2 D2 E2 | D6 |",
+        "alto": "E2 | CD E2 D2 E2 | D6 |",
         "tenor": "B,2 | C2 B,2 A,2 B,2 | B,6 |",
         "bass": "E,2 | A,2 G,2 F,2 E,2 | B,,6 |"
       },
@@ -53,7 +53,7 @@
         "soprano": "G2 | A2 G2 c2 B2 | B2 A2 G2 |",
         "alto": "E2 | E2 E2 E2 E2 | C2 D2 E2 |",
         "tenor": "B,2 | A,2 B,2 C2 E,2 | F,2 F,2 E,2 |",
-        "bass": "E, _D, | C,2 B,,2 A,,2 G,,2 | F,,2 B,,2 C,2 |"
+        "bass": "E,_D, | C,2 B,,2 A,,2 G,,2 | F,,2 B,,2 C,2 |"
       },
       "underlay": "My soul has said, Thou art my Lord,",
       "additionalUnderlay": [
@@ -67,7 +67,7 @@
       "notes": {
         "soprano": "E2 | G2 F2 E2 D2 | E6 |]",
         "alto": "C2 | E2 C2 B,2 B,2 | B,6 |]",
-        "tenor": "G,2 | B,2 A,2 G,2 F, A, | G,6 |]",
+        "tenor": "G,2 | B,2 A,2 G,2 F,A, | G,6 |]",
         "bass": "C,2 | G,,2 A,,2 B,,2 B,,2 | E,6 |]"
       },
       "underlay": "My chief and on- ly good.",

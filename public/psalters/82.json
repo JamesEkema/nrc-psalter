@@ -18,7 +18,7 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "C | F2 F F E F | G3- G2 |",
+        "soprano": "C | F2 F FE F | G3- G2 |",
         "alto": "C | C2 C C2 F | E3- E2 |",
         "tenor": "A, | A,2 A, A,2 A, | C3- C2 |",
         "bass": "F, | F,2 F, F,2 F, | C,3- C,2 |"
@@ -31,7 +31,7 @@
     },
     {
       "notes": {
-        "soprano": "C | G2 G G F G | A3- A2 |",
+        "soprano": "C | G2 G GF G | A3- A2 |",
         "alto": "C | E2 E E D E | F3- F2 |",
         "tenor": "C | C2 C C2 C | C3- C2 |",
         "bass": "C, | C,2 C, C,2 C, | F,3- F,2 |"
@@ -44,7 +44,7 @@
     },
     {
       "notes": {
-        "soprano": "C | A2 A A2 A | A B c c2 |",
+        "soprano": "C | A2 A A2 A | AB c c2 |",
         "alto": "C | F2 F F2 F | F G A A2 |",
         "tenor": "A, | C2 C C2 C | C2 C C2 |",
         "bass": "F, | F,2 F, F,2 F, | F,2 F, F,2 |"
@@ -70,7 +70,7 @@
     },
     {
       "notes": {
-        "soprano": "C | G2 G G F G | A3- A2 |",
+        "soprano": "C | G2 G GF G | A3- A2 |",
         "alto": "C | E2 E E D E | F3- F2 |",
         "tenor": "C | C2 C C2 C | C3- C2 |",
         "bass": "C, | C,2 C, C,2 C, | C,3- C,2 |"
@@ -83,9 +83,9 @@
     },
     {
       "notes": {
-        "soprano": "C | A2 A A G A | B3- B2 |",
+        "soprano": "C | A2 A AG A | B3- B2 |",
         "alto": "C | F2 F F E F | E3- E2 |",
-        "tenor": "C | C2 C C B, A, | G,3- G,2 |",
+        "tenor": "C | C2 C CB, A, | G,3- G,2 |",
         "bass": "C, | C,2 C, C,2 C, | C,3- C,2 |"
       },
       "underlay": "De- liv- er me _ with speed; _",
@@ -96,7 +96,7 @@
     },
     {
       "notes": {
-        "soprano": "C | A2 A A2 A | A B c c2 |",
+        "soprano": "C | A2 A A2 A | AB c c2 |",
         "alto": "C | F2 F F2 F | F G A A2 |",
         "tenor": "A, | C2 C C2 C | C2 C C2 |",
         "bass": "F, | F,2 F, F,2 F, | F,2 F, F,2 |"

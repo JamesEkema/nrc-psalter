@@ -5,7 +5,7 @@
   "tune": "Comfort",
   "composer": "English Melody",
   "meter": "4/4",
-  "key": "E",
+  "key": "Eb",
   "bpm": 100,
   "printPage": 13,
   "scanLeaf": 18,
@@ -18,8 +18,8 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "G3 G G2 F2 | G3 A (^A2 B2) |",
-        "alto": "E3 E E2 D2 | E3 F (^^F2 G2) |",
+        "soprano": "G3 G G2 F2 | G3 A (=A2 B2) |",
+        "alto": "E3 E E2 D2 | E3 F (^F2 G2) |",
         "tenor": "B,3 B, B,2 B,2 | B,3 B, E4 |",
         "bass": "E,3 E, E,2 B,,2 | E,3 E, E,4 |"
       },
@@ -109,9 +109,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 B2 G2 E2 | F2 A G E4 |]",
+        "soprano": "G2 B2 G2 E2 | F2 AG E4 |]",
         "alto": "E2 E2 E2 B,2 | D2 C D B,4 |]",
-        "tenor": "B,2 G,2 B,2 G,2 | A,2 A, B, G,4 |]",
+        "tenor": "B,2 G,2 B,2 G,2 | A,2 A,B, G,4 |]",
         "bass": "B,,2 B,,2 B,,2 B,,2 | B,,2 B,,2 E,4 |]"
       },
       "underlay": "Prayer as morn- ing sac- ri- _ fice.",

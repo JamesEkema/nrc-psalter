@@ -5,6 +5,7 @@ import { filterScoreVoices, readVerse, transpositionOptions } from '../../servic
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { StorageService } from '../../services/storage.service';
+import { alignScoreLyrics } from './score-lyrics';
 
 @Component({
   selector: 'app-psalter-page',
@@ -72,7 +73,7 @@ export class PsalterPageComponent {
         visualTranspose: this.transposition(),
         staffwidth: this.compact() ? 385 : 660,
         paddingleft: 5,
-        paddingright: 5,
+        paddingright: music.repeatLyricSystems.some(Boolean) ? 16 : 5,
         paddingtop: 7,
         paddingbottom: 7,
         add_classes: true,
@@ -82,6 +83,7 @@ export class PsalterPageComponent {
         foregroundColor: '#292c25',
         format: { vocalfont: 'Georgia 12', stretchlast: 1 },
       });
+      alignScoreLyrics(score, music.repeatLyricSystems);
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
         if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
       }

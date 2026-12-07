@@ -117,7 +117,7 @@
     },
     {
       "notes": {
-        "soprano": "A2 B c d3 G | G2 A2 B4 |",
+        "soprano": "A2 Bc d3 G | G2 A2 B4 |",
         "alto": "F2 F2 G3 D | D2 F2 G4 |",
         "tenor": "D2 D2 D3 B, | B,2 D2 D4 |",
         "bass": "C2 C2 B,2 G,2 | D,2 D,2 [G,G,,]4 |"
@@ -145,7 +145,7 @@
     },
     {
       "notes": {
-        "soprano": "A2 B c d3 G | G2 A2 G4 |]",
+        "soprano": "A2 Bc d3 G | G2 A2 G4 |]",
         "alto": "D2 F2 G3 G | D2 D2 D4 |]",
         "tenor": "D2 D2 D3 B, | B,2 C2 B,4 |]",
         "bass": "F,2 C2 B,2 G,2 | D,2 D,2 [G,G,,]4 |]"

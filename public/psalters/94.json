@@ -21,8 +21,8 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "E2 | A4 c2 | e4 c2 | (B3 A) c B | A4 |",
-        "alto": "C2 | C4 E2 | E4 E2 | (D3 C) E D | C4 |",
+        "soprano": "E2 | A4 c2 | e4 c2 | (B3 A) cB | A4 |",
+        "alto": "C2 | C4 E2 | E4 E2 | (D3 C) ED | C4 |",
         "tenor": "A,2 | A,4 A,2 | C4 A,2 | (G,3 A,) G,2 | A,4 |",
         "bass": "A,,2 | A,,4 A,,2 | A,,4 A,,2 | E,4 E,2 | A,,4 |"
       },
@@ -37,7 +37,7 @@
     },
     {
       "notes": {
-        "soprano": "A G | F4 A2 | (B2 A2) F2 | E4 |",
+        "soprano": "AG | F4 A2 | (B2 A2) F2 | E4 |",
         "alto": "E2 | D4 D2 | D4 D2 | C4 |",
         "tenor": "A,2 | A,4 F,2 | F,4 A,2 | A,4 |",
         "bass": "C,2 | D,4 D,2 | D,4 D,2 | A,,4 |"
@@ -53,9 +53,9 @@
     },
     {
       "notes": {
-        "soprano": "E2 | A4 c2 | e4 c2 | (B c d2) c2 | B4 |",
+        "soprano": "E2 | A4 c2 | e4 c2 | (Bc d2) c2 | B4 |",
         "alto": "C2 | C4 E2 | E4 E2 | E4 E2 | E4 |",
-        "tenor": "A,2 | A,4 A,2 | C4 A,2 | (G, A, B,2) A,2 | G,4 |",
+        "tenor": "A,2 | A,4 A,2 | C4 A,2 | (G,A, B,2) A,2 | G,4 |",
         "bass": "A,2 | A,4 A,2 | A,4 A,2 | E,4 E,2 | E,4 |"
       },
       "underlay": "Thy judg- ments are a might- _ _ y deep,",
@@ -69,7 +69,7 @@
     },
     {
       "notes": {
-        "soprano": "c B | A4 A B | (c2 A2) B2 | A4 |]",
+        "soprano": "cB | A4 AB | (c2 A2) B2 | A4 |]",
         "alto": "E D | C4 C D | (E2 C2) D2 | C4 |]",
         "tenor": "G,2 | A,4 A,2 | (A,2 E,2) E,2 | E,4 |]",
         "bass": "E,2 | F,4 F,2 | E,4 E,2 | A,,4 |]"
