@@ -19,7 +19,7 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "C | C F A A2 B | A2 G G2 |",
+        "soprano": "C | CF A A2 B | A2 G G2 |",
         "alto": "C | C2 F F2 F | F2 E E2 |",
         "tenor": "A, | A,2 C C2 D | C2 C C2 |",
         "bass": "F, | F,2 F, F,2 F, | C,2 C, C,2 |"
@@ -33,10 +33,10 @@
     },
     {
       "notes": {
-        "soprano": "C | C E G B2 B | (B3 A2) |",
-        "alto": "C | C2 E E F G | (G3 F2) |",
-        "tenor": "C, | E, G, B, G,2 C | C3- C2 |",
-        "bass": "C, | C,2 C, C, D, E, | F,3- F,2 |"
+        "soprano": "C | CE G B2 B | (B3 A2) |",
+        "alto": "C | C2 E EF G | (G3 F2) |",
+        "tenor": "C, | E,G, B, G,2 C | C3- C2 |",
+        "bass": "C, | C,2 C, C,D, E, | F,3- F,2 |"
       },
       "underlay": "Re- stor- _ ing those that stray; _",
       "additionalUnderlay": [
@@ -47,7 +47,7 @@
     },
     {
       "notes": {
-        "soprano": "C | C F A c2 c | c2 B A2 |",
+        "soprano": "C | CF A c2 c | c2 B A2 |",
         "alto": "C | C2 F F2 _E | D2 D D2 |",
         "tenor": "A, | A,2 C A,2 F, | F,2 F, F,2 |",
         "bass": "F, | F,2 F, F,2 A,, | B,,2 B,, B,,2 |"
@@ -61,9 +61,9 @@
     },
     {
       "notes": {
-        "soprano": "G | F E F A2 G | (G3 F2) |",
+        "soprano": "G | FE F A2 G | (G3 F2) |",
         "alto": "D | C2 C C2 C | C3- C2 |",
-        "tenor": "B, | A, G, A, C2 B, | (B,3 A,2) |",
+        "tenor": "B, | A,G, A, C2 B, | (B,3 A,2) |",
         "bass": "B,, | C,2 C, C,2 C, | F,3- F,2 |"
       },
       "underlay": "Pro- claim- _ ing wis- dom’s way. _",
@@ -93,7 +93,7 @@
     },
     {
       "notes": {
-        "soprano": "F F F E2 D | E3 G3 | c3- c d =B | c3- c3 |",
+        "soprano": "F F F E2 D | E3 G3 | c3- cd =B | c3- c3 |",
         "alto": "D D D C2 =B, | C3 E3 | E3- E F D | E3- E3 |",
         "tenor": "A, A, A, G,2 G, | G,3 C3 | z3 G,2 G, | (G,3 B,3) |",
         "bass": "D, D, D, G,2 G, | C,3 C,3 | z3 G,2 G, | C,3- C,3 |"
@@ -121,8 +121,8 @@
     {
       "notes": {
         "soprano": "C C C F2 G | A2 F G2 F | (F6 | F3-) F2 |]",
-        "alto": "A, A, A, C2 F | F2 C C2 C | C3 C _E D | C3- C2 |]",
-        "tenor": "F, F, F, A,2 B, | C2 A, B,2 A, | A,3 A, C B, | A,3- A,2 |]",
+        "alto": "A, A, A, C2 F | F2 C C2 C | C3 C_E D | C3- C2 |]",
+        "tenor": "F, F, F, A,2 B, | C2 A, B,2 A, | A,3 A,C B, | A,3- A,2 |]",
         "bass": "C, C, C, C,2 C, | C,2 C, C,2 C, | (F,6 | F,3-) F,2 |]"
       },
       "underlay": "It is my med- i- ta- tion all the day, all~the~day. _"

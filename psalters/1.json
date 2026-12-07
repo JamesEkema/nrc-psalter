@@ -5,7 +5,7 @@
   "tune": "Meditation",
   "composer": "John H. Gower",
   "meter": "4/4",
-  "key": "E",
+  "key": "Eb",
   "bpm": 97,
   "printPage": 7,
   "scanLeaf": 12,
@@ -51,9 +51,9 @@
     {
       "notes": {
         "soprano": "B2 | B2 B2 c2 G2 | B2 A2 G2 ||",
-        "alto": "D2 | E2 E2 ^E2 E2 | G2 F2 C2 ||",
+        "alto": "D2 | E2 E2 =E2 E2 | G2 F2 C2 ||",
         "tenor": "A,2 | G,2 G,2 G,2 C2 | C2 C2 B,2 ||",
-        "bass": "F,2 | E,2 =D,2 C,2 C,2 | F,2 F,,2 G,,2 ||"
+        "bass": "F,2 | E,2 _D,2 C,2 C,2 | F,2 F,,2 G,,2 ||"
       },
       "underlay": "Who will not stand with wick-ed men,",
       "additionalUnderlay": [

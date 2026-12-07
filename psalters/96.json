@@ -78,7 +78,7 @@
         "soprano": "B2 | B2 B2 e2 d2 | c2 d2 c2 |",
         "alto": "G2 | G2 G2 G2 F2 | E2 F2 E2 |",
         "tenor": "E2 | B,2 E2 A,2 A,2 | A,2 A,2 A,2 |",
-        "bass": "E,2 | E,2 E, D, C,2 D,2 | A,2 D,2 A,2 |"
+        "bass": "E,2 | E,2 E,D, C,2 D,2 | A,2 D,2 A,2 |"
       },
       "underlay": "For- sake thy wrath, from an- ger cease;",
       "additionalUnderlay": [
@@ -91,7 +91,7 @@
       "notes": {
         "soprano": "d2 | G2 F2 E2 E2 | D6 |]",
         "alto": "D2 | C2 D2 D2 C2 | D6 |]",
-        "tenor": "A,2 | A,2 A,2 B,2 A, G, | F,6 |]",
+        "tenor": "A,2 | A,2 A,2 B,2 A,G, | F,6 |]",
         "bass": "F,2 | E,2 D,2 G,,2 A,,2 | D,6 |]"
       },
       "underlay": "It will to e- vil tend.",

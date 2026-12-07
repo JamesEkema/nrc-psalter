@@ -33,7 +33,7 @@
     },
     {
       "notes": {
-        "soprano": "d2 d2 B2 | (d2 c2) A2 | G4 B A | A6 |",
+        "soprano": "d2 d2 B2 | (d2 c2) A2 | G4 BA | A6 |",
         "alto": "G2 G2 G2 | E4 D2 | D4 G F | F6 |",
         "tenor": "B,2 D2 D2 | A,4 C2 | B,4 D2 | D6 |",
         "bass": "G,2 B,2 G,2 | A,4 F,2 | G,4 G,2 | D,6 |"
@@ -48,8 +48,8 @@
       "notes": {
         "soprano": "G2 G2 G2 | (F3 E) D2 | c4 c2 | B6 |",
         "alto": "G2 G2 G2 | (F3 E) D2 | D4 D2 | D6 |",
-        "tenor": "B,2 D2 B,2 | (C3 B,) A, G, | F, G, A, B, C A, | G,6 |",
-        "bass": "G,2 B,2 G,2 | (A,3 G,) F, E, | D, E, F, G, A, F, | G,6 |"
+        "tenor": "B,2 D2 B,2 | (C3 B,) A,G, | F,G,A,B, CA, | G,6 |",
+        "bass": "G,2 B,2 G,2 | (A,3 G,) F,E, | D, E, F, G, A, F, | G,6 |"
       },
       "underlay": "So now to fight _ a- gainst the wrong",
       "additionalUnderlay": [

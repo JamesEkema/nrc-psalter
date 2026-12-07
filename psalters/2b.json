@@ -20,7 +20,7 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "F2 E2 F3 G | A2 c B A2 G2 |",
+        "soprano": "F2 E2 F3 G | A2 cB A2 G2 |",
         "alto": "C2 C2 C3 C | F2 A G F2 E2 |",
         "tenor": "A,2 B,2 C3 B, | A,2 D2 C2 C2 |",
         "bass": "F,2 G,2 A,3 E, | F,2 B,,2 C,2 C,2 |"
@@ -47,7 +47,7 @@
     },
     {
       "notes": {
-        "soprano": "F2 ^F2 G2 d2 | F2 A G F4 |]",
+        "soprano": "F2 ^F2 G2 d2 | F2 AG F4 |]",
         "alto": "C2 _E2 D2 F2 | F2 E2 F4 |]",
         "tenor": "F,2 C2 B,2 ^G,2 | A,2 B,2 A,4 |]",
         "bass": "A,,2 A,,2 B,,2 =B,,2 | C,2 C,2 F,4 |]"

@@ -22,7 +22,7 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "E F | G4 G2 e4 d2 | (c2 B2) A2 (G2 F2) |",
+        "soprano": "EF | G4 G2 e4 d2 | (c2 B2) A2 (G2 F2) |",
         "alto": "C D | E4 E2 G4 F2 | (E2 G2) F2 (E2 D2) |",
         "tenor": "C2 | C4 C2 C4 G,2 | G,4 C2 (C2 G,2) |",
         "bass": "C,2 | C,4 C,2 C,4 C,2 | C,4 C,2 C,4 |"
@@ -52,7 +52,7 @@
     },
     {
       "notes": {
-        "soprano": "E F | G4 G2 e4 d2 | (c2 B2) A2 (G2 E2) |",
+        "soprano": "EF | G4 G2 e4 d2 | (c2 B2) A2 (G2 E2) |",
         "alto": "C D | E4 E2 G4 F2 | (E2 G2) F2 (E2 C2) |",
         "tenor": "G,2 | C4 C2 C4 G,2 | G,4 C2 C4 |",
         "bass": "C,2 | C,4 C,2 C,4 C,2 | C,4 C,2 C,4 |"
@@ -97,10 +97,10 @@
     },
     {
       "notes": {
-        "soprano": "c B | A4 A2 G4 c d | e6 d6 | c6- c4 |]",
+        "soprano": "cB | A4 A2 G4 cd | e6 d6 | c6- c4 |]",
         "alto": "E2 | F4 F2 E4 G A | G6 F6 | E6- E4 |]",
         "tenor": "C2 | C4 C2 C4 C2 | C6 B,6 | C6- C4 |]",
-        "bass": "C,2 | F,4 F,2 C4 E, F, | G,6 G,,6 | C,6- C,4 |]"
+        "bass": "C,2 | F,4 F,2 C4 E,F, | G,6 G,,6 | C,6- C,4 |]"
       },
       "underlay": "Nor _ found it turned from _ Thee a- side. _",
       "additionalUnderlay": [

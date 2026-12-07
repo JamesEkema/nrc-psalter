@@ -24,10 +24,10 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "C2 | F2 F2 G2 | (A2 d2) (c A) | G3 F G2 | A4 |",
+        "soprano": "C2 | F2 F2 G2 | (A2 d2) (cA) | G3 F G2 | A4 |",
         "alto": "C2 | C2 C2 E2 | F2- F2 F- F | E3 D E2 | F4 |",
-        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A, C) | C3 C C2 | C4 |",
-        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,- F, | C,3 C, C,2 | F,4 |"
+        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A,C) | C3 C C2 | C4 |",
+        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,-F, | C,3 C, C,2 | F,4 |"
       },
       "underlay": "1.~Whole- heart- ed thanks- giv- ing to _ Thee will I bring,",
       "additionalUnderlay": [
@@ -38,10 +38,10 @@
     },
     {
       "notes": {
-        "soprano": "C2 | F2 F2 G2 | (A2 d2) (c A) | G2 e2 d2 | c4 |",
+        "soprano": "C2 | F2 F2 G2 | (A2 d2) (cA) | G2 e2 d2 | c4 |",
         "alto": "C2 | C2 C2 E2 | F2- F2 F- F | E2 G2 F2 | E4 |",
-        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A, C) | C2 C2 =B,2 | C4 |",
-        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,- F, | G,2 G,2 G,2 | C,4 |"
+        "tenor": "A,2 | A,2 C2 C2 | (C2 B,2) (A,C) | C2 C2 =B,2 | C4 |",
+        "bass": "F,2 | F,2 A,,2 C,2 | (F,2 B,,2) F,-F, | G,2 G,2 G,2 | C,4 |"
       },
       "underlay": "In praise of Thy mar- vel- ous _ deeds I will sing,",
       "additionalUnderlay": [

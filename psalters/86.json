@@ -5,7 +5,7 @@
   "tune": "Frances",
   "composer": "James McGranahan",
   "meter": "4/4",
-  "key": "A",
+  "key": "Ab",
   "bpm": 103,
   "printPage": 75,
   "scanLeaf": 80,
@@ -44,8 +44,8 @@
     },
     {
       "notes": {
-        "soprano": "c2 | c3 B B2 ^D2 | E6 |",
-        "alto": "E2 | ^D3 D D2 B,2 | B,6 |",
+        "soprano": "c2 | c3 B B2 =D2 | E6 |",
+        "alto": "E2 | =D3 D D2 B,2 | B,6 |",
         "tenor": "A,2 | A,3 A, A,2 A,2 | G,6 |",
         "bass": "A,,2 | B,,3 B,, B,,2 B,,2 | E,6 |"
       },

@@ -65,7 +65,7 @@
     },
     {
       "notes": {
-        "soprano": "c c c | c B G2 G B | (A2 c) |",
+        "soprano": "c c c | c B G2 GB | (A2 c) |",
         "alto": "A c F | E G E2 E G | F3 |",
         "tenor": "C F A, | G, C C2 C2 | (C2 A,) |",
         "bass": "F, A, F, | C, C, C,2 C,2 | F,3 |"
@@ -80,9 +80,9 @@
     },
     {
       "notes": {
-        "soprano": "c f A | c B G2 G c | (c2 A) |]",
+        "soprano": "c f A | c B G2 Gc | (c2 A) |]",
         "alto": "F F F | E E E2 E2 | F2- F |]",
-        "tenor": "A, C C | C G, C2 C G, | (A,2 C) |]",
+        "tenor": "A, C C | C G, C2 CG, | (A,2 C) |]",
         "bass": "F, A, F, | C, C, C,2 C,2 | F,2- F, |]"
       },
       "underlay": "And sing the prais- es of Thy _ Name. _",

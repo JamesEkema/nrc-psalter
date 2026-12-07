@@ -39,9 +39,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 B2 B2 | B4 d2 | (A3 F) G E | D4 |",
-        "alto": "D2 D2 G2 | G4 A G | (F3 D) E ^C | D4 |",
-        "tenor": "G,2 G,2 B,2 | D4 A, B, | A,4 A, G, | F,4 |",
+        "soprano": "B2 B2 B2 | B4 d2 | (A3 F) GE | D4 |",
+        "alto": "D2 D2 G2 | G4 AG | (F3 D) E^C | D4 |",
+        "tenor": "G,2 G,2 B,2 | D4 A,B, | A,4 A,G, | F,4 |",
         "bass": "G,,2 B,,2 D,2 | G,4 F, G, | A,4 A,,2 | D,4 |"
       },
       "underlay": "His glo- ry tell, His praise _ pro- _ claim;",

@@ -57,9 +57,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 | F2 F2 E F G E | F6 |",
+        "soprano": "G2 | F2 F2 EF GE | F6 |",
         "alto": "D2 | C2 C2 C2 C2 | C6 |",
-        "tenor": "B,2 | A,2 A,2 G, A, B, G, | A,6 |",
+        "tenor": "B,2 | A,2 A,2 G,A, B,G, | A,6 |",
         "bass": "B,,2 | C,2 C,2 C,2 C,2 | F,6 |"
       },
       "underlay": "Be- fore the sight _ of _ heaven.",
@@ -96,10 +96,10 @@
     },
     {
       "notes": {
-        "soprano": "A B | c2 c2 d3 c | c4 B2 |",
+        "soprano": "AB | c2 c2 d3 c | c4 B2 |",
         "alto": "F E | F2 F2 F3 F | F4 E2 |",
         "tenor": "C2 | C2 C2 B,3 C | C4 C2 |",
-        "bass": "F, G, | A,2 A,2 B,3 A, | A,4 G,2 |"
+        "bass": "F,G, | A,2 A,2 B,3 A, | A,4 G,2 |"
       },
       "underlay": "Who _ hath a guile- less spir- it,",
       "additionalUnderlay": [

@@ -5,7 +5,7 @@
   "tune": "Millennium",
   "composer": "Anonymous",
   "meter": "4/4",
-  "key": "A",
+  "key": "Ab",
   "bpm": 111,
   "printPage": 63,
   "scanLeaf": 68,
@@ -20,8 +20,8 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "E2 | A2 A2 A2 G F | E6 |",
-        "alto": "E D | C2 C2 E2 E D | C6 |",
+        "soprano": "E2 | A2 A2 A2 GF | E6 |",
+        "alto": "ED | C2 C2 E2 E D | C6 |",
         "tenor": "G,2 | A,2 A,2 A,2 A,2 | A,6 |",
         "bass": "E,2 | A,,2 A,,2 C,2 D,2 | A,,6 |"
       },
@@ -50,10 +50,10 @@
     },
     {
       "notes": {
-        "soprano": "A B | c2 c2 c2 c2 | e6 |",
+        "soprano": "AB | c2 c2 c2 c2 | e6 |",
         "alto": "C E | E2 E2 E2 E2 | A6 |",
-        "tenor": "A, G, | A,2 A,2 A,2 A,2 | C6 |",
-        "bass": "A, E, | A,,2 A,,2 A,,2 A,,2 | (A,,2 C,2) E,2 |"
+        "tenor": "A,G, | A,2 A,2 A,2 A,2 | C6 |",
+        "bass": "A,E, | A,,2 A,,2 A,,2 A,,2 | (A,,2 C,2) E,2 |"
       },
       "underlay": "Who _ shall my soul af- fright,",
       "additionalUnderlay": [
@@ -66,8 +66,8 @@
     {
       "notes": {
         "soprano": "c2 | B2 A2 G2 F2 | E6 |",
-        "alto": "A2 | G2 F2 E2 ^D2 | E6 |",
-        "tenor": "E2 | E2 C ^D E2 B, A, | G,6 |",
+        "alto": "A2 | G2 F2 E2 =D2 | E6 |",
+        "tenor": "E2 | E2 C=D E2 B,A, | G,6 |",
         "bass": "A,2 | B,2 B,2 B,2 B,,2 | E,6 |"
       },
       "underlay": "Or cause my heart to fear?",
