@@ -1,0 +1,80 @@
+{
+  "identifier": "153",
+  "title": "Heroic Faith",
+  "psalm": 56,
+  "tune": "Mason’S Chant",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "Db",
+  "bpm": 121,
+  "printPage": 130,
+  "scanLeaf": 135,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, be merciful to me,\nFor men no mercy show;\nWith constant warfare pressing me\nThey seek my overthrow.",
+    "When foes invade, I safely rest,\nConfiding in Thy word;\nI will not dread what man can do,\nMy trust is in the Lord.",
+    "I take Thy vows upon me now,\nO God, Who savest me;\nThe sacrifice of praise I bring\nIn gratitude to Thee.",
+    "My feet from falling and my soul\nFrom death Thou hast restored,\nAnd ever in the light of life\nI walk before the Lord."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 | A3 A A2 A2 A2 A2 | (A4 d4) |",
+        "alto": "F4 | F3 G A2 F2 E2 G2 | F8 |",
+        "tenor": "D4 | D3 C D2 D2 C2 E2 | D8 |",
+        "bass": "D,4 | D,3 E, F,2 D,2 A,2 A,,2 | D,8 |"
+      },
+      "underlay": "1.~O God, be mer- ci- ful to me, _",
+      "additionalUnderlay": [
+        "2.~When foes in- vade, I safe- ly rest, _",
+        "3.~I take Thy vows up- on me now, _",
+        "4.~My feet from fall- ing and my soul _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | B2 B2 B4 d4 | A8 |",
+        "alto": "F4 | G2 G2 G4 G4 | F8 |",
+        "tenor": "D4 | D2 D2 D4 (B,2 D2) | D8 |",
+        "bass": "D,4 | G,2 G,2 G,4 (G,,2 B,,2) | D,8 |"
+      },
+      "underlay": "For men no mer- cy show;",
+      "additionalUnderlay": [
+        "Con- fid- ing in Thy word;",
+        "O God, Who sav- est me;",
+        "From death Thou hast re- stored,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | c3 c c2 c2 B2 A2 | d8 |",
+        "alto": "F4 | E3 E E2 E2 D2 C2 | D8 |",
+        "tenor": "A,4 | A,3 A, A,2 A,2 A,2 A,2 | A,8 |",
+        "bass": "D,4 | A,3 A, A,2 A,2 A,2 A,G, | F,8 |"
+      },
+      "underlay": "With con- stant war- fare press- ing me",
+      "additionalUnderlay": [
+        "I will not dread what man can do,",
+        "The sac- ri- fice of praise I bring",
+        "And ev- er in the light of life"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | B2 dB A4 A4 | A8 |]",
+        "alto": "F4 | G2 BG F4 (E2 G2) | F8 |]",
+        "tenor": "(A,2 D2) | D2 D2 D4 C4 | D8 |]",
+        "bass": "D,4 | G,2 G,2 A,4 A,,4 | D,8 |]"
+      },
+      "underlay": "They seek my _ o- ver- throw.",
+      "additionalUnderlay": [
+        "My trust is _ in the Lord.",
+        "In grat- i- _ tude to Thee.",
+        "I walk be- _ fore the Lord."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "identifier": "154",
+  "title": "Danger and Rescue",
+  "psalm": 57,
+  "tune": "Selwyn",
+  "composer": "Arranged from Mendelssohn",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 99,
+  "printPage": 130,
+  "scanLeaf": 135,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, be merciful to me,\nMy soul for refuge comes to Thee;\nBeneath Thy wings I safe will stay\nUntil these troubles pass away.",
+    "To God Most High shall rise my prayer,\nTo God Who makes my wants His care;\nFrom heaven He will salvation send,\nAnd me from every foe defend.",
+    "Great foes and fierce my soul alarm,\nInflamed with rage and strong to harm,\nBut God, from heaven His dwellingplace,\nWill rescue me with truth and grace.",
+    "Be Thou, O God, exalted high,\nYea, far above the starry sky,\nAnd let Thy glory be displayed\nO’er all the earth Thy hands have made."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 A2 B2 | c4 B2 | d4 c2 | (c4 B2) |",
+        "alto": "C2 E2 E2 | E4 E2 | (F2 E2) E2 | E6 |",
+        "tenor": "A,2 A,2 G,2 | A,4 B,2 | (A,2 B,2) A,2 | (A,4 G,2) |",
+        "bass": "A,,2 C,2 E,2 | A,4 G,2 | (F,2 G,2) A,2 | E,6 |"
+      },
+      "underlay": "1.~O God, be mer- ci- ful to me, _",
+      "additionalUnderlay": [
+        "2.~To God Most High shall rise my prayer, _",
+        "3.~Great foes and fierce my soul a- larm, _",
+        "4.~Be Thou, O God, ex- alt- ed high, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | (A2 G2) B2 | BA G2 F2 | E4 z2 |",
+        "alto": "C2 F2 =D2 | E4 E2 | (F2 E2) =D2 | E4 z2 |",
+        "tenor": "A,2 B,2 B,2 | B,4 D2 | (C2 B,2) A,2 | G,4 z2 |",
+        "bass": "F,2 =D,2 B,,2 | E,4 G,,2 | (A,,2 B,,2) B,,2 | E,4 z2 |"
+      },
+      "underlay": "My soul for ref- _ uge comes _ _ to Thee;",
+      "additionalUnderlay": [
+        "To God Who makes _ my wants _ _ His care;",
+        "In- flamed with rage _ and strong _ _ to harm,",
+        "Yea, far a- bove _ the star- _ _ ry sky,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 A2 B2 | c4 B2 | d4 c2 | (c4 B2) |",
+        "alto": "E2 E2 G2 | A4 E2 | (A2 B2) A2 | (A4 G2) |",
+        "tenor": "C2 E2 D2 | (C2 =D2) E2 | (F2 E2) E2 | (E2 =D2 _D2) |",
+        "bass": "A,,2 C,2 E,2 | A,4 G,2 | (F,2 G,2) A,2 | E,6 |"
+      },
+      "underlay": "Be- neath Thy wings I safe will stay _",
+      "additionalUnderlay": [
+        "From heaven He will sal- va- tion send, _",
+        "But God, from heaven His dwell- ing- place, _",
+        "And let Thy glo- ry be dis- played _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | (A2 d2) c2 | cB A2 G2 | A4 z2 |]",
+        "alto": "F2 _G2 G2 | (F2 G2) A2 | (F2 E2) D2 | C4 z2 |]",
+        "tenor": "C2 E2 C2 | D4 E2 | (ED C2) B,2 | A,4 z2 |]",
+        "bass": "F,2 C,2 A,,2 | (D,2 B,,2) C,2 | (D,2 E,2) E,2 | A,,4 z2 |]"
+      },
+      "underlay": "Un- til these troub- _ les pass _ _ a- way.",
+      "additionalUnderlay": [
+        "And me from ev- _ ’ry foe _ _ de- fend.",
+        "Will res- cue me _ with truth _ _ and grace.",
+        "O’er all the earth _ Thy hands _ _ have made."
+      ]
+    }
+  ]
+}

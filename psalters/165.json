@@ -1,0 +1,129 @@
+{
+  "identifier": "165",
+  "title": "Prayer for Protection",
+  "psalm": 64,
+  "tune": "Monora",
+  "composer": "William B. Bradbury",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 100,
+  "printPage": 140,
+  "scanLeaf": 145,
+  "stanzasInScore": 3,
+  "verses": [
+    "Hear, Lord, the voice of my complaint,\nPreserve my life from fear,\nHide me from plotting enemies\nAnd evil crowding near.\nThe workers of iniquity\nTheir deadly shafts prepare;\nThey aim at me their treacherous words;\nO save me from their snare.",
+    "The wicked in their base designs\nGrow arrogant and bold;\nConspiring secretly they think\nThat God will not behold;\nThey search out more iniquity,\nTheir thoughts and plans are deep,\nBut God will smite, for He is near\nHis saints to guard and keep.",
+    "The wicked, by their sins o’ercome,\nShall soon be brought to shame;\nThe hand of God shall yet appear,\nAnd all shall fear His Name.\nThe just shall triumph in the Lord,\nTheir trust shall be secure,\nAnd endless glory then shall crown\nThe upright and the pure."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E3 C E2 A2 | A3 E A2 |",
+        "alto": "C2 | C3 C C2 E2 | E3 C C2 |",
+        "tenor": "A,2 | A,3 E, A,2 C2 | C3 A, A,2 |",
+        "bass": "A,,2 | A,,3 A,, A,,2 A,,2 | A,,3 A,, A,,2 |"
+      },
+      "underlay": "1.~Hear, Lord, the voice of my com- plaint,",
+      "additionalUnderlay": [
+        "2.~The wick- ed in their base de- signs",
+        "3.~The wick- ed, by their sins o’er- come,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 c2 B2 | A6 |",
+        "alto": "E2 | D2 C2 E2 D2 | C6 |",
+        "tenor": "A,2 | G,2 A,2 A,2 G,2 | A,6 |",
+        "bass": "A,2 | E,2 F,2 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "Pre- serve my life from fear,",
+      "additionalUnderlay": [
+        "Grow ar- ro- gant and bold;",
+        "Shall soon be bro’t to shame;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E3 C E2 A2 | A3 E A2 |",
+        "alto": "C2 | C3 C C2 E2 | E3 C C2 |",
+        "tenor": "A,2 | A,3 E, A,2 C2 | C3 A, A,2 |",
+        "bass": "A,,2 | A,,3 A,, A,,2 A,,2 | A,,3 A,, A,,2 |"
+      },
+      "underlay": "Hide me from plot- ting en- e- mies",
+      "additionalUnderlay": [
+        "Con- spir- ing se- cret- ly they think",
+        "The hand of God shall yet ap- pear,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 c2 B2 | A6 |",
+        "alto": "E2 | D2 C2 E2 D2 | C6 |",
+        "tenor": "A,2 | G,2 A,2 A,2 G,2 | A,6 |",
+        "bass": "A,2 | E,2 F,2 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "And e- vil crowd- ing near.",
+      "additionalUnderlay": [
+        "That God will not be- hold;",
+        "And all shall fear His Name."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B3 A G2 B2 | c3 B A2 |",
+        "alto": "E2 | E3 E E2 E2 | E3 D C2 |",
+        "tenor": "C2 | D3 C B,2 D2 | C3 D E2 |",
+        "bass": "A,2 | E,3 E, E,2 E,2 | A,3 A, A,2 |"
+      },
+      "underlay": "The work- ers of in- iq- ui- ty",
+      "additionalUnderlay": [
+        "They search out more in- iq- ui- ty,",
+        "The just shall tri- umph in the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d2 c2 B2 Ac | e6 |",
+        "alto": "E2 | E2 E2 E2 E A | A4 G2 |",
+        "tenor": "A,2 | B,2 C2 D2 C2 | (C4 B,2) |",
+        "bass": "A,2 | G,2 A,2 G,2 A,2 | E,6 |"
+      },
+      "underlay": "Their dead- ly shafts pre- _ pare;",
+      "additionalUnderlay": [
+        "Their thoughts and plans are _ deep,",
+        "Their trust shall be se- _ cure,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E3 C E2 A2 | A3 E A2 |",
+        "alto": "C2 | C3 C C2 E2 | E3 C C2 |",
+        "tenor": "A,2 | A,3 E, A,2 C2 | C3 A, A,2 |",
+        "bass": "A,,2 | A,,3 A,, A,,2 A,,2 | A,,3 A,, A,,2 |"
+      },
+      "underlay": "They aim at me their treach- ’rous words;",
+      "additionalUnderlay": [
+        "But God will smite, for He is near",
+        "And end- less glo- ry then shall crown"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 c2 B2 | A6 |]",
+        "alto": "E2 | D2 C2 E2 D2 | C6 |]",
+        "tenor": "A,2 | G,2 A,2 A,2 G,2 | A,6 |]",
+        "bass": "A,2 | E,2 F,2 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "O save me from their snare.",
+      "additionalUnderlay": [
+        "His saints to guard and keep.",
+        "The up- right and the pure."
+      ]
+    }
+  ]
+}

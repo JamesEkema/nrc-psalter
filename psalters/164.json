@@ -1,0 +1,124 @@
+{
+  "identifier": "164",
+  "title": "Spiritual Longing and Devotion",
+  "psalm": 63,
+  "tune": "Americus",
+  "composer": "Charles H. Gabriel",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 65,
+  "printPage": 139,
+  "scanLeaf": 144,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou art my God, O God of grace,\nAnd earnestly I seek Thy face,\nMy heart cries out for Thee;\nMy spirit thirsts Thy grace to taste,\nAn exile in this desert waste\nIn which no waters be.\nIn which no waters be.",
+    "I long as in the times of old\nThy power and glory to behold\nWithin Thy holy place;\nBecause Thy tender love I see\nMore precious far than life to me,\nMy lips shall praise Thy grace.\nMy lips shall praise Thy grace.",
+    "Thus will I bless Thee while I live,\nAnd with uplifted hands will give\nPraise to Thy holy Name;\nWhen by Thy bounty well supplied,\nThen shall my soul be satisfied,\nMy mouth shall praise proclaim.\nMy mouth shall praise proclaim.",
+    "My lips shall in Thy praise delight\nWhen on my bed I rest at night\nAnd meditate on Thee;\nBecause Thy hand assistance brings,\nBeneath the shadow of Thy wings\nMy heart shall joyful be.\nMy heart shall joyful be."
+  ],
+  "printSystemBreaks": [
+    4,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B B c | B3 G G A | G3 |",
+        "alto": "E E E | E3 E E E | E3 |",
+        "tenor": "G, G, A, | G,3 B, B, C | B,3 |",
+        "bass": "E, E, E, | E,3 E, E, E, | E,3 |"
+      },
+      "underlay": "1.~Thou art my God, O God of grace,",
+      "additionalUnderlay": [
+        "2.~I long as in the times of old",
+        "3.~Thus will I bless Thee while I live,",
+        "4.~My lips shall in Thy praise de- light"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G A B | c B A2 G2 | F3 |",
+        "alto": "E D E | E E D2 E2 | D3 |",
+        "tenor": "B, B, B, | A, B, B,2 B,2 | B,3 |",
+        "bass": "E, F, G, | A, G, F,2 E,2 | B,,3 |"
+      },
+      "underlay": "And ear- nest- ly I seek Thy face,",
+      "additionalUnderlay": [
+        "Thy power and glo- ry to be- hold",
+        "And with up- lift- ed hands will give",
+        "When on my bed I rest at night"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F B c | d4 c2 | B3 |",
+        "alto": "D F G | F4 E2 | D3 |",
+        "tenor": "B, B, B, | B,4 =A,2 | B,3 |",
+        "bass": "B,, D, E, | F,4 F,2 | B,,3 |"
+      },
+      "underlay": "My heart cries out for Thee;",
+      "additionalUnderlay": [
+        "With- in Thy ho- ly place;",
+        "Praise to Thy ho- ly Name;",
+        "And med- i- tate on Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B c d | e3 B c _d | c3 |",
+        "alto": "D E F | G3 E E E | E3 |",
+        "tenor": "B, B, B, | B,3 G, A, B, | A,3 |",
+        "bass": "A, G, F, | E,3 E, E, E, | A,,3 |"
+      },
+      "underlay": "My spir- it thirsts Thy grace to taste,",
+      "additionalUnderlay": [
+        "Be- cause Thy ten- der love I see",
+        "When by Thy boun- ty well sup- plied,",
+        "Be- cause Thy hand as- sist- ance brings,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F G A | B B B2 A2 | G3 |",
+        "alto": "E E D | E E D2 F2 | E3 |",
+        "tenor": "C B, B, | G, G, F,2 B,2 | B,3 |",
+        "bass": "A, G, F, | E, E, B,,2 B,,2 | E,3 |"
+      },
+      "underlay": "An ex- ile in this des- ert waste",
+      "additionalUnderlay": [
+        "More pre- cious far than life to me,",
+        "Then shall my soul be sat- is- fied,",
+        "Be- neath the shad- ow of Thy wings"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E E E | E4 F2 | G3 |",
+        "alto": "B, B, D | C4 _C2 | B,3 |",
+        "tenor": "G, A, B, | A,4 A,2 | G,3 |",
+        "bass": "E, F, G, | A,4 A,,2 | E,3 |"
+      },
+      "underlay": "In which no wa- ters be.",
+      "additionalUnderlay": [
+        "My lips shall praise Thy grace.",
+        "My mouth shall praise pro- claim.",
+        "My heart shall joy- ful be."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G B A | G4 F2 | E3 |]",
+        "alto": "E E E | E4 D2 | E3 |]",
+        "tenor": "B, B, C | B,4 A,2 | G,3 |]",
+        "bass": "E, G,, A,, | B,,4 B,,2 | E,3 |]"
+      },
+      "underlay": "In which no wa- ters be.",
+      "additionalUnderlay": [
+        "My lips shall praise Thy grace.",
+        "My mouth shall praise pro- claim.",
+        "My heart shall joy- ful be."
+      ]
+    }
+  ]
+}

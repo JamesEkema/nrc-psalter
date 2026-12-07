@@ -1,0 +1,89 @@
+{
+  "identifier": "157",
+  "title": "A Cry for Help",
+  "psalm": 59,
+  "tune": "Eagley",
+  "composer": "James Walch",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 107,
+  "printPage": 133,
+  "scanLeaf": 138,
+  "stanzasInScore": 5,
+  "verses": [
+    "Protect and save me, O my God,\nFrom foes that seek my life,\nAnd set me high, secure above\nThe rising tide of strife.",
+    "The workers of iniquity\nAgainst me lie in wait;\nThough I am innocent, O Lord,\nThey gather in their hate.",
+    "Behold their wickedness, O Lord,\nTo help me, O awake;\nLord God of Hosts, Thou, Israel’s God,\nArise, and vengeance take.",
+    "My enemies with deadly rage\nRenew their fierce attack;\nThey think the Lord will not regard,\nBut Thou wilt turn them back.",
+    "O God, my strength, on Thee I wait,\nTo Thee for refuge flee;\nMy God with mercy will defend,\nTriumphant I shall be.",
+    "O God, our shield, let wickedness\nAnd pride be put to shame,\nTill all shall know that Thou dost rule\nAnd all shall fear Thy Name.",
+    "Let wickedness that raged in power\nNow rage in impotence;\nBut I will glory in Thy strength,\nMy refuge and defense.",
+    "When all the night of woe is past\nAnd morning dawns at length,\nThen I shall praise Thy grace, O God,\nMy refuge and my strength.",
+    "To Thee, O God most merciful,\nMy thankful song I raise;\nMy might, my strong secure abode,\nI will proclaim Thy praise."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 | (B2 c2) d2 | d4 c2 | B6 |",
+        "alto": "D2 E2 C2 | (D2 E2) F2 | F4 E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | (F,2 G,2) A,2 | B,6 |",
+        "bass": "B,,2 B,,2 B,,2 | B,,4 B,,2 | F,4 F,2 | B,,6 |"
+      },
+      "underlay": "1.~Pro- tect and save _ me, O my God,",
+      "additionalUnderlay": [
+        "2.~The work- ers of _ in- iq- ui- ty",
+        "3.~Be- hold their wick- _ ed- ness, O Lord,",
+        "4.~My en- e- mies _ with dead- ly rage",
+        "5.~O God, my strength, _ on Thee I wait,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 B2 | e4 G2 | F6 |",
+        "alto": "E2 E2 G2 | G4 E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,4 E,2 | B,,6 |"
+      },
+      "underlay": "From foes that seek my life,",
+      "additionalUnderlay": [
+        "A- gainst me lie in wait;",
+        "To help me, O a- wake;",
+        "Re- new their fierce at- tack;",
+        "To Thee for ref- uge flee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 | (B2 c2) d2 | d4 c2 | B6 |",
+        "alto": "C2 C2 F2 | F4 F2 | (F2 =E2) _E2 | D6 |",
+        "tenor": "A,2 B,2 C2 | (B,2 A,2) B,2 | (B,2 G,2) A,2 | B,6 |",
+        "bass": "F,2 =E,2 _E,2 | (D,2 C,2) B,,2 | F,4 ^F,2 | G,6 |"
+      },
+      "underlay": "And set me high, _ se- cure a- bove",
+      "additionalUnderlay": [
+        "Though I am in- _ no- cent, O Lord,",
+        "Lord God of Hosts, _ Thou, Is- rael’s God,",
+        "They think the Lord _ will not re- gard,",
+        "My God with mer- _ cy will de- fend,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 e2 G2 | (F2 B2) A2 | B6 |]",
+        "alto": "E2 G2 E2 | (D2 F2) E2 | D6 |]",
+        "tenor": "B,2 C2 C2 | D4 C2 | B,6 |]",
+        "bass": "E,2 C,2 E,2 | F,4 F,2 | B,,6 |]"
+      },
+      "underlay": "The ris- ing tide _ of strife.",
+      "additionalUnderlay": [
+        "They gath- er in _ their hate.",
+        "A- rise, and venge- _ ance take.",
+        "But Thou wilt turn _ them back.",
+        "Tri- um- phant I _ shall be."
+      ]
+    }
+  ]
+}

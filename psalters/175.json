@@ -1,0 +1,110 @@
+{
+  "identifier": "175",
+  "title": "Personal Testimony",
+  "psalm": 66,
+  "tune": "Adowa",
+  "composer": "Charles H. Gabriel",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 100,
+  "printPage": 148,
+  "scanLeaf": 153,
+  "stanzasInScore": 4,
+  "verses": [
+    "Come, all ye people, bless our God\nAnd tell His glorious praise abroad,\nWho holds our soul in life,\nWho never lets our feet be moved\nAnd, though our faith He oft has proved,\nUpholds us in the strife.",
+    "We come with off’rings to His house,\nAnd here we pay the solemn vows\nWe uttered in distress;\nTo Him our all we dedicate,\nTo Him we wholly consecrate\nThe lives His mercies bless.",
+    "Come, hear, all ye that fear the Lord,\nWhile I with grateful heart record\nWhat God has done for me;\nI cried to Him in deep distress,\nAnd now His wondrous grace I bless,\nFor He has set me free.",
+    "The Lord, Who turns away the plea\nOf those who love iniquity,\nHas answered my request;\nHe has not turned away my prayer,\nHis grace and love He makes me share;\nHis Name be ever blest."
+  ],
+  "printSystemBreaks": [
+    5,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | G2 G2 G3 A | B2 B2 B3 |",
+        "alto": "D2 | D2 D2 D3 D | G2 G2 G3 |",
+        "tenor": "D,2 | B,2 B,2 B,3 C | D2 D2 D3 |",
+        "bass": "D,2 | G,2 G,2 G,3 G, | G,2 G,2 G,3 |"
+      },
+      "underlay": "1.~Come, all ye peo- ple, bless our God",
+      "additionalUnderlay": [
+        "2.~We come with of- f’rings to His house,",
+        "3.~Come, hear, all ye that fear the Lord,",
+        "4.~The Lord, Who turns a- way the plea"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c | d2 d2 d2 B2 | c2 B2 A2 |",
+        "alto": "G | G2 G2 G2 D2 | D2 D2 D2 |",
+        "tenor": "A, | B,2 B,2 B,2 G,2 | A,2 G,2 F,2 |",
+        "bass": "G, | G,2 G,2 G,2 G,2 | F,2 G,2 D,2 |"
+      },
+      "underlay": "And tell His glo- rious praise a- broad,",
+      "additionalUnderlay": [
+        "And here we pay the sol- emn vows",
+        "While I with grate- ful heart re- cord",
+        "Of those who love in- iq- ui- ty,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A2 G2 F2 E2 | D6 |",
+        "alto": "^C2 | D2 E2 D2 ^C2 | D6 |",
+        "tenor": "G,2 | A,2 B,2 A,2 G,2 | F,6 |",
+        "bass": "E,2 | F,2 G,2 A,2 A,,2 | D,6 |"
+      },
+      "underlay": "Who holds our soul in life,",
+      "additionalUnderlay": [
+        "We ut- tered in dis- tress;",
+        "What God has done for me;",
+        "Has an- swered my re- quest;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | d2 d2 d3 B | c2 B2 c2 |",
+        "alto": "D2 | D2 D2 D3 D | [FD]2 [^ED]2 [FD]2 |",
+        "tenor": "F,2 | B,2 B,2 B,3 ^G, | A,2 ^G,2 A,2 |",
+        "bass": "D,2 | D,2 D,2 D,3 D, | D,2 D,2 D,2 |"
+      },
+      "underlay": "Who nev- er lets our feet be moved",
+      "additionalUnderlay": [
+        "To Him our all we ded- i- cate,",
+        "I cried to Him in deep dis- tress,",
+        "He has not turned a- way my prayer,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | c2 c2 c3 B | A2 ^G2 A2 |",
+        "alto": "D2 | D2 D2 D3 D | D2 D2 D2 |",
+        "tenor": "F,2 | A,2 A,2 A,3 G, | F,2 ^E,2 F,2 |",
+        "bass": "D,2 | D,2 D,2 D,3 D, | D,2 D,2 D,2 |"
+      },
+      "underlay": "And, though our faith He oft has proved,",
+      "additionalUnderlay": [
+        "To Him we whol- ly con- se- crate",
+        "And now His won- drous grace I bless,",
+        "His grace and love He makes me share;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | d2 c2 B2 A2 | G6 |]",
+        "alto": "D2 | D2 E2 D2 D2 | D6 |]",
+        "tenor": "F,2 | G,2 G,2 G,2 C2 | B,6 |]",
+        "bass": "C,2 | B,,2 C,2 D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "Up- holds us in the strife.",
+      "additionalUnderlay": [
+        "The lives His mer- cies bless.",
+        "For He has set me free.",
+        "His Name be ev- er blest."
+      ]
+    }
+  ]
+}

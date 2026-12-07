@@ -1,0 +1,89 @@
+{
+  "identifier": "161",
+  "title": "Dependence on God",
+  "psalm": 62,
+  "tune": "Sawley",
+  "composer": "James Walch",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 100,
+  "printPage": 136,
+  "scanLeaf": 141,
+  "stanzasInScore": 5,
+  "verses": [
+    "My soul in silence waits for God,\nMy Saviour He has proved;\nHe only is my rock and tower;\nI never shall be moved.",
+    "My enemies my ruin seek,\nThey plot with fraud and guile;\nDeceitful, they pretend to bless,\nBut inwardly revile.",
+    "My soul, in silence wait for God;\nHe is my help approved,\nHe only is my rock an tower,\nAnd I shall not be moved.",
+    "My honor is secure with God,\nMy Saviour He is known;\nMy refuge and my rock of strength\nAre found in God alone.",
+    "On Him, ye people, evermore\nRely with confidence;\nBefore Him pour ye out your heart,\nFor God is our defense.",
+    "For surely men are helpers vain,\nThe high and the abased;\nYea, lighter than a breath are they\nWhen in the balance placed.",
+    "Trust not in harsh oppression’s power\nNor in unrighteous gain;\nIf wealth increase, yet on your gold\nYe set your hearts in vain.",
+    "For God has spoken o’er and o’er,\nand unto me has shown,\nThat saving power and lasting strength\nBelong to Him alone.",
+    "Yea, lovingkindness evermore\nBelongs to Thee, O Lord;\nAnd Thou according to his work\nDost every man reward."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 A2 G2 | F4 D2 | (E2 A2) G2 | F6 |",
+        "alto": "D2 F2 E2 | D4 D2 | (C2 E2) E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | (A,2 C2) A,2 | B,6 |",
+        "bass": "B,,2 B,,2 B,,2 | B,,4 B,,2 | F,4 F,2 | B,,6 |"
+      },
+      "underlay": "1.~My soul in si- lence waits _ for God,",
+      "additionalUnderlay": [
+        "2.~My en- e- mies my ru- _ in seek,",
+        "3.~My soul, in si- lence wait _ for God;",
+        "4.~My hon- or is se- cure _ with God,",
+        "5.~On Him, ye peo- ple, ev- _ er- more"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 c2 B2 | (A2 B2) G2 | F6 |",
+        "alto": "F2 F2 F2 | F4 =E2 | F6 |",
+        "tenor": "B,2 A,2 B,2 | (C2 D2) B,2 | A,6 |",
+        "bass": "B,,2 C,2 D,2 | C,4 C,2 | (F,4 E,2) |"
+      },
+      "underlay": "My Sav- iour He _ has proved;",
+      "additionalUnderlay": [
+        "They plot with fraud _ and guile;",
+        "He is my help _ ap- proved,",
+        "My Sav- iour He _ is known;",
+        "Re- ly with con- _ fi- dence;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A2 G2 | F4 D2 | (E2 A2) G2 | F6 |",
+        "alto": "F2 F2 E2 | (E2 D2) B,2 | E4 C2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | (B,2 C2) A,2 | B,6 |",
+        "bass": "D,2 D,2 E,2 | B,,4 _A,2 | (G,2 F,2) E,2 | D,6 |"
+      },
+      "underlay": "He on- ly is my rock _ and tow’r;",
+      "additionalUnderlay": [
+        "De- ceit- ful, they pre- tend _ to bless,",
+        "He on- ly is my rock _ and tow’r,",
+        "My ref- uge and my rock _ of strength",
+        "Be- fore Him pour ye out _ your heart,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 _A2 B2 | d4 c2 | B6 |]",
+        "alto": "G2 G2 F2 | (F2 =E2) _E2 | D6 |]",
+        "tenor": "B,2 C2 D2 | (B,2 G,2) A,2 | B,6 |]",
+        "bass": "E,2 E,2 D,2 | F,4 F,2 | B,,6 |]"
+      },
+      "underlay": "I nev- er shall be moved.",
+      "additionalUnderlay": [
+        "But in- ward- ly re- vile.",
+        "And I shall not be moved.",
+        "Are found in God a- lone.",
+        "For God is our de- fense."
+      ]
+    }
+  ]
+}

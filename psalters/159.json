@@ -1,0 +1,110 @@
+{
+  "identifier": "159",
+  "title": "Communion with God",
+  "psalm": 61,
+  "tune": "Meribah",
+  "composer": "Lowell Mason",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 127,
+  "printPage": 135,
+  "scanLeaf": 140,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, regard my humble plea;\nI cannot be so far from Thee\nBut Thou wilt hear my cry;\nWhen I by trouble am distressed,\nThen lead me on the Rock to rest\nThat higher is than I.",
+    "In Thee my soul hath shelter found,\nAnd Thou hast been from foes around\nThe tower to which I flee.\nWithin Thy house will I abide;\nMy refuge sure, whate’er betide,\nThy sheltering wings shall be.",
+    "For Thou, O God, my vows hast heard,\nOn me the heritage conferred\nOf those that fear Thy Name;\nA blest anointing Thou dost give,\nAnd Thou wilt make me ever live\nThy praises to proclaim.",
+    "Before Thy face shall I abide;\nO God, Thy truth and grace provide\nTo guard me in the way;\nSo I will make Thy praises known,\nAnd, humbly bending at Thy throne,\nMy vows will daily pay."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | G3 G G2 F2 G2 A2 | B8 |",
+        "alto": "E4 | E3 E E2 D2 E2 F2 | G8 |",
+        "tenor": "G,4 | B,3 B, B,2 B,2 B,2 B,2 | B,8 |",
+        "bass": "E,4 | E,3 E, E,2 A,2 G,2 F,2 | E,8 |"
+      },
+      "underlay": "1.~O God, re- gard my hum- ble plea;",
+      "additionalUnderlay": [
+        "2.~In Thee my soul hath shel- ter found,",
+        "3.~For Thou, O God, my vows hast heard,",
+        "4.~Be- fore Thy face shall I a- bide;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | c3 c c2 B2 A2 G2 | F8 |",
+        "alto": "E4 | E3 E E2 E2 D2 E2 | D8 |",
+        "tenor": "B,4 | A,3 A, A,2 B,2 B,2 B,2 | B,8 |",
+        "bass": "E,4 | A,,3 A,, A,2 G,2 F,2 E,2 | B,,8 |"
+      },
+      "underlay": "I can- not be so far from Thee",
+      "additionalUnderlay": [
+        "And Thou hast been from foes a- round",
+        "On me the her- it- age con- ferred",
+        "O God, Thy truth and grace pro- vide"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | d2 c2 B4 =A4 | B8 |",
+        "alto": "D4 | F2 E2 D4 E4 | D8 |",
+        "tenor": "F,4 | F,2 G,2 F,4 C4 | B,8 |",
+        "bass": "B,,4 | B,,2 E,2 F,4 F,4 | B,,8 |"
+      },
+      "underlay": "But Thou wilt hear my cry;",
+      "additionalUnderlay": [
+        "The tow’r to which I flee.",
+        "Of those that fear Thy Name;",
+        "To guard me in the way;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | e2 B2 B2 G2 A2 c2 | B8 |",
+        "alto": "E4 | G2 G2 G2 E2 E2 A2 | G8 |",
+        "tenor": "G,4 | B,2 E2 E2 B,2 C2 E2 | E8 |",
+        "bass": "E,4 | E,2 E,2 E,2 E,2 C,2 A,,2 | E,8 |"
+      },
+      "underlay": "When I by troub- le am dis- tressed,",
+      "additionalUnderlay": [
+        "With- in Thy house will I a- bide;",
+        "A blest a- noint- ing Thou dost give,",
+        "So I will make Thy prais- es known,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | e2 B2 B2 G2 A2 c2 | B8 |",
+        "alto": "E4 | G2 G2 G2 E2 E2 A2 | G8 |",
+        "tenor": "G,4 | B,2 E2 E2 B,2 C2 E2 | E8 |",
+        "bass": "E,4 | E,2 E,2 E,2 E,2 C,2 A,,2 | E,8 |"
+      },
+      "underlay": "Then lead me on the Rock to rest",
+      "additionalUnderlay": [
+        "My ref- uge sure, what- e’er be- tide,",
+        "And Thou wilt make me ev- er live",
+        "And, hum- bly bend- ing at Thy throne,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | F2 A2 G4 F4 | E8 |]",
+        "alto": "E4 | E2 E2 E4 D4 | E8 |]",
+        "tenor": "B,4 | C2 C2 B,4 (B,2 A,2) | G,8 |]",
+        "bass": "G,,4 | A,,2 A,,2 B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "That high- er is than I.",
+      "additionalUnderlay": [
+        "Thy shel- t’ring wings shall be.",
+        "Thy prais- es to pro- claim.",
+        "My vows will dai- ly pay."
+      ]
+    }
+  ]
+}

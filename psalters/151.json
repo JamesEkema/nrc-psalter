@@ -1,0 +1,156 @@
+{
+  "identifier": "151",
+  "title": "Prayer for Deliverance",
+  "psalm": 56,
+  "tune": "Cana",
+  "composer": "Anonymous",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 107,
+  "printPage": 128,
+  "scanLeaf": 133,
+  "stanzasInScore": 6,
+  "verses": [
+    "O God, be merciful,\nBe merciful to me,\nFor man, with constant hate,\nWould fain my ruin see.\nMy many enemies\nAgainst me proudly fight;\nTo overwhelm my soul\nThey watch from morn to night.",
+    "What time I am afraid\nI put my trust in Thee;\nIn God I rest, and praise\nHis word, so rich and free;\nIn God I put my trust,\nI neither doubt nor fear,\nFor man can never harm\nWith God my helper near.",
+    "All day they wrest my words,\nTheir thoughts are full of hate;\nThey meet, they lurk, they watch,\nAs for my soul they wait;\nShall they by wickedness\nEscape Thy judgment right?\nO God of righteousness,\nDestroy them in Thy might.",
+    "Thou knowest all my woes,\nO treasure Thou my tears;\nAre they not in Thy book,\nWhere all my life appears?\nMy foes shall backward turn\nWhen I appeal to Thee,\nFor this I surely know,\nThat God is still for me.",
+    "In God, the Lord, I rest,\nHis word of grace I praise,\nHis promise stands secure,\nNor fear nor foe dismays;\nIn God I put my trust,\nI neither doubt nor fear,\nFor man can never harm\nWith God my helper near.",
+    "Upon me are Thy vows,\nO God, in Whom I live;\nThe sacrifice of praise\nTo Thee I now will give;\nFor Thou hast saved from death,\nFrom falling kept me free,\nThat in the light of life\nMy walk may be with Thee."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 B2 B2 | A4 |",
+        "alto": "G2 | G2 G2 G2 G2 | F4 |",
+        "tenor": "D2 | D2 D2 D2 D2 | D4 |",
+        "bass": "G,2 | G,2 G,2 G,2 G,2 | D,4 |"
+      },
+      "underlay": "1.~O God, be mer- ci- ful,",
+      "additionalUnderlay": [
+        "2.~What time I am a- fraid",
+        "3.~All day they wrest my words,",
+        "4.~Thou know- est all my woes,",
+        "5.~In God, the Lord, I rest,",
+        "6.~Up- on me are Thy vows,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | G2 G2 G2 G2 | F6 |",
+        "alto": "F4 | E2 E2 E2 E2 | ^D6 |",
+        "tenor": "D4 | B,2 B,2 B,2 B,2 | B,6 |",
+        "bass": "D,4 | E,2 E,2 E,2 E,2 | B,,6 |"
+      },
+      "underlay": "Be mer- ci- ful to me,",
+      "additionalUnderlay": [
+        "I put my trust in Thee;",
+        "Their thoughts are full of hate;",
+        "O treas- ure Thou my tears;",
+        "His word of grace I praise,",
+        "O God, in Whom I live;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E2 E2 E2 E2 | D4 |",
+        "alto": "D2 | C2 C2 C2 C2 | B,4 |",
+        "tenor": "B,2 | G,2 G,2 G,2 G,2 | G,4 |",
+        "bass": "B,,2 | C,2 C,2 C,2 C,2 | G,,4 |"
+      },
+      "underlay": "For man, with con- stant hate,",
+      "additionalUnderlay": [
+        "In God I rest, and praise",
+        "They meet, they lurk, they watch,",
+        "Are they not in Thy book,",
+        "His prom- ise stands se- cure,",
+        "The sac- ri- fice of praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 A2 A2 A2 | B6 |",
+        "alto": "D4 | D2 D2 D2 D2 | D6 |",
+        "tenor": "G,4 | F,2 F,2 F,2 F,2 | G,6 |",
+        "bass": "B,,4 | D,2 D,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "Would fain my ru- in see.",
+      "additionalUnderlay": [
+        "His word, so rich and free;",
+        "As for my soul they wait;",
+        "Where all my life ap- pears?",
+        "Nor fear nor foe dis- mays;",
+        "To Thee I now will give;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 c2 c2 | A4 |",
+        "alto": "D2 | D2 G2 G2 G2 | F4 |",
+        "tenor": "D2 | D2 D2 C2 E2 | D4 |",
+        "bass": "G,2 | G,2 =F,2 E,2 C,2 | D,4 |"
+      },
+      "underlay": "My man- y en- e- mies",
+      "additionalUnderlay": [
+        "In God I put my trust,",
+        "Shall they by wick- ed- ness",
+        "My foes shall back- ward turn",
+        "In God I put my trust,",
+        "For Thou hast saved from death,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | d2 d2 c2 B2 | A6 |",
+        "alto": "G4 | G2 G2 E2 D2 | D6 |",
+        "tenor": "D4 | B,2 G,2 G,2 G,2 | F,6 |",
+        "bass": "G,4 | G,2 B,,2 C,2 G,,2 | D,6 |"
+      },
+      "underlay": "A- gainst me proud- ly fight;",
+      "additionalUnderlay": [
+        "I nei- ther doubt nor fear,",
+        "Es- cape Thy judg- ment right?",
+        "When I ap- peal to Thee,",
+        "I nei- ther doubt nor fear,",
+        "From fall- ing kept me free,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d2 d2 d2 d2 | e4 |",
+        "alto": "F2 | G2 G2 G2 G2 | G4 |",
+        "tenor": "A,2 | B,2 B,2 D2 D2 | C4 |",
+        "bass": "D,2 | G,2 G,2 B,,2 B,,2 | C,4 |"
+      },
+      "underlay": "To o- ver- whelm my soul",
+      "additionalUnderlay": [
+        "For man can nev- er harm",
+        "O God of right- eous- ness,",
+        "For this I sure- ly know,",
+        "For man can nev- er harm",
+        "That in the light of life"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | d2 d2 A2 A2 | B6 |]",
+        "alto": "G4 | G2 G2 F2 F2 | G6 |]",
+        "tenor": "C4 | B,2 B,2 D2 D2 | D6 |]",
+        "bass": "C,4 | D,2 D,2 D,2 D,2 | G,6 |]"
+      },
+      "underlay": "They watch from morn to night.",
+      "additionalUnderlay": [
+        "With God my help- er near.",
+        "De- stroy them in Thy might.",
+        "That God is still for me.",
+        "With God my help- er near.",
+        "My walk may be with Thee."
+      ]
+    }
+  ]
+}
