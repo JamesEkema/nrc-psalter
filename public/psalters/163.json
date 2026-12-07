@@ -1,0 +1,129 @@
+{
+  "identifier": "163",
+  "title": "Satisfaction in God",
+  "psalm": 63,
+  "tune": "The Green Hill",
+  "composer": "George C. Stebbins",
+  "meter": "6/8",
+  "key": "Eb",
+  "bpm": 67,
+  "printPage": 138,
+  "scanLeaf": 143,
+  "stanzasInScore": 3,
+  "verses": [
+    "O Lord, my God, most earnestly\nMy heart would seek Thy face,\nWithin Thy holy house once more\nTo see Thy glorious grace.\nApart from Thee I long and thirst,\nAnd nought can satisfy;\nI wander in a desert land\nWhere all the streams are dry.",
+    "The lovingkindness of my God\nIs more than life to me;\nSo I will bless Thee while I live\nAnd lift my prayer to Thee.\nIn Thee my soul is satisfied,\nMy darkness turns to light,\nAnd joyful meditations fill\nThe watches of the night.",
+    "My Saviour, ’neath Thy sheltering wings\nMy soul delights to dwell;\nStill closer to Thy side I press,\nFor near Thee all is well.\nMy soul shall conquer every foe,\nUpholden by Thy hand;\nThy people shall rejoice in God,\nThy saints in glory stand."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G | G2 G A2 G | G2 F E2 |",
+        "alto": "E | E2 E E2 E | D2 B, B,2 |",
+        "tenor": "B, | B,2 B, C2 B, | B,2 A, G,2 |",
+        "bass": "E, | E,2 E, E,2 E, | B,,2 B,, E,2 |"
+      },
+      "underlay": "1.~O Lord, my God, most ear- nest- ly",
+      "additionalUnderlay": [
+        "2.~The lov- ing- kind- ness of my God",
+        "3.~My Sav- iour, ’neath Thy shel- t’ring wings"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | B2 B B2 A | G3- G2 |",
+        "alto": "E | E2 E D2 D | E3- E2 |",
+        "tenor": "B, | G,2 G, F,2 B, | B,3- B,2 |",
+        "bass": "E, | B,,2 B,, B,,2 B,, | E,3- E,2 |"
+      },
+      "underlay": "My heart would seek Thy face, _",
+      "additionalUnderlay": [
+        "Is more than life to me; _",
+        "My soul de- lights to dwell; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | G2 G A2 G | G2 F E2 |",
+        "alto": "E | E2 E E2 E | D2 B, C2 |",
+        "tenor": "B, | B,2 B, C2 B, | B,2 A, G,2 |",
+        "bass": "E, | E,2 E, E,2 E, | B,,2 B,, C,2 |"
+      },
+      "underlay": "With- in Thy ho- ly house once more",
+      "additionalUnderlay": [
+        "So I will bless Thee while I live",
+        "Still clos- er to Thy side I press,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | B2 =A G2 A | B3- B2 |",
+        "alto": "G | F2 F E2 E | D3- D2 |",
+        "tenor": "C | D2 E C2 C | B,3- B,2 |",
+        "bass": "E, | F,2 F, F,2 F, | B,,3- B,,2 |"
+      },
+      "underlay": "To see Thy glo- rious grace. _",
+      "additionalUnderlay": [
+        "And lift my prayer to Thee. _",
+        "For near Thee all is well. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | d2 c B2 A | G2 A B2 |",
+        "alto": "F | A2 A G2 F | E2 E E2 |",
+        "tenor": "D | F2 E D2 B, | B,2 F, G,2 |",
+        "bass": "B, | B,2 B, B,2 B,, | E,2 E, E,2 |"
+      },
+      "underlay": "A- part from Thee I long and thirst,",
+      "additionalUnderlay": [
+        "In Thee my soul is sat- is- fied,",
+        "My soul shall con- quer ev- ’ry foe,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | c2 c B2 =A | B3- B2 |",
+        "alto": "E | E2 G F2 E | (D2 E F2) |",
+        "tenor": "G, | G,2 C D2 C | (B,2 G, A,2) |",
+        "bass": "E, | C,2 E, F,2 F, | B,,3- B,,2 |"
+      },
+      "underlay": "And nought can sat- is- fy; _",
+      "additionalUnderlay": [
+        "My dark- ness turns to light, _",
+        "Up- hold- en by Thy hand; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | G2 A B2 e | e2 =A B2 |",
+        "alto": "D | E2 D E2 E | E2 E E2 |",
+        "tenor": "B, | B,2 B, B,2 G, | ^F,2 F, G,2 |",
+        "bass": "B,, | E,2 F, G,2 E, | _C,2 C, B,,2 |"
+      },
+      "underlay": "I wan- der in a des- ert land",
+      "additionalUnderlay": [
+        "And joy- ful med- i- ta- tions fill",
+        "Thy peo- ple shall re- joice in God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c | BA G G2 F | E3- E2 |]",
+        "alto": "E | E2 E D2 B, | B,3- B,2 |]",
+        "tenor": "F, | G,C B, B,2 A, | G,3- G,2 |]",
+        "bass": "=A,, | B,,2 B,, B,,2 B,, | E,3- E,2 |]"
+      },
+      "underlay": "Where all _ the streams are dry. _",
+      "additionalUnderlay": [
+        "The watch- _ es of the night. _",
+        "Thy saints _ in glo- ry stand. _"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "identifier": "173",
+  "title": "Joyous Praise",
+  "psalm": 66,
+  "tune": "Henry",
+  "composer": "Sylvanus B. Pond",
+  "meter": "2/2",
+  "key": "C",
+  "bpm": 113,
+  "printPage": 146,
+  "scanLeaf": 151,
+  "stanzasInScore": 4,
+  "verses": [
+    "All lands, to God in joyful sounds\nAloft your voices raise;\nSing forth the honor of His Name,\nAnd glorious make His praise.",
+    "Say ye to God, How terrible\nIn all Thy works art Thou!\nTo Thee Thy foes by Thy great power\nShall be constrained to bow.",
+    "Yea, all the earth shall worship Thee,\nAnd unto Thee shall sing;\nTo Thy great Name shall songs of joy\nWith loud hosannas ring.",
+    "O come, behold the works of God,\nHis mighty doings see;\nIn dealing with the sons of men\nMost wonderful is He.",
+    "He led in safety through the flood\nThe people of His choice,\nHe turned the sea to solid ground;\nIn Him let us rejoice.",
+    "He rules forever by His might,\nHis eyes the nations try;\nLet not the proud rebellious ones\nExalt themselves on high."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c4 c2 c2 | c3 B c2 G2 | A4 B4 | c8 |",
+        "alto": "E4 E2 F2 | G3 F E2 G2 | F4 F4 | E8 |",
+        "tenor": "G,4 G,2 A,2 | G,6 C2 | C4 G,4 | G,8 |",
+        "bass": "C,4 C,2 F,2 | (E,3 D,) C,2 E,2 | F,4 G,4 | C,8 |"
+      },
+      "underlay": "1.~All lands, to God _ _ in joy- ful sounds",
+      "additionalUnderlay": [
+        "2.~Say ye to God, _ _ How ter- ri- ble",
+        "3.~Yea, all the earth _ _ shall wor- ship Thee,",
+        "4.~O come, be- hold _ _ the works of God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 d2 e2 | (d3 c B2) A2 | G6 |",
+        "alto": "G4 G2 G2 | (G2 D2) D4 | D6 |",
+        "tenor": "B,4 B,2 C2 | (B,3 A, D2) C2 | B,6 |",
+        "bass": "G,4 G,2 C,2 | D,6 D,2 | G,6 |"
+      },
+      "underlay": "A- loft your voi- _ _ ces raise;",
+      "additionalUnderlay": [
+        "In all Thy works _ _ art Thou!",
+        "And un- to Thee _ _ shall sing;",
+        "His might- y do- _ _ ings see;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | (e3 d) c2 G2 | G3 F E2 G2 | (A2 B2) c2 d2 | (c4 B2) |",
+        "alto": "G2 | (G3 F) E2 E2 | E3 D C2 E2 | (F2 G2) G2 F2 | (E4 D2) |",
+        "tenor": "G,2 | C6 C2 | C6 C2 | C2 D2 C2 A,2 | G,6 |",
+        "bass": "G,2 | C,6 C,2 | C,6 C,2 | (F,2 F,2 E,2) F,2 | G,6 |"
+      },
+      "underlay": "Sing forth _ _ the hon- _ _ or of _ _ His Name, _",
+      "additionalUnderlay": [
+        "To Thee _ _ Thy foes _ _ by Thy _ _ great power _",
+        "To Thy _ _ great Name _ _ shall songs _ _ of joy _",
+        "In deal- _ _ ing with _ _ the sons _ _ of men _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e3 d c2 c2 | (B2 d2 f2) B2 | c8 |]",
+        "alto": "G2 | G3 F E2 E2 | F6 F2 | E8 |]",
+        "tenor": "G,2 | C6 C2 | D6 D2 | C8 |]",
+        "bass": "G,2 | C6 C,2 | G,4 G,,4 | C,8 |]"
+      },
+      "underlay": "And glo- _ _ rious make _ _ His praise.",
+      "additionalUnderlay": [
+        "Shall be _ _ con- strained _ _ to bow.",
+        "With loud _ _ ho- san- _ _ nas ring.",
+        "Most won- _ _ der- ful _ _ is He."
+      ]
+    }
+  ]
+}

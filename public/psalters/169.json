@@ -1,0 +1,102 @@
+{
+  "identifier": "169",
+  "title": "Harvest Blessings",
+  "psalm": 65,
+  "tune": "Ramoth",
+  "composer": "English Melody",
+  "meter": "3/2",
+  "key": "F",
+  "bpm": 133,
+  "printPage": 143,
+  "scanLeaf": 148,
+  "stanzasInScore": 3,
+  "verses": [
+    "Thou visitest the earth in love\nAnd sendest showers from above,\nEnriching all the land;\nThy streams exhaustless bless the field,\nPreparing it the grain to yield\nProvided by Thy hand.",
+    "The furrows, sown with living grain,\nAre softened by Thy gentle rain\nThe springing corn to bless;\nThe year with goodness Thou dost crown,\nRich gifts in mercy sending down\nTo cheer the wilderness.",
+    "The hills and vales, with verdure clad\nAre girt with joy, the earth is glad,\nNew life is all abroad;\nWith feeding flocks the pastures teem,\nWith golden grain the valleys gleam;\nAll nature praises God."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C4 | F2 F2 F4 G4 | A2 A2 A4 |",
+        "alto": "C4 | C2 C2 D4 E4 | F2 F2 F4 |",
+        "tenor": "A,4 | A,2 A,2 A,4 C4 | C2 C2 C4 |",
+        "bass": "F,4 | F,2 F,2 D,4 C,4 | F,2 F,2 F,4 |"
+      },
+      "underlay": "1.~Thou vis- it- est the earth in love",
+      "additionalUnderlay": [
+        "2.~The fur- rows, sown with liv- ing grain,",
+        "3.~The hills and vales, with ver- dure clad"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 B2 c4 c4 | B2 A2 G4 |",
+        "alto": "E4 | F2 E2 F4 F4 | E2 F2 E4 |",
+        "tenor": "C4 | C2 C2 C4 C4 | C2 C2 C4 |",
+        "bass": "C,4 | F,2 G,2 A,4 A,4 | G,2 F,2 C,4 |"
+      },
+      "underlay": "And send- est show- ers from a- bove,",
+      "additionalUnderlay": [
+        "Are soft- ened by Thy gen- tle rain",
+        "Are girt with joy, the earth is glad,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 G2 A4 =B4 | c8 |",
+        "alto": "E4 | F2 E2 F4 F4 | E8 |",
+        "tenor": "C4 | C2 C2 C4 F,4 | G,8 |",
+        "bass": "C,4 | F,2 C,2 F,4 D,4 | C,8 |"
+      },
+      "underlay": "En- rich- ing all the land;",
+      "additionalUnderlay": [
+        "The spring- ing corn to bless;",
+        "New life is all a- broad;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | d2 d2 c4 A4 | A2 G2 A4 |",
+        "alto": "F4 | F2 F2 F4 F4 | F2 E2 F4 |",
+        "tenor": "A,4 | B,2 B,2 A,4 C4 | C2 C2 C4 |",
+        "bass": "F,4 | B,,2 D,2 F,4 F,4 | C,2 C,2 F,4 |"
+      },
+      "underlay": "Thy streams ex- haust- less bless the field,",
+      "additionalUnderlay": [
+        "The year with good- ness Thou dost crown,",
+        "With feed- ing flocks the pas- tures teem,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | d2 d2 c4 A4 | A2 G2 A4 |",
+        "alto": "F4 | F2 F2 F4 F4 | F2 E2 F4 |",
+        "tenor": "A,4 | B,2 B,2 A,4 C4 | C2 C2 C4 |",
+        "bass": "F,4 | B,,2 D,2 F,4 F,4 | C,2 C,2 F,4 |"
+      },
+      "underlay": "Pre- par- ing it the grain to yield",
+      "additionalUnderlay": [
+        "Rich gifts in mer- cy send- ing down",
+        "With gold- en grain the val- leys gleam;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 | D2 G2 F4 E4 | F8 |]",
+        "alto": "C4 | D2 D2 C4 C4 | C8 |]",
+        "tenor": "F,4 | F,2 B,2 A,4 G,4 | A,8 |]",
+        "bass": "A,,4 | B,,2 B,,2 C,4 C,4 | F,8 |]"
+      },
+      "underlay": "Pro- vid- ed by Thy hand.",
+      "additionalUnderlay": [
+        "To cheer the wil- der- ness.",
+        "All na- ture prais- es God."
+      ]
+    }
+  ]
+}

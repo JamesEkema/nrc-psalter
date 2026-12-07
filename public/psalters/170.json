@@ -1,0 +1,128 @@
+{
+  "identifier": "170",
+  "title": "A Celebration of Divine Grace",
+  "psalm": 65,
+  "tune": "Mendebras",
+  "composer": "German Melody",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 94,
+  "printPage": 144,
+  "scanLeaf": 149,
+  "stanzasInScore": 3,
+  "verses": [
+    "Praise waits for Thee in Zion;\nAll men shall worship there\nAnd pay their vows before Thee,\nO God Who hearest prayer.\nOur sins rise up against us,\nPrevailing day by day,\nBut Thou wilt show us mercy\nAnd take their guilt away.",
+    "How blest the man Thou callest\nAnd bringest near to Thee,\nThat in Thy courts forever\nHis dwelling-place may be;\nHe shall within Thy temple\nBe satisfied with grace,\nAnd filled with all the goodness\nOf Thy most holy place.",
+    "O God of our salvation,\nSince Thou dost love the right,\nThou wilt an answer send us\nIn wondrous deeds of might.\nIn all earth’s habitations,\nOn all the boundless sea,\nMan finds no sure reliance,\nNo peace, apart from Thee."
+  ],
+  "printSystemBreaks": [
+    8,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3/2G1/2 | A3 A AG FG | F2 C4 |",
+        "alto": "C2 | C3 C C2 C2 | C2 C4 |",
+        "tenor": "A,3/2B,1/2 | C3 C CB, A,B, | A,2 A,4 |",
+        "bass": "F,2 | F,3 F, C,2 C,2 | F,2 F,4 |"
+      },
+      "underlay": "1.~Praise _ waits for Thee _ in _ Zi- on;",
+      "additionalUnderlay": [
+        "2.~How _ blest the man _ Thou _ call- est",
+        "3.~O _ God of our _ sal- _ va- tion,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FA | c2 c2 cB AB | A4 z2 |",
+        "alto": "C F | A2 A2 A G F G | F4 z2 |",
+        "tenor": "A,C | F2 C2 C2 C2 | C4 z2 |",
+        "bass": "F,2 | F,2 F,2 C,2 C,2 | F,4 z2 |"
+      },
+      "underlay": "All _ men shall wor- _ ship _ there",
+      "additionalUnderlay": [
+        "And _ bring- est near _ to _ Thee,",
+        "Since _ Thou dost love _ the _ right,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2G1/2 | A3 A AG FG | F2 C4 |",
+        "alto": "C2 | C3 C C2 C2 | C2 C4 |",
+        "tenor": "A,3/2B,1/2 | C3 C CB, A,B, | A,2 A,4 |",
+        "bass": "F,2 | F,3 F, C,2 C,2 | F,2 F,4 |"
+      },
+      "underlay": "And _ pay their vows _ be- _ fore Thee,",
+      "additionalUnderlay": [
+        "That _ in Thy courts _ for- _ ev- er",
+        "Thou _ wilt an an- _ swer _ send us"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FA | c2 c2 cB AB | A4 z2 |",
+        "alto": "C F | A2 A2 A G F G | F4 z2 |",
+        "tenor": "A,C | F2 C2 C2 C2 | C4 z2 |",
+        "bass": "F,2 | F,2 F,2 C,2 C,2 | F,4 z2 |"
+      },
+      "underlay": "O _ God Who hear- _ est _ prayer.",
+      "additionalUnderlay": [
+        "His _ dwell- ing- place _ may _ be;",
+        "In _ won- drous deeds _ of _ might."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d3 d d2 d2 | c2 A4 |",
+        "alto": "F2 | F3 F F2 F2 | F2 F4 |",
+        "tenor": "A,2 | B,3 B, B,2 B,2 | A,2 C4 |",
+        "bass": "F,2 | B,,3 B,, B,,C, D,E, | F,2 F,4 |"
+      },
+      "underlay": "Our sins rise up a- gainst us,",
+      "additionalUnderlay": [
+        "He shall with- in Thy tem- ple",
+        "In all earth’s hab- i- ta- tions,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 BA B2 c2 | A6 |",
+        "alto": "F2 | A2 G F G2 E2 | F6 |",
+        "tenor": "A,2 | C2 C2 C2 C2 | C6 |",
+        "bass": "F,2 | C,2 C,2 C,2 C,2 | F,6 |"
+      },
+      "underlay": "Pre- vail- ing _ day by day,",
+      "additionalUnderlay": [
+        "Be sat- is- _ fied with grace,",
+        "On all the _ bound- less sea,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d3 d f2 d2 | c2 A4 |",
+        "alto": "F2 | F3 F F2 F2 | F2 C4 |",
+        "tenor": "A,2 | B,3 B, D2 B,2 | A,2 F,4 |",
+        "bass": "F,2 | B,,3 B,, B,,2 D,2 | F,2 F,4 |"
+      },
+      "underlay": "But Thou wilt show us mer- cy",
+      "additionalUnderlay": [
+        "And filled with all the good- ness",
+        "Man finds no sure re- li- ance,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 Ac cB AG | F4 z2 |]",
+        "alto": "F2 | F2 F A A G F E | F4 z2 |]",
+        "tenor": "A,2 | A,2 C2 C2 CB, | A,4 z2 |]",
+        "bass": "F,2 | C,2 C,2 C,2 C,2 | F,4 z2 |]"
+      },
+      "underlay": "And take their _ guilt _ a- _ way.",
+      "additionalUnderlay": [
+        "Of Thy most _ ho- _ ly _ place.",
+        "No peace, a- _ part _ from _ Thee."
+      ]
+    }
+  ]
+}

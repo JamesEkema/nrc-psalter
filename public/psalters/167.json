@@ -1,0 +1,80 @@
+{
+  "identifier": "167",
+  "title": "Harvest Thanksgiving",
+  "psalm": 65,
+  "tune": "Stiastny",
+  "composer": "Arranged from Johann Stiastny",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 105,
+  "printPage": 142,
+  "scanLeaf": 147,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou visitest the earth with showers,\nThy boundless store supplies its need\nFor fields enriched and well prepared\nThou dost provide the sower’s seed.",
+    "The furrows where the seed is sown\nAre softened by Thy gentle rain;\nThy gracious care and providence\nSupply and bless the springing grain.",
+    "The year with goodness Thou dost crown,\nThy ways o’erflow with blessedness;\nThe hills and valleys, clothed with green,\nAre joyful in their fruitfulness.",
+    "The pastures teem with flocks and herds,\nThe golden grain waves o’er the fields;\nAll nature, singing joyfully,\nHer tribute of thanksgiving yields."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 A2 c2 | e4 d2 | c4 B2 | A6 |",
+        "alto": "E2 E2 E2 | A4 F2 | E4 D2 | (C4 D2) |",
+        "tenor": "C2 C2 A,2 | C4 A,2 | A,4 G,2 | A,6 |",
+        "bass": "A,2 E,2 C,2 | A,,4 D,2 | E,4 E,2 | (F,2 E,2 D,2) |"
+      },
+      "underlay": "1.~Thou vis- it- est the earth with show’rs,",
+      "additionalUnderlay": [
+        "2.~The fur- rows where the seed is sown",
+        "3.~The year with good- ness Thou dost crown,",
+        "4.~The pas- tures teem with flocks and herds,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 A2 c2 | B4 A2 | G4 F2 | E6 |",
+        "alto": "E2 E2 E2 | E4 F2 | E4 =D2 | E6 |",
+        "tenor": "A,2 A,2 A,2 | G,4 C2 | B,4 A,2 | G,6 |",
+        "bass": "C,2 C,2 A,,2 | E,4 A,,2 | B,,4 B,,2 | E,6 |"
+      },
+      "underlay": "Thy bound- less store sup- plies its need",
+      "additionalUnderlay": [
+        "Are soft- ened by Thy gen- tle rain;",
+        "Thy ways o’er- flow with bless- ed- ness;",
+        "The gold- en grain waves o’er the fields;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | d4 G2 | A4 c2 | B6 |",
+        "alto": "E2 E2 E2 | D4 D2 | E4 E2 | E6 |",
+        "tenor": "G,2 G,2 G,2 | F,4 B,2 | A,4 A,2 | G,6 |",
+        "bass": "E,2 E,2 E,2 | B,,4 B,,2 | C,4 A,,2 | E,6 |"
+      },
+      "underlay": "For fields en- riched and well pre- pared",
+      "additionalUnderlay": [
+        "Thy gra- cious care and prov- i- dence",
+        "The hills and val- leys, clothed with green,",
+        "All na- ture, sing- ing joy- ful- ly,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 A2 c2 | e4 d2 | c4 B2 | A6 |]",
+        "alto": "E2 E2 F2 | E4 F2 | E4 D2 | C6 |]",
+        "tenor": "A,2 C2 A,2 | A,4 A,2 | A,4 G,2 | A,6 |]",
+        "bass": "A,2 A,2 F,2 | C,4 D,2 | E,4 E,2 | A,,6 |]"
+      },
+      "underlay": "Thou dost pro- vide the sow- er’s seed.",
+      "additionalUnderlay": [
+        "Sup- ply and bless the spring- ing grain.",
+        "Are joy- ful in their fruit- ful- ness.",
+        "Her trib- ute of thanks- giv- ing yields."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "identifier": "160",
+  "title": "Confidence in God",
+  "psalm": 61,
+  "tune": "Haven",
+  "composer": "Thomas Hastings",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 145,
+  "printPage": 136,
+  "scanLeaf": 141,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, give ear unto my cry,\nAnd to my voice attend;\nThough far from home and from Thy house,\nTo Thee my prayers ascend.",
+    "When troubles overwhelm my heart,\nThen Thou wilt hear my cry,\nFor safety lead me to the Rock\nThat higher is than I.",
+    "A refuge Thou hast been for me\nWhen storms of trouble lower;\nWhen foes assail, then Thou hast been\nMy strong defense and tower.",
+    "Within Thy holy temple, Lord,\nI ever will abide;\nBeneath the covert of Thy wings\nIn confidence I hide."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 G3 F | E4 B4 | A4 (G2 F2) | G6 |",
+        "alto": "E4 E3 D | E4 E4 | E4 (E2 D2) | E6 |",
+        "tenor": "B,4 B,3 B, | B,4 B,4 | C4 B,4 | B,6 |",
+        "bass": "E,4 E,3 F, | G,4 G,4 | F,4 B,,4 | E,6 |"
+      },
+      "underlay": "1.~O God, give ear un- to my _ cry,",
+      "additionalUnderlay": [
+        "2.~When troub- les o- ver- whelm my _ heart,",
+        "3.~A ref- uge Thou hast been for _ me",
+        "4.~With- in Thy ho- ly tem- ple, _ Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F4 (B3 c) | B4 =A4 | B6 |",
+        "alto": "E2 | F4 F4 | F4 E4 | D6 |",
+        "tenor": "B,2 | B,4 (D3 E) | D4 C4 | B,6 |",
+        "bass": "E,2 | D,4 B,,4 | F,4 F,4 | B,,6 |"
+      },
+      "underlay": "And to my _ voice at- tend;",
+      "additionalUnderlay": [
+        "Then Thou wilt _ hear my cry,",
+        "When storms of _ troub- le low’r;",
+        "I ev- er _ will a- bide;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G4 (G3 F) | E4 B4 | A4 (G2 F2) | G6 |",
+        "alto": "F2 | E4 (E3 D) | E4 E4 | E4 (E2 D2) | E6 |",
+        "tenor": "B,2 | B,4 B,4 | B,4 B,4 | C4 B,4 | B,6 |",
+        "bass": "D,2 | E,4 (E,3 F,) | G,4 G,4 | F,4 B,,4 | E,6 |"
+      },
+      "underlay": "Though far from _ home and from Thy _ house,",
+      "additionalUnderlay": [
+        "For safe- ty _ lead me to the _ Rock",
+        "When foes as- _ sail, then Thou hast _ been",
+        "Be- neath the _ cov- ert of Thy _ wings"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c6 c2 | (B2 G2) F4 | E8 |]",
+        "alto": "E2 | E6 E2 | E4 D4 | E8 |]",
+        "tenor": "G,2 | A,6 A,2 | (G,2 B,2) (B,2 A,2) | G,8 |]",
+        "bass": "E,2 | A,,6 A,,2 | B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "To Thee my prayers _ as- cend.",
+      "additionalUnderlay": [
+        "That high- er is _ than I.",
+        "My strong de- fense _ and tow’r.",
+        "In con- fi- dence _ I hide."
+      ]
+    }
+  ]
+}

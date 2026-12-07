@@ -1,0 +1,95 @@
+{
+  "identifier": "156b",
+  "title": "Wickedness and Retribution",
+  "psalm": 58,
+  "tune": "Swanwick",
+  "composer": "James Lucas",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 95,
+  "printPage": 132,
+  "scanLeaf": 137,
+  "stanzasInScore": 4,
+  "verses": [
+    "Do ye, O men, speak righteousness\nAnd upright judgment mete?\nNay, in your hearts is wickedness,\nAnd in your hands deceit,\nAnd in your hands deceit.",
+    "The wicked, from their earliest days,\nIn sin are gone astray,\nWith froward heart, in foolish pride,\nFrom wisdom turned away,\nFrom wisdom turned away.",
+    "The God of vengeance will destroy\nThe wicked from His sight;\nThe Lord will bring to nought their power\nAnd scatter all their might,\nAnd scatter all their might.",
+    "The good shall triumph and rejoice,\nAnd this shall be confessed:\nOn earth the God of justice reigns,\nAnd righteousness is blessed,\nAnd righteousness is blessed."
+  ],
+  "printSystemBreaks": [
+    7,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A4 AB | c4 Ac | (B2 A2) G2 | A4 |",
+        "alto": "C2 | C4 E2 | E4 F2 | (F2 E2) D2 | C4 |",
+        "tenor": "A,2 | A,4 A,G, | A,4 C2 | (D2 C2) B,2 | A,4 |",
+        "bass": "A,,2 | A,,4 C, E, | A,4 F,2 | (D,2 E,2) E,2 | A,,4 |"
+      },
+      "underlay": "1.~Do ye, O _ men, speak _ right- _ eous- ness",
+      "additionalUnderlay": [
+        "2.~The wick- ed, _ from their _ ear- _ liest days,",
+        "3.~The God of _ venge- ance _ will _ de- stroy",
+        "4.~The good shall _ tri- umph _ and _ re- joice,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (d2 c2) B2 | (A2 G2) F2 | E4 |",
+        "alto": "E2 | (F2 E2) E2 | (F2 E2) =D2 | E4 |",
+        "tenor": "A,2 | A,4 B,2 | (C2 B,2) A,2 | G,4 |",
+        "bass": "A,2 | A,4 G,2 | (A,2 B,2) B,,2 | E,4 |"
+      },
+      "underlay": "And up- _ right judg- _ ment mete?",
+      "additionalUnderlay": [
+        "In sin _ are gone _ a- stray,",
+        "The wick- _ ed from _ His sight;",
+        "And this _ shall be _ con- fessed:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (c2 B2) A2 | (A2 G2) Ae | (e2 d2) c2 | (c2 B2) |",
+        "alto": "E2 | E4 E2 | E4 E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | (A,2 G,2) C2 | B,4 A,2 | G,4 A,2 | (A,2 G,2) |",
+        "bass": "A,2 | E,4 E,2 | E,4 C,2 | B,,4 A,,2 | E,4 |"
+      },
+      "underlay": "Nay, in _ your hearts _ is _ wick- _ ed- ness, _",
+      "additionalUnderlay": [
+        "With fro- _ ward heart, _ in _ fool- _ ish pride, _",
+        "The Lord _ will bring _ to _ nought _ their power _",
+        "On earth _ the God _ of _ jus- _ tice reigns, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (E2 F2) G2 | (A2 B2) c2 | d4 |",
+        "alto": "E2 | (E2 =D2) _D2 | (C2 E2) E2 | E4 |",
+        "tenor": "G,2 | (G,2 A,2) B,2 | (A,2 G,2) A,2 | B,4 |",
+        "bass": "E,2 | E,4 E,2 | E,2- E,2 A,2 | G,4 |"
+      },
+      "underlay": "And in _ your hands _ de- ceit,",
+      "additionalUnderlay": [
+        "From wis- _ dom turned _ a- way,",
+        "And scat- _ ter all _ their might,",
+        "And right- _ eous- ness _ is blessed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (c2 B2) A2 | (B2 A2) G2 | A4 |]",
+        "alto": "E2 | (E2 D2) C2 | (F2 E2) D2 | C4 |]",
+        "tenor": "G,2 | (A,2 G,2) A,2 | (D2 C2) B,2 | A,4 |]",
+        "bass": "E,2 | (A,2 E,2) F,2 | (D,2 E,2) E,2 | A,,4 |]"
+      },
+      "underlay": "And in _ your hands _ de- ceit.",
+      "additionalUnderlay": [
+        "From wis- _ dom turned _ a- way.",
+        "And scat- _ ter all _ their might.",
+        "And right- _ eous- ness _ is blessed."
+      ]
+    }
+  ]
+}

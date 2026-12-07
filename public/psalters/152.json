@@ -1,0 +1,85 @@
+{
+  "identifier": "152",
+  "title": "Fear and Faith",
+  "psalm": 56,
+  "tune": "Holy Guide",
+  "composer": "Uzziah C. Burnap",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 94,
+  "printPage": 129,
+  "scanLeaf": 134,
+  "stanzasInScore": 5,
+  "verses": [
+    "What time I am afraid\nI put my trust in Thee;\nIn God I rest, and praise\nHis Word, so rich and free.",
+    "In God I put my trust,\nI neither doubt nor fear,\nFor man can never harm\nWith God my helper near.",
+    "In God, the Lord, I rest,\nHis word of grace I praise,\nHis promise stands secure,\nNor fear nor foe dismays;",
+    "Upon me are Thy vows,\nO God, in Whom I live;\nThe sacrifice of praise\nTo Thee I now will give;",
+    "For Thou hast saved from death,\nFrom falling kept me free,\nThat in the light of life\nMy walk may be with Thee."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E2 F2 G2 A2 | (A4 G2) |",
+        "alto": "C2 | C2 C2 C2 C2 | D6 |",
+        "tenor": "E,2 | E,2 E,2 E,2 E,2 | E,6 |",
+        "bass": "A,,2 | A,,2 A,,2 A,,2 A,,2 | B,,6 |"
+      },
+      "underlay": "1.~What time I am a- fraid _",
+      "additionalUnderlay": [
+        "2.~In God I put my trust, _",
+        "3.~In God, the Lord, I rest, _",
+        "4.~Up- on me are Thy vows, _",
+        "5.~For Thou hast saved from death, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E2 c2 c2 B2 | (A4 G2) |",
+        "alto": "D2 | C2 E2 F2 F2 | E6 |",
+        "tenor": "F,G, | A,2 A,2 A,=A, B,2 | (C4 B,2) |",
+        "bass": "B,,2 | C,2 C,2 D,2 D,2 | E,6 |"
+      },
+      "underlay": "I put my trust in Thee; _",
+      "additionalUnderlay": [
+        "I nei- ther doubt nor fear, _",
+        "His word of grace I praise, _",
+        "O God, in Whom I live; _",
+        "From fall- ing kept me free, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c2 B2 A2 G2 | ([G=E]4 F2) |",
+        "alto": "E2 | =E2 E2 E2 E2 | (D6 |",
+        "tenor": "B,2 | B,2 D2 C2 B,2 | (B,4 A,2) |",
+        "bass": "D,2 | C,2 C,2 C,2 C,2 | D,6 |"
+      },
+      "underlay": "In God I rest, and praise _",
+      "additionalUnderlay": [
+        "For man can nev- er harm _",
+        "His prom- ise stands se- cure, _",
+        "The sac- ri- fice of praise _",
+        "That in the light of life _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "_F2 | E2 E2 E2 E2 | E6 |]",
+        "alto": "=B,2) | C2 C2 D2 D2 | C6 |]",
+        "tenor": "A,2 | A,2 A,2 G,F, G,2 | A,6 |]",
+        "bass": "=D,2 | E,2 E,2 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "His Word, so rich and free.",
+      "additionalUnderlay": [
+        "With God my help- er near.",
+        "Nor fear nor foe dis- mays;",
+        "To Thee I now will give;",
+        "My walk may be with Thee."
+      ]
+    }
+  ]
+}

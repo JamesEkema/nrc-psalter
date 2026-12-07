@@ -1,0 +1,81 @@
+{
+  "identifier": "155",
+  "title": "Assurance Amid Peril",
+  "psalm": 57,
+  "tune": "Church Triumphant",
+  "composer": "James W. Elliott",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 89,
+  "printPage": 131,
+  "scanLeaf": 136,
+  "stanzasInScore": 4,
+  "verses": [
+    "My soul is grieved because my foes\nWith treacherous plans my way enclose;\nBut from the snares that they devise\nTheir own undoing shall arise.",
+    "My heart is steadfast, O my King,\nMy heart is tuned Thy praise to sing;\nAwake, my soul, and swell the song,\nLet vibrant harp the notes prolong.",
+    "Yea, I will early wake and sing,\nA thankful hymn to Thee will bring,\nFor unto heaven Thy mercies rise,\nThy truth is lofty as the skies.",
+    "Be Thou, O God, exalted high,\nYea, far above the starry sky,\nAnd let Thy glory be displayed\nO’er all the earth Thy hands have made."
+  ],
+  "printSystemBreaks": [
+    5,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | B2 F2 d2 c2 | B2 G2 F2 |",
+        "alto": "D2 | D2 D2 F2 E2 | D2 E2 D2 |",
+        "tenor": "B,2 | F,2 B,2 B,2 A,2 | B,2 B,2 B,2 |",
+        "bass": "B,,2 | B,,2 B,,2 B,2 F,2 | G,2 E,2 B,,2 |"
+      },
+      "underlay": "1.~My soul is grieved be- cause my foes",
+      "additionalUnderlay": [
+        "2.~My heart is stead- fast, O my King,",
+        "3.~Yea, I will ear- ly wake and sing,",
+        "4.~Be Thou, O God, ex- alt- ed high,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "DE | F2 GA B2 d2 | c3 B A2 |",
+        "alto": "D2 | F2 F2 D2 D2 | G2 =E2 F2 |",
+        "tenor": "B,C | D2 C2 B,2 A,2 | G,2 C2 C2 |",
+        "bass": "B,,2 | B,2 A,2 G,2 F,2 | =E,2 C,2 F,2 |"
+      },
+      "underlay": "With _ treach- ’rous _ plans my way in- close;",
+      "additionalUnderlay": [
+        "My _ heart is _ tuned Thy praise to sing;",
+        "A _ thank- ful _ hymn to Thee will bring,",
+        "Yea, _ far a- _ bove the star- ry sky,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 G2 A2 D2 | B2 B2 c2 |",
+        "alto": "C2 | C2 C2 C2 C2 | B,2 E2 E2 |",
+        "tenor": "A,2 | G,2 G,2 G,2 ^F,2 | D2 B,2 B,2 |",
+        "bass": "F,2 | E,2 E,2 D,2 D,2 | G,2 G,2 F,2 |"
+      },
+      "underlay": "But from the snares that they de- vise",
+      "additionalUnderlay": [
+        "A- wake, my soul, and swell the song,",
+        "For un- to heaven Thy mer- cies rise,",
+        "And let Thy glo- ry be dis- played"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | d2 d2 e2 G2 | A3 c B2 |]",
+        "alto": "E2 | D2 F2 E2 E2 | E2 E2 D2 |]",
+        "tenor": "A,2 | B,2 B,2 B,2 C2 | C3 A, B,2 |]",
+        "bass": "F,2 | B,,2 _A,2 G,2 C,2 | F,2 F,,2 B,,2 |]"
+      },
+      "underlay": "Their own un- do- ing shall a- rise.",
+      "additionalUnderlay": [
+        "Let vi- brant harp the notes pro- long.",
+        "Thy truth is loft- y as the skies.",
+        "O’er all the earth Thy hands have made."
+      ]
+    }
+  ]
+}

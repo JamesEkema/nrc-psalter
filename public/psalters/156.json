@@ -1,0 +1,80 @@
+{
+  "identifier": "156",
+  "title": "Wickedness and Retribution",
+  "psalm": 58,
+  "tune": "Bone Pastor",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 96,
+  "printPage": 132,
+  "scanLeaf": 137,
+  "stanzasInScore": 4,
+  "verses": [
+    "Do ye, O men, speak righteousness\nAnd upright judgment mete?\nNay, in your hearts is wickedness,\nAnd in your hands deceit.",
+    "The wicked, from their earliest days,\nIn sin are gone astray,\nWith froward heart, in foolish pride,\nFrom wisdom turned away.",
+    "The God of vengeance will destroy\nThe wicked from His sight;\nThe Lord will bring to nought their power\nAnd scatter all their might.",
+    "The good shall triumph and rejoice,\nAnd this shall be confessed:\nOn earth the God of justice reigns,\nAnd righteousness is blessed."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | A2 G2 c3 B | E2 F2 G2 |",
+        "alto": "D2 | C2 B,2 E3 D | C2 C2 B,2 |",
+        "tenor": "G,2 | F,2 G,2 G,3 B, | CB, A,2 B,2 |",
+        "bass": "G,2 | D,2 E,2 C,3 G, | C,2 D,2 G,2 |"
+      },
+      "underlay": "1.~Do ye, O men, speak right- eous- ness",
+      "additionalUnderlay": [
+        "2.~The wick- ed, from their ear- liest days,",
+        "3.~The God of venge- ance will de- stroy",
+        "4.~The good shall tri- umph and re- joice,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 c2 d2 e2 | A6 |",
+        "alto": "DC | B,2 G2 G2 G2 | F6 |",
+        "tenor": "A,2 | D2 C2 B,2 A,2 | A,6 |",
+        "bass": "F,2 | G,2 E,2 D,2 C,2 | D,6 |"
+      },
+      "underlay": "And up- right judg- ment mete?",
+      "additionalUnderlay": [
+        "In sin are gone a- stray,",
+        "The wick- ed from His sight;",
+        "And this shall be con- fessed:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A2 B2 c2 BA | G3 A B2 |",
+        "alto": "F2 | =F2 F2 E2 E2 | D3 D D2 |",
+        "tenor": "A,2 | A,2 G,2 G,2 C2 | B,3 C B,2 |",
+        "bass": "D,2 | D,2 D,2 C,2 C,2 | D,3 F, G,2 |"
+      },
+      "underlay": "Nay, in your hearts is _ wick- ed- ness,",
+      "additionalUnderlay": [
+        "With fro- ward heart, in _ fool- ish pride,",
+        "The Lord will bring to _ nought their power",
+        "On earth the God of _ jus- tice reigns,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d2 c2 F2 A2 | G6 |]",
+        "alto": "D2 | E2 E2 C2 C2 | B,6 |]",
+        "tenor": "G,2 | G,2 A,2 A,2 F,2 | G,6 |]",
+        "bass": "B,,2 | C,2 A,,2 D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "And in your hands de- ceit.",
+      "additionalUnderlay": [
+        "From wis- dom turned a- way.",
+        "And scat- ter all their might.",
+        "And right- eous- ness is blessed."
+      ]
+    }
+  ]
+}

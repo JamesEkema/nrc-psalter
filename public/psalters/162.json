@@ -1,0 +1,120 @@
+{
+  "identifier": "162",
+  "title": "God our Strength",
+  "psalm": 62,
+  "tune": "Fountain",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 93,
+  "printPage": 137,
+  "scanLeaf": 142,
+  "stanzasInScore": 2,
+  "verses": [
+    "My soul in silence waits for God,\nMy Saviour He has proved;\nHe only is my rock and tower;\nI never shall be moved.\nMy honor is secure with God,\nMy Saviour He is known;\nMy refuge and my rock of strength\nAre found in God alone.",
+    "For God has spoken o’er and o’er,\nAnd unto me has shown,\nThat saving power and lasting strength\nBelong to Him alone.\nYea, lovingkindness evermore\nBelongs to Thee, O Lord;\nAnd Thou according to his work\nDost every man reward."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "CE | G3 A G2 c2 | c3 A G2 |",
+        "alto": "C2 | E3 F E2 G2 | F3 F E2 |",
+        "tenor": "E,G, | C3 C C2 G,2 | A,3 C C2 |",
+        "bass": "C,2 | C,3 C, C,2 E,2 | F,3 F, C,2 |"
+      },
+      "underlay": "1.~My _ soul in si- lence waits for God,",
+      "additionalUnderlay": [
+        "2.~For _ God has spo- ken o’er and o’er,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "CE | G3 G AG EC | D6 |",
+        "alto": "C2 | E3 E FE C2 | B,6 |",
+        "tenor": "E,G, | C3 C C2 G,2 | G,6 |",
+        "bass": "C,2 | C,3 C, C,2 C,E, | G,6 |"
+      },
+      "underlay": "My _ Sav- iour He _ has _ proved;",
+      "additionalUnderlay": [
+        "And _ un- to me _ has _ shown,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "CE | G3 A G2 c2 | c3 A G2 |",
+        "alto": "C2 | E3 F E2 G2 | F3 F E2 |",
+        "tenor": "E,G, | C3 C C2 G,2 | A,3 C C2 |",
+        "bass": "C,2 | C,3 C, C,2 E,2 | F,3 F, C,2 |"
+      },
+      "underlay": "He _ on- ly is my rock and tow’r;",
+      "additionalUnderlay": [
+        "That _ sav- ing power and last- ing strength"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "cd | e3 c d2 e2 | c6 |",
+        "alto": "E F | G3 E F2 G2 | E6 |",
+        "tenor": "C2 | C3 C B,2 G,2 | G,6 |",
+        "bass": "C,2 | C,3 C, G,2 G,2 | C,6 |"
+      },
+      "underlay": "I _ nev- er shall be moved.",
+      "additionalUnderlay": [
+        "Be- _ long to Him a- lone."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "cd | e3 c d2 e2 | c3 A c2 |",
+        "alto": "E F | G3 E F2 G2 | A3 F A2 |",
+        "tenor": "C2 | C3 C B,2 C2 | C3 C C2 |",
+        "bass": "C2 | C3 C G,2 C,2 | F,3 F, F,2 |"
+      },
+      "underlay": "My _ hon- or is se- cure with God,",
+      "additionalUnderlay": [
+        "Yea, _ lov- ing- kind- ness ev- er- more"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G3 G AG EC | D6 |",
+        "alto": "F2 | E3 E FE C2 | B,6 |",
+        "tenor": "C2 | C3 C C2 G,2 | G,6 |",
+        "bass": "F,2 | C,3 C, C,2 C,E, | G,6 |"
+      },
+      "underlay": "My Sav- iour He _ is _ known;",
+      "additionalUnderlay": [
+        "Be- longs to Thee, _ O _ Lord;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "CE | G3 A G2 c2 | c3 A G2 |",
+        "alto": "C2 | E3 F E2 G2 | F3 F E2 |",
+        "tenor": "E,G, | C3 C C2 G,2 | A,3 C C2 |",
+        "bass": "C,2 | C,3 C, C,2 E,2 | F,3 F, C,2 |"
+      },
+      "underlay": "My _ ref- uge and my rock of strength",
+      "additionalUnderlay": [
+        "And _ Thou ac- cord- ing to his work"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "cd | e3 c d2 e2 | c6 |]",
+        "alto": "E F | G3 E F2 G2 | E6 |]",
+        "tenor": "C2 | C3 C B,2 G,2 | G,6 |]",
+        "bass": "C,2 | C,3 C, G,2 G,2 | C,6 |]"
+      },
+      "underlay": "Are _ found in God a- lone.",
+      "additionalUnderlay": [
+        "Dost _ ev- ’ry man re- ward."
+      ]
+    }
+  ]
+}
