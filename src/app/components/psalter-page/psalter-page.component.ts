@@ -5,7 +5,7 @@ import { filterScoreVoices, readVerse, transpositionOptions } from '../../servic
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { clampScoreZoom, StorageService } from '../../services/storage.service';
-import { markScoreBarlines, measureScore, wrapScore } from './score-layout';
+import { markScoreBarlines, measureScore, prepareInlineKeySignatures, wrapScore } from './score-layout';
 import { alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
 
@@ -80,7 +80,10 @@ export class PsalterPageComponent {
     add_classes: true,
     minPadding: this.enabledVoices().has('soprano') ? 6 : 9,
     ariaLabel: `${this.psalter().tune}, in ${this.scoreKeyLabel()}, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
-    afterParsing: tune => filterScoreVoices(tune, this.enabledVoices()),
+    afterParsing: tune => {
+      prepareInlineKeySignatures(tune);
+      return filterScoreVoices(tune, this.enabledVoices());
+    },
     foregroundColor: '#292c25',
     format: { vocalfont: 'Georgia 12', stretchlast: 1 },
   }));

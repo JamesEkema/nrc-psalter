@@ -50,6 +50,7 @@ The catalog has measured defaults for 250 settings. Nos. 2b, 17, 23b, 33, 46, 91
 
 ## Regression checks
 
+- On No. 226, check that both staves cancel the C minor key signature at the change to C major. Zoom and transpose up two semitones, then verify that D major continues on later systems and the score contains no `element type keySignature` text.
 - For new scores, verify the default key against the older score images and preserve the printed beams, aligned opening syllables, and numbered stanzas. On No. 10, check that the repeat braces span the full repeat and the stanza numbers sit beside the centers of the opening braces. Check at phone and desktop widths.
 - On a phone, start in the printed layout, then pinch out on the notation to enlarge it and pinch in to return to the overview. Open No. 29 and check that the overview shows four systems, with two lyric phrases to a system. At larger sizes, the score can wrap at barlines. Check that the note highlighting and verse position continue during zoom, that single-finger navigation works, and that the zoom level survives an offline reopen. On a keyboard, focus the notation and use **+**, **−**, or **0** to reset.
 - On No. 100, switch **Sound → Tone** between **Original** and **Clear** mid-verse. Playback should continue from the same position. Compare with the same instrument and reverb and verify that both settings work offline.

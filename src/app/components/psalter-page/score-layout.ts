@@ -1,10 +1,44 @@
-import { AbcVisualParams, tuneMetrics } from 'abcjs';
+import { AbcVisualParams, KeySignature, TuneObject, tuneMetrics } from 'abcjs';
 import type { VerseMusic } from '../../services/notation';
 
 export interface ScoreMeasurements {
   readonly barWidths: readonly number[];
   readonly margins: number;
   readonly overviewWidth: number;
+}
+
+export function prepareInlineKeySignatures(tune: TuneObject): void {
+  const hasInlineChange = tune.lines.some(line => line.staff?.some(staff => staff.voices?.some(voice =>
+    voice.some(item => item.el_type === 'key' && item.startChar >= 0))));
+  if (!hasInlineChange) return;
+
+  const staffKeys: KeySignature[] = [];
+  for (const line of tune.lines) {
+    line.staff?.forEach((staff, index) => {
+      const openingKey = staffKeys[index] ?? staff.key;
+      if (!openingKey) return;
+      staff.key = { ...openingKey };
+
+      // abcjs inserts shared carry-over keys when wrapping. Its engraver mutates
+      // them in place, and the copies can also pick up the transposition twice.
+      let lastKey = openingKey;
+      staff.voices = staff.voices?.map(voice => {
+        let currentKey = openingKey;
+        return voice.filter(item => item.el_type !== 'key' || item.startChar >= 0).map(item => {
+          if (item.el_type !== 'key') return item;
+          const accidentals = item.accidentals?.filter(accidental => accidental.acc !== 'natural') ?? [];
+          const cancellations = currentKey.accidentals?.filter(previous => !accidentals.some(next =>
+            next.note.toLowerCase() === previous.note.toLowerCase())).map(previous => ({
+            ...previous, acc: 'natural' as const,
+          })) ?? [];
+          currentKey = { ...item, accidentals };
+          lastKey = currentKey;
+          return { ...item, accidentals: [...cancellations, ...accidentals] };
+        });
+      });
+      staffKeys[index] = lastKey;
+    });
+  }
 }
 
 export function measureScore(music: VerseMusic, options: AbcVisualParams): ScoreMeasurements {
