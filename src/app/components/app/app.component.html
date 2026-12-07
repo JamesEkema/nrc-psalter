@@ -6,18 +6,19 @@
     </a>
 
     <div class="topbar-actions">
-      <span class="connection" role="status">
-        <span class="status-dot" [class.ready]="offlineReady()"></span>
-        @if (!online()) { Offline }
-        @else if (offlineReady()) { Ready offline }
-        @else { Online }
-      </span>
       @if (!installed()) {
         <button type="button" class="install-button" aria-label="Install app" (click)="install()" [attr.aria-expanded]="showInstallHelp()">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg>
           <span>Install app</span>
         </button>
       }
+      <button type="button" class="settings-button" aria-label="Settings & info" aria-haspopup="dialog"
+        (click)="settingsDialog.showModal()">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M10 3h4l.6 2.4 1.8 1 2.4-.7 2 3.5-1.8 1.7v2.2l1.8 1.7-2 3.5-2.4-.7-1.8 1L14 21h-4l-.6-2.4-1.8-1-2.4.7-2-3.5L5 13.1v-2.2L3.2 9.2l2-3.5 2.4.7 1.8-1L10 3Z"/>
+          <circle cx="12" cy="12" r="3"/>
+        </svg>
+      </button>
       @if (showInstallHelp()) {
         <div class="install-help">
           <p>To install, open your browser’s menu and choose <strong>Add to Home Screen</strong> or <strong>Install app</strong>.</p>
@@ -27,6 +28,35 @@
     </div>
   </div>
 </header>
+
+<dialog #settingsDialog class="reader-sheet settings-page" aria-labelledby="settings-title"
+  (click)="$event.target === settingsDialog ? settingsDialog.close() : null">
+  <div class="sheet-content">
+    <header class="sheet-header">
+      <h2 id="settings-title">Settings &amp; info</h2>
+      <button type="button" class="sheet-close" aria-label="Close Settings & info" (click)="settingsDialog.close()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </header>
+    <section class="settings-section" aria-labelledby="offline-title">
+      <h3 id="offline-title">Offline access</h3>
+      <p class="connection" role="status">
+        <span class="status-dot" aria-hidden="true" [class.ready]="offlineReady()"></span>
+        @if (offlineReady()) { Ready offline }
+        @else if (!offlineSupported) { Offline access unavailable in this session }
+        @else if (!online()) { Connect to prepare offline access }
+        @else { Preparing offline access… }
+      </p>
+      <p>The app saves scores, lyrics, and synthesized instruments automatically. Recorded pianos download separately when selected in Sound.</p>
+    </section>
+    <section class="settings-section" aria-labelledby="about-title">
+      <h3 id="about-title">About the NRC Psalter</h3>
+      <p>Adapted from <a href="https://github.com/jrvermeer/Psalter2025">Jonathan Vermeer’s Psalter2025</a>.</p>
+      <p><a href="https://archive.org/details/psalterwithrespo00unit">Original 1912 edition</a></p>
+      @if (buildId(); as build) { <p class="build-info">Build {{ build }}</p> }
+    </section>
+  </div>
+</dialog>
 
 <div class="container content-shell">
   @if (updateReady()) {
@@ -92,11 +122,6 @@
     }
   </main>
 
-  <footer>
-    <span>NRC Psalter demo · Based on <a href="https://github.com/jrvermeer/Psalter2025">Jonathan Vermeer’s Psalter2025</a></span>
-    <a href="https://archive.org/details/psalterwithrespo00unit">Original 1912 edition</a>
-    @if (buildId(); as build) { <span class="build-info">Build {{ build }}</span> }
-  </footer>
 </div>
 
 @if (compact()) {

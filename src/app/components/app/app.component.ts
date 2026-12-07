@@ -44,6 +44,7 @@ export class AppComponent {
     (navigator as Navigator & { standalone?: boolean }).standalone === true);
   readonly online = signal(navigator.onLine);
   readonly offlineReady = signal(false);
+  readonly offlineSupported = this.updates.isEnabled;
   readonly buildId = signal('');
   readonly updateReady = signal(false);
   readonly showInstallHelp = signal(false);
