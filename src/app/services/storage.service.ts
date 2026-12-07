@@ -1,6 +1,17 @@
 import { Injectable } from '@angular/core';
 import { Voice, voices } from './psalter.service';
 
+export const scoreZoomOptions = [
+  { id: 'auto', label: 'Auto fit', short: 'Auto', percent: 100 },
+  { id: 'full', label: 'Fit full score', short: 'Full', percent: 100 },
+  { id: 'width', label: 'Fit width', short: 'Width', percent: 100 },
+  { id: '125', label: '125%', short: '125%', percent: 125 },
+  { id: '150', label: '150%', short: '150%', percent: 150 },
+  { id: '200', label: '200%', short: '200%', percent: 200 },
+] as const;
+
+type ScoreZoom = typeof scoreZoomOptions[number]['id'];
+
 @Injectable({ providedIn: 'root' })
 export class StorageService {
   get selection(): string | null {
@@ -9,6 +20,15 @@ export class StorageService {
 
   set selection(identifier: string) {
     this.write('selection', identifier);
+  }
+
+  get scoreZoom(): ScoreZoom {
+    const saved = this.read('score-zoom');
+    return scoreZoomOptions.find(option => option.id === saved)?.id ?? 'auto';
+  }
+
+  set scoreZoom(zoom: ScoreZoom) {
+    this.write('score-zoom', zoom);
   }
 
   get favorites(): readonly string[] {

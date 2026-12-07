@@ -4,8 +4,11 @@ import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
-import { StorageService } from '../../services/storage.service';
+import { scoreZoomOptions, StorageService } from '../../services/storage.service';
 import { alignScoreLyrics } from './score-lyrics';
+
+const minLyricPixels = 10;
+const scoreFitInset = 8;
 
 @Component({
   selector: 'app-psalter-page',
@@ -31,6 +34,27 @@ export class PsalterPageComponent {
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
   readonly compact = input(false);
+  private readonly zoomPreference = signal(this.storage.scoreZoom);
+  private readonly scoreSize = signal<{ width: number; height: number; lyricSize: number } | undefined>(undefined);
+  private readonly scoreSpace = signal({ width: 0, autoHeight: 0, fullHeight: 0 }, {
+    equal: (a, b) => a.width === b.width && a.autoHeight === b.autoHeight && a.fullHeight === b.fullHeight,
+  });
+  readonly zoomOptions = scoreZoomOptions;
+  readonly zoom = computed(() => scoreZoomOptions.find(option => option.id === this.zoomPreference())!);
+  readonly scoreEnlarged = computed(() => this.tab() === 'score' && this.zoom().percent > 100);
+  readonly scoreWidth = computed(() => {
+    const { id, percent } = this.zoom();
+    if (id !== 'full' && (id !== 'auto' || !this.compact())) return percent;
+
+    const size = this.scoreSize();
+    const space = this.scoreSpace();
+    if (!size || !space.width) return 100;
+
+    const height = id === 'full' ? space.fullHeight : space.autoHeight;
+    const minWidth = id === 'full' ? 1 : size.width * minLyricPixels / size.lyricSize;
+    const fitWidth = height * size.width / size.height;
+    return Math.min(100, 100 * Math.max(minWidth, fitWidth) / space.width);
+  });
   readonly keyOptions = computed(() => transpositionOptions(this.psalter().key));
   readonly voices = voices;
   readonly enabledVoices = signal<ReadonlySet<Voice>>(new Set(this.storage.soundVoices));
@@ -52,6 +76,9 @@ export class PsalterPageComponent {
   readonly scrubValue = computed(() => this.scrubPreview() ?? this.progress());
 
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
+  private readonly scorePanel = viewChild<ElementRef<HTMLElement>>('scorePanel');
+  private readonly scoreViewport = viewChild<ElementRef<HTMLDivElement>>('scoreViewport');
+  private readonly readerToolbar = viewChild<ElementRef<HTMLElement>>('readerToolbar');
   private readonly drawnNotes = new Map<number, SVGElement>();
   private activeNotes = new Set<SVGElement>();
   private swipeStart?: PointerEvent;
@@ -64,7 +91,10 @@ export class PsalterPageComponent {
       const score = this.score()?.nativeElement;
       const enabled = this.enabledVoices();
       this.drawnNotes.clear();
-      if (!score || !enabled.size) return;
+      if (!score || !enabled.size) {
+        this.scoreSize.set(undefined);
+        return;
+      }
 
       const music = this.music();
       const [engraved] = renderAbc(score, music.abc, {
@@ -84,9 +114,44 @@ export class PsalterPageComponent {
         format: { vocalfont: 'Georgia 12', stretchlast: 1 },
       });
       alignScoreLyrics(score, music.repeatLyricSystems);
+      const svg = score.querySelector<SVGSVGElement>('svg')!;
+      const { width, height } = svg.viewBox.baseVal;
+      const lyricSize = Number(svg.querySelector('text[data-name="lyric"]')?.getAttribute('font-size') ?? 16);
+      this.scoreSize.set({ width, height, lyricSize });
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
         if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
       }
+    });
+
+    effect(onCleanup => {
+      const panel = this.scorePanel()?.nativeElement;
+      const viewport = this.scoreViewport()?.nativeElement;
+      const toolbar = this.readerToolbar()?.nativeElement;
+      if (!panel || !viewport) return;
+
+      const visualViewport = window.visualViewport;
+      const measure = () => {
+        // Leave browser accessibility zoom alone while the user pinches the page.
+        if (visualViewport && Math.abs(visualViewport.scale - 1) > .01) return;
+        const available = this.usableViewportHeight() - scoreFitInset;
+        const top = viewport.getBoundingClientRect().top;
+        this.scoreSpace.set({
+          width: viewport.clientWidth,
+          autoHeight: available - (top + window.scrollY),
+          fullHeight: available - (top - panel.getBoundingClientRect().top),
+        });
+      };
+      const observer = new ResizeObserver(measure);
+      observer.observe(panel);
+      if (toolbar) observer.observe(toolbar);
+      window.addEventListener('resize', measure);
+      visualViewport?.addEventListener('resize', measure);
+      measure();
+      onCleanup(() => {
+        observer.disconnect();
+        window.removeEventListener('resize', measure);
+        visualViewport?.removeEventListener('resize', measure);
+      });
     });
 
     effect(() => {
@@ -117,7 +182,8 @@ export class PsalterPageComponent {
   beginSwipe(event: PointerEvent): void {
     const target = event.target;
     this.swipeStart = this.compact() && event.pointerType === 'touch' && event.isPrimary &&
-      !(target instanceof Element && target.closest('a, button, input, select'))
+      !(target instanceof Element && (target.closest('a, button, input, select') ||
+        (this.scoreEnlarged() && target.closest('.notation-viewport'))))
       ? event
       : undefined;
   }
@@ -137,6 +203,29 @@ export class PsalterPageComponent {
 
   cancelSwipe(): void {
     this.swipeStart = undefined;
+  }
+
+  changeZoom(event: Event): void {
+    const value = (event.target as HTMLSelectElement).value;
+    const option = scoreZoomOptions.find(option => option.id === value);
+    if (!option) return;
+
+    this.zoomPreference.set(option.id);
+    this.storage.scoreZoom = option.id;
+    if (option.id === 'full') {
+      requestAnimationFrame(() => {
+        const bounds = this.scoreViewport()?.nativeElement.getBoundingClientRect();
+        if (this.zoom().id === 'full' && bounds &&
+          (bounds.top < 0 || bounds.bottom > this.usableViewportHeight())) {
+          this.scorePanel()?.nativeElement.scrollIntoView({ block: 'start' });
+        }
+      });
+    }
+  }
+
+  private usableViewportHeight(): number {
+    return (window.visualViewport?.height ?? window.innerHeight) -
+      (this.readerToolbar()?.nativeElement.offsetHeight ?? 0);
   }
 
   changeKey(event: Event): void {

@@ -32,16 +32,19 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   background-color: #fcf9f0;
 }
 .score-caption { display: flex; gap: 10px; justify-content: space-between; align-items: center; color: var(--muted); font-size: .86rem; }
-.score-key {
-  position: relative; display: inline-flex; flex: none; align-items: center; gap: 5px;
+.score-options { display: flex; flex: none; gap: 5px; }
+.score-option {
+  position: relative; display: inline-flex; flex: none; align-items: center; gap: 5px; overflow: hidden;
   min-height: 44px; padding-inline: 8px; border: 1px solid var(--control-line); border-radius: 7px;
   color: var(--accent); font-weight: 700; background: var(--paper);
 }
-.score-key:hover { background: var(--surface-hover); }
-.score-key:focus-within { outline: 2px solid var(--accent-mid); outline-offset: 2px; }
-.score-key svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; }
-.score-key select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
-.notation { margin: 4px auto 0; max-width: 700px; }
+.score-option:hover { background: var(--surface-hover); }
+.score-option:focus-within { outline: 2px solid var(--accent-mid); outline-offset: 2px; }
+.score-option svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.score-option select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.notation-viewport { margin: 4px auto 0; max-width: 700px; }
+.notation-viewport[tabindex] { overflow-x: auto; overscroll-behavior-x: contain; }
+.notation-frame { margin-inline: auto; }
 .notation ::ng-deep .is-playing { fill: #a43f22; }
 .scan-link { display: block; width: fit-content; margin-left: auto; font-size: .81rem; color: var(--muted); }
 .lyrics {
@@ -164,7 +167,8 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   .reader-steps { display: flex; margin-left: auto; }
   .reader-steps button { width: 44px; justify-content: center; border: 0; border-radius: 7px; }
   .reader-steps button:disabled { opacity: .36; cursor: default; }
-  .reader-body { touch-action: pan-y pinch-zoom; display: flow-root; }
+  .reader-body { display: flow-root; }
+  .reader-body:not(.score-enlarged) { touch-action: pan-y pinch-zoom; }
   .score-panel { margin: 12px 13px 16px; padding-inline: 9px; }
   .lyrics { columns: 1; margin-inline: 10px; }
 }

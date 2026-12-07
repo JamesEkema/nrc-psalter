@@ -56,21 +56,41 @@
     </section>
   }
 
-  <div class="reader-body" (pointerdown)="beginSwipe($event)" (pointerup)="finishSwipe($event)"
+  <div class="reader-body" [class.score-enlarged]="scoreEnlarged()" (pointerdown)="beginSwipe($event)" (pointerup)="finishSwipe($event)"
     (pointercancel)="cancelSwipe()">
     @if (tab() === 'score') {
       @let scoredCount = psalter().stanzasInScore;
-      <section class="score-panel" aria-label="Score">
+      <section class="score-panel" aria-label="Score" #scorePanel>
         <div class="score-caption">
           <span>{{ scoreStanzaLabel() }}@if (enabledVoices().size) { · {{ scoreVoiceLabel() }} }</span>
-          <label class="score-key">
-            <span aria-hidden="true">{{ music().key }} major</span>
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
-            <ng-container *ngTemplateOutlet="keyPicker; context: { label: 'Change score key' }"></ng-container>
-          </label>
+          <div class="score-options">
+            <label class="score-option score-key">
+              <span aria-hidden="true">{{ music().key }} major</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+              <ng-container *ngTemplateOutlet="keyPicker; context: { label: 'Change score key' }"></ng-container>
+            </label>
+            @if (enabledVoices().size) {
+              <label class="score-option">
+                <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="6.5" cy="6.5" r="4.5"/><path d="m10 10 4 4"/></svg>
+                <span aria-hidden="true">{{ zoom().short }}</span>
+                <select aria-label="Score zoom" (change)="changeZoom($event)">
+                  @for (option of zoomOptions; track option.id) {
+                    <option [value]="option.id" [selected]="option.id === zoom().id">{{ option.label }}</option>
+                  }
+                </select>
+              </label>
+            }
+          </div>
         </div>
         @if (enabledVoices().size) {
-          <div class="notation" #score></div>
+          <div class="notation-viewport" #scoreViewport
+            [attr.tabindex]="scoreEnlarged() ? 0 : null"
+            [attr.role]="scoreEnlarged() ? 'region' : null"
+            [attr.aria-label]="scoreEnlarged() ? 'Enlarged score' : null">
+            <div class="notation-frame" [style.width.%]="scoreWidth()">
+              <div class="notation" #score></div>
+            </div>
+          </div>
         } @else {
           <p class="voice-parts-empty" role="status">Turn on a voice part to show the score and play it.</p>
         }
@@ -85,7 +105,7 @@
   </div>
 
   @if (compact()) {
-    <nav class="reader-toolbar" aria-label="Reader controls">
+    <nav class="reader-toolbar" aria-label="Reader controls" #readerToolbar>
       <ng-container *ngTemplateOutlet="feedback"></ng-container>
       <ng-container *ngTemplateOutlet="progressBar"></ng-container>
       <div class="toolbar-actions">
