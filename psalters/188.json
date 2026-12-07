@@ -1,0 +1,81 @@
+{
+  "identifier": "188",
+  "title": "A Suppliant’s Urgent Prayer",
+  "psalm": 70,
+  "tune": "Delphine",
+  "composer": "Hart P. Danks",
+  "meter": "2/2",
+  "key": "Ab",
+  "bpm": 117,
+  "printPage": 158,
+  "scanLeaf": 163,
+  "stanzasInScore": 4,
+  "verses": [
+    "Make haste, O my God, to deliver, I pray,\nO Lord, to my rescue make haste;\nLet those who would harm me be filled with dismay,\nAnd in their own folly disgraced.",
+    "Let them be turned back in confusion, O Lord,\nWho in my destruction would joy;\nLet shame and defeat be their only reward\nWho sneers and derision employ.",
+    "May all those who seek Thee, and make Thee their choice,\nGreat gladness and blessedness see;\nMay all those who love Thy salvation rejoice\nAnd constantly magnify Thee.",
+    "I cry in deep need and Thy help I implore;\nMake haste to the rescue, I pray;\nMy Saviour Thou art, and my strength evermore,\nNo longer Thy coming delay."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | c4 B2 A2 | c4 B2 A2 | A4 G2 F2 | E6 |",
+        "alto": "C2 | E4 D2 C2 | E4 D2 C2 | F4 E2 D2 | C6 |",
+        "tenor": "A,2 | A,4 A,2 A,2 | A,4 A,2 A,2 | A,4 A,2 A,2 | A,6 |",
+        "bass": "A,,2 | A,,4 A,,2 A,,2 | A,,4 A,,2 A,,2 | D,4 D,2 D,2 | A,,6 |"
+      },
+      "underlay": "1.~Make haste, O my God, to de- liv- er, I pray,",
+      "additionalUnderlay": [
+        "2.~Let them be turned back in con- fu- sion, O Lord,",
+        "3.~May all those who seek Thee, and make Thee their choice,",
+        "4.~I cry in deep need and Thy help I im- plore;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F4 F2 F2 | E2 A4 c2 | B6 |",
+        "alto": "C2 | D4 D2 D2 | C2 C4 E2 | E6 |",
+        "tenor": "A,2 | A,4 A,2 A,2 | A,2 A,4 A,2 | G,6 |",
+        "bass": "A,,2 | D,4 D,2 D,2 | A,,2 A,,4 A,,2 | E,6 |"
+      },
+      "underlay": "O Lord, to my res- cue make haste;",
+      "additionalUnderlay": [
+        "Who in my de- struc- tion would joy;",
+        "Great glad- ness and bless- ed- ness see;",
+        "Make haste to the res- cue, I pray;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c4 d2 c2 | B4 A2 A2 | A4 G2 F2 | E6 |",
+        "alto": "E2 | E4 E2 E2 | D4 C2 E2 | F4 E2 D2 | C6 |",
+        "tenor": "G,2 | A,4 B,2 A,2 | G,4 A,2 A,2 | A,4 A,2 A,2 | A,6 |",
+        "bass": "E,2 | A,4 G,2 A,2 | E,4 F,2 C,2 | D,4 D,2 D,2 | A,,6 |"
+      },
+      "underlay": "Let those who would harm me be filled with dis- may,",
+      "additionalUnderlay": [
+        "Let shame and de- feat be their on- ly re- ward",
+        "May all those who love Thy sal- va- tion re- joice",
+        "My Sav- iour Thou art, and my strength ev- er- more,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 A2 B2 | c4 B3 A | A6 |]",
+        "alto": "C2 | C4 C2 D2 | E4 D3 C | C6 |]",
+        "tenor": "A,2 | A,4 A,2 A,2 | A,4 G,3 A, | A,6 |]",
+        "bass": "A,,2 | F,4 F,2 _F,2 | E,4 E,3 E, | A,,6 |]"
+      },
+      "underlay": "And in their own fol- ly dis- graced.",
+      "additionalUnderlay": [
+        "Who sneers and de- ri- sion em- ploy.",
+        "And con- stant- ly mag- ni- fy Thee.",
+        "No lon- ger Thy com- ing de- lay."
+      ]
+    }
+  ]
+}

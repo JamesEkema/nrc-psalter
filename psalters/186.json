@@ -1,0 +1,85 @@
+{
+  "identifier": "186",
+  "title": "Anticipation of Answered Prayer",
+  "psalm": 69,
+  "tune": "Balerma",
+  "composer": "Arranged by Robert Simpson",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 118,
+  "printPage": 156,
+  "scanLeaf": 161,
+  "stanzasInScore": 5,
+  "verses": [
+    "Though I am poor and sorrowful,\nHear Thou, O God, my cry;\nLet Thy salvation come to me\nAnd lift me up on high.",
+    "Then will I praise my God with song,\nTo Him my thanks shall rise,\nAnd this shall please Jehovah more\nThan offered sacrifice.",
+    "The meek shall see it and rejoice,\nYe saints, no more be sad;\nFor lo, Jehovah hears the poor\nAnd makes His prisoners glad.",
+    "Let heaven and earth and seas rejoice,\nLet all therein give praise,\nFor Zion God will surely save,\nHer broken walls will raise.",
+    "In Zion they that love His Name\nShall dwell from age to age;\nYea, there shall be their lasting rest,\nTheir children’s heritage."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | c4 B2 | A4 F2 | E4 F2 | A4 |",
+        "alto": "C2 | E4 D2 | C4 D2 | C4 D2 | C4 |",
+        "tenor": "E,2 | E,4 G,2 | A,4 A,2 | A,4 A,2 | A,4 |",
+        "bass": "A,,2 | A,,4 E,2 | F,4 D,2 | A,,4 A,,2 | A,,4 |"
+      },
+      "underlay": "1.~Though I am poor and sor- row- ful,",
+      "additionalUnderlay": [
+        "2.~Then will I praise my God with song,",
+        "3.~The meek shall see it and re- joice,",
+        "4.~Let heaven and earth and seas re- joice,",
+        "5.~In Zi- on they that love His Name"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c4 B2 | (c2 e2) c2 | B4 |",
+        "alto": "E2 | E4 E2 | E4 E2 | E4 |",
+        "tenor": "G,2 | A,4 G,2 | (A,2 C2) A,2 | G,4 |",
+        "bass": "E,2 | A,4 E,2 | A,4 A,,2 | E,4 |"
+      },
+      "underlay": "Hear Thou, O God, _ my cry;",
+      "additionalUnderlay": [
+        "To Him my thanks _ shall rise,",
+        "Ye saints, no more _ be sad;",
+        "Let all there- in _ give praise,",
+        "Shall dwell from age _ to age;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c4 B2 | A4 F2 | E4 C2 | E4 |",
+        "alto": "E2 | E4 D2 | C4 D2 | C4 A,2 | B,4 |",
+        "tenor": "G,2 | A,4 G,2 | A,4 A,2 | A,4 A,2 | G,4 |",
+        "bass": "E,2 | A,4 E,2 | F,4 D,2 | A,,4 F,2 | E,4 |"
+      },
+      "underlay": "Let Thy sal- va- tion come to me",
+      "additionalUnderlay": [
+        "And this shall please Je- ho- vah more",
+        "For lo, Je- ho- vah hears the poor",
+        "For Zi- on God will sure- ly save,",
+        "Yea, there shall be their last- ing rest,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (c2 e2) c2 | (B3 A) B2 | A4 |]",
+        "alto": "E2 | E4 E2 | D4 D2 | C4 |]",
+        "tenor": "G,2 | (A,2 C2) A,2 | (G,3 F,) G,2 | A,4 |]",
+        "bass": "E,2 | A,4 A,,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "And lift _ me up _ on high.",
+      "additionalUnderlay": [
+        "Than of- _ fered sac- _ ri- fice.",
+        "And makes _ His pris- _ ’ners glad.",
+        "Her bro- _ ken walls _ will raise.",
+        "Their chil- _ dren’s her- _ it- age."
+      ]
+    }
+  ]
+}

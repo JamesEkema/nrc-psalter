@@ -1,0 +1,80 @@
+{
+  "identifier": "179",
+  "title": "Invocation and Praise",
+  "psalm": 68,
+  "tune": "Alstone",
+  "composer": "Christopher E. Willing",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 97,
+  "printPage": 151,
+  "scanLeaf": 156,
+  "stanzasInScore": 4,
+  "verses": [
+    "Let God arise, and by His might\nLet all His foes be put to flight;\nBut, O ye righteous, gladly sing,\nExult before your God and King.",
+    "Jehovah’s praises sound abroad,\nRejoice before the living God;\nPrepare the way that He may come\nAnd make the desert places bloom.",
+    "A father of the fatherless,\nA judge of widows in distress,\nIs God, the God of boundless grace,\nWho dwells within His holy place.",
+    "God frees the captive and He sends\nThe blessedness of home and friends,\nAnd only those in darkness stay\nWho will not trust Him and obey."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3 A G2 c2 | E2 D2 C2 |",
+        "alto": "C2 | C3 C C2 C2 | C2 B,2 C2 |",
+        "tenor": "E,2 | E,3 F, E,2 G,2 | G,2 F,2 E,2 |",
+        "bass": "C,2 | C,3 C, C,2 E,2 | G,2 G,,2 A,,2 |"
+      },
+      "underlay": "1.~Let God a- rise, and by His might",
+      "additionalUnderlay": [
+        "2.~Je- ho- vah’s prais- es sound a- broad,",
+        "3.~A fa- ther of the fa- ther- less,",
+        "4.~God frees the cap- tive and He sends"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | E3 F G2 A2 | G2 E2 D2 |",
+        "alto": "B,2 | C3 C C2 C2 | C2 C2 B,2 |",
+        "tenor": "G,2 | G,3 G, G,2 F,2 | G,2 G,2 G,2 |",
+        "bass": "G,,2 | C,3 D, E,2 F,2 | E,2 C,2 G,,2 |"
+      },
+      "underlay": "Let all His foes be put to flight;",
+      "additionalUnderlay": [
+        "Re- joice be- fore the liv- ing God;",
+        "A judge of wid- ows in dis- tress,",
+        "The bless- ed- ness of home and friends,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G3 A G2 c2 | e2 d2 c2 |",
+        "alto": "B,2 | C3 C C2 E2 | E2 F2 E2 |",
+        "tenor": "G,2 | G,3 F, G,2 A,2 | C2 B,2 C2 |",
+        "bass": "G,2 | E,3 F, E,2 A,2 | G,2 G,2 A,2 |"
+      },
+      "underlay": "But, O ye right- eous, glad- ly sing,",
+      "additionalUnderlay": [
+        "Pre- pare the way that He may come",
+        "Is God, the God of bound- less grace,",
+        "And on- ly those in dark- ness stay"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G3 A B2 c2 | E2 D2 C2 |]",
+        "alto": "F2 | G3 F F2 E2 | C2 B,2 C2 |]",
+        "tenor": "C2 | C3 C F,2 G,2 | G,2 F,2 E,2 |]",
+        "bass": "F,2 | E,3 F, D,2 C,2 | G,2 G,,2 C,2 |]"
+      },
+      "underlay": "Ex- ult be- fore your God and King.",
+      "additionalUnderlay": [
+        "And make the des- ert pla- ces bloom.",
+        "Who dwells with- in His ho- ly place.",
+        "Who will not trust Him and o- bey."
+      ]
+    }
+  ]
+}

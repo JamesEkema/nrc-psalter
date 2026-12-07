@@ -1,0 +1,80 @@
+{
+  "identifier": "181",
+  "title": "God Our Deliverer",
+  "psalm": 68,
+  "tune": "Ware",
+  "composer": "George Kingsley",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 66,
+  "printPage": 152,
+  "scanLeaf": 157,
+  "stanzasInScore": 4,
+  "verses": [
+    "Blest be the Lord! For us He cares\nAnd daily all our burden bears;\nOur God is mighty, strong to save;\nJehovah frees us from the grave.",
+    "God’s unrelenting enemies\nNo peace shall find in earth or seas;\nHis people shall triumphant go\nVictorious over every foe.",
+    "With glorious pomp our King and God\nHas entered into His abode,\nWith sacred minstrelsy and song,\nWhile maidens with their timbrels throng.",
+    "Assemble ye before His face,\nAll ye that spring from Israel’s race;\nYe chosen tribes, with one accord\nCome ye, and bless your God, the Lord."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E E E | F2 E2 A c | B4 |",
+        "alto": "C C C | D2 C2 E E | E4 |",
+        "tenor": "A, A, A, | A,2 A,2 E, A, | G,4 |",
+        "bass": "A,, A,, A,, | A,,2 A,,2 C, A,, | E,4 |"
+      },
+      "underlay": "1.~Blest be the Lord! For us He cares",
+      "additionalUnderlay": [
+        "2.~God’s un- re- lent- ing en- e- mies",
+        "3.~With glo- rious pomp our King and God",
+        "4.~As- sem- ble ye be- fore His face,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A A A2 c2 | (e2 B2) e2 | c3 |",
+        "alto": "E2 | C C C2 F2 | G4 E2 | E3 |",
+        "tenor": "G,2 | A, A, A,2 A,2 | B,4 G,2 | A,3 |",
+        "bass": "E,2 | F, F, F,2 F,2 | E,4 E,2 | A,,3 |"
+      },
+      "underlay": "And dai- ly all our bur- _ den bears;",
+      "additionalUnderlay": [
+        "No peace shall find in earth _ or seas;",
+        "Has en- tered in- to His _ a- bode,",
+        "All ye that spring from Is- _ rael’s race;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A A A | c3 B A F | E |",
+        "alto": "C C C | E3 D C D | C |",
+        "tenor": "E, E, E, | A,3 E, E, A, | A, |",
+        "bass": "A,, A,, A,, | A,,3 A,, A,, A,, | A,, |"
+      },
+      "underlay": "Our God is might- y, strong to save;",
+      "additionalUnderlay": [
+        "His peo- ple shall tri- um- phant go",
+        "With sa- cred min- strel- sy and song,",
+        "Ye cho- sen tribes, with one ac- cord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E A A c c | (e2 B2) e2 | c3 |]",
+        "alto": "C E E E E | G4 E2 | E3 |]",
+        "tenor": "A, C C A, A, | B,4 G,2 | A,3 |]",
+        "bass": "A, A, A, A, A, | E,4 E,2 | A,,3 |]"
+      },
+      "underlay": "Je- ho- vah frees us from _ the grave.",
+      "additionalUnderlay": [
+        "Vic- to- rious o- ver ev- _ ’ry foe.",
+        "While maid- ens with their tim- _ brels throng.",
+        "Come ye, and bless your God, _ the Lord."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "identifier": "190",
+  "title": "Trustful Entreaty and Praise",
+  "psalm": 71,
+  "tune": "Leaf",
+  "composer": "Anonymous",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 75,
+  "printPage": 159,
+  "scanLeaf": 164,
+  "stanzasInScore": 4,
+  "verses": [
+    "In Thee, O Lord, I put my trust;\nShamed let me never be;\nO save me in Thy righteousness,\nGive ear, and rescue me.\nGive ear, and rescue me.",
+    "Be Thou my rock, my dwellingplace,\nForever mine, as now;\nSalvation Thou hast willed for me,\nMy rock and fortress, Thou.\nMy rock and fortress, Thou.",
+    "Deliver me from wicked hands,\nSave me from men unjust,\nFor Thou, Jehovah, art my hope,\nFrom youth Thou art my trust.\nFrom youth Thou art my trust.",
+    "Thou hast upheld me in Thy grace\nFrom childhood’s early days;\nTo Thee from Whom I life received\nWill I give constant praise.\nWill I give constant praise."
+  ],
+  "printSystemBreaks": [
+    4,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E E E2 F2 | F E E2 |",
+        "alto": "C2 | C C C2 D2 | D C C2 |",
+        "tenor": "A,2 | A, A, A,2 A,2 | A, A, A,2 |",
+        "bass": "A,,2 | A,, A,, A,,2 A,,2 | A,, A,, A,,2 |"
+      },
+      "underlay": "1.~In Thee, O Lord, I put my trust;",
+      "additionalUnderlay": [
+        "2.~Be Thou my rock, my dwell- ing- place,",
+        "3.~De- liv- er me from wick- ed hands,",
+        "4.~Thou hast up- held me in Thy grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A3 G F G | A4 |",
+        "alto": "E2 | E3 E E E | E4 |",
+        "tenor": "C2 | C3 B, A, B, | C4 |",
+        "bass": "A,,2 | E,3 E, E, E, | A,,4 |"
+      },
+      "underlay": "Shamed let me nev- er be;",
+      "additionalUnderlay": [
+        "For- ev- er mine, as now;",
+        "Save me from men un- just,",
+        "From child- hood’s ear- ly days;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c c d2 c2 | c B B2 |",
+        "alto": "C2 | E E F2 E2 | E D D2 |",
+        "tenor": "A,2 | A, A, A,2 A,2 | A, G, G,2 |",
+        "bass": "A,,2 | A,, A,, A,,2 A,,2 | E, E, E,2 |"
+      },
+      "underlay": "O save me in Thy right- eous- ness,",
+      "additionalUnderlay": [
+        "Sal- va- tion Thou hast willed for me,",
+        "For Thou, Je- ho- vah, art my hope,",
+        "To Thee from Whom I life re- ceived"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d3 c B A | G4 |",
+        "alto": "z2 | z6 | z4 |",
+        "tenor": "C2 | D3 C B, A, | G,4 |",
+        "bass": "z2 | z6 | z4 |"
+      },
+      "underlay": "Give ear, and res- cue me.",
+      "additionalUnderlay": [
+        "My rock and for- tress, Thou.",
+        "From youth Thou art my trust.",
+        "Will I give con- stant praise."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F3 F E E | E4 |]",
+        "alto": "C2 | D3 D C B, | C4 |]",
+        "tenor": "A,2 | A,3 A, A, G, | A,4 |]",
+        "bass": "A,,2 | D,3 D, E, E, | A,,4 |]"
+      },
+      "underlay": "Give ear, and res- cue me.",
+      "additionalUnderlay": [
+        "My rock and for- tress, Thou.",
+        "From youth Thou art my trust.",
+        "Will I give con- stant praise."
+      ]
+    }
+  ]
+}

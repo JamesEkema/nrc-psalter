@@ -1,0 +1,90 @@
+{
+  "identifier": "194",
+  "title": "The Kingdom of Our Lord",
+  "psalm": 72,
+  "tune": "Holy Cross",
+  "composer": "Arranged by James C. Wade",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 107,
+  "printPage": 162,
+  "scanLeaf": 167,
+  "stanzasInScore": 6,
+  "verses": [
+    "His wide dominion shall extend\nFrom sea to utmost sea,\nAnd unto earth’s remotest bounds\nHis peaceful rule shall be.",
+    "The tribes that in the desert dwell\nShall bow before His throne;\nHis enemies shall be subdued,\nAnd He shall rule alone.",
+    "The kings shall come from distant lands\nAnd islands of the sea;\nOblations they shall bring to him\nAnd wait on bended knee.",
+    "Yea, all the kings shall bow to Him,\nHis rule all nations hail;\nHe will regard the poor man’s cry\nWhen other helpers fail.",
+    "The poor and needy He shall spare,\nAnd save their souls from fear;\nHe shall redeem them from all wrong,\nTheir life to Him is dear.",
+    "So they shall live, and bring to Him\nTheir gifts of finest gold;\nFor Him shall constant prayer be made,\nHis praise each day be told."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | d4 c2 | B4 F2 | A4 G2 | F4 |",
+        "alto": "D2 | F4 E2 | D4 F2 | F4 E2 | D4 |",
+        "tenor": "B,2 | (B,2 F,2) G,A, | B,4 B,2 | B,4 B,2 | B,4 |",
+        "bass": "B,,2 | B,,4 B,,2 | B,,4 D,2 | E,4 G,2 | B,4 |"
+      },
+      "underlay": "1.~His wide do- min- ion shall ex- tend",
+      "additionalUnderlay": [
+        "2.~The tribes that in the des- ert dwell",
+        "3.~The kings shall come from dis- tant lands",
+        "4.~Yea, all the kings shall bow to Him,",
+        "5.~The poor and need- y He shall spare,",
+        "6.~So they shall live, and bring to Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c4 F2 | c4 ^c2 | d4 |",
+        "alto": "D2 | E4 E2 | E4 E2 | D4 |",
+        "tenor": "B,2 | A,4 C2 | A,4 A,2 | B,4 |",
+        "bass": "G,2 | F,4 A,2 | F,4 F,2 | B,,4 |"
+      },
+      "underlay": "From sea to ut- most sea,",
+      "additionalUnderlay": [
+        "Shall bow be- fore His throne;",
+        "And is- lands of the sea;",
+        "His rule all na- tions hail;",
+        "And save their souls from fear;",
+        "Their gifts of fin- est gold;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | d4 c2 | B4 A2 | c4 B2 | A4 |",
+        "alto": "D2 | F4 E2 | D4 F2 | (F2 C2) D=E | F4 |",
+        "tenor": "B,2 | (B,2 F,2) G,A, | B,4 C2 | A,4 B,2 | C4 |",
+        "bass": "B,,2 | B,,4 B,,2 | B,,4 F,2 | A,4 G,2 | F,4 |"
+      },
+      "underlay": "And un- to earth’s re- mot- est bounds",
+      "additionalUnderlay": [
+        "His en- e- mies shall be sub- dued,",
+        "Ob- la- tions they shall bring to him",
+        "He will re- gard the poor man’s cry",
+        "He shall re- deem them from all wrong,",
+        "For Him shall con- stant prayer be made,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F4 B2 | d4 c2 | B4 |]",
+        "alto": "^C2 | D4 D2 | F4 E2 | D4 |]",
+        "tenor": "B,2 | B,4 B,2 | (B,2 G,2) A,2 | B,4 |]",
+        "bass": "=E,2 | F,4 G,2 | F,4 F,2 | B,,4 |]"
+      },
+      "underlay": "His peace- ful rule shall be.",
+      "additionalUnderlay": [
+        "And He shall rule a- lone.",
+        "And wait on bend- ed knee.",
+        "When oth- er help- ers fail.",
+        "Their life to Him is dear.",
+        "His praise each day be told."
+      ]
+    }
+  ]
+}

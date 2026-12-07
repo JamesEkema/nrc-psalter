@@ -1,0 +1,88 @@
+{
+  "identifier": "191",
+  "title": "Abiding Confidence and Hope",
+  "psalm": 71,
+  "tune": "Siloam",
+  "composer": "Isaac B. Woodbury",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 110,
+  "printPage": 160,
+  "scanLeaf": 165,
+  "stanzasInScore": 5,
+  "verses": [
+    "Though troubles great o’ershadow me,\nThou art my refuge strong;\nMy mouth shall praise Thee all the day.\nThy honor be my song.",
+    "Cast me not off when hoary age\nBecomes my weary lot,\nAnd in the days of failing strength\nDo Thou forsake me not.",
+    "My foes are strong and confident,\nFor I to them appear\nAs one forsaken by his God,\nWith none to help me near.",
+    "My God, be Thou not far from me,\nMake haste to hear my call;\nAshamed, consumed be all my foes,\nDishonored let them fall.",
+    "But I will ever hope in Thee,\nMy ceaseless praise is Thine;\nI will declare Thy countless deeds\nOf truth and grace divine.",
+    "Yea, I will tell the mighty acts\nPerformed by God the Lord;\nThy righteousness, and Thine alone,\nWith praise I will record.",
+    "For from my early youth, O God,\nBy Thee have I been taught,\nAnd faithfully have I declared\nThe wonders Thou hast wrought."
+  ],
+  "printSystemBreaks": [
+    6,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3/2G1/2 | A4 F2 | B4 A2 | F4 DF | E4 |",
+        "alto": "D3/2 E1/2 | F4 D2 | G4 F2 | D4 D2 | C4 |",
+        "tenor": "A,2 | D4 A,2 | D4 D2 | A,4 F,A, | A,4 |",
+        "bass": "D,2 | D,4 D,2 | D,4 D,2 | D,4 D,2 | A,,4 |"
+      },
+      "underlay": "1.~Though _ troub- les great o’er- shad- ow _ me,",
+      "additionalUnderlay": [
+        "2.~Cast _ me not off when hoar- y _ age",
+        "3.~My _ foes are strong and con- fi- _ dent,",
+        "4.~My _ God, be Thou not far from _ me,",
+        "5.~But _ I will ev- er hope in _ Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 A2 F2 | (E2 G2) E2 | F6- |",
+        "alto": "C2 | D2 F2 D2 | (C2 E2) C2 | D6- |",
+        "tenor": "A,2 | A,4 A,2 | A,4 A,2 | A,6- |",
+        "bass": "A,,2 | D,4 D,2 | A,,4 A,,2 | D,6- |"
+      },
+      "underlay": "Thou art _ my ref- _ uge strong;",
+      "additionalUnderlay": [
+        "Be- comes _ my wea- _ ry lot,",
+        "For I _ to them _ ap- pear",
+        "Make haste _ to hear _ my call;",
+        "My cease- _ less praise _ is Thine;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 | d2 | (c2 B2) A2 | F4 E3/2F1/2 | G4 F2 | E4 |",
+        "alto": "D4 | F2 | (A2 G2) F2 | D4 C3/2 D1/2 | E4 D2 | C4 |",
+        "tenor": "A,4 | D2 | D4 D2 | A,4 A,2 | A,4 A,2 | A,4 |",
+        "bass": "D,4 | D,2 | D,4 D,2 | D,4 A,,2 | A,,4 A,,2 | A,,4 |"
+      },
+      "underlay": "_ My mouth _ shall praise Thee _ all the day.",
+      "additionalUnderlay": [
+        "_ And in _ the days of _ fail- ing strength",
+        "_ As one _ for- sak- en _ by his God,",
+        "_ A- shamed, _ con- sumed be _ all my foes,",
+        "_ I will _ de- clare Thy _ count- less deeds"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2G1/2 | A4 B2 | F4 E2 | F6- | F4 |]",
+        "alto": "D3/2 E1/2 | F4 G2 | D4 C2 | D6- | D4 |]",
+        "tenor": "A,2 | (A,2 D2) D2 | A,4 A,2 | A,6- | A,4 |]",
+        "bass": "D,2 | D,4 G,2 | A,4 A,,2 | D,6- | D,4 |]"
+      },
+      "underlay": "Thy _ hon- or be my song. _",
+      "additionalUnderlay": [
+        "Do _ Thou for- sake me not. _",
+        "With _ none to help me near. _",
+        "Dis- _ hon- ored let them fall. _",
+        "Of _ truth and grace di- vine. _"
+      ]
+    }
+  ]
+}

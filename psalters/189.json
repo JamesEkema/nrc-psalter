@@ -1,0 +1,80 @@
+{
+  "identifier": "189",
+  "title": "Prayer for Help",
+  "psalm": 70,
+  "tune": "St. Michael",
+  "composer": "Genevan Psalter",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 98,
+  "printPage": 158,
+  "scanLeaf": 163,
+  "stanzasInScore": 4,
+  "verses": [
+    "Make haste, O God, to save;\nTo help me, Lord, make haste;\nAshamed, confounded, they shall be\nWho would my life lay waste.",
+    "They shall be put to shame\nThat in my hurt delight,\nAnd backward in dishonor turned,\nTheir mocking to requite.",
+    "All they that seek Thy face\nWith joy in Thee abide,\nAnd, loving Thy salvation, say,\nLet God be magnified.",
+    "In need am I, and poor;\nO God, make haste, I pray;\nThou art my Saviour and my help,\nO Lord, make no delay."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A2 c2 B2 B2 | c6 |",
+        "alto": "C2 | C2 E2 F2 E2 | E6 |",
+        "tenor": "A,2 | A,2 A,2 A,2 G,2 | A,6 |",
+        "bass": "A,2 | F,2 C,2 D,2 E,2 | A,,6 |"
+      },
+      "underlay": "1.~Make haste, O God, to save;",
+      "additionalUnderlay": [
+        "2.~They shall be put to shame",
+        "3.~All they that seek Thy face",
+        "4.~In need am I, and poor;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | d2 c2 B2 B2 | A6 |",
+        "alto": "E2 | F2 E2 E2 D2 | C6 |",
+        "tenor": "A,2 | A,2 A,2 A,2 G,2 | A,6 |",
+        "bass": "C,2 | D,2 A,,2 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "To help me, Lord, make haste;",
+      "additionalUnderlay": [
+        "That in my hurt de- light,",
+        "With joy in Thee a- bide,",
+        "O God, make haste, I pray;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 F2 E2 A2 | A2 B2 c2 |",
+        "alto": "F2 | E2 D2 C2 E2 | C2 E2 E2 |",
+        "tenor": "C2 | C2 A,2 A,2 A,2 | A,2 G,2 A,2 |",
+        "bass": "F,2 | C,2 D,2 A,,2 C,2 | F,2 E,2 A,,2 |"
+      },
+      "underlay": "A- shamed, con- found- ed, they shall be",
+      "additionalUnderlay": [
+        "And back- ward in dis- hon- or turned,",
+        "And, lov- ing Thy sal- va- tion, say,",
+        "Thou art my Sav- iour and my help,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 A2 G2 | A6 |]",
+        "alto": "E2 | D2 C2 F2 E2 | E6 |]",
+        "tenor": "A,2 | G,2 A,2 B,2 B,2 | C6 |]",
+        "bass": "A,2 | E,2 F,2 D,2 E,2 | A,,6 |]"
+      },
+      "underlay": "Who would my life lay waste.",
+      "additionalUnderlay": [
+        "Their mock- ing to re- quite.",
+        "Let God be mag- ni- fied.",
+        "O Lord, make no de- lay."
+      ]
+    }
+  ]
+}
