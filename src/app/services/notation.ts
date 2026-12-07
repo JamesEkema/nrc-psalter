@@ -6,7 +6,8 @@ export interface VerseMusic {
   readonly key: string;
   readonly notes: readonly AudioTrackNoteItem[];
   readonly duration: number;
-  readonly repeatLyricSystems: readonly boolean[];
+  readonly printSystemBreaks: readonly number[];
+  readonly repeatMeasures: readonly boolean[];
 }
 
 function keyName(tune: TuneObject): string {
@@ -26,7 +27,7 @@ export function transpositionOptions(key: string): readonly { shift: number; lab
 }
 
 export function readVerse(
-  psalter: Psalter, semitones: number, compact: boolean, enabled: ReadonlySet<Voice>,
+  psalter: Psalter, semitones: number, enabled: ReadonlySet<Voice>,
 ): VerseMusic {
   const header = [
     'X:1',
@@ -39,21 +40,11 @@ export function readVerse(
     'V:tenor clef=bass stem=up',
     'V:bass clef=bass stem=down',
   ];
-  const phrasesPerSystem = compact ? 1 : 2;
-  const groups = Array.from({ length: Math.ceil(psalter.phrases.length / phrasesPerSystem) }, (_, index) => {
-    const start = index * phrasesPerSystem;
-    return psalter.phrases.slice(start, start + phrasesPerSystem);
-  });
-
-  const music = groups.flatMap(group => voices.flatMap(voice => {
-    const line = `[V:${voice}] ${group.map(phrase => phrase.notes[voice]).join(' ')}`;
+  // Keep one source for playback and engraving. Reflow preserves these note character offsets.
+  const music = psalter.phrases.flatMap(phrase => voices.flatMap(voice => {
+    const line = `[V:${voice}] ${phrase.notes[voice]}`;
     if (voice !== 'soprano') return [line];
-
-    const primary = group.map(phrase => phrase.underlay).join(' ');
-    const additional = group[0].additionalUnderlay?.map((_, row) =>
-      group.map(phrase => phrase.additionalUnderlay?.[row]).join(' '),
-    ) ?? [];
-    return [line, ...[primary, ...additional].map(words => `w: ${words}`)];
+    return [line, ...[phrase.underlay, ...(phrase.additionalUnderlay ?? [])].map(words => `w: ${words}`)];
   }));
   const abc = [...header, ...music, ''].join('\n');
   const original = parseOnly(abc)[0];
@@ -61,6 +52,19 @@ export function readVerse(
   // Rewriting the ABC can lose an accidental cancellation inside a measure.
   const display = semitones === 0 ? original : parseOnly(abc, { visualTranspose: semitones })[0];
   const audio = original.setUpAudio({ midiTranspose: semitones });
+  const repeatMeasures: boolean[] = [];
+  const phraseBreaks: number[] = [];
+  for (const phrase of psalter.phrases) {
+    const measures = phrase.notes.soprano.match(/\|[|\]]?/g)?.length ?? 0;
+    const repeat = (phrase.additionalUnderlay?.length ?? 0) + 1 === psalter.stanzasInScore * 2;
+    repeatMeasures.push(...Array<boolean>(measures).fill(repeat));
+    phraseBreaks.push(repeatMeasures.length);
+  }
+  const systemBreaks = new Set(psalter.printSystemBreaks ?? phraseBreaks.filter((_, index) => index % 2 === 1));
+  repeatMeasures.forEach((repeat, index) => {
+    // A system cannot share regular and paired repeat lyrics on the same rows.
+    if (index > 0 && repeat !== repeatMeasures[index - 1]) systemBreaks.add(index);
+  });
 
   return {
     abc,
@@ -69,9 +73,8 @@ export function readVerse(
       enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
     ),
     duration: audio.totalDuration,
-    // A written repeat carries two underlay rows per stanza, in singing order.
-    repeatLyricSystems: groups.map(group =>
-      (group[0].additionalUnderlay?.length ?? 0) + 1 === psalter.stanzasInScore * 2),
+    printSystemBreaks: [...systemBreaks].filter(end => end > 0 && end < repeatMeasures.length).sort((a, b) => a - b),
+    repeatMeasures,
   };
 }
 

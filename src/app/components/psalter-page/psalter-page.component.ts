@@ -1,14 +1,18 @@
 import { Component, computed, effect, ElementRef, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
-import { renderAbc } from 'abcjs';
+import { AbcVisualParams, renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
-import { scoreZoomOptions, StorageService } from '../../services/storage.service';
+import { clampScoreZoom, StorageService } from '../../services/storage.service';
+import { measureScore, wrapScore } from './score-layout';
 import { alignScoreLyrics } from './score-lyrics';
+import { observeScorePinch } from './score-pinch';
 
-const minLyricPixels = 10;
-const scoreFitInset = 8;
+interface ScoreAnchor {
+  readonly note: number;
+  readonly y: number;
+}
 
 @Component({
   selector: 'app-psalter-page',
@@ -34,31 +38,12 @@ export class PsalterPageComponent {
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
   readonly compact = input(false);
-  private readonly zoomPreference = signal(this.storage.scoreZoom);
-  private readonly scoreSize = signal<{ width: number; height: number; lyricSize: number } | undefined>(undefined);
-  private readonly scoreSpace = signal({ width: 0, autoHeight: 0, fullHeight: 0 }, {
-    equal: (a, b) => a.width === b.width && a.autoHeight === b.autoHeight && a.fullHeight === b.fullHeight,
-  });
-  readonly zoomOptions = scoreZoomOptions;
-  readonly zoom = computed(() => scoreZoomOptions.find(option => option.id === this.zoomPreference())!);
-  readonly scoreEnlarged = computed(() => this.tab() === 'score' && this.zoom().percent > 100);
-  readonly scoreWidth = computed(() => {
-    const { id, percent } = this.zoom();
-    if (id !== 'full' && (id !== 'auto' || !this.compact())) return percent;
-
-    const size = this.scoreSize();
-    const space = this.scoreSpace();
-    if (!size || !space.width) return 100;
-
-    const height = id === 'full' ? space.fullHeight : space.autoHeight;
-    const minWidth = id === 'full' ? 1 : size.width * minLyricPixels / size.lyricSize;
-    const fitWidth = height * size.width / size.height;
-    return Math.min(100, 100 * Math.max(minWidth, fitWidth) / space.width);
-  });
+  readonly scoreZoom = signal(this.storage.scoreZoom);
+  readonly scoreWidth = computed(() => Math.min(100, this.scoreZoom() * 100));
   readonly keyOptions = computed(() => transpositionOptions(this.psalter().key));
   readonly voices = voices;
   readonly enabledVoices = signal<ReadonlySet<Voice>>(new Set(this.storage.soundVoices));
-  readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.compact(), this.enabledVoices()));
+  readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.enabledVoices()));
   readonly source = computed(() => `${scanUrl}/page/n${this.psalter().scanLeaf}/mode/1up`);
   readonly scoreStanzaLabel = computed(() => {
     const count = this.psalter().stanzasInScore;
@@ -76,12 +61,28 @@ export class PsalterPageComponent {
   readonly scrubValue = computed(() => this.scrubPreview() ?? this.progress());
 
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
-  private readonly scorePanel = viewChild<ElementRef<HTMLElement>>('scorePanel');
   private readonly scoreViewport = viewChild<ElementRef<HTMLDivElement>>('scoreViewport');
-  private readonly readerToolbar = viewChild<ElementRef<HTMLElement>>('readerToolbar');
+  private readonly scoreFrame = viewChild<ElementRef<HTMLDivElement>>('scoreFrame');
   private readonly drawnNotes = new Map<number, SVGElement>();
   private activeNotes = new Set<SVGElement>();
   private swipeStart?: PointerEvent;
+  private zoomAnchor?: ScoreAnchor;
+  private readonly engravingOptions = computed<AbcVisualParams>(() => ({
+    responsive: 'resize',
+    expandToWidest: true,
+    visualTranspose: this.transposition(),
+    paddingleft: 5,
+    paddingright: this.music().repeatMeasures.some(Boolean) ? 16 : 5,
+    paddingtop: 7,
+    paddingbottom: 7,
+    add_classes: true,
+    minPadding: this.enabledVoices().has('soprano') ? 6 : 9,
+    ariaLabel: `${this.psalter().tune}, in ${this.music().key} major, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
+    afterParsing: tune => filterScoreVoices(tune, this.enabledVoices()),
+    foregroundColor: '#292c25',
+    format: { vocalfont: 'Georgia 12', stretchlast: 1 },
+  }));
+  private readonly scoreMeasurements = computed(() => measureScore(this.music(), this.engravingOptions()));
 
   constructor() {
     effect(() => {
@@ -89,75 +90,51 @@ export class PsalterPageComponent {
     });
     effect(() => {
       const score = this.score()?.nativeElement;
-      const enabled = this.enabledVoices();
       this.drawnNotes.clear();
-      if (!score || !enabled.size) {
-        this.scoreSize.set(undefined);
-        return;
-      }
+      if (!score || !this.enabledVoices().size) return;
 
       const music = this.music();
+      const measurements = this.scoreMeasurements();
+      const staffwidth = measurements.overviewWidth / Math.max(1, this.scoreZoom());
+      const breaks = wrapScore(music, measurements, staffwidth);
       const [engraved] = renderAbc(score, music.abc, {
-        responsive: 'resize',
-        expandToWidest: true,
-        visualTranspose: this.transposition(),
-        staffwidth: this.compact() ? 385 : 660,
-        paddingleft: 5,
-        paddingright: music.repeatLyricSystems.some(Boolean) ? 16 : 5,
-        paddingtop: 7,
-        paddingbottom: 7,
-        add_classes: true,
-        minPadding: enabled.has('soprano') ? 6 : 9,
-        ariaLabel: `${this.psalter().tune}, in ${music.key} major, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
-        afterParsing: tune => filterScoreVoices(tune, enabled),
-        foregroundColor: '#292c25',
-        format: { vocalfont: 'Georgia 12', stretchlast: 1 },
+        ...this.engravingOptions(),
+        staffwidth,
+        // abcjs expects one array of zero-based bar indices per music section.
+        lineBreaks: [breaks.map(end => end - 1)] as unknown as number[],
       });
-      alignScoreLyrics(score, music.repeatLyricSystems);
-      const svg = score.querySelector<SVGSVGElement>('svg')!;
-      const { width, height } = svg.viewBox.baseVal;
-      const lyricSize = Number(svg.querySelector('text[data-name="lyric"]')?.getAttribute('font-size') ?? 16);
-      this.scoreSize.set({ width, height, lyricSize });
+      alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
         if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
+      }
+
+      const anchor = this.zoomAnchor;
+      this.zoomAnchor = undefined;
+      const note = anchor && this.drawnNotes.get(anchor.note);
+      if (note) {
+        requestAnimationFrame(() => {
+          if (note.isConnected) window.scrollBy(0, note.getBoundingClientRect().top - anchor.y);
+        });
       }
     });
 
     effect(onCleanup => {
-      const panel = this.scorePanel()?.nativeElement;
       const viewport = this.scoreViewport()?.nativeElement;
-      const toolbar = this.readerToolbar()?.nativeElement;
-      if (!panel || !viewport) return;
+      const frame = this.scoreFrame()?.nativeElement;
+      if (!viewport || !frame) return;
 
-      const visualViewport = window.visualViewport;
-      const measure = () => {
-        // Leave browser accessibility zoom alone while the user pinches the page.
-        if (visualViewport && Math.abs(visualViewport.scale - 1) > .01) return;
-        const available = this.usableViewportHeight() - scoreFitInset;
-        const top = viewport.getBoundingClientRect().top;
-        this.scoreSpace.set({
-          width: viewport.clientWidth,
-          autoHeight: available - (top + window.scrollY),
-          fullHeight: available - (top - panel.getBoundingClientRect().top),
-        });
-      };
-      const observer = new ResizeObserver(measure);
-      observer.observe(panel);
-      if (toolbar) observer.observe(toolbar);
-      window.addEventListener('resize', measure);
-      visualViewport?.addEventListener('resize', measure);
-      measure();
-      onCleanup(() => {
-        observer.disconnect();
-        window.removeEventListener('resize', measure);
-        visualViewport?.removeEventListener('resize', measure);
-      });
+      let anchor: ScoreAnchor | undefined;
+      onCleanup(observeScorePinch(viewport, frame, () => this.scoreZoom(), clampScoreZoom, (x, y) => {
+        this.cancelSwipe();
+        anchor = this.scoreAnchorAt(x, y);
+      }, zoom => this.setScoreZoom(zoom, anchor)));
     });
 
     effect(() => {
       const notes = this.music().notes;
       const position = this.audio.position();
       const playing = this.audio.playing();
+      this.scoreZoom();
       this.score();
 
       const active = new Set<SVGElement>();
@@ -182,8 +159,7 @@ export class PsalterPageComponent {
   beginSwipe(event: PointerEvent): void {
     const target = event.target;
     this.swipeStart = this.compact() && event.pointerType === 'touch' && event.isPrimary &&
-      !(target instanceof Element && (target.closest('a, button, input, select') ||
-        (this.scoreEnlarged() && target.closest('.notation-viewport'))))
+      !(target instanceof Element && target.closest('a, button, input, select'))
       ? event
       : undefined;
   }
@@ -205,27 +181,39 @@ export class PsalterPageComponent {
     this.swipeStart = undefined;
   }
 
-  changeZoom(event: Event): void {
-    const value = (event.target as HTMLSelectElement).value;
-    const option = scoreZoomOptions.find(option => option.id === value);
-    if (!option) return;
+  zoomWithKeyboard(event: KeyboardEvent): void {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const current = this.scoreZoom();
+    const next = event.key === '0' ? 1 :
+      event.key === '+' || event.key === '=' ? current * 1.25 :
+      event.key === '-' ? current / 1.25 : undefined;
+    if (next === undefined) return;
 
-    this.zoomPreference.set(option.id);
-    this.storage.scoreZoom = option.id;
-    if (option.id === 'full') {
-      requestAnimationFrame(() => {
-        const bounds = this.scoreViewport()?.nativeElement.getBoundingClientRect();
-        if (this.zoom().id === 'full' && bounds &&
-          (bounds.top < 0 || bounds.bottom > this.usableViewportHeight())) {
-          this.scorePanel()?.nativeElement.scrollIntoView({ block: 'start' });
-        }
-      });
-    }
+    event.preventDefault();
+    const box = this.scoreViewport()!.nativeElement.getBoundingClientRect();
+    const y = (Math.max(0, box.top) + Math.min(window.innerHeight, box.bottom)) / 2;
+    this.setScoreZoom(next, this.scoreAnchorAt(box.left + box.width / 2, y));
   }
 
-  private usableViewportHeight(): number {
-    return (window.visualViewport?.height ?? window.innerHeight) -
-      (this.readerToolbar()?.nativeElement.offsetHeight ?? 0);
+  private setScoreZoom(zoom: number, anchor?: ScoreAnchor): void {
+    const next = Math.round(clampScoreZoom(zoom) * 100) / 100;
+    if (Math.abs(next - this.scoreZoom()) < .03 && next !== 1) return;
+    this.zoomAnchor = next === this.scoreZoom() ? undefined : anchor;
+    this.scoreZoom.set(next);
+    this.storage.scoreZoom = next;
+  }
+
+  private scoreAnchorAt(x: number, y: number): ScoreAnchor | undefined {
+    let nearest: ScoreAnchor | undefined;
+    let distance = Infinity;
+    for (const [note, element] of this.drawnNotes) {
+      const bounds = element.getBoundingClientRect();
+      const offset = Math.hypot(bounds.left - x, bounds.top - y);
+      if (offset >= distance) continue;
+      nearest = { note, y: bounds.top };
+      distance = offset;
+    }
+    return nearest;
   }
 
   changeKey(event: Event): void {

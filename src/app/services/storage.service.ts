@@ -1,16 +1,9 @@
 import { Injectable } from '@angular/core';
 import { Voice, voices } from './psalter.service';
 
-export const scoreZoomOptions = [
-  { id: 'auto', label: 'Auto fit', short: 'Auto', percent: 100 },
-  { id: 'full', label: 'Fit full score', short: 'Full', percent: 100 },
-  { id: 'width', label: 'Fit width', short: 'Width', percent: 100 },
-  { id: '125', label: '125%', short: '125%', percent: 125 },
-  { id: '150', label: '150%', short: '150%', percent: 150 },
-  { id: '200', label: '200%', short: '200%', percent: 200 },
-] as const;
-
-type ScoreZoom = typeof scoreZoomOptions[number]['id'];
+export function clampScoreZoom(zoom: number): number {
+  return Math.min(3, Math.max(0.55, zoom));
+}
 
 @Injectable({ providedIn: 'root' })
 export class StorageService {
@@ -22,13 +15,15 @@ export class StorageService {
     this.write('selection', identifier);
   }
 
-  get scoreZoom(): ScoreZoom {
+  get scoreZoom(): number {
     const saved = this.read('score-zoom');
-    return scoreZoomOptions.find(option => option.id === saved)?.id ?? 'auto';
+    if (saved === '125' || saved === '150' || saved === '200') return Number(saved) / 100;
+    const zoom = Number(saved ?? 1);
+    return Number.isFinite(zoom) && zoom > 0 ? clampScoreZoom(zoom) : 1;
   }
 
-  set scoreZoom(zoom: ScoreZoom) {
-    this.write('score-zoom', zoom);
+  set scoreZoom(zoom: number) {
+    this.write('score-zoom', String(zoom));
   }
 
   get favorites(): readonly string[] {
