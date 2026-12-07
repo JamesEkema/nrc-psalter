@@ -161,6 +161,10 @@ export class PsalterPageComponent {
     this.audio.setReverb((event.target as HTMLInputElement).valueAsNumber);
   }
 
+  changeTone(event: Event): void {
+    this.audio.setTone((event.target as HTMLSelectElement).value);
+  }
+
   changeVoice(voice: Voice, event: Event): void {
     const enabled = new Set(this.enabledVoices());
     if ((event.target as HTMLInputElement).checked) enabled.add(voice);

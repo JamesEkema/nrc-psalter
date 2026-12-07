@@ -83,8 +83,8 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .range-control input::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; border: 1px solid white; background: var(--accent); }
 .sound-row {
   display: grid;
-  grid-template-columns: minmax(180px, 208px) minmax(0, 1fr);
-  align-items: end;
+  grid-template-columns: minmax(180px, 208px) minmax(100px, 112px) minmax(0, 1fr);
+  align-items: start;
   gap: 20px;
   border-top: 1px solid var(--line);
   margin-top: 11px;

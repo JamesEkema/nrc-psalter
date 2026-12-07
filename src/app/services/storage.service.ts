@@ -46,6 +46,14 @@ export class StorageService {
     this.write('reverb', String(amount));
   }
 
+  get soundTone(): 'original' | 'clear' {
+    return this.read('tone') === 'clear' ? 'clear' : 'original';
+  }
+
+  set soundTone(tone: 'original' | 'clear') {
+    this.write('tone', tone);
+  }
+
   get soundVoices(): readonly Voice[] {
     const saved = this.read('voices');
     if (saved === null) return voices;

@@ -47,6 +47,7 @@
       </div>
       <div class="sound-row">
         <ng-container *ngTemplateOutlet="instrument"></ng-container>
+        <ng-container *ngTemplateOutlet="tone"></ng-container>
         <ng-container *ngTemplateOutlet="reverb"></ng-container>
       </div>
       <ng-container *ngTemplateOutlet="parts"></ng-container>
@@ -114,6 +115,7 @@
           <ng-container *ngTemplateOutlet="instrument"></ng-container>
           <ng-container *ngTemplateOutlet="key"></ng-container>
           <ng-container *ngTemplateOutlet="tempo"></ng-container>
+          <ng-container *ngTemplateOutlet="tone"></ng-container>
           <ng-container *ngTemplateOutlet="reverb"></ng-container>
         </div>
         <ng-container *ngTemplateOutlet="feedback"></ng-container>
@@ -207,6 +209,16 @@
         }
       </small>
     }
+  </label>
+</ng-template>
+
+<ng-template #tone>
+  <label class="select-control">
+    <span class="control-title">Tone</span>
+    <select aria-label="Tone" (change)="changeTone($event)">
+      <option value="original" [selected]="audio.tone() === 'original'">Original</option>
+      <option value="clear" [selected]="audio.tone() === 'clear'">Clear</option>
+    </select>
   </label>
 </ng-template>
 

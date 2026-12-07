@@ -21,6 +21,8 @@ interface Room {
   readonly dry: GainNode;
   readonly wet: GainNode;
   readonly convolver: ConvolverNode;
+  readonly lowShelf: BiquadFilterNode;
+  readonly presence: BiquadFilterNode;
   readonly output: GainNode;
 }
 
@@ -40,6 +42,11 @@ interface Playback {
 const verseGapSeconds = 0.65;
 const scheduleLeadSeconds = 0.025;
 const transitionSeconds = 0.024;
+const toneGains = {
+  original: { lows: 0, presence: 0, dryTrim: 1 },
+  // Compensate for the bass cut so the A/B comparison stays close in loudness.
+  clear: { lows: -4.5, presence: 5, dryTrim: 10 ** (1.5 / 20) },
+} as const;
 
 @Injectable({ providedIn: 'root' })
 export class AudioService {
@@ -48,6 +55,7 @@ export class AudioService {
   private readonly savedInstrument = this.storage.soundInstrument;
   private readonly currentInstrument = signal<Instrument>(isInstrument(this.savedInstrument) ? this.savedInstrument : 'organ');
   private readonly currentReverb = signal(this.storage.soundReverb);
+  private readonly currentTone = signal(this.storage.soundTone);
   private readonly waves = new Map<SynthInstrument, PeriodicWave>();
   private readonly instrumentBuffers = new Map<BufferedInstrument, AudioBuffer>();
   private readonly instrumentLoads = new Map<BufferedInstrument, Promise<void>>();
@@ -71,6 +79,7 @@ export class AudioService {
   readonly verseNumber = signal(1);
   readonly instrument = this.currentInstrument.asReadonly();
   readonly reverb = this.currentReverb.asReadonly();
+  readonly tone = this.currentTone.asReadonly();
   readonly bufferedInstrument = computed(() => {
     const instrument = this.instrument();
     return usesInstrumentBuffer(instrument) ? bufferedInstruments[instrument] : undefined;
@@ -139,8 +148,21 @@ export class AudioService {
     if (this.room) {
       const time = this.context!.currentTime;
       const gains = churchReverbGains(amount);
-      this.room.dry.gain.setTargetAtTime(gains.dry, time, 0.018);
+      this.room.dry.gain.setTargetAtTime(gains.dry * toneGains[this.tone()].dryTrim, time, 0.018);
       this.room.wet.gain.setTargetAtTime(gains.wet, time, 0.018);
+    }
+  }
+
+  setTone(tone: string): void {
+    if ((tone !== 'original' && tone !== 'clear') || tone === this.tone()) return;
+    this.currentTone.set(tone);
+    this.storage.soundTone = tone;
+    if (this.room) {
+      const time = this.context!.currentTime;
+      const gains = toneGains[tone];
+      this.room.dry.gain.setTargetAtTime(churchReverbGains(this.reverb()).dry * gains.dryTrim, time, 0.018);
+      this.room.lowShelf.gain.setTargetAtTime(gains.lows, time, 0.018);
+      this.room.presence.gain.setTargetAtTime(gains.presence, time, 0.018);
     }
   }
 
@@ -224,18 +246,29 @@ export class AudioService {
     const dry = context.createGain();
     const wet = context.createGain();
     const convolver = context.createConvolver();
+    const lowShelf = context.createBiquadFilter();
+    const presence = context.createBiquadFilter();
     const output = context.createGain();
     this.impulse ??= createRoomImpulse(context);
     convolver.buffer = this.impulse;
-    dry.gain.value = gains.dry;
+    const tone = toneGains[this.tone()];
+    dry.gain.value = gains.dry * tone.dryTrim;
     wet.gain.value = gains.wet;
+    lowShelf.type = 'lowshelf';
+    lowShelf.frequency.value = 300;
+    lowShelf.gain.value = tone.lows;
+    presence.type = 'peaking';
+    presence.frequency.value = 2400;
+    presence.Q.value = 0.8;
+    presence.gain.value = tone.presence;
     // Keep headroom when several voices sound at once.
     output.gain.value = 0.78;
     convolver.connect(wet);
-    dry.connect(output);
+    // Shape the direct sound so the reverb stays the same during comparisons.
+    dry.connect(lowShelf).connect(presence).connect(output);
     wet.connect(output);
     output.connect(context.destination);
-    return { dry, wet, convolver, output };
+    return { dry, wet, convolver, lowShelf, presence, output };
   }
 
   private scheduleVerse(offset: number, startTime: number, fadeIn = 0, previousWholeNoteSeconds?: number): void {
@@ -393,6 +426,8 @@ export class AudioService {
     room.output.gain.setTargetAtTime(0, this.context!.currentTime, 0.004);
     window.setTimeout(() => {
       room.dry.disconnect();
+      room.lowShelf.disconnect();
+      room.presence.disconnect();
       room.convolver.disconnect();
       room.wet.disconnect();
       room.output.disconnect();
