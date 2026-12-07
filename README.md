@@ -40,6 +40,13 @@ Check the default tempo every time a setting is added. Match the tune in the old
 
 One hundred settings through No. 100 have measured defaults. Nos. 2b, 17, 23b, 33, 46, and 91 (Abends) have provisional defaults while a matching reference is unavailable.
 
+## Regression checks
+
+- For new scores, verify the default key against the older score images and preserve the printed beams, aligned opening syllables, and numbered stanzas. On No. 10, check that the repeat braces span the full repeat and the stanza numbers sit beside the centers of the opening braces. Check at phone and desktop widths.
+- On No. 100, switch **Sound → Tone** between **Original** and **Clear** mid-verse. Playback should continue from the same position. Compare with the same instrument and reverb and verify that both settings work offline.
+- On a physical iPhone or iPad, turn Silent Mode on and tap **Play**. Check for audible music and the Psalter number, title, and artwork in Now Playing. Repeat in Safari and from an installed Home Screen app. On Android, repeat with Chrome and the installed app, checking the system media panel.
+- On both platforms, lock the screen during a multi-verse selection and listen through a verse change. Pause and resume from the system panel and check that the same verse continues from its saved position. Return to the app, stop or choose another Psalter, and check that the old selection can no longer be resumed. Repeat offline with a synthesized instrument.
+
 ## Source and credits
 
 - Adapted from [Jonathan Vermeer’s Psalter2025 source at 2a8fe6f](https://github.com/jrvermeer/Psalter2025/tree/2a8fe6fa8d68ed0a7ef933aab65d7d109f24ef44), with his written permission as recorded by James Ekema. This repository starts from an allowlisted source export.

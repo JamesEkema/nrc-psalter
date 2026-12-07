@@ -172,13 +172,13 @@ export class PsalterPageComponent {
     this.enabledVoices.set(enabled);
     this.storage.soundVoices = [...enabled];
 
-    if (enabled.size && this.audio.playing()) this.audio.update(this.music(), this.bpm());
+    if (enabled.size && (this.audio.playing() || this.audio.paused())) this.audio.update(this.music(), this.bpm());
     else this.audio.stop();
   }
 
   togglePlayback(): void {
     if (this.audio.playing()) this.audio.stop();
-    else if (this.enabledVoices().size) void this.audio.play(this.music(), this.bpm(), this.verseCount());
+    else if (this.enabledVoices().size) void this.audio.play(this.psalter(), this.music(), this.bpm(), this.verseCount());
   }
 
   previewSeek(event: Event): void {

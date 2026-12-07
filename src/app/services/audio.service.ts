@@ -7,6 +7,7 @@ import {
   SynthInstrument, synthesizedInstruments, usesInstrumentBuffer,
 } from './sound';
 import { StorageService } from './storage.service';
+import { MediaSelection, SystemMedia } from './system-media';
 
 function instrumentLoadMessage(instrument: BufferedInstrument): string {
   const { format, family } = bufferedInstruments[instrument];
@@ -30,6 +31,7 @@ interface ScheduledVerse {
   readonly input: GainNode;
   readonly sources: Map<AudioScheduledSourceNode, number>;
   readonly fadeIn: number;
+  readonly end: ConstantSourceNode;
 }
 
 interface Playback {
@@ -60,6 +62,13 @@ export class AudioService {
   private readonly instrumentBuffers = new Map<BufferedInstrument, AudioBuffer>();
   private readonly instrumentLoads = new Map<BufferedInstrument, Promise<void>>();
   private readonly instrumentStates = signal<Partial<Record<BufferedInstrument, InstrumentStatus>>>({});
+  private readonly systemMedia = new SystemMedia({
+    play: () => { void this.resume(); },
+    pause: () => this.pause(),
+    stop: () => this.stop(),
+    seekTo: seconds => this.seekSeconds(seconds),
+    seekBy: seconds => this.seekSeconds(this.currentPosition() * this.secondsPerWholeNote() + seconds),
+  });
 
   private context?: AudioContext;
   private impulse?: AudioBuffer;
@@ -74,6 +83,7 @@ export class AudioService {
   private wholeNoteSeconds = 1;
 
   readonly playing = signal(false);
+  readonly paused = signal(false);
   readonly error = signal('');
   readonly position = signal(0);
   readonly verseNumber = signal(1);
@@ -93,18 +103,21 @@ export class AudioService {
     void removeRetiredOrganSamples();
   }
 
-  async play(music: VerseMusic, bpm: number, verseCount: number): Promise<void> {
+  async play(selection: MediaSelection, music: VerseMusic, bpm: number, verseCount: number): Promise<void> {
+    if (this.paused()) return this.resume();
+
     const generation = ++this.generation;
     this.error.set('');
     try {
       this.context ??= new AudioContext();
+      this.cancelSchedule();
+      this.closeRoom();
+      this.systemMedia.start(selection);
       await this.context.resume();
       if (generation !== this.generation) return;
       const instrument = this.instrument();
       if (usesInstrumentBuffer(instrument)) await this.prepareInstrument(instrument);
       if (generation !== this.generation) return;
-      this.cancelSchedule();
-      this.closeRoom();
       this.room = this.createRoom();
       this.playback = { music, bpm, instrument, verseCount };
       this.verseNumber.set(1);
@@ -168,7 +181,7 @@ export class AudioService {
 
   update(music: VerseMusic, bpm: number): void {
     if (!this.playback) {
-      this.generation++;
+      this.stop();
       return;
     }
     this.reschedule({ ...this.playback, music, bpm });
@@ -178,6 +191,11 @@ export class AudioService {
     const playback = this.playback;
     if (!playback || !Number.isFinite(fraction)) return;
     const offset = Math.min(1, Math.max(0, fraction)) * playback.music.duration;
+    if (this.paused()) {
+      this.position.set(offset);
+      this.reportMediaPosition(offset, false);
+      return;
+    }
     this.cancelSchedule();
     this.closeRoom();
     this.room = this.createRoom();
@@ -185,6 +203,12 @@ export class AudioService {
   }
 
   private reschedule(playback: Playback): void {
+    if (this.paused()) {
+      this.playback = playback;
+      this.reportMediaPosition(this.position(), false);
+      return;
+    }
+
     const handoff = Math.max(this.context!.currentTime + scheduleLeadSeconds, this.startTime);
     const offset = this.positionAt(handoff);
     const previousWholeNoteSeconds = this.wholeNoteSeconds;
@@ -199,10 +223,71 @@ export class AudioService {
     this.playback = undefined;
     this.cancelSchedule();
     this.closeRoom();
+    this.systemMedia.stop();
+    this.systemMedia.releaseAudioSession();
     this.playing.set(false);
+    this.paused.set(false);
     this.position.set(0);
     this.verseNumber.set(1);
     this.error.set('');
+  }
+
+  private pause(): void {
+    if (!this.playback) {
+      this.stop();
+      return;
+    }
+
+    this.generation++;
+    if (this.playing()) {
+      const position = Math.min(this.playback.music.duration, this.currentPosition());
+      this.cancelSchedule();
+      this.closeRoom();
+      this.position.set(position);
+      this.playing.set(false);
+      this.paused.set(true);
+      this.reportMediaPosition(position, false);
+    }
+    this.systemMedia.pause();
+  }
+
+  private async resume(): Promise<void> {
+    if (!this.paused()) return;
+
+    const generation = ++this.generation;
+    const context = this.context!;
+    this.error.set('');
+    try {
+      this.systemMedia.resume();
+      await context.resume();
+      if (generation !== this.generation) return;
+      this.room = this.createRoom();
+      this.scheduleVerse(this.position(), context.currentTime + scheduleLeadSeconds, transitionSeconds);
+      this.paused.set(false);
+      this.playing.set(true);
+    } catch {
+      if (generation !== this.generation) return;
+      this.stop();
+      this.error.set('Playback could not resume. Tap Play to try again.');
+    }
+  }
+
+  private currentPosition(): number {
+    return this.playing() ? this.positionAt(this.context!.currentTime) : this.position();
+  }
+
+  private secondsPerWholeNote(): number {
+    return this.playback ? 240 / this.playback.bpm : 0;
+  }
+
+  private seekSeconds(seconds: number): void {
+    if (this.playback) this.seek(seconds / (this.playback.music.duration * this.secondsPerWholeNote()));
+  }
+
+  private reportMediaPosition(position: number, playing: boolean): void {
+    if (!this.playback) return;
+    const seconds = this.secondsPerWholeNote();
+    this.systemMedia.position(this.playback.music.duration * seconds, position * seconds, playing);
   }
 
   private prepareInstrument(instrument: BufferedInstrument): Promise<void> {
@@ -283,11 +368,13 @@ export class AudioService {
     input.connect(room.dry);
     input.connect(room.convolver);
     const sources = new Map<AudioScheduledSourceNode, number>();
-    this.verse = { input, sources, fadeIn };
+    const end = context.createConstantSource();
+    this.verse = { input, sources, fadeIn, end };
     this.offset = offset;
     this.wholeNoteSeconds = 240 / bpm;
     this.startTime = startTime;
     this.position.set(offset);
+    this.reportMediaPosition(offset, true);
 
     const preset = instruments[instrument];
     const buffered = usesInstrumentBuffer(instrument);
@@ -328,13 +415,20 @@ export class AudioService {
     }
     if (!sources.size) input.disconnect();
 
+    // The audio clock advances verses even when a hidden page no longer paints frames.
+    const verseEndTime = startTime + (music.duration - offset) * this.wholeNoteSeconds;
+    end.offset.value = 0;
+    end.connect(room.dry);
+    end.start(startTime);
+    end.stop(verseEndTime);
+    end.onended = () => {
+      end.disconnect();
+      if (this.verse?.end === end) this.advanceVerse(verseEndTime);
+    };
+
     const tick = () => {
       const now = context.currentTime;
-      const position = this.positionAt(now);
-      if (position >= music.duration) {
-        this.advanceVerse();
-        return;
-      }
+      const position = Math.min(music.duration, this.positionAt(now));
       this.position.set(now < startTime && offset === 0 ? -1 : position);
       this.frame = requestAnimationFrame(tick);
     };
@@ -375,12 +469,11 @@ export class AudioService {
     return this.offset + Math.max(0, time - this.startTime) / this.wholeNoteSeconds;
   }
 
-  private advanceVerse(): void {
-    this.frame = undefined;
+  private advanceVerse(verseEndTime: number): void {
+    this.cancelProgressFrame();
     const playback = this.playback!;
     if (this.verseNumber() < playback.verseCount) {
-      const end = this.startTime + (playback.music.duration - this.offset) * this.wholeNoteSeconds;
-      const next = Math.max(end + verseGapSeconds, this.context!.currentTime + scheduleLeadSeconds);
+      const next = Math.max(verseEndTime + verseGapSeconds, this.context!.currentTime + scheduleLeadSeconds);
       this.verseNumber.update(verse => verse + 1);
       this.scheduleVerse(0, next);
       return;
@@ -389,22 +482,24 @@ export class AudioService {
     this.playing.set(false);
     this.position.set(0);
     this.verseNumber.set(1);
+    this.systemMedia.stop();
     // Let the last chord release and its room tail decay naturally.
     this.tailTimer = window.setTimeout(() => {
       this.verse?.input.disconnect();
       this.verse = undefined;
       this.closeRoom();
+      this.systemMedia.releaseAudioSession();
     }, (roomTailSeconds + instruments[playback.instrument].release + 0.05) * 1000);
   }
 
   private cancelSchedule(handoff?: number): void {
-    if (this.frame !== undefined) {
-      cancelAnimationFrame(this.frame);
-      this.frame = undefined;
-    }
+    this.cancelProgressFrame();
     const verse = this.verse;
     if (!verse) return;
     this.verse = undefined;
+    verse.end.onended = null;
+    verse.end.stop();
+    verse.end.disconnect();
 
     const now = this.context!.currentTime;
     const time = handoff ?? now;
@@ -414,6 +509,13 @@ export class AudioService {
     verse.input.gain.setTargetAtTime(0, time, .006);
     for (const [source, start] of verse.sources) source.stop(start < time ? time + .035 : time);
     window.setTimeout(() => verse.input.disconnect(), (time - now + .044) * 1000);
+  }
+
+  private cancelProgressFrame(): void {
+    if (this.frame !== undefined) {
+      cancelAnimationFrame(this.frame);
+      this.frame = undefined;
+    }
   }
 
   private closeRoom(): void {

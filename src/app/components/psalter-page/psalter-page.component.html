@@ -1,4 +1,4 @@
-<article id="selection" aria-labelledby="selection-title" [class.playback-active]="audio.playing()">
+<article id="selection" aria-labelledby="selection-title" [class.playback-active]="audio.playing() || audio.paused()">
   <header class="selection-header">
     <div class="selection-heading">
       @if (compact()) {
@@ -145,7 +145,7 @@
       Stop
     } @else {
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
-      Play
+      {{ audio.paused() ? 'Resume' : 'Play' }}
     }
   </button>
 </ng-template>
@@ -240,7 +240,7 @@
 </ng-template>
 
 <ng-template #progressBar>
-  @if (audio.playing()) {
+  @if (audio.playing() || audio.paused()) {
     <div class="playback-progress">
       <label class="range-control">
         <input aria-label="Position in verse" type="range" min="0" max="100" step="1"
