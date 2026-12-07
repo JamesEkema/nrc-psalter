@@ -8,12 +8,21 @@ export function alignScoreLyrics(score: HTMLElement, repeatSystems: readonly boo
     if (!first) return;
 
     const repeat = repeatSystems[index];
-    const start = alignFirstColumn(system, first, repeat);
-    if (repeat) addRepeatBraces(system, columns, start);
+    const opensRepeat = repeat && !repeatSystems[index - 1];
+    const closesRepeat = repeat && !repeatSystems[index + 1];
+    const start = alignFirstColumn(system, first, opensRepeat);
+    if (opensRepeat) addRepeatBraces(system, first, start - 10, 1);
+    if (closesRepeat) {
+      const end = Math.max(...Array.from(columns, column => {
+        const box = column.getBBox();
+        return box.x + box.width;
+      }));
+      addRepeatBraces(system, first, end + 10, -1);
+    }
   });
 }
 
-function alignFirstColumn(system: SVGGElement, first: SVGTextElement, repeat: boolean): number {
+function alignFirstColumn(system: SVGGElement, first: SVGTextElement, opensRepeat: boolean): number {
   const rows = Array.from(first.querySelectorAll('tspan'));
   const numbered = rows.map(row => row.textContent?.match(/^(\d+\.)\s+/));
   const labels = numbered.some(Boolean) ? first.cloneNode(true) as SVGTextElement : undefined;
@@ -35,7 +44,7 @@ function alignFirstColumn(system: SVGGElement, first: SVGTextElement, repeat: bo
     labels.setAttribute('aria-hidden', 'true');
     labels.querySelectorAll('tspan').forEach((row, index) => {
       row.textContent = numbered[index]?.[1] ?? '\u00a0';
-      row.setAttribute('x', String(start - (repeat ? 12 : 5)));
+      row.setAttribute('x', String(start - (opensRepeat ? 12 : 5)));
       row.setAttribute('text-anchor', 'end');
     });
     system.append(labels);
@@ -45,22 +54,18 @@ function alignFirstColumn(system: SVGGElement, first: SVGTextElement, repeat: bo
 
 function addRepeatBraces(
   system: SVGGElement,
-  columns: NodeListOf<SVGTextElement>,
-  start: number,
+  first: SVGTextElement,
+  x: number,
+  direction: 1 | -1,
 ): void {
-  const rows = Array.from(columns[0].querySelectorAll('tspan'));
-  const end = Math.max(...Array.from(columns, column => {
-    const box = column.getBBox();
-    return box.x + box.width;
-  }));
+  const rows = Array.from(first.querySelectorAll('tspan'));
   for (let index = 0; index + 1 < rows.length; index += 2) {
     const upper = rows[index].getBBox();
     const lower = rows[index + 1].getBBox();
     if (!upper.height || !lower.height) continue;
     const top = upper.y + 2;
     const bottom = lower.y + lower.height - 2;
-    appendBrace(system, start - 10, top, bottom, 1);
-    appendBrace(system, end + 10, top, bottom, -1);
+    appendBrace(system, x, top, bottom, direction);
   }
 }
 
