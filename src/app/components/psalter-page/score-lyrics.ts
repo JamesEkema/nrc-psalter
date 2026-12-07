@@ -42,6 +42,11 @@ function alignFirstColumn(system: SVGGElement, first: SVGTextElement, opensRepea
     labels.setAttribute('class', 'score-stanza-numbers');
     labels.removeAttribute('data-name');
     labels.setAttribute('aria-hidden', 'true');
+    if (opensRepeat && rows.length > 1) {
+      // Move the number from the first lyric row to the midpoint of its pair.
+      const lineHeight = rows[1].getBBox().y - rows[0].getBBox().y;
+      labels.setAttribute('transform', `translate(0 ${lineHeight / 2})`);
+    }
     labels.querySelectorAll('tspan').forEach((row, index) => {
       row.textContent = numbered[index]?.[1] ?? '\u00a0';
       row.setAttribute('x', String(start - (opensRepeat ? 12 : 5)));
