@@ -1,0 +1,88 @@
+{
+  "identifier": "198",
+  "title": "The Blessings of Immanuel’s Reign",
+  "psalm": 72,
+  "tune": "Hursley",
+  "composer": "German Melody",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 102,
+  "printPage": 165,
+  "scanLeaf": 170,
+  "stanzasInScore": 5,
+  "verses": [
+    "O God, be Thy Anointed Son\nWith truth and righteousness endowed,\nThat justice may on earth be done,\nThe meek protected from the proud.",
+    "Then over mountain side and plain\nShall peace spring forth from righteousness;\nThe poor man’s cause will He maintain,\nAnd save the weak, that none oppress.",
+    "Then shall Thy fear on earth be known\nLong as the sun and moon shall shine;\nWhile endless generations run\nKingdom and glory shall be Thine.",
+    "Like copious rain in time of dearth,\nSo shall His gracious coming be;\nAs gentle showers that cheer the earth,\nSo He shall bring prosperity.",
+    "The just shall flourish in His day,\nAnd evermore shall peace extend;\nFrom sea to sea shall be His sway,\nAnd to the earth’s remotest end.",
+    "The desert lands to Him shall bow,\nAnd all the islands of the sea,\nAnd kings with gifts shall pay their vow,\nHis enemies shall bend the knee.",
+    "In great compassion for the weak\nHe ever will maintain their right,\nWill help the poor and save the meek;\nTheir lives are precious in His sight."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 | (F2 E2) F2 | (G2 A2) G2 | F6 |",
+        "alto": "C2 C2 C2 | C4 C2 | E4 E2 | F6 |",
+        "tenor": "A,2 A,2 A,2 | (A,2 G,2) A,2 | (B,2 C2) B,2 | A,6 |",
+        "bass": "F,2 F,2 F,2 | F,4 F,2 | C,4 C,2 | F,6 |"
+      },
+      "underlay": "1.~O God, be Thy _ A- noint- _ ed Son",
+      "additionalUnderlay": [
+        "2.~Then o- ver moun- _ tain side _ and plain",
+        "3.~Then shall Thy fear _ on earth _ be known",
+        "4.~Like co- pious rain _ in time _ of dearth,",
+        "5.~The just shall flour- _ ish in _ His day,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | (A2 G2) A2 | (c2 B2) A2 | G6 |",
+        "alto": "F2 F2 F2 | (F2 E2) F2 | (F2 E2) F2 | E6 |",
+        "tenor": "C2 C2 C2 | C4 C2 | C4 C2 | C6 |",
+        "bass": "F,2 F,2 F,2 | F,4 F,2 | (A,2 G,2) F,2 | C,6 |"
+      },
+      "underlay": "With truth and right- _ eous- ness _ en- dowed,",
+      "additionalUnderlay": [
+        "Shall peace spring forth _ from right- _ eous- ness;",
+        "Long as the sun _ and moon _ shall shine;",
+        "So shall His gra- _ cious com- _ ing be;",
+        "And ev- er- more _ shall peace _ ex- tend;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 A2 | B4 G2 | A4 B2 | c6 |",
+        "alto": "E2 G2 ^F2 | (G2 D2) E2 | F4 F2 | E6 |",
+        "tenor": "C2 D2 C2 | B,4 C2 | C4 F,2 | G,6 |",
+        "bass": "C2 B,2 A,2 | G,4 C,2 | F,4 D,2 | C,6 |"
+      },
+      "underlay": "That jus- tice may on earth be done,",
+      "additionalUnderlay": [
+        "The poor man’s cause will He main- tain,",
+        "While end- less gen- er- a- tions run",
+        "As gen- tle show’rs that cheer the earth,",
+        "From sea to sea shall be His sway,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 | c4 A2 | (B2 A2) G2 | F6 |]",
+        "alto": "F2 F2 F2 | (F2 E2) F2 | F4 E2 | F6 |]",
+        "tenor": "B,2 B,2 B,2 | G,4 F,2 | (D2 C2) B,2 | A,6 |]",
+        "bass": "B,,2 B,,2 B,,2 | C,4 D,2 | (B,,2 C,2) C,2 | F,6 |]"
+      },
+      "underlay": "The meek pro- tect- ed from _ the proud.",
+      "additionalUnderlay": [
+        "And save the weak, that none _ op- press.",
+        "King- dom and glo- ry shall _ be Thine.",
+        "So He shall bring pros- per- _ i- ty.",
+        "And to the earth’s re- mot- _ est end."
+      ]
+    }
+  ]
+}

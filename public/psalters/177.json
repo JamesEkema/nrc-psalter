@@ -1,0 +1,103 @@
+{
+  "identifier": "177",
+  "title": "The Missionary Church",
+  "psalm": 67,
+  "tune": "Sialkot",
+  "composer": "George C. Stebbins",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 94,
+  "printPage": 150,
+  "scanLeaf": 155,
+  "stanzasInScore": 3,
+  "verses": [
+    "O God, be merciful and bless,\nAnd let us see Thy shining face,\nThat all the earth may know Thy way,\nAnd all men taste Thy saving grace.\nO let the nations praise Thee, Lord,\nLet all give thanks with glad accord.",
+    "O let the nations all be glad\nAnd sing to God with joy and mirth,\nFor Thou shalt judge with equity\nAnd lead the nations of the earth.\nO let the nations praise Thee, Lord,\nLet all give thanks with glad accord.",
+    "The earth has yielded her increase,\nAnd God, yea, our own God, shall bless;\nWe shall be blest, and all the earth\nShall reverently His Name confess.\nO let the nations praise Thee, Lord,\nLet all give thanks with glad accord."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | c2 B2 A2 E2 | G3 F E2 |",
+        "alto": "C2 | E2 D2 C2 E2 | E3 D C2 |",
+        "tenor": "A,2 | E,2 F,G, A,2 A,2 | A,3 A, A,2 |",
+        "bass": "A,,2 | A,,2 A,,2 A,,2 C,2 | D,3 F, A,2 |"
+      },
+      "underlay": "1.~O God, be mer- ci- ful and bless,",
+      "additionalUnderlay": [
+        "2.~O let the na- tions all be glad",
+        "3.~The earth has yield- ed her in- crease,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 G2 A2 d2 | c3 B A2 |",
+        "alto": "E2 | D2 E2 E2 F2 | E3 D C2 |",
+        "tenor": "A,2 | A,2 B,2 A,2 A,2 | (A,2 G,) G, A,2 |",
+        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,3 E, A,,2 |"
+      },
+      "underlay": "And let us see Thy shin- ing face,",
+      "additionalUnderlay": [
+        "And sing to God with joy and mirth,",
+        "And God, yea, our own God, shall bless;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 c2 =d2 B2 | e3 c B2 |",
+        "alto": "E2 | E2 E2 A2 A2 | G3 E E2 |",
+        "tenor": "A,2 | G,2 A,2 B,2 B,2 | B,3 A, G,2 |",
+        "bass": "A,,2 | E,2 A,2 F,2 =D,2 | E,3 E, E,2 |"
+      },
+      "underlay": "That all the earth may know Thy way,",
+      "additionalUnderlay": [
+        "For Thou shalt judge with eq- ui- ty",
+        "We shall be blest, and all the earth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 G2 A2 c2 | B3 =D E2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E2 =D B, B,2 |",
+        "tenor": "B,2 | C2 C2 C2 F,2 | (G,2 F,) A, G,2 |",
+        "bass": "G,2 | A,2 G,2 F,2 A,,2 | B,,3 B,, E,2 |"
+      },
+      "underlay": "And all men taste Thy sav- ing grace.",
+      "additionalUnderlay": [
+        "And lead the na- tions of the earth.",
+        "Shall rev- ’rent- ly His Name con- fess."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c2 B2 A2 E2 | G3 F E2 |",
+        "alto": "D2 | C2 D2 E2 C2 | E3 D C2 |",
+        "tenor": "G,2 | A,2 F,G, A,2 A,2 | A,3 A, A,2 |",
+        "bass": "E,2 | A,,2 B,,2 C,2 A,,2 | D,3 F, A,2 |"
+      },
+      "underlay": "O let the na- tions praise Thee, Lord,",
+      "additionalUnderlay": [
+        "O let the na- tions praise Thee, Lord,",
+        "O let the na- tions praise Thee, Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 G2 A2 d2 | c3 B A2 |]",
+        "alto": "E2 | D2 E2 E2 F2 | E3 D C2 |]",
+        "tenor": "A,2 | A,2 B,2 A,2 A,2 | (A,2 G,) G, A,2 |]",
+        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,3 E, A,,2 |]"
+      },
+      "underlay": "Let all give thanks with glad ac- cord.",
+      "additionalUnderlay": [
+        "Let all give thanks with glad ac- cord.",
+        "Let all give thanks with glad ac- cord."
+      ]
+    }
+  ]
+}

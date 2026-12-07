@@ -1,0 +1,87 @@
+{
+  "identifier": "182",
+  "title": "God the Conquering King",
+  "psalm": 68,
+  "tune": "Sheltering Wing",
+  "composer": "Joseph Barnby",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 109,
+  "printPage": 153,
+  "scanLeaf": 158,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Zion, ’tis thy God’s command\nThat thou in strength securely stand;\nO God, confirm and strengthen still,\nThy purposes in us fulfill.",
+    "O Thou, Whose glorious temple stands\nIn Zion, famed through heathen lands,\nKings shall Thy power and glory see,\nAnd bring their presents unto Thee.",
+    "Thou wilt rebuke the fierce and strong\nWho hate the right and choose the wrong,\nAnd scatter those who peace abhor,\nThe nations that delight in war.",
+    "The heathen princes yet shall flee\nFrom idols and return to Thee;\nEarth’s sinful and benighted lands\nTo God shall soon stretch out their hands.",
+    "Praise God and sing His matchless worth,\nYe kings and kingdoms of the earth;\nHe dwells within the heavenly height,\nAnd utters forth His voice of might.",
+    "Ascribe ye strength to God on high,\nHis might transcendent fills the sky;\nHis glory and omnipotence\nRemain His people’s sure defense.",
+    "Forth from Thy dwellingplace, O God,\nThy awful glory shines abroad;\nThy people’s strength is all from Thee;\nBlest be Thy Name eternally."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 G2 F2 | G4 E2 | (F2 E2) C2 | D6 |",
+        "alto": "C2 C2 C2 | D4 D2 | (C2 B,2) A,2 | A,6 |",
+        "tenor": "E,2 E,2 F,2 | E,4 G,2 | (A,2 _G,2) G,2 | F,6 |",
+        "bass": "A,,2 A,,2 A,,2 | A,,4 A,,2 | A,,4 A,,2 | D,6 |"
+      },
+      "underlay": "1.~O Zi- on, ’tis thy God’s _ com- mand",
+      "additionalUnderlay": [
+        "2.~O Thou, Whose glo- rious tem- _ ple stands",
+        "3.~Thou wilt re- buke the fierce _ and strong",
+        "4.~The hea- then prin- ces yet _ shall flee",
+        "5.~Praise God and sing His match- _ less worth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 | A4 G2 | (F2 G2) F2 | E6 |",
+        "alto": "B,2 E2 E2 | E4 E2 | E2 =D4 | E6 |",
+        "tenor": "G,2 A,2 B,2 | A,4 B,2 | (C2 B,2) A,2 | G,6 |",
+        "bass": "D,2 D,2 D,2 | C,4 B,,2 | A,,2 B,,4 | E,6 |"
+      },
+      "underlay": "That thou in strength se- cure- _ ly stand;",
+      "additionalUnderlay": [
+        "In Zi- on, famed thro’ hea- _ then lands,",
+        "Who hate the right and choose _ the wrong,",
+        "From i- dols and re- turn _ to Thee;",
+        "Ye kings and king- doms of _ the earth;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 | A4 A2 | (A2 B2) c2 | d4 |",
+        "alto": "E2 B,2 E2 | E4 E2 | E4 E2 | D4 |",
+        "tenor": "G,2 A,2 B,2 | A,4 C2 | (C2 B,2) A,2 | A,4 |",
+        "bass": "D,2 D,2 D,2 | C,4 A,2 | _G,4 G,2 | F,4 |"
+      },
+      "underlay": "O God, con- firm and strength- _ en still,",
+      "additionalUnderlay": [
+        "Kings shall Thy power and glo- _ ry see,",
+        "And scat- ter those who peace _ ab- hor,",
+        "Earth’s sin- ful and be- night- _ ed lands",
+        "He dwells with- in the heaven- _ ly height,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | =d4 d2 | e4 c2 | A4 B2 | A6 |]",
+        "alto": "A2 | A4 A2 | A4 A2 | (E2 F2) G2 | A6 |]",
+        "tenor": "A,2 | (A,2 B,2) _C2 | C4 E2 | (C2 D2) D2 | C6 |]",
+        "bass": "F,2 | _F,4 F,2 | E,4 E,2 | E,4 E,2 | A,,6 |]"
+      },
+      "underlay": "Thy pur- pos- es in us ful- fill.",
+      "additionalUnderlay": [
+        "And bring their pres- ents un- to Thee.",
+        "The na- tions that de- light in war.",
+        "To God shall soon stretch out their hands.",
+        "And ut- ters forth His voice of might."
+      ]
+    }
+  ]
+}

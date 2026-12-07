@@ -1,0 +1,90 @@
+{
+  "identifier": "193",
+  "title": "The Reign of Christ",
+  "psalm": 72,
+  "tune": "Hymn",
+  "composer": "John E. Gould",
+  "meter": "4/2",
+  "key": "Ab",
+  "bpm": 137,
+  "printPage": 162,
+  "scanLeaf": 167,
+  "stanzasInScore": 6,
+  "verses": [
+    "O God, to Thy Anointed King\nGive truth and righteousness;\nThy people He will justly judge\nAnd give the poor redress.",
+    "Then every fruitful mountain side\nShall yield its rich increase,\nAnd righteousness in all the land\nShall bear the fruit of peace.",
+    "The poor man’s cause He will maintain,\nThe needy He will bless,\nAnd He will break the strength of those\nWho would the poor oppress.",
+    "So men shall fear Thee while the sun\nIn daily splendor glows,\nAnd through all ages, while the moon\nOn earth its light bestows.",
+    "Like rain upon the new-mown grass,\nThat falls refreshingly,\nLike gentle showers that cheer the earth,\nSo shall His coming be.",
+    "The righteous in His glorious day\nShall flourish and increase;\nThe earth, until the moon shall fade,\nShall have abundant peace."
+  ],
+  "printSystemBreaks": [
+    5
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 A3 B c6 c2 | (d2 B2) (B2 G2) A6 |",
+        "alto": "C4 C3 D E6 E2 | E4 E4 E6 |",
+        "tenor": "A,4 A,3 A, A,6 A,2 | (B,2 G,2) (G,2 D2) C6 |",
+        "bass": "A,,4 A,,3 A,, A,,6 A,,2 | E,4 E,4 A,,6 |"
+      },
+      "underlay": "1.~O God, to Thy A- noint- _ ed _ King",
+      "additionalUnderlay": [
+        "2.~Then ev- ’ry fruit- ful moun- _ tain _ side",
+        "3.~The poor man’s cause He will _ main- _ tain,",
+        "4.~So men shall fear Thee while _ the _ sun",
+        "5.~Like rain up- on the new- _ mown _ grass,",
+        "6.~The right- eous in His glo- _ rious _ day"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F4 E4 E4 =D4 | E8- E2 z2 z4 |",
+        "alto": "E2 | D4 E4 E4 B,4 | B,8- B,2 z2 z4 |",
+        "tenor": "A,2 | A,4 A,4 G,4 (F,2 A,2) | G,8- G,2 z6 |",
+        "bass": "C,2 | D,4 C,4 B,,4 B,,4 | E,8- E,2 z6 |"
+      },
+      "underlay": "Give truth and right- eous- ness; _",
+      "additionalUnderlay": [
+        "Shall yield its rich in- crease, _",
+        "The need- y He will bless, _",
+        "In dai- ly splen- dor glows, _",
+        "That falls re- fresh- ing- ly, _",
+        "Shall flour- ish and in- crease; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 A3 B c6 c2 | (d2 B2) (B2 G2) A6 |",
+        "alto": "E4 E3 E E6 E2 | E4 E4 E6 |",
+        "tenor": "C4 A,3 G, A,6 A,2 | (B,2 G,2) (D2 B,2) C6 |",
+        "bass": "A,,4 C,3 B,, A,,6 A,,2 | E,4 E,4 A,,6 |"
+      },
+      "underlay": "Thy peo- ple He will just- _ ly _ judge",
+      "additionalUnderlay": [
+        "And right- eous- ness in all _ the _ land",
+        "And He will break the strength _ of _ those",
+        "And through all a- ges, while _ the _ moon",
+        "Like gen- tle show’rs that cheer _ the _ earth,",
+        "The earth, un- til the moon _ shall _ fade,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (F2 d4) cB A4 G4 | A8 z4 z4 |]",
+        "alto": "E2 | (D2 F4) AF E6 D2 | [EC]8 z4 z4 |]",
+        "tenor": "A,2 | (A,2 B,4) ED C4 B,4 | C8 z8 |]",
+        "bass": "C,2 | (D,2 B,,4) C,D, E,4 E,4 | [A,A,,]8 z8 |]"
+      },
+      "underlay": "And give _ the _ poor re- dress.",
+      "additionalUnderlay": [
+        "Shall bear _ the _ fruit of peace.",
+        "Who would _ the _ poor op- press.",
+        "On earth _ its _ light be- stows.",
+        "So shall _ His _ com- ing be.",
+        "Shall have _ a- _ bun- dant peace."
+      ]
+    }
+  ]
+}

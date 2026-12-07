@@ -1,0 +1,89 @@
+{
+  "identifier": "185",
+  "title": "Petitions for Deliverance",
+  "psalm": 69,
+  "tune": "St. Flavian",
+  "composer": "Daye’s Psalter",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 87,
+  "printPage": 156,
+  "scanLeaf": 161,
+  "stanzasInScore": 5,
+  "verses": [
+    "In full assurance of Thy grace\nTo Thee my prayers ascend;\nIn Thy abounding love and truth,\nO God, salvation send.",
+    "Preserve my sinking soul, I pray,\nFrom tides of hatred save;\nLet not the waters overflow,\nRedeem me from the grave.",
+    "Because Thy mercy, Lord, is good,\nO answer me in grace,\nAnd in the riches of Thy love\nO turn to me Thy face.",
+    "Hide not Thy face from my distress,\nA speedy answer send;\nDraw near to me, my soul redeem,\nFrom all my foes defend.",
+    "Well known to Thee is my reproach,\nMy shame and my disgrace;\nThe adversaries of my soul\nAre all before Thy face.",
+    "My heart is broken by reproach,\nMy soul is full of grief;\nI looked in vain for comforters,\nFor pity and relief.",
+    "They gave me bitter gall for food,\nAnd taunting words they spake;\nThey gave me vinegar to drink,\nMy burning thirst to slake.",
+    "Their peace and plenty be their snare,\nIn blindness let them grope;\nThy indignation on them pour,\nAnd desolate their hope.",
+    "Because they proudly persecute\nThose whom Thou, Lord, dost smite,\nLet them be blotted from Thy book\nAnd banished from Thy sight."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | F2 E2 F2 A2 | G2 G2 F2 |",
+        "alto": "C2 | C2 C2 C2 F2 | F2 E2 F2 |",
+        "tenor": "A,2 | G,2 G,2 A,2 D2 | D2 C2 A,2 |",
+        "bass": "F,2 | C,2 C,2 F,2 D,2 | B,,2 C,2 F,2 |"
+      },
+      "underlay": "1.~In full as- sur- ance of Thy grace",
+      "additionalUnderlay": [
+        "2.~Pre- serve my sink- ing soul, I pray,",
+        "3.~Be- cause Thy mer- cy, Lord, is good,",
+        "4.~Hide not Thy face from my dis- tress,",
+        "5.~Well known to Thee is my re- proach,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 A2 F2 G2 | A6 |",
+        "alto": "F2 | F2 F2 F2 D2 | E6 |",
+        "tenor": "A,2 | B,2 C2 D2 D2 | ^C6 |",
+        "bass": "F,2 | D,2 F,2 B,2 B,2 | A,6 |"
+      },
+      "underlay": "To Thee my prayers as- cend;",
+      "additionalUnderlay": [
+        "From tides of ha- tred save;",
+        "O an- swer me in grace,",
+        "A speed- y an- swer send;",
+        "My shame and my dis- grace;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A2 B2 c2 A2 | F2 G2 A2 |",
+        "alto": "F2 | F2 F2 E2 E2 | D2 E2 F2 |",
+        "tenor": "C2 | C2 B,2 G,2 A,2 | A,2 C2 C2 |",
+        "bass": "F,2 | F,2 D,2 C,2 C,2 | D,2 C,2 F,2 |"
+      },
+      "underlay": "In Thy a- bound- ing love and truth,",
+      "additionalUnderlay": [
+        "Let not the wa- ters o- ver- flow,",
+        "And in the rich- es of Thy love",
+        "Draw near to me, my soul re- deem,",
+        "The ad- ver- sar- ies of my soul"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 F2 F2 E2 | F6 |]",
+        "alto": "F2 | E2 D2 D2 C2 | C6 |]",
+        "tenor": "C2 | C2 A,2 G,2 G,2 | A,6 |]",
+        "bass": "F,2 | C,2 D,2 B,,2 C,2 | F,,6 |]"
+      },
+      "underlay": "O God, sal- va- tion send.",
+      "additionalUnderlay": [
+        "Re- deem me from the grave.",
+        "O turn to me Thy face.",
+        "From all my foes de- fend.",
+        "Are all be- fore Thy face."
+      ]
+    }
+  ]
+}

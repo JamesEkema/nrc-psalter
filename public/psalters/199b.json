@@ -1,0 +1,85 @@
+{
+  "identifier": "199b",
+  "title": "The King and His Kingdom",
+  "psalm": 72,
+  "tune": "Morning Hymn",
+  "composer": "William Boyce",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 92,
+  "printPage": 166,
+  "scanLeaf": 171,
+  "stanzasInScore": 5,
+  "verses": [
+    "His saints shall live, and to the King\nRich gifts in tribute shall be paid;\nHis praises men shall ever sing,\nFor Him shall endless prayer be made.",
+    "Abundant fields for harvest white\nAlready wave in every land,\nAnd Zion’s citizens delight\nAnd prosper in their King’s command.",
+    "His Name shall evermore abide,\nIn Him shall all the world be blest;\nBy all the nations far and wide\nHis praise shall ever be confessed.",
+    "Now blessed be the Mighty One,\nJehovah, God of Israel,\nFor He alone has wonders done,\nAnd deeds in glory that excel.",
+    "And blessed be His glorious Name,\nLong as the ages shall endure;\nO’er all the earth extend His fame.\nAmen, Amen, for evermore."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | B2 B2 c2 B2 | A2 A2 B2 |",
+        "alto": "B,2 | D2 D2 E2 D2 | D2 D2 D2 |",
+        "tenor": "G,2 | G,2 G,2 G,2 G,2 | G,2 F,2 G,2 |",
+        "bass": "G,,2 | G,2 G,2 C,2 G,,2 | D,2 D,2 G,,2 |"
+      },
+      "underlay": "1.~His saints shall live, and to the King",
+      "additionalUnderlay": [
+        "2.~A- bun- dant fields for har- vest white",
+        "3.~His Name shall ev- er- more a- bide,",
+        "4.~Now bless- ed be the Might- y One,",
+        "5.~And bless- ed be His glo- rious Name,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | E2 F2 G2 A2 | B2 c2 A2 |",
+        "alto": "D2 | C2 C2 B,2 D2 | D2 E2 D2 |",
+        "tenor": "G,2 | G,2 A,2 G,2 F,2 | G,2 G,2 F,2 |",
+        "bass": "B,,2 | C,2 A,,2 E,2 D,2 | G,2 C,2 D,2 |"
+      },
+      "underlay": "Rich gifts in trib- ute shall be paid;",
+      "additionalUnderlay": [
+        "Al- read- y wave in ev- ’ry land,",
+        "In Him shall all the world be blest;",
+        "Je- ho- vah, God of Is- ra- el,",
+        "Long as the a- ges shall en- dure;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | d2 d2 B2 B2 | c2 c2 A2 |",
+        "alto": "D2 | D2 D2 E2 E2 | C2 C2 D2 |",
+        "tenor": "F,2 | F,2 F,2 G,2 G,2 | A,2 A,2 F,2 |",
+        "bass": "D,2 | B,,2 B,,2 E,2 E,2 | A,,2 A,,2 D,2 |"
+      },
+      "underlay": "His prais- es men shall ev- er sing,",
+      "additionalUnderlay": [
+        "And Zi- on’s cit- i- zens de- light",
+        "By all the na- tions far and wide",
+        "For He a- lone has won- ders done,",
+        "O’er all the earth ex- tend His fame."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | EF G2 c2 B2 | A2 A2 G2 |]",
+        "alto": "D2 | E2 D2 C2 D2 | E2 DC B,2 |]",
+        "tenor": "G,2 | G,2 G,2 E,F, G,2 | G,2 F,2 G,2 |]",
+        "bass": "B,,2 | C,2 B,,2 A,,2 B,,2 | C,2 D,2 G,,2 |]"
+      },
+      "underlay": "For Him _ shall end- less prayer be made.",
+      "additionalUnderlay": [
+        "And pros- _ per in their King’s com- mand.",
+        "His praise _ shall ev- er be con- fessed.",
+        "And deeds _ in glo- ry that ex- cel.",
+        "A- men, _ A- men, for ev- er- more."
+      ]
+    }
+  ]
+}

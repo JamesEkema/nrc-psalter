@@ -1,0 +1,81 @@
+{
+  "identifier": "187",
+  "title": "Supplication and Testimony",
+  "psalm": 69,
+  "tune": "Eventide",
+  "composer": "William H. Monk",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 103,
+  "printPage": 157,
+  "scanLeaf": 162,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thy lovingkindness, Lord, is good and free,\nIn tender mercy turn Thou unto me;\nHide not Thy face from me in my distress,\nIn mercy hear my prayer, Thy servant bless.",
+    "Needy and sorrowful, to Thee I cry;\nLet Thy salvation set my soul on high;\nThen I will sing and praise Thy holy Name,\nMy thankful song Thy mercy shall proclaim.",
+    "With joy the meek shall see my soul restored,\nYour heart shall live, ye saints that seek the Lord;\nHe helps the needy and regards their cries,\nThose in distress the Lord will not despise.",
+    "Let heaven above His grace and glory tell,\nLet earth and sea and all that in them dwell;\nSalvation to His people God will give,\nAnd they that love His Name with Him shall live."
+  ],
+  "printSystemBreaks": [
+    5,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 G2 F2 | E4 B4 | c2 B2 B2 A2 | G8 |",
+        "alto": "E4 D2 D2 | E4 E4 | E2 D2 E2 F2 | E8 |",
+        "tenor": "B,4 B,2 A,2 | G,4 E,4 | E,2 B,2 B,2 B,2 | B,8 |",
+        "bass": "E,4 B,,2 B,,2 | C,4 G,,4 | A,,2 B,,2 C,2 D,2 | E,8 |"
+      },
+      "underlay": "1.~Thy lov- ing- kind- ness, Lord, is good and free,",
+      "additionalUnderlay": [
+        "2.~Need- y and sor- row- ful, to Thee I cry;",
+        "3.~With joy the meek shall see my soul re- stored,",
+        "4.~Let heaven a- bove His grace and glo- ry tell,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 A2 B2 | c4 B4 | A2 F2 G2 =A2 | B8 |",
+        "alto": "E4 E2 E2 | E4 E4 | E2 F2 E2 E2 | D8 |",
+        "tenor": "B,4 A,2 G,2 | A,4 G,4 | C2 B,2 B,2 E,2 | F,8 |",
+        "bass": "(E,2 D,2) C,2 B,,2 | A,,4 E,4 | F,2 D,2 E,2 C,2 | B,,8 |"
+      },
+      "underlay": "In ten- der mer- cy turn Thou un- to me;",
+      "additionalUnderlay": [
+        "Let Thy sal- va- tion set my soul on high;",
+        "Your heart shall live, ye saints that seek the Lord;",
+        "Let earth and sea and all that in them dwell;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 F2 | E4 B4 | B2 A2 A2 G2 | F8 |",
+        "alto": "E4 D2 D2 | E4 E4 | E2 E2 =E2 E2 | F8 |",
+        "tenor": "(G,2 A,2) B,2 A,2 | G,4 (E2 D2) | C2 C2 C2 B,2 | A,8 |",
+        "bass": "E,4 B,,2 B,,2 | C,4 G,,4 | A,,3 B,, C,2 C,2 | F,8 |"
+      },
+      "underlay": "Hide not Thy face from me in my dis- tress,",
+      "additionalUnderlay": [
+        "Then I will sing and praise Thy ho- ly Name,",
+        "He helps the need- y and re- gards their cries,",
+        "Sal- va- tion to His peo- ple God will give,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 A2 | G2 F2 E2 A2 | G4 F4 | E8 |]",
+        "alto": "D4 E2 D2 | E2 D2 E2 F2 | E4 D4 | E8 |]",
+        "tenor": "B,4 B,2 B,2 | B,2 A,2 G,2 C2 | B,6 A,2 | G,8 |]",
+        "bass": "A,4 G,2 F,2 | E,2 B,,2 C,2 A,,2 | B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "In mer- cy hear my prayer, Thy serv- ant bless.",
+      "additionalUnderlay": [
+        "My thank- ful song Thy mer- cy shall pro- claim.",
+        "Those in dis- tress the Lord will not de- spise.",
+        "And they that love His Name with Him shall live."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "identifier": "192",
+  "title": "A Prayer of Faith",
+  "psalm": 71,
+  "tune": "Avon",
+  "composer": "Hugh Wilson",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 103,
+  "printPage": 161,
+  "scanLeaf": 166,
+  "stanzasInScore": 4,
+  "verses": [
+    "O gracious God, forsake me not\nWhen I am old and gray,\nThat unto those that follow me\nI may Thy might display.",
+    "Thy perfect righteousness, O God,\nThe height of heaven exceeds;\nO who is like to Thee, Who hast\nPerformed such mighty deeds?",
+    "Thou Who hast sent me many griefs\nWilt yet my soul restore,\nAnd out of sorrow’s lowest depths\nWilt bring me forth once more.",
+    "O turn again and comfort me,\nMy waning strength increase,\nAnd for Thy faithfulness, O God,\nMy praise shall never cease.",
+    "Thou Holy One of Israel,\nTo Thee sweet songs I raise;\nThe soul Thou hast redeemed from death\nShall give Thee joyful praise.",
+    "My enemies that seek my hurt\nThy help has put to shame;\nMy thankful tongue will ceaselessly\nThy righteousness proclaim."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A4 F2 | E4 AB | c4 B2 | A4 |",
+        "alto": "C2 | C4 D2 | C4 E F | E4 D2 | C4 |",
+        "tenor": "A,2 | E,4 A,2 | A,4 A,2 | A,4 G,2 | A,4 |",
+        "bass": "A,,2 | A,,4 A,,2 | A,,4 C,D, | E,4 E,2 | A,,4 |"
+      },
+      "underlay": "1.~O gra- cious God, for- _ sake me not",
+      "additionalUnderlay": [
+        "2.~Thy per- fect right- eous- _ ness, O God,",
+        "3.~Thou Who hast sent me _ man- y griefs",
+        "4.~O turn a- gain and _ com- fort me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | e4 cB | A4 c2 | B4 |",
+        "alto": "E2 | E4 E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | C4 A,G, | A,4 A,2 | G,4 |",
+        "bass": "A,2 | A,4 A,, B,, | C,4 A,,2 | E,4 |"
+      },
+      "underlay": "When I am _ old and gray,",
+      "additionalUnderlay": [
+        "The height of _ heaven ex- ceeds;",
+        "Wilt yet my _ soul re- store,",
+        "My wan- ing _ strength in- crease,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | c4 B2 | A4 c2 | d4 c2 | B4 |",
+        "alto": "E2 | E4 D2 | C4 _G2 | F4 E2 | E4 |",
+        "tenor": "G,2 | A,4 G,2 | A,4 A,2 | A,4 A,2 | G,4 |",
+        "bass": "E,2 | A,4 E,2 | F,4 E,2 | D,4 A,,2 | E,4 |"
+      },
+      "underlay": "That un- to those that fol- low me",
+      "additionalUnderlay": [
+        "O who is like to Thee, Who hast",
+        "And out of sor- row’s low- est depths",
+        "And for Thy faith- ful- ness, O God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (E2 F2) AB | c4 B2 | A4 |]",
+        "alto": "E2 | (E2 D2) EF | E4 D2 | C4 |]",
+        "tenor": "A,2 | A,4 A,2 | A,4 G,2 | A,4 |]",
+        "bass": "A,,2 | (C,2 D,2) C,D, | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "I may _ Thy _ might dis- play.",
+      "additionalUnderlay": [
+        "Per- formed _ such _ might- y deeds?",
+        "Wilt bring _ me _ forth once more.",
+        "My praise _ shall _ nev- er cease."
+      ]
+    }
+  ]
+}

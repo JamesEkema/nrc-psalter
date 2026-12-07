@@ -1,0 +1,80 @@
+{
+  "identifier": "178",
+  "title": "A Missionary Prayer",
+  "psalm": 67,
+  "tune": "Laban",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 108,
+  "printPage": 150,
+  "scanLeaf": 155,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, bless and pity us,\nShine on us with Thy face,\nThat all the earth Thy way may know\nAnd men may see Thy grace.",
+    "Thy praise, O gracious God,\nLet all the nations sing;\nLet all men worship Thee with joy\nAnd songs of gladness bring.",
+    "The nations Thou wilt judge\nAnd lead them in Thy ways;\nLet all men praise Thy Name, O God,\nLet all the people praise.",
+    "The earth her fruit shall yield,\nFor God, our God, will bless;\nWe shall be blest, and all the world\nHis glory shall confess."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "(E3 F) | G2 G2 G2 c2 | G4 |",
+        "alto": "(C3 D) | E2 E2 E2 E2 | E4 |",
+        "tenor": "C4 | C2 C2 C2 G,2 | C4 |",
+        "bass": "C,4 | C,2 C,2 C,2 C,2 | C,4 |"
+      },
+      "underlay": "1.~Lord, _ bless and pit- y us,",
+      "additionalUnderlay": [
+        "2.~Thy _ praise, O gra- cious God,",
+        "3.~The _ na- tions Thou wilt judge",
+        "4.~The _ earth her fruit shall yield,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | d2 c2 B2 A2 | G4 |",
+        "alto": "G4 | G2 E2 D2 D2 | D4 |",
+        "tenor": "C4 | G,2 G,2 G,2 C2 | B,4 |",
+        "bass": "C,4 | B,,2 C,2 D,2 D,2 | G,4 |"
+      },
+      "underlay": "Shine on us with Thy face,",
+      "additionalUnderlay": [
+        "Let all the na- tions sing;",
+        "And lead them in Thy ways;",
+        "For God, our God, will bless;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(E3 F) | G2 G2 G2 c2 | B4 c4 | d4 |",
+        "alto": "(C3 D) | E2 E2 E2 G2 | F4 E4 | G4 |",
+        "tenor": "C4 | C2 C2 C2 G,2 | G,4 (G,2 C2) | B,4 |",
+        "bass": "C,4 | C,2 C,2 C,2 E,2 | D,4 C,4 | G,4 |"
+      },
+      "underlay": "That _ all the earth Thy way may know",
+      "additionalUnderlay": [
+        "Let _ all men wor- ship Thee with joy",
+        "Let _ all men praise Thy Name, O God,",
+        "We _ shall be blest, and all the world"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | e2 c2 G2 B2 | c4 |]",
+        "alto": "G4 | G2 G2 E2 F2 | E4 |]",
+        "tenor": "B,4 | C2 C2 C2 G,2 | G,4 |]",
+        "bass": "G,4 | C2 E,2 G,2 G,2 | C,4 |]"
+      },
+      "underlay": "And men may see Thy grace.",
+      "additionalUnderlay": [
+        "And songs of glad- ness bring.",
+        "Let all the peo- ple praise.",
+        "His glo- ry shall con- fess."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "identifier": "184",
+  "title": "Suffering and Prayer",
+  "psalm": 69,
+  "tune": "Ella",
+  "composer": "Isaac B. Woodbury",
+  "meter": "6/4",
+  "key": "Eb",
+  "bpm": 130,
+  "printPage": 155,
+  "scanLeaf": 160,
+  "stanzasInScore": 5,
+  "verses": [
+    "Save me, O God, because the floods\nCome in upon my soul;\nI sink in depths where none can stand,\nDeep waters o’er me roll.",
+    "My constant calling wearies me,\nMy throat is parched and dried;\nMy eyes grow dim while for my God\nStill waiting I abide.",
+    "The foes who hate me unprovoked\nAre strong and still increase,\nThough to disarm their enmity\nMy right I yield for peace.",
+    "O God, my folly and my sin\nThy holy eye can see;\nYet save from shame, Lord God of Hosts,\nThy saints that wait on Thee.",
+    "Forbid, O God, our covenant God,\nThat those who seek Thy face\nShould see Thy servant put to shame\nAnd share in my disgrace,",
+    "It is for Thee I am reproached,\nFor Thee I suffer shame,\nUntil my brethren know me not,\nAnd hated is my name.",
+    "It is my zeal for Thy abode\nThat has consumed my life;\nReproached by those reproaching Thee,\nI suffer in the strife.",
+    "I wept, with fasting bowed my soul,\nYet that was made my shame;\nWhen I in sackcloth clothed myself,\nTheir byword I became.",
+    "The men who sit within the gate\nWith slander do me wrong,\nAnd they who linger at their cups\nMake me their jest and song."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "EF | G4 G2 G4 EG | B4 B2 B4 |",
+        "alto": "E2 | E4 E2 E4 E2 | G4 G2 G4 |",
+        "tenor": "G,2 | B,4 B,2 B,4 G,B, | E4 E2 E4 |",
+        "bass": "E,2 | E,4 E,2 E,4 E,2 | E,4 E,2 E,4 |"
+      },
+      "underlay": "1.~Save _ me, O God, be- _ cause the floods",
+      "additionalUnderlay": [
+        "2.~My _ con- stant call- ing _ wea- ries me,",
+        "3.~The _ foes who hate me _ un- pro- voked",
+        "4.~O _ God, my fol- ly _ and my sin",
+        "5.~For- _ bid, O God, our _ cov- enant God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "GB | e4 e2 d4 c2 | B6- B4 |",
+        "alto": "E G | G4 G2 F4 E2 | D6- D4 |",
+        "tenor": "B,2 | B,4 B,2 B,4 =A,2 | B,6- B,4 |",
+        "bass": "E,2 | E,4 E,2 F,4 F,2 | B,,6- B,,4 |"
+      },
+      "underlay": "Come _ in up- on my soul; _",
+      "additionalUnderlay": [
+        "My _ throat is parched and dried; _",
+        "Are _ strong and still in- crease, _",
+        "Thy _ ho- ly eye can see; _",
+        "That _ those who seek Thy face _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e4 B2 c4 B2 | e4 B2 c4 |",
+        "alto": "G2 | G4 G2 A4 G2 | G4 G2 A4 |",
+        "tenor": "E2 | B,4 B,2 E4 E2 | B,4 B,2 E4 |",
+        "bass": "E,2 | E,4 E,2 E,4 E,2 | E,4 E,2 E,4 |"
+      },
+      "underlay": "I sink in depths where none can stand,",
+      "additionalUnderlay": [
+        "My eyes grow dim while for my God",
+        "Though to dis- arm their en- mi- ty",
+        "Yet save from shame, Lord God of Hosts,",
+        "Should see Thy serv- ant put to shame"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (B2 c2) B2 (A2 G2) F2 | G6- G4 |]",
+        "alto": "G2 | (G2 A2) G2 (F2 E2) D2 | E6- E4 |]",
+        "tenor": "E2 | (B,2 E2) B,2 B,4 B,2 | B,6- B,4 |]",
+        "bass": "E,2 | E,4 G,2 B,4 B,,2 | E,6- E,4 |]"
+      },
+      "underlay": "Deep wa- _ ters o’er _ me roll. _",
+      "additionalUnderlay": [
+        "Still wait- _ ing I _ a- bide. _",
+        "My right _ I yield _ for peace. _",
+        "Thy saints _ that wait _ on Thee. _",
+        "And share _ in my _ dis- grace, _"
+      ]
+    }
+  ]
+}

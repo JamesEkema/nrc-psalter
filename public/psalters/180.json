@@ -1,0 +1,92 @@
+{
+  "identifier": "180",
+  "title": "Manifold Mercies",
+  "psalm": 68,
+  "tune": "Juniata",
+  "composer": "David D. Wood",
+  "meter": "3/4",
+  "key": "Db",
+  "bpm": 57,
+  "printPage": 152,
+  "scanLeaf": 157,
+  "stanzasInScore": 6,
+  "verses": [
+    "God saved His people from distress\nAnd led them through the wilderness;\nThen mountains trembled in their place,\nThe heavens were bowed before His face.",
+    "With copious showers Thou didst assuage\nThe thirsting of Thy heritage,\nThy congregation dwelt secure;\nThou, God, art gracious to the poor.",
+    "The Lord sent forth His mighty word,\nAnd shouts of victory were heard;\nThe women came, a mighty throng,\nTo join the glad triumphant song.",
+    "When God His chosen people led,\nThe kings and armies turned and fled;\nThe hosts of God victorious fought,\nAnd home their spoils and trophies brought.",
+    "God’s people rested, free from care,\nIn glorious peace and beauty fair;\nTheir mighty King did overthrow\nThe hostile kings like driven snow.",
+    "All mountains unto God belong,\nBut Zion’s holy mountains strong\nAbove them all the Lord loves well,\nAnd there He will forever dwell.",
+    "Great hosts to holy wars have trod,\nThe armies of the living God;\nAmong them He reveals His face,\nThe God of justice and of grace.",
+    "Thou hast ascended up on high\nAnd captive led captivity;\nThey come with gifts, who did rebel,\nThat with them God the Lord might dwell."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F F3/2 E1/2 | G2 F2 B3/2 A1/2 | A3 |",
+        "alto": "D D3/2 D1/2 | D2 D2 C3/2 C1/2 | D3 |",
+        "tenor": "A, A,3/2 G,1/2 | B,2 A,2 G,3/2 G,1/2 | A,3 |",
+        "bass": "D, D,3/2 D,1/2 | D,2 D,2 E,3/2 E,1/2 | F,3 |"
+      },
+      "underlay": "1.~God saved His peo- ple from dis- tress",
+      "additionalUnderlay": [
+        "2.~With co- pious show’rs Thou didst as- suage",
+        "3.~The Lord sent forth His might- y word,",
+        "4.~When God His cho- sen peo- ple led,",
+        "5.~God’s peo- ple rest- ed, free from care,",
+        "6.~All moun- tains un- to God be- long,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d c B | A3 F F3/2 E1/2 | E3 |",
+        "alto": "F E D | (E2 A,) D D3/2 D1/2 | C3 |",
+        "tenor": "A, =A, B, | (C2 D) A, =G,3/2 G,1/2 | A,3 |",
+        "bass": "F, G, G, | (G,2 F,) D, B,,E, | A,,3 |"
+      },
+      "underlay": "And led them thro’ the wil- der- ness;",
+      "additionalUnderlay": [
+        "The thirst- ing of Thy her- it- age,",
+        "And shouts of vic- to- ry were heard;",
+        "The kings and ar- mies turned and fled;",
+        "In glo- rious peace and beau- ty fair;",
+        "But Zi- on’s ho- ly moun- tains strong"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G G F | B3 A d c | f3 |",
+        "alto": "E E D | E3 F G G | F3 |",
+        "tenor": "A, A, A, | C3 D E A, | A,3 |",
+        "bass": "C, C, D, | G,3 F, E, A, | D,3 |"
+      },
+      "underlay": "Then moun- tains trem- bled in their place,",
+      "additionalUnderlay": [
+        "Thy con- gre- ga- tion dwelt se- cure;",
+        "The wom- en came, a might- y throng,",
+        "The hosts of God vic- to- rious fought,",
+        "Their might- y King did o- ver- throw",
+        "A- bove them all the Lord loves well,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e d B | A F F3 E | D3 |]",
+        "alto": "F F =E | F D C3 C | D3 |]",
+        "tenor": "=A, B, D | D A, A,3 G, | F,3 |]",
+        "bass": "F, B, =G, | A, A, A,,2 A,,2 | D,3 |]"
+      },
+      "underlay": "The heavens were bowed be- fore His face.",
+      "additionalUnderlay": [
+        "Thou, God, art gra- cious to the poor.",
+        "To join the glad tri- um- phant song.",
+        "And home their spoils and tro- phies bro’t.",
+        "The hos- tile kings like driv- en snow.",
+        "And there He will for- ev- er dwell."
+      ]
+    }
+  ]
+}

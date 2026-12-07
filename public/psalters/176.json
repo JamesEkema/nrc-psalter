@@ -1,0 +1,129 @@
+{
+  "identifier": "176",
+  "title": "A Revived Church and Missions",
+  "psalm": 67,
+  "tune": "Aurelia",
+  "composer": "Samuel S. Wesley",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 100,
+  "printPage": 149,
+  "scanLeaf": 154,
+  "stanzasInScore": 3,
+  "verses": [
+    "O God, to us show mercy\nAnd bless us in Thy grace;\nCause Thou to shine upon us\nThe brightness of Thy face;\nThat so Thy way most holy\nOn earth may soon be known,\nAnd unto every people\nThy saving grace be shown.",
+    "O God, let all men praise Thee,\nLet all the nations sing,\nIn every land let praises\nAnd songs of gladness ring;\nFor Thou shalt judge the people\nIn truth and righteousness,\nAnd through the earth the nations\nShall Thy just rule confess.",
+    "O God, let people praise Thee,\nLet all the nations sing,\nFor earth in rich abundance\nTo us her fruit shall bring.\nThe Lord our God shall bless us,\nOur God shall blessing send,\nAnd all the earth shall fear Him\nTo its remotest end."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 G2 A2 G2 | G4 F2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E4 D2 |",
+        "tenor": "B,2 | B,2 B,2 C2 B,2 | B,4 B,2 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | B,,4 A,,2 |"
+      },
+      "underlay": "1.~O God, to us show mer- cy",
+      "additionalUnderlay": [
+        "2.~O God, let all men praise Thee,",
+        "3.~O God, let peo- ple praise Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E2 c2 B2 A2 | G6 |",
+        "alto": "E2 | C2 E2 E2 D2 | E6 |",
+        "tenor": "B,2 | F,2 F,2 G,2 B,2 | B,6 |",
+        "bass": "G,,2 | A,,2 A,,2 B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "And bless us in Thy grace;",
+      "additionalUnderlay": [
+        "Let all the na- tions sing,",
+        "Let all the na- tions sing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 e2 e2 d2 | d4 c2 |",
+        "alto": "D2 | E2 E2 F2 F2 | F4 E2 |",
+        "tenor": "B,2 | B,2 B,2 =B,2 B,2 | =B,4 C2 |",
+        "bass": "F,2 | G,2 G,2 G,2 G,,2 | A,,4 A,,2 |"
+      },
+      "underlay": "Cause Thou to shine up- on us",
+      "additionalUnderlay": [
+        "In ev- ’ry land let prais- es",
+        "For earth in rich a- bun- dance"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 B2 G2 E2 | F6 |",
+        "alto": "G2 | G2 F2 E2 E2 | D6 |",
+        "tenor": "D2 | E2 B,2 B,2 =A,2 | B,6 |",
+        "bass": "B,,2 | C,2 D,2 E,2 C,2 | B,,6 |"
+      },
+      "underlay": "The bright- ness of Thy face;",
+      "additionalUnderlay": [
+        "And songs of glad- ness ring;",
+        "To us her fruit shall bring."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 A2 B2 c2 | c4 B2 |",
+        "alto": "D2 | E2 D2 E2 E2 | E4 E2 |",
+        "tenor": "B,2 | B,2 B,2 B,2 A,2 | A,4 B,2 |",
+        "bass": "B,,2 | E,2 F,2 G,2 A,2 | A,4 G,2 |"
+      },
+      "underlay": "That so Thy way most ho- ly",
+      "additionalUnderlay": [
+        "For Thou shalt judge the peo- ple",
+        "The Lord our God shall bless us,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e3 d c2 G2 | A6 |",
+        "alto": "G2 | G3 G G2 G2 | F6 |",
+        "tenor": "C2 | C3 =B, C2 C2 | C6 |",
+        "bass": "C,2 | G,3 F, E,2 =E,2 | F,6 |"
+      },
+      "underlay": "On earth may soon be known,",
+      "additionalUnderlay": [
+        "In truth and right- eous- ness,",
+        "Our God shall bless- ing send,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 G2 A2 G2 | G4 F2 |",
+        "alto": "F2 | E2 E2 E2 E2 | C4 C2 |",
+        "tenor": "B,2 | B,2 B,2 C2 B,2 | B,4 A,2 |",
+        "bass": "D,2 | E,2 E,2 E,2 E,2 | A,,4 A,,2 |"
+      },
+      "underlay": "And un- to ev- ’ry peo- ple",
+      "additionalUnderlay": [
+        "And through the earth the na- tions",
+        "And all the earth shall fear Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E2 F2 E2 D2 | E6 |]",
+        "alto": "C2 | C2 C2 B,2 B,2 | B,6 |]",
+        "tenor": "A,2 | A,2 A,2 F,2 A,2 | G,6 |]",
+        "bass": "A,,2 | F,,2 F,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "Thy sav- ing grace be shown.",
+      "additionalUnderlay": [
+        "Shall Thy just rule con- fess.",
+        "To its re- mot- est end."
+      ]
+    }
+  ]
+}
