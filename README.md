@@ -1,14 +1,16 @@
 # NRC Psalter demo
 
+[Open the live NRC Psalter demo](https://jamesekema.github.io/nrc-psalter/)
+
 An installable Angular 21 practice app with Psalters 1–150 from the 1912 print, including the second tunes for Nos. 2, 17, 23, 33, 46, 91, 116, 135, and 140. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony once per verse, or drag the playhead within the current verse. Change the tempo or choose any key from the transposition menu. Choose from organs, pianos, and strings, and adjust the amount of reverb while the music plays.
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, Psalm index, and favorites. Lyric results show a highlighted excerpt and its stanza number. Use the star beside the Psalter number to save a favorite in this browser. **Sound** contains the playback settings. The reverb slider blends in a generated church response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
 ## Development and release branches
 
-`release` is the source branch for published builds. Commit directly to it through v1. A demo publish can build directly from a `release` commit using `npm run build -- --base-href /nrc-psalter/` and publish the contents of `dist/browser` to `gh-pages`.
+`release` is the source branch for published builds. Commit directly to it through v1. To publish, build from `release` with `npm run build -- --base-href /nrc-psalter/` and publish the contents of `dist/browser` to `gh-pages`. GitHub Pages serves that build at the live demo URL above.
 
-After v1, start feature branches from `dev`, merge tested changes into `dev`, and merge `dev` into `release` when ready to publish. Build a feature branch or `dev` on demand using the commands below. GitHub Pages serves `gh-pages`, so pushing a source branch by itself leaves the published demo on its current build.
+After v1, merge `release` into `main` to bring in all changes made before launch. Start feature branches from `main`, merge tested changes back into `main`, and merge `main` into `release` when ready to publish. `main` is the default branch on GitHub. Build `main` or a feature branch on demand using the commands below. These builds can run locally or in a Codex Cloud preview.
 
 ## Run in Codex Cloud or on your computer
 
@@ -74,4 +76,4 @@ The catalog has measured defaults for 150 settings. Nos. 2b, 17, 23b, 33, 46, 91
 - The Kawai grand uses the Player microphone and velocity layer 2 from the CC0 Versilian Community Sample Library. The nearest source notes were mapped to the Steinway pack’s whole-tone slots, mixed to mono at 32 kHz, trimmed to 6.4 seconds, and level-matched for the app. The pack reduces background hiss using a noise profile estimated from each note’s decay. Run `python scripts/build_kawai_grand.py path/to/Sustains` from the repository root with NumPy, SciPy, and FFmpeg to regenerate it. [Kawai source recordings](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Chordophones/Zithers/Grand%20Piano%2C%20Kawai/Sustains)
 - The Synthesized Steinway fits the frequencies and changing amplitudes and phases of partials in those CC0 notes. It reconstructs the attack and decay from the fitted coefficients. Run `python scripts/build_steinway_model.py` from the repository root with NumPy, SciPy, and FFmpeg to regenerate the model from the grand piano FLAC.
 - The Full and Quiet pipe organ models fit 17 manual notes per registration from the CC0 Versilian Community Sample Library, recorded by Simon Dalzell of Ivy Audio. The models reconstruct the attack and sustained tone from fitted partials. To regenerate them with NumPy, SciPy, and FFmpeg, pass the library's `Pipe Organ` directory to `python scripts/build_pipe_organs.py` from the repository root. [Pinned source recordings and credits](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/Aerophones/Edge-blown%20Aerophones/Pipe%20Organ) · [Versilian’s CC0 library terms](https://versilian-studios.com/vcsl/)
-- The `gh-pages` branch serves the [Psalters 1–150 demo](https://jamesekema.github.io/nrc-psalter/). Confirm reuse of the Fort Macleod transcriptions and Canadian rights before a wider release. Recordings, later settings, NRC additions, and back matter have separate permissions to verify.
+- Confirm reuse of the Fort Macleod transcriptions and Canadian rights before a wider release. Recordings, later settings, NRC additions, and back matter have separate permissions to verify.
