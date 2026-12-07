@@ -1,0 +1,120 @@
+{
+  "identifier": "239",
+  "title": "The Church of Christ",
+  "psalm": 87,
+  "tune": "Guernsey",
+  "composer": "William O. Perkins",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 94,
+  "printPage": 205,
+  "scanLeaf": 210,
+  "stanzasInScore": 2,
+  "verses": [
+    "Zion, on the holy hills,\nGod, thy Maker, loves thee well;\nAll thy courts His presence fills,\nHe delights in thee to dwell.\nWondrous shall thy glory be,\nCity blest of God, the Lord;\nNations shall be born in thee,\nUnto life from death restored.",
+    "When the Lord the names shall write\nOf thy sons, a countless throng,\nGod Most High will thee requite,\nHe Himself will make thee strong.\nThen in song and joyful mirth\nShall Thy ransomed sons agree,\nSinging forth throughout the earth,\n\"All my fountains are in thee.\""
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c3/2 B1/2 | A2 A2 BA GF | E6 |",
+        "alto": "E3/2 D1/2 | C2 E2 F2 ED | C6 |",
+        "tenor": "A,3/2 A,1/2 | A,2 C2 D2 A,2 | A,6 |",
+        "bass": "A,,3/2 A,,1/2 | A,,2 A,,2 D,2 D,2 | A,,6 |"
+      },
+      "underlay": "1.~Zi- on, on the ho- _ ly _ hills,",
+      "additionalUnderlay": [
+        "2.~When the Lord the names _ shall _ write"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3/2 A1/2 | B2 B2 B2 AB | c6 |",
+        "alto": "D3/2 C1/2 | E2 E2 E2 E2 | E6 |",
+        "tenor": "E,3/2 A,1/2 | G,2 G,2 G,2 A,G, | A,6 |",
+        "bass": "B,,3/2 A,,1/2 | E,2 E,2 E,2 C, E, | A,6 |"
+      },
+      "underlay": "God, thy Mak- er, loves thee _ well;",
+      "additionalUnderlay": [
+        "Of thy sons, a count- less _ throng,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 B1/2 | A2 A2 BA GF | E6 |",
+        "alto": "E3/2 D1/2 | C2 E2 F2 ED | C6 |",
+        "tenor": "A,3/2 A,1/2 | A,2 C2 D2 A,2 | A,6 |",
+        "bass": "A,,3/2 A,,1/2 | A,,2 A,,2 D,2 D,2 | A,,6 |"
+      },
+      "underlay": "All thy courts His pres- _ ence _ fills,",
+      "additionalUnderlay": [
+        "God Most High will thee _ re- _ quite,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c2 A2 B3 c | A6 |",
+        "alto": "E3/2 F1/2 | E2 C2 D3 E | C6 |",
+        "tenor": "A,3/2 A,1/2 | A,2 A,2 G,3 G, | A,6 |",
+        "bass": "C,3/2 D,1/2 | E,2 E,2 E,3 E, | A,,6 |"
+      },
+      "underlay": "He de- lights in thee to dwell.",
+      "additionalUnderlay": [
+        "He Him- self will make thee strong."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 d1/2 | e2 e2 e2 cd | e6 |",
+        "alto": "E3/2 E1/2 | A2 A2 A2 A2 | A6 |",
+        "tenor": "A,3/2 B,1/2 | C2 C2 C2 A,B, | C6 |",
+        "bass": "A,3/2 A,1/2 | A,2 A,2 A,2 A,2 | A,6 |"
+      },
+      "underlay": "Won- drous shall thy glo- ry _ be,",
+      "additionalUnderlay": [
+        "Then in song and joy- ful _ mirth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 B1/2 | A2 A2 A2 Bc | B6 |",
+        "alto": "A3/2 G1/2 | F2 F2 =D2 D2 | E6 |",
+        "tenor": "E3/2 D1/2 | C2 C2 B,2 A,2 | G,6 |",
+        "bass": "E,3/2 E,1/2 | F,2 F,2 B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "Cit- y blest of God, the _ Lord;",
+      "additionalUnderlay": [
+        "Shall Thy ran- somed sons a- _ gree,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 B1/2 | A2 A2 AB AG | F6 |",
+        "alto": "E3/2 D1/2 | C2 C2 E2 E2 | D6 |",
+        "tenor": "G,3/2 G,1/2 | A,2 A,2 A,2 A,2 | A,6 |",
+        "bass": "E,3/2 E,1/2 | A,,2 A,,2 C,2 C,2 | D,6 |"
+      },
+      "underlay": "Na- tions shall be born _ in _ thee,",
+      "additionalUnderlay": [
+        "Sing- ing forth through- out _ the _ earth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c2 A2 B3 c | A6 |]",
+        "alto": "F3/2 F1/2 | E2 E2 E3 E | E6 |]",
+        "tenor": "A,3/2 A,1/2 | A,2 C2 D3 E | C6 |]",
+        "bass": "D,3/2 D,1/2 | E,2 E,2 E,3 E, | A,,6 |]"
+      },
+      "underlay": "Un- to life from death re- stored.",
+      "additionalUnderlay": [
+        "\"All my foun- tains are in thee.\""
+      ]
+    }
+  ]
+}

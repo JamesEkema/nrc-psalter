@@ -1,0 +1,90 @@
+{
+  "identifier": "212",
+  "title": "Hallowed Memories",
+  "psalm": 77,
+  "tune": "Saxony",
+  "composer": "William J. Kirkpatrick",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 100,
+  "printPage": 178,
+  "scanLeaf": 183,
+  "stanzasInScore": 6,
+  "verses": [
+    "I thought upon the days of old,\nThe years departed long,\nI held communion with my heart,\nBy night recalled my song.",
+    "My heart inquired with anxious care,\nWill God forever spurn?\nShall we no more His favor see?\nWill mercy never return?",
+    "Forever shall His promise fail?\nHas God forgotten grace?\nHas He withdrawn His tender love,\nIn anger hid His face?",
+    "These doubts are my infirmity,\nMy thoughts at once reply:\nI call back years of God’s right hand,\nThe years of God Most High.",
+    "I will commemorate, O Lord,\nThy wondrous deeds of old,\nAnd meditate upon Thy works\nOf power and grace untold.",
+    "O God, most holy is Thy way,\nMost perfect, good, and right;\nThou art the only living God,\nThe God of wondrous might."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | (E2 A2) B2 | c4 c2 | (d2 A2) B2 | c4 |",
+        "alto": "C2 | (C2 E2) E2 | E4 _G2 | F4 _F2 | E4 |",
+        "tenor": "A,2 | A,4 G,2 | A,4 A,2 | A,4 A,2 | A,4 |",
+        "bass": "A,,2 | (A,,2 C,2) E,2 | A,4 A,2 | D,4 D,2 | A,,4 |"
+      },
+      "underlay": "1.~I thought _ up- on the days _ of old,",
+      "additionalUnderlay": [
+        "2.~My heart _ in- quired with anx- _ ious care,",
+        "3.~For- ev- _ er shall His prom- _ ise fail?",
+        "4.~These doubts _ are my in- firm- _ i- ty,",
+        "5.~I will _ com- mem- o- rate, _ O Lord,",
+        "6.~O God, _ most ho- ly is _ Thy way,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (c2 B2) F2 | G4 A2 | B4 |",
+        "alto": "E2 | =D4 D2 | E4 =D2 | D4 |",
+        "tenor": "A,2 | F,4 B,2 | B,4 B,2 | B,4 |",
+        "bass": "A,,2 | B,,4 B,,2 | E,4 F,2 | G,4 |"
+      },
+      "underlay": "The years _ de- part- ed long,",
+      "additionalUnderlay": [
+        "Will God _ for- ev- er spurn?",
+        "Has God _ for- got- ten grace?",
+        "My thoughts _ at once re- ply:",
+        "Thy won- _ drous deeds of old,",
+        "Most per- _ fect, good, and right;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (E2 A2) B2 | c4 e2 | (e2 d2) A2 | c4 |",
+        "alto": "D2 | (C2 E2) E2 | E4 _G2 | F4 F2 | E4 |",
+        "tenor": "G,2 | A,4 G,2 | A,4 A,2 | A,4 A,2 | A,4 |",
+        "bass": "E,2 | (A,,2 C,2) E,2 | A,4 C,2 | D,4 D,2 | A,,4 |"
+      },
+      "underlay": "I held _ com- mun- ion with _ my heart,",
+      "additionalUnderlay": [
+        "Shall we _ no more His fa- _ vor see?",
+        "Has He _ with- drawn His ten- _ der love,",
+        "I call _ back years of God’s _ right hand,",
+        "And med- _ i- tate up- on _ Thy works",
+        "Thou art _ the on- ly liv- _ ing God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (c2 B2) F2 | (G2 c2) B2 | A4 |]",
+        "alto": "E2 | =D4 D2 | (D2 E2) D2 | C4 |]",
+        "tenor": "A,2 | A,4 A,2 | (B,2 A,2) G,2 | A,4 |]",
+        "bass": "A,,2 | B,,4 B,,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "By night _ re- called _ my song.",
+      "additionalUnderlay": [
+        "Will mer- _ cy never _ re- turn?",
+        "In an- _ ger hid _ His face?",
+        "The years _ of God _ Most High.",
+        "Of power _ and grace _ un- told.",
+        "The God _ of won- _ drous might."
+      ]
+    }
+  ]
+}

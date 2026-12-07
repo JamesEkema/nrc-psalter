@@ -1,0 +1,85 @@
+{
+  "identifier": "206",
+  "title": "The Righteous Judgment of God",
+  "psalm": 75,
+  "tune": "Boston",
+  "composer": "Uzziah C. Burnap",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 111,
+  "printPage": 174,
+  "scanLeaf": 179,
+  "stanzasInScore": 5,
+  "verses": [
+    "To Thee, O God, we render thanks,\nTo Thee give thanks sincere,\nBecause Thy wondrous works declare\nThat Thou art ever near.",
+    "Thy righteous judgment, Thou hast said,\nShall in due time appear,\nAnd Thou Who didst establish it\nWilt fill the earth with fear.",
+    "Thou teachest meekness to the proud,\nAnd makest sinners know\nThat none is judge but God alone,\nTo honor or bring low.",
+    "Jehovah holds a cup of wrath,\nAnd holds it not in vain,\nFor all the wicked of the earth\nIts bitter dregs shall drain.",
+    "The God of Israel I will praise\nAnd all His glory show;\nThe righteous He will high exalt\nAnd bring the wicked low."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 c2 =B2 | c4 A2 | C4 F2 | E4 |",
+        "alto": "E2 E2 =D2 | E4 C2 | A,4 =B,2 | C4 |",
+        "tenor": "E,2 E,2 F,2 | E,4 E,2 | E,4 =D,2 | E,4 |",
+        "bass": "A,,2 A,,2 A,,2 | A,,4 A,,2 | A,,4 A,,2 | A,,4 |"
+      },
+      "underlay": "1.~To Thee, O God, we ren- der thanks,",
+      "additionalUnderlay": [
+        "2.~Thy right- eous judg- ment, Thou hast said,",
+        "3.~Thou teach- est meek- ness to the proud,",
+        "4.~Je- ho- vah holds a cup of wrath,",
+        "5.~The God of Is- rael I will praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F4 A2 | c4 BA | B6 |",
+        "alto": "E2 | D4 E2 | =D4 D2 | E6 |",
+        "tenor": "A,2 | A,4 A,2 | A,4 A,2 | G,6 |",
+        "bass": "C,2 | D,4 C,2 | B,,4 F,2 | E,6 |"
+      },
+      "underlay": "To Thee give thanks sin- _ cere,",
+      "additionalUnderlay": [
+        "Shall in due time ap- _ pear,",
+        "And mak- est sin- ners _ know",
+        "And holds it not in _ vain,",
+        "And all His glo- ry _ show;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 A2 | E4 c2 | e4 e2 | d4 |",
+        "alto": "E2 E2 C2 | C4 E2 | _G4 G2 | F4 |",
+        "tenor": "A,2 A,2 E,2 | A,4 A,2 | A,4 =A,2 | B,4 |",
+        "bass": "A,,2 A,,2 A,,2 | A,,4 A,,2 | C,4 C,2 | D,4 |"
+      },
+      "underlay": "Be- cause Thy won- drous works de- clare",
+      "additionalUnderlay": [
+        "And Thou Who didst es- tab- lish it",
+        "That none is judge but God a- lone,",
+        "For all the wick- ed of the earth",
+        "The right- eous He will high ex- alt"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (A2 G2) A2 | c4 B2 | A6 |]",
+        "alto": "F2 | E4 E2 | (E2 A2) G2 | E6 |]",
+        "tenor": "D2 | (C2 B,2) C2 | E4 D2 | C6 |]",
+        "bass": "D,2 | E,4 E,2 | E,4 E,2 | A,6 |]"
+      },
+      "underlay": "That Thou _ art ev- er near.",
+      "additionalUnderlay": [
+        "Wilt fill _ the earth with fear.",
+        "To hon- _ or or bring low.",
+        "Its bit- _ ter dregs shall drain.",
+        "And bring _ the wick- ed low."
+      ]
+    }
+  ]
+}

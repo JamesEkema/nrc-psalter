@@ -1,0 +1,101 @@
+{
+  "identifier": "213",
+  "title": "Lessons from the Past",
+  "psalm": 78,
+  "tune": "Chios",
+  "composer": "Charles H. Gabriel",
+  "meter": "2/2",
+  "key": "G",
+  "bpm": 119,
+  "printPage": 180,
+  "scanLeaf": 185,
+  "stanzasInScore": 6,
+  "verses": [
+    "My people, give ear, attend to my word,\nIn parables new deep truths shall be heard;\nThe wonderful story our fathers made known\nTo children succeeding by us must be shown.",
+    "Instructing our sons we gladly record\nThe praises, the works, the might of the Lord,\nFor He hath commanded that what He hath done\nBe passed in tradition from father to son.",
+    "Let children thus learn from history’s light\nTo hope in our God and walk in His sight,\nThe God of their fathers to fear and obey,\nAnd ne’er, like their fathers, to turn from His way.",
+    "The story be told, to warn and restrain,\nOf hearts that were hard, rebellious, and vain,\nOf soldiers who faltered when battle was near,\nWho kept not God’s covenant nor walked in His fear.",
+    "God’s wonderful works to them He had shown,\nHis marvelous deeds their fathers had known;\nHe made for their pathway the waters divide,\nHis glorious pillar of cloud was their guide.",
+    "He gave them to drink, relieving their thirst,\nAnd forth from the rock caused water to burst;\nYet faithless they tempted their God, and they said,\nCan He Who gave water supply us with bread?",
+    "Jehovah was wroth because they forgot\nTo hope in their God, and trusted Him not;\nYet gracious, He opened the doors of the sky\nAnd rained down the manna in richest supply.",
+    "With bread from on high their need He supplied,\nAnd more did He do when thankless they sighed;\nThe strong winds commanding from south and from east,\nHe sent them abundance of quail for their feast.",
+    "Though well they were filled, their folly they chose,\nTill God in His wrath o’erwhelmed them with woes;\nHe slew of their strongest and smote their young men,\nBut still unbelieving they sinned even then.",
+    "Because of their sin He smote with His rod,\nAnd then they returned and sought for their God;\nTheir Rock and Redeemer was God the Most High,\nYet false were their praises, their promise a lie.",
+    "Not right with their God in heart and in will,\nThey faithlessly broke His covenant still;\nBut He, in compassion, reluctant to slay,\nForgave them and oft turned His anger away.",
+    "His pity was great, though often they sinned,\nFor they were but flesh, a swift passing wind;\nYet though His compassion and grace they beheld,\nThey tempted and grieved Him and often rebelled.",
+    "They limited God, the Most Holy One,\nAnd hindered the work His grace had begun;\nThe hand that was mighty to save they forgot,\nThe day of redemption remembering not.",
+    "Ungrateful and blind, no longer they thought\nOf wonders and signs and mighty deeds wrought,\nOf how all the rivers of Egypt ran red,\nAnd plagues in God’s anger were heaped on their head.",
+    "They thought not of how, their freedom to gain,\nIn Egypt’s abodes the first-born were slain,\nAnd how all God’s people were led forth like sheep,\nThe flock He delighted in safety to keep."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | G4 G2 G2 | G6 B2 | d4 d2 d2 | d6 |",
+        "alto": "D2 | D4 D2 D2 | D6 G2 | G4 F2 A2 | G6 |",
+        "tenor": "D,2 | B,4 B,2 B,2 | B,6 D2 | B,4 A,2 C2 | B,6 |",
+        "bass": "D,2 | G,,4 B,,2 D,2 | G,6 G,2 | G,4 D,2 D,2 | G,6 |"
+      },
+      "underlay": "1.~My peo- ple, give ear, at- tend to my word,",
+      "additionalUnderlay": [
+        "2.~In- struct- ing our sons we glad- ly re- cord",
+        "3.~Let chil- dren thus learn from his- to- ry’s light",
+        "4.~The sto- ry be told, to warn and re- strain,",
+        "5.~God’s won- der- ful works to them He had shown,",
+        "6.~He gave them to drink, re- liev- ing their thirst,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c4 A2 d2 | B4 G4 | E4 A2 A2 | D6 |",
+        "alto": "^E2 | F4 A2 F2 | G4 D4 | (C2 D2) ^C2 C2 | D6 |",
+        "tenor": "D2 | D4 D2 D2 | D4 G,4 | (G,2 ^G,2) =G,2 G,2 | F,6 |",
+        "bass": "^G,2 | A,4 F,2 D,2 | G,4 B,,4 | (C,2 B,,2) A,,2 A,,2 | D,6 |"
+      },
+      "underlay": "In par- a- bles new deep truths shall be heard;",
+      "additionalUnderlay": [
+        "The prais- es, the works, the might of the Lord,",
+        "To hope in our God and walk in His sight,",
+        "Of hearts that were hard, re- bel- lious, and vain,",
+        "His mar- vel- ous deeds their fa- thers had known;",
+        "And forth from the rock caused wa- ter to burst;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | A4 A2 B2 | G4 G2 G2 | G4 G2 A2 | F4 |",
+        "alto": "D2 | (D2 E2) ^D2 F2 | E4 E2 E2 | (E2 D2) ^C2 C2 | D4 |",
+        "tenor": "F,2 | (F,2 E,2) F,2 B,2 | B,4 B,2 _B,2 | A,4 A,2 A,2 | A,4 |",
+        "bass": "D,2 | (D,2 C,2) B,,2 ^D,2 | E,4 E,2 D,2 | (^C,2 B,,2) A,,2 A,,2 | D,4 |"
+      },
+      "underlay": "The won- der- ful sto- ry our fa- thers made known",
+      "additionalUnderlay": [
+        "For He hath com- mand- ed that what He hath done",
+        "The God of their fa- thers to fear and o- bey,",
+        "Of sol- diers who fal- tered when bat- tle was near,",
+        "He made for their path- way the wa- ters di- vide,",
+        "Yet faith- less they tempt- ed their God, and they said,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D4 | G4 A2 A2 | B4 d2 c2 | B4 A2 A2 | G6 |]",
+        "alto": "D4 | D4 D2 D2 | D4 D2 E2 | D4 D2 D2 | D6 |]",
+        "tenor": "F,4 | G,4 F,2 F,2 | G,4 G,2 G,2 | G,4 C2 C2 | B,6 |]",
+        "bass": "C,4 | B,,4 D,2 D,2 | G,4 B,,2 C,2 | D,4 D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "To chil- dren suc- ceed- ing by us must be shown.",
+      "additionalUnderlay": [
+        "Be passed in tra- di- tion from fa- ther to son.",
+        "And ne’er, like their fa- thers, to turn from His way.",
+        "Who kept not God’s cov- enant nor walked in His fear.",
+        "His glo- ri- ous pil- lar of cloud was their guide.",
+        "Can He Who gave wa- ter sup- ply us with bread?"
+      ]
+    }
+  ]
+}

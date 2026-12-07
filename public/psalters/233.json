@@ -1,0 +1,97 @@
+{
+  "identifier": "233",
+  "title": "Confident Pleading",
+  "psalm": 86,
+  "tune": "Rolland",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "G",
+  "bpm": 113,
+  "printPage": 200,
+  "scanLeaf": 205,
+  "stanzasInScore": 4,
+  "verses": [
+    "Bow down Thy ear, O Lord, and hear,\nFor I am poor and great my need;\nPreserve my soul, for Thee I fear;\nO God, Thy trusting servant heed.\nO God, Thy trusting servant heed.",
+    "O Lord, be merciful to me\nFor all the day to Thee I cry;\nRejoice Thy servant, for to Thee\nI lift my soul, O Lord Most High.\nI lift my soul, O Lord Most High.",
+    "For Thou, O Lord, art good and kind,\nAnd ready to forgive Thou art;\nAbundant mercy they shall find\nWho call on Thee with all their heart.\nWho call on Thee with all their heart.",
+    "O Lord, incline Thy ear to me,\nMy voice of supplication heed;\nIn trouble I will cry to Thee,\nFor Thou wilt answer when I plead.\nFor Thou wilt answer when I plead.",
+    "There is no God but Thee alone,\nNor works like Thine, O Lord Most High;\nAll nations shall surround Thy throne\nAnd their Creator glorify.\nAnd their Creator glorify.",
+    "In all Thy deeds how great Thou art!\nThou one true God, Thy way make clear;\nTeach me with undivided heart\nTo trust Thy truth, Thy Name to fear.\nTo trust Thy truth, Thy Name to fear."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 | G2 G2 G4 A4 | B2 G2 E4 |",
+        "alto": "D4 | D2 D2 E4 F4 | G2 D2 C4 |",
+        "tenor": "B,4 | B,2 B,2 B,4 D4 | D2 G,2 G,4 |",
+        "bass": "G,4 | G,2 G,2 E,4 D,4 | G,2 B,,2 C,4 |"
+      },
+      "underlay": "1.~Bow down Thy ear, O Lord, and hear,",
+      "additionalUnderlay": [
+        "2.~O Lord, be mer- ci- ful to me",
+        "3.~For Thou, O Lord, art good and kind,",
+        "4.~O Lord, in- cline Thy ear to me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | D2 D2 G2 A2 B2 G2 | A8 |",
+        "alto": "C4 | D2 B,2 D2 D2 D2 ^C2 | D8 |",
+        "tenor": "G,4 | G,2 G,2 G,2 F,2 G,2 A,2 | F,8 |",
+        "bass": "C,4 | B,,2 G,,2 B,,2 D,2 G,2 E,2 | D,8 |"
+      },
+      "underlay": "For I am poor and great my need;",
+      "additionalUnderlay": [
+        "For all the day to Thee I cry;",
+        "And read- y to for- give Thou art;",
+        "My voice of sup- pli- ca- tion heed;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | d2 d2 d4 c4 | B2 B2 B4 |",
+        "alto": "F4 | G2 F2 G4 F4 | G2 A2 G4 |",
+        "tenor": "A,4 | B,2 C2 D4 D4 | D2 ^D2 E4 |",
+        "bass": "D,4 | G,2 A,2 B,4 A,4 | G,2 F,2 E,4 |"
+      },
+      "underlay": "Pre- serve my soul, for Thee I fear;",
+      "additionalUnderlay": [
+        "Re- joice Thy serv- ant, for to Thee",
+        "A- bun- dant mer- cy they shall find",
+        "In troub- le I will cry to Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(B3 A) | G2 G2 G2 G2 A2 A2 | B8 |",
+        "alto": "F4 | E2 E2 D2 D2 D2 D2 | D8 |",
+        "tenor": "^D4 | E2 C2 B,2 G,2 F,2 F,2 | G,8 |",
+        "bass": "B,,4 | C,2 C,2 G,,2 B,,2 D,2 D,2 | G,8 |"
+      },
+      "underlay": "O _ God, Thy trust- ing serv- ant heed.",
+      "additionalUnderlay": [
+        "I _ lift my soul, O Lord Most High.",
+        "Who _ call on Thee with all their heart.",
+        "For _ Thou wilt an- swer when I plead."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | AG FE D4 G4 | B2 A2 G4 |]",
+        "alto": "D4 | E2 C2 D4 D4 | D2 D2 D4 |]",
+        "tenor": "G,4 | G,2 G,2 G,4 B,4 | D2 C2 B,4 |]",
+        "bass": "B,,4 | C,2 C,2 B,,4 G,,4 | D,2 D,2 G,,4 |]"
+      },
+      "underlay": "O God, _ Thy _ trust- ing serv- ant heed.",
+      "additionalUnderlay": [
+        "I lift _ my _ soul, O Lord Most High.",
+        "Who call _ on _ Thee with all their heart.",
+        "For Thou _ wilt _ an- swer when I plead."
+      ]
+    }
+  ]
+}

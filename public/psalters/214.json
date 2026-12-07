@@ -1,0 +1,88 @@
+{
+  "identifier": "214",
+  "title": "Reminders from Israel’s History",
+  "psalm": 78,
+  "tune": "Stella",
+  "composer": "Crown of Jesus Music",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 102,
+  "printPage": 182,
+  "scanLeaf": 187,
+  "stanzasInScore": 5,
+  "verses": [
+    "My people give ear, attend to my word,\nIn parables new deep truths shall be heard;\nThe wonderful story our fathers made known\nTo children succeeding by us must be shown.",
+    "Unharmed through the sea, where perished their foe,\nHe caused them with ease and safety to go;\nHis holy land gaining, in peace they were brought\nTo dwell in the mountain the Lord’s hand had bought.",
+    "He gave them the land, a heritage fair;\nThe nations that dwelt in wickedness there\nHe drove out before them with great overthrow,\nAnd gave to His people the tents of the foe.",
+    "Again they rebelled and tempted the Lord,\nUnfaithful they turned to idols abhorred,\nAnd God in His anger withdrew from them then,\nNo longer delighting to dwell among men.",
+    "He gave them to death in battle, although\nHis glory and strength were scorned by the foe;\nTheir young men were fallen, their maidens unwed,\nTheir priests slain in battle, none wept for the dead.",
+    "Then mercy awoke, the Lord in His might\nReturned, and the foes were scattered in flight;\nAgain to His people His favor He showed,\nAnd chose in Mount Zion to fix His abode.",
+    "His servant He called, a shepherd of sheep,\nFrom tending His flock, the people to keep;\nSo David, their shepherd, with wisdom and might\nProtected and fed them and led them aright."
+  ],
+  "printSystemBreaks": [
+    7,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B2 G2 A2 | (B2 c2) d2 | e2 d2 c2 | B4 |",
+        "alto": "E2 | E2 E2 F2 | E4 E2 | E2 E2 E2 | E4 |",
+        "tenor": "G,2 | G,2 B,2 A,2 | (G,2 A,2) B,2 | C2 B,2 A,2 | G,4 |",
+        "bass": "E,2 | E,2 E,2 E,2 | E,4 E,2 | E,2 E,2 E,2 | E,4 |"
+      },
+      "underlay": "1.~My peo- ple give ear, _ at- tend to my word,",
+      "additionalUnderlay": [
+        "2.~Un- harmed thro’ the sea, _ where per- ished their foe,",
+        "3.~He gave them the land, _ a her- it- age fair;",
+        "4.~A- gain they re- belled _ and tempt- ed the Lord,",
+        "5.~He gave them to death _ in bat- tle, al- though"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 A2 G2 | (F2 G2) A2 | G2 B2 G2 | F4 |",
+        "alto": "G2 | G2 F2 E2 | (D2 E2) D2 | E2 E2 E2 | D4 |",
+        "tenor": "G,2 | G,2 A,2 B,2 | B,2- B,2 B,2 | B,2 B,2 B,2 | B,4 |",
+        "bass": "E,2 | E,2 F,2 G,2 | (A,2 G,2) F,2 | E,2 G,2 E,2 | B,,4 |"
+      },
+      "underlay": "In par- a- bles new _ deep truths shall be heard;",
+      "additionalUnderlay": [
+        "He caused them with ease _ and safe- ty to go;",
+        "The na- tions that dwelt _ in wick- ed- ness there",
+        "Un- faith- ful they turned _ to i- dols ab- horred,",
+        "His glo- ry and strength _ were scorned by the foe;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 G2 A2 | B2 c2 d2 | e2 d2 c2 | B4 |",
+        "alto": "F2 | E2 E2 F2 | E2 E2 F2 | E2 F2 E2 | D4 |",
+        "tenor": "A,2 | G,2 B,2 A,2 | G,2 G,2 B,2 | B,2 B,2 =A,2 | B,4 |",
+        "bass": "D,2 | E,2 E,2 E,2 | E,2 E,2 D,2 | C,2 F,2 F,,2 | B,,4 |"
+      },
+      "underlay": "The won- der- ful sto- ry our fa- thers made known",
+      "additionalUnderlay": [
+        "His ho- ly land gain- ing, in peace they were brought",
+        "He drove out be- fore them with great o- ver- throw,",
+        "And God in His an- ger with- drew from them then,",
+        "Their young men were fall- en, their maid- ens un- wed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 A2 G2 | F2 G2 A2 | G2 A2 F2 | E4 |]",
+        "alto": "F2 | G2 F2 E2 | E2 E2 E2 | E2 E2 D2 | E4 |]",
+        "tenor": "A,2 | G,2 A,2 B,2 | C2 B,2 A,2 | B,2 C2 A,2 | G,4 |]",
+        "bass": "D,2 | E,2 F,2 G,2 | A,2 G,2 F,2 | B,,2 B,,2 B,,2 | E,4 |]"
+      },
+      "underlay": "To chil- dren suc- ceed- ing by us must be shown.",
+      "additionalUnderlay": [
+        "To dwell in the moun- tain the Lord’s hand had bought.",
+        "And gave to His peo- ple the tents of the foe.",
+        "No lon- ger de- light- ing to dwell a- mong men.",
+        "Their priests slain in bat- tle, none wept for the dead."
+      ]
+    }
+  ]
+}

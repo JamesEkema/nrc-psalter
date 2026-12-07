@@ -1,0 +1,90 @@
+{
+  "identifier": "222",
+  "title": "A Summons to Joyful Worship",
+  "psalm": 81,
+  "tune": "Stockwell",
+  "composer": "Darius E. Jones",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 68,
+  "printPage": 190,
+  "scanLeaf": 195,
+  "stanzasInScore": 5,
+  "verses": [
+    "Now to God, our Strength and Saviour,\nRender praise and loudly sing;\nIn our fathers’ God rejoicing,\nAll your noblest music bring.",
+    "Let the trumpet, far resounding,\nThis our festal day proclaim,\nBy our fathers’ God appointed,\nWhen from bondage Israel came.",
+    "I, Thy God, removed thy burdens,\nWhen thou calledst, set Thee free,\nProved thee in the thirsty desert,\nIn the thunder answered thee.",
+    "O My people, hear My pleadings;\nO that thou wouldst hearken now;\nNo strange worship shalt thou offer,\nNor to idols shalt thou bow.",
+    "I am God the Lord Who saved thee,\nAnd from cruel bondage freed;\nOpen wide thy mouth of longing;\nI will satisfy thy need.",
+    "But My people would not hearken,\nYea, they would not yield to Me;\nSo I left them in their blindness,\nTheir own counselors to be.",
+    "If my people would obey Me,\nGladly walking in My ways,\nSoon would I, their foes subduing,\nFill their lips with songs of praise.",
+    "All the haters of Jehovah\nShall His clemency implore,\nAnd the days of those that love Him\nShall endure forevermore.",
+    "Yea, with wheat the very finest\nI their hunger will supply,\nBid the very rocks yield honey\nThat shall fully satisfy."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B F | F2 B2 A B | c2 BA |",
+        "alto": "D D | D2 F2 F F | F2 F2 |",
+        "tenor": "B, B, | B,2 D2 C D | E2 DC |",
+        "bass": "B,, B,, | B,,2 B,,2 F, F, | F,2 F, E, |"
+      },
+      "underlay": "1.~Now to God, our Strength and Sav- iour, _",
+      "additionalUnderlay": [
+        "2.~Let the trump- et, far re- sound- ing, _",
+        "3.~I, Thy God, re- moved thy bur- dens, _",
+        "4.~O My peo- ple, hear My plead- ings; _",
+        "5.~I am God the Lord Who saved thee, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B d | c3 e d c | B4 |",
+        "alto": "F F | F3 F F E | D4 |",
+        "tenor": "B, B, | A,3 C B, A, | B,4 |",
+        "bass": "D, B,, | F,3 F, F, F, | B,,4 |"
+      },
+      "underlay": "Ren- der praise and loud- ly sing;",
+      "additionalUnderlay": [
+        "This our fes- tal day pro- claim,",
+        "When thou call- edst, set Thee free,",
+        "O that thou wouldst heark- en now;",
+        "And from cru- el bond- age freed;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B F | F2 d2 c d | e2 A2 |",
+        "alto": "D D | D2 F2 G F | E2 E2 |",
+        "tenor": "B, B, | B,2 B,2 G, =B, | C2 C2 |",
+        "bass": "B,, B,, | B,,2 B,,2 E, D, | C,2 F,2 |"
+      },
+      "underlay": "In our fa- thers’ God re- joic- ing,",
+      "additionalUnderlay": [
+        "By our fa- thers’ God ap- point- ed,",
+        "Proved thee in the thirst- y des- ert,",
+        "No strange wor- ship shalt thou of- fer,",
+        "O- pen wide thy mouth of long- ing;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B B | B G F2 F2 | F4 |]",
+        "alto": "D D | G E CD E2 | D4 |]",
+        "tenor": "B, B, | B, B, A,B, C2 | B,4 |]",
+        "bass": "G, F, | E, E, F,2 F,2 | B,,4 |]"
+      },
+      "underlay": "All your no- blest mu- sic bring.",
+      "additionalUnderlay": [
+        "When from bond- age Is- rael came.",
+        "In the thun- der an- swered thee.",
+        "Nor to i- dols shalt thou bow.",
+        "I will sat- is- fy thy need."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "identifier": "221",
+  "title": "Longing for Revival",
+  "psalm": 80,
+  "tune": "Caritas",
+  "composer": "Adoniram J. Gordon",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 99,
+  "printPage": 189,
+  "scanLeaf": 194,
+  "stanzasInScore": 3,
+  "verses": [
+    "Great Shepherd Who leadest Thy people in love,\n’Mid cherubim dwelling, shine Thou from above;\nIn might come and save us, Thy people restore,\nAnd we shall be saved when Thy face shines once more.",
+    "O haste, Lord, to hear us and pity our woes,\nAffliction our portion, despised by our foes;\nO Lord, God Almighty, in mercy restore,\nAnd we shall be saved when Thy face shines once more.",
+    "When Thou shalt revive us Thy Name we will praise,\nAnd nevermore, turning, depart from Thy ways;\nO Lord God almighty, in mercy restore,\nAnd we shall be saved when Thy face shines once more."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | A4 B2 B2 | (A3 G) F2 A2 | G4 E2 E2 | F6 |",
+        "alto": "C2 | F4 F2 F2 | (F3 C) C2 F2 | E4 C2 C2 | C6 |",
+        "tenor": "A,2 | C4 D2 D2 | (C3 B,) A,2 C2 | B,4 G,2 G,2 | A,6 |",
+        "bass": "F,2 | F,4 F,2 F,2 | F,4 F,2 F,2 | C,4 C,2 C,2 | F,6 |"
+      },
+      "underlay": "1.~Great Shep- herd Who lead- _ est Thy peo- ple in love,",
+      "additionalUnderlay": [
+        "2.~O haste, Lord, to hear _ us and pit- y our woes,",
+        "3.~When Thou shalt re- vive _ us Thy Name we will praise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | A4 B2 B2 | (A3 G) F2 A2 | G4 E2 E2 | F6 |",
+        "alto": "C2 | F4 F2 F2 | (F3 C) C2 F2 | E4 C2 C2 | C6 |",
+        "tenor": "A,2 | C4 D2 D2 | (C3 B,) A,2 C2 | B,4 G,2 G,2 | A,6 |",
+        "bass": "F,2 | F,4 F,2 F,2 | F,4 F,2 F,2 | C,4 C,2 C,2 | F,6 |"
+      },
+      "underlay": "’Mid cher- u- bim dwell- _ ing, shine Thou from a- bove;",
+      "additionalUnderlay": [
+        "Af- flic- tion our por- _ tion, de- spised by our foes;",
+        "And nev- er- more, turn- _ ing, de- part from Thy ways;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c4 d2 c2 | (B2 A2) G2 C2 | (A2 c2) B2 G2 | (F4 E2) |",
+        "alto": "F2 | F4 F2 F2 | (E2 F2) C2 C2 | C4 D2 D2 | C6 |",
+        "tenor": "C2 | C4 B,2 C2 | C4 C2 C2 | (C2 A,2) G,2 B,2 | (A,4 G,2) |",
+        "bass": "F,2 | A,4 B,2 A,2 | (G,2 F,2) E,2 C,2 | F,4 B,,2 B,,2 | C,6 |"
+      },
+      "underlay": "In might come and save _ us, Thy peo- _ ple re- store, _",
+      "additionalUnderlay": [
+        "O Lord, God Al- might- _ y, in mer- _ cy re- store, _",
+        "O Lord God al- might- _ y, in mer- _ cy re- store, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | A4 B2 B2 | (A3 G) F2 A2 | (c2 B2) A2 G2 | F6 |]",
+        "alto": "C2 | F4 F2 F2 | (F3 C) C2 F2 | (F2 E2) E2 C2 | C6 |]",
+        "tenor": "A,2 | C4 D2 D2 | (C3 B,) A,2 C2 | (A,2 G,2) C2 B,2 | A,6 |]",
+        "bass": "F,2 | F,4 F,2 F,2 | F,4 F,2 F,2 | C,4 C,2 C,2 | F,6 |]"
+      },
+      "underlay": "And we shall be saved _ when Thy face _ shines once more.",
+      "additionalUnderlay": [
+        "And we shall be saved _ when Thy face _ shines once more.",
+        "And we shall be saved _ when Thy face _ shines once more."
+      ]
+    }
+  ]
+}

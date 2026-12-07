@@ -45,6 +45,8 @@ export class PsalterPageComponent {
   readonly enabledVoices = signal<ReadonlySet<Voice>>(new Set(this.storage.soundVoices));
   readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.enabledVoices()));
   readonly source = computed(() => `${scanUrl}/page/n${this.psalter().scanLeaf}/mode/1up`);
+  readonly scoreKeyLabel = computed(() =>
+    `${this.music().key} ${this.psalter().key.endsWith('m') ? 'minor' : 'major'}`);
   readonly scoreStanzaLabel = computed(() => {
     const count = this.psalter().stanzasInScore;
     return count === 1 ? 'Stanza 1' : `Stanzas 1–${count}`;
@@ -77,7 +79,7 @@ export class PsalterPageComponent {
     paddingbottom: 7,
     add_classes: true,
     minPadding: this.enabledVoices().has('soprano') ? 6 : 9,
-    ariaLabel: `${this.psalter().tune}, in ${this.music().key} major, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
+    ariaLabel: `${this.psalter().tune}, in ${this.scoreKeyLabel()}, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
     afterParsing: tune => filterScoreVoices(tune, this.enabledVoices()),
     foregroundColor: '#292c25',
     format: { vocalfont: 'Georgia 12', stretchlast: 1 },

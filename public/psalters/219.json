@@ -1,0 +1,97 @@
+{
+  "identifier": "219",
+  "title": "Restoration and Revival",
+  "psalm": 80,
+  "tune": "Sundown",
+  "composer": "John H. Gower",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 120,
+  "printPage": 187,
+  "scanLeaf": 192,
+  "stanzasInScore": 2,
+  "verses": [
+    "O Thou great Shepherd of Thy chosen race,\nWho leadest like a flock Thy Israel dear,\nFrom out the cherubim reveal Thy face,\nBefore our host now let Thy might appear.\nCome Thou, O God, to save us and restore;\nWe shall be saved when shines Thy face once more.",
+    "O let Thy hand Thy chosen one sustain,\nThe son of man Thou madest strong to be;\nSo we shall faithful to Thy cause remain;\nRevive Thou us, and we will call on Thee.\nJehovah, God of Hosts, again restore;\nWe shall be saved when shines Thy face once more."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    16,
+    22
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "\"^Voices in Unison\" E2 | A4 G4 | G4 F4 | F2 G2 F2 C2 | E8 |",
+        "alto": "x2 | x4 x4 | x4 x4 | x2 x2 x2 x2 | x8 |",
+        "tenor": "E,2 | [CA,E,]8- | [CA,E,]8- | ([CA,E,]8 | [DG,E,]8) |",
+        "bass": "E,2 | A,,8- | A,,8- | (A,,8 | B,,8) |"
+      },
+      "underlay": "1.~O Thou great Shep- herd of Thy cho- sen race,",
+      "additionalUnderlay": [
+        "2.~O let Thy hand Thy cho- sen one sus- tain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 F2 G2 | F2 E2 F2 G2 | A4 B4 | B6 |",
+        "alto": "x4 x2 x2 | x2 x2 x2 x2 | x4 x4 | x6 |",
+        "tenor": "[E-B,G,E,]8 | [E-A,-E,]8 | [EA,]4 ([=DA,F,]4 | [EB,G,E,B,,]6) |",
+        "bass": "(D,8 | (C,8) | [_C,E,]4) (B,,4 | E,,6) |"
+      },
+      "underlay": "Who lead- est like a flock Thy Is- rael dear,",
+      "additionalUnderlay": [
+        "The son of man Thou mad- est strong to be;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Voices in Harmony\" c2 | e4 c4 | d6 B2 | c2 c2 A2 B2 | B8 |",
+        "alto": "A2 | A4 A4 | G6 G2 | A2 A2 x2 A2 | G8 |",
+        "tenor": "E2 | E4 E4 | E6 E2 | E2 E2 E2 =D2 | E8 |",
+        "bass": "A,2 | C4 A,4 | B,6 E,2 | A,2 G,2 F,2 B,,2 | E,8 |"
+      },
+      "underlay": "From out the cher- u- bim re- veal Thy face,",
+      "additionalUnderlay": [
+        "So we shall faith- ful to Thy cause re- main;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 B2 | c2 c2 =d2 e2 | G4 B4 | B8 |",
+        "alto": "F4 G2 F2 | A2 G2 A2 G2 | E4 (G2 F2) | G8 |",
+        "tenor": "=D4 E2 D2 | F2 E2 F2 E2 | E4 =D4 | E8 |",
+        "bass": "B,4 E,2 B,2 | F,2 C2 B,2 E,2 | B,4 B,,4 | E,8 |"
+      },
+      "underlay": "Be- fore our host now let Thy might ap- pear.",
+      "additionalUnderlay": [
+        "Re- vive Thou us, and we will call on Thee."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Unison\" A4 G2 G2 | G4 F4 | F2 G2 F2 C2 | E8 |",
+        "alto": "x4 x2 x2 | x4 x4 | x2 x2 x2 x2 | x8 |",
+        "tenor": "[CA,E,]8- | [CA,E,]8- | ([CA,E,]8 | [DG,E,]8) |",
+        "bass": "A,,8- | A,,8- | (A,,8 | B,,8) |"
+      },
+      "underlay": "Come Thou, O God, to save us and re- store;",
+      "additionalUnderlay": [
+        "Je- ho- vah, God of Hosts, a- gain re- store;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 A2 c2 | \"^Harmony\" E3 E F2 A2 | A4 B4 | A6 |]",
+        "alto": "x4 x2 x2 | x3 x x2 D2 | E4 E4 | E6 |]",
+        "tenor": "[E-A,-E,]8 | ([EA,-E,]4 [FA,]2) A,2 | C4 D4 | C6 |]",
+        "bass": "(C,8 | C,4) D,2 F,2 | E,4 E,4 | A,,6 |]"
+      },
+      "underlay": "We shall be saved when shines Thy face once more.",
+      "additionalUnderlay": [
+        "We shall be saved when shines Thy face once more."
+      ]
+    }
+  ]
+}

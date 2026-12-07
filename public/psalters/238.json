@@ -1,0 +1,103 @@
+{
+  "identifier": "238",
+  "title": "The Church Universal",
+  "psalm": 87,
+  "tune": "Regent Square",
+  "composer": "Henry Smart",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 93,
+  "printPage": 204,
+  "scanLeaf": 209,
+  "stanzasInScore": 3,
+  "verses": [
+    "Zion, founded on the mountains,\nGod, thy Maker, loves thee well;\nHe has chosen Thee, most precious,\nHe delights in Thee to dwell;\nGod’s own city, God’s own city,\nWho can all thy glory tell?",
+    "Heathen lands and hostile peoples\nSoon shall come the Lord to know;\nNations born again in Zion\nShall the Lord’s salvation show;\nGod Almighty, God Almighty\nShall on Zion strength bestow.",
+    "When the Lord shall count the nations,\nSons and daughters He shall see,\nBorn to endless life in Zion,\nAnd their joyful song shall be,\n\"Blessed Zion, Blessed Zion,\nAll our fountains are in Thee.\""
+  ],
+  "printSystemBreaks": [
+    3,
+    6,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 E2 c2 G2 | e3 d c2 G2 |",
+        "alto": "E2 C2 G2 E2 | G3 G G2 G2 |",
+        "tenor": "C2 G,2 G,2 C2 | C3 B, C2 C2 |",
+        "bass": "C,2 C,2 E,2 C,2 | G,3 F, E,2 E,2 |"
+      },
+      "underlay": "1.~Zi- on, found- ed on the moun- tains,",
+      "additionalUnderlay": [
+        "2.~Hea- then lands and hos- tile peo- ples",
+        "3.~When the Lord shall count the na- tions,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 G2 c2 | G2 F2 E4 |",
+        "alto": "C2 C2 C2 C2 | D2 B,2 C4 |",
+        "tenor": "A,2 C2 G,2 A,2 | G,2 G,2 G,4 |",
+        "bass": "F,2 F,2 E,2 A,,2 | B,,2 G,,2 C,4 |"
+      },
+      "underlay": "God, thy Mak- er, loves thee well;",
+      "additionalUnderlay": [
+        "Soon shall come the Lord to know;",
+        "Sons and daugh- ters He shall see,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 E2 c2 G2 | e3 d c2 B2 |",
+        "alto": "E2 C2 G2 GF | E3 F E2 E2 |",
+        "tenor": "C2 C2 G,2 G,2 | C3 B, A,2 ^G,2 |",
+        "bass": "C2 G,2 E,2 E,D, | C,3 D, E,2 E,2 |"
+      },
+      "underlay": "He has cho- sen Thee, most pre- cious,",
+      "additionalUnderlay": [
+        "Na- tions born a- gain in Zi- on",
+        "Born to end- less life in Zi- on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 Bc | B2 A2 G4 |",
+        "alto": "E2 E2 E2 E2 | G2 ^F2 G4 |",
+        "tenor": "A,2 ^G,2 E2 DC | D2 C2 B,4 |",
+        "bass": "A,2 E,2 C,2 A,,2 | D,2 D,2 G,,4 |"
+      },
+      "underlay": "He de- lights in _ Thee to dwell;",
+      "additionalUnderlay": [
+        "Shall the Lord’s sal- _ va- tion show;",
+        "And their joy- ful _ song shall be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3 d B2 G2 | e3 d c2 A2 |",
+        "alto": "G3 G G2 G2 | G3 E F2 F2 |",
+        "tenor": "B,3 B, D2 B,2 | C3 _B, A,2 C2 |",
+        "bass": "G,3 G, G,2 G,2 | C,3 C, F,2 F,2 |"
+      },
+      "underlay": "God’s own cit- y, God’s own cit- y,",
+      "additionalUnderlay": [
+        "God Al- might- y, God Al- might- y",
+        "\"Bless- ed Zi- on, Bless- ed Zi- on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "f2 e2 d2 c2 | c2 B2 c4 |]",
+        "alto": "A2 G2 F2 EF | G3 F E4 |]",
+        "tenor": "D2 G,2 A,B, C2 | D2 D2 C4 |]",
+        "bass": "D,2 E,2 F, G, A,2 | G,2 G,,2 C,4 |]"
+      },
+      "underlay": "Who can all thy glo- ry tell?",
+      "additionalUnderlay": [
+        "Shall on Zi- on strength be- stow.",
+        "All our foun- tains are in Thee.\""
+      ]
+    }
+  ]
+}

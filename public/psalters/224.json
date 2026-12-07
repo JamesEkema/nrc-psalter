@@ -1,0 +1,90 @@
+{
+  "identifier": "224",
+  "title": "The Foes of the Church",
+  "psalm": 83,
+  "tune": "Green Hill",
+  "composer": "Albert L. Peace",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 91,
+  "printPage": 192,
+  "scanLeaf": 197,
+  "stanzasInScore": 6,
+  "verses": [
+    "O God, no longer hold Thy peace,\nNo longer silent be;\nThy enemies lift up their head\nTo fight Thy saints and Thee.",
+    "Against Thy own, whom Thou dost love,\nTheir craft Thy foes employ;\nThey think to cut Thy people off,\nThy Church they would destroy.",
+    "Thy ancient foes, conspiring still,\nWith one consent agree,\nAnd they who with Thy people strive\nMake war, O God, with Thee.",
+    "O God, Who in our fathers’ time\nDidst smite our foes and Thine,\nSo smite Thy enemies today\nWho in their pride combine.",
+    "Make them like dust and stubble blown\nBefore the whirlwind dire,\nIn terror driven before the storm\nOf Thy consuming fire.",
+    "Confound them in their sin till they\nTo Thee for pardon fly,\nTill in dismay they trembling own\nThat Thou art God Most High."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3 G F2 E2 | A3 A G2 |",
+        "alto": "E2 | E3 E D2 E2 | E3 E E2 |",
+        "tenor": "B,2 | B,3 B, B,2 B,2 | C3 C B,2 |",
+        "bass": "E,2 | E,3 E, F,2 G,2 | F,3 F, B,2 |"
+      },
+      "underlay": "1.~O God, no lon- ger hold Thy peace,",
+      "additionalUnderlay": [
+        "2.~A- gainst Thy own, whom Thou dost love,",
+        "3.~Thy an- cient foes, con- spir- ing still,",
+        "4.~O God, Who in our fa- thers’ time",
+        "5.~Make them like dust and stub- ble blown",
+        "6.~Con- found them in their sin till they"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 B2 A2 G2 | c6 |",
+        "alto": "D2 | E2 E2 =E2 E2 | F6 |",
+        "tenor": "B,2 | B,2 B,2 C2 C2 | C6 |",
+        "bass": "A,2 | G,2 G,2 C2 B,2 | A,6 |"
+      },
+      "underlay": "No lon- ger si- lent be;",
+      "additionalUnderlay": [
+        "Their craft Thy foes em- ploy;",
+        "With one con- sent a- gree,",
+        "Didst smite our foes and Thine,",
+        "Be- fore the whirl- wind dire,",
+        "To Thee for par- don fly,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c3 c d2 e2 | e2 B2 A2 |",
+        "alto": "F2 | F3 F F2 F2 | E2 E2 E2 |",
+        "tenor": "C2 | C3 C _C2 C2 | B,2 G,2 A,2 |",
+        "bass": "A,2 | A,3 A, A,2 A,2 | G,2 G,,2 C,2 |"
+      },
+      "underlay": "Thy en- e- mies lift up their head",
+      "additionalUnderlay": [
+        "They think to cut Thy peo- ple off,",
+        "And they who with Thy peo- ple strive",
+        "So smite Thy en- e- mies to- day",
+        "In ter- ror driv’n be- fore the storm",
+        "Till in dis- may they trem- bling own"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 GA G2 F2 | E6 |]",
+        "alto": "E2 | E2 E2 E2 D2 | E6 |]",
+        "tenor": "B,2 | C2 B,A, B,2 A,2 | G,6 |]",
+        "bass": "B,,2 | A,,2 G,, F,, B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "To fight Thy _ saints and Thee.",
+      "additionalUnderlay": [
+        "Thy Church they _ would de- stroy.",
+        "Make war, O _ God, with Thee.",
+        "Who in their _ pride com- bine.",
+        "Of Thy con- _ sum- ing fire.",
+        "That Thou art _ God Most High."
+      ]
+    }
+  ]
+}

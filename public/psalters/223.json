@@ -1,0 +1,129 @@
+{
+  "identifier": "223",
+  "title": "Responsibility of Civil Officers",
+  "psalm": 82,
+  "tune": "Algiers",
+  "composer": "John B. Herbert",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 100,
+  "printPage": 191,
+  "scanLeaf": 196,
+  "stanzasInScore": 3,
+  "verses": [
+    "Where’er His creatures gather\nThe unseen God is near;\nLet rulers fear their Ruler,\nTheir Judge let judges fear.\nHow long, ye earthly judges,\nWill ye pervert the right?\nHow long shall wicked persons\nHave favor in your sight?",
+    "Do justice for the helpless,\nThe orphan’s cause maintain;\nDefend the poor and needy,\nOppressed and wronged for gain.\nWhen rulers walk in darkness,\nWhen judges truth forsake,\nThe cornerstones are crumbled,\nThe firm foundations shake.",
+    "The Most High God has called you\nAnd set you up on high,\nBut ye to Him must answer,\nFor ye like men must die.\nArise, O God Eternal,\nThou Judge of all the earth,\nThrough all Thy ransomed nations\nSend now Thy justice forth."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 E2 F2 | (A2 G2) D2 |",
+        "alto": "D2 | D2 D2 C2 C2 | B,4 B,2 |",
+        "tenor": "B,2 | C2 C2 A,2 A,2 | G,4 G,2 |",
+        "bass": "G,2 | A,2 A,2 D,2 D,2 | G,4 G,,2 |"
+      },
+      "underlay": "1.~Wher- e’er His crea- tures gath- _ er",
+      "additionalUnderlay": [
+        "2.~Do jus- tice for the help- _ less,",
+        "3.~The Most High God has called _ you"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B2 A2 E2 A2 | A6 |",
+        "alto": "B,2 | C2 C2 ^C2 C2 | (D2 E2) F2 |",
+        "tenor": "G,2 | E,2 E,2 A,2 G,2 | (F,2 G,2) A,2 |",
+        "bass": "G,,2 | C,2 C,2 E,2 E,2 | D,6 |"
+      },
+      "underlay": "The un- seen God is near;",
+      "additionalUnderlay": [
+        "The or- phan’s cause main- tain;",
+        "And set you up on high,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 E2 F2 | (A2 G2) B2 |",
+        "alto": "D2 | D2 D2 C2 C2 | B,4 D2 |",
+        "tenor": "B,2 | C2 C2 A,2 A,2 | G,4 G,2 |",
+        "bass": "G,2 | A,2 A,2 D,2 D,2 | G,,4 G,2 |"
+      },
+      "underlay": "Let rul- ers fear their Rul- _ er,",
+      "additionalUnderlay": [
+        "De- fend the poor and need- _ y,",
+        "But ye to Him must an- _ swer,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d2 c2 E2 F2 | G6 |",
+        "alto": "=F2 | E2 E2 D2 C2 | B,6 |",
+        "tenor": "G,2 | G,2 G,2 F,2 A,2 | G,6 |",
+        "bass": "B,,2 | C,2 C,2 D,2 D,2 | G,,6 |"
+      },
+      "underlay": "Their Judge let judg- es fear.",
+      "additionalUnderlay": [
+        "Op- pressed and wronged for gain.",
+        "For ye like men must die."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 G2 c2 d2 | e4 d2 |",
+        "alto": "=F2 | E2 E2 E2 G2 | (G2 F2) G2 |",
+        "tenor": "B,2 | C2 C2 C2 B,2 | C4 B,2 |",
+        "bass": "G,,2 | C,2 C,2 A,,2 G,,2 | (C,2 D,2) E,2 |"
+      },
+      "underlay": "How long, ye earth- ly judg- es,",
+      "additionalUnderlay": [
+        "When rul- ers walk in dark- ness,",
+        "A- rise, O God E- ter- nal,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 d2 G2 c2 | (B4 A2) |",
+        "alto": "A2 | G2 F2 G2 A2 | (G2 E2) F2 |",
+        "tenor": "D2 | D2 C2 B,2 E2 | (D2 ^C2) =C2 |",
+        "bass": "F,2 | G,2 D,2 E,2 A,,2 | D,6 |"
+      },
+      "underlay": "Will ye per- vert the right? _",
+      "additionalUnderlay": [
+        "When judg- es truth for- sake, _",
+        "Thou Judge of all the earth, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 E2 F2 | (A2 G2) B2 |",
+        "alto": "D2 | D2 D2 C2 C2 | B,4 D2 |",
+        "tenor": "B,2 | C2 C2 A,2 A,2 | G,4 G,2 |",
+        "bass": "G,2 | A,2 A,2 D,2 D,2 | G,,4 G,2 |"
+      },
+      "underlay": "How long shall wick- ed per- _ sons",
+      "additionalUnderlay": [
+        "The cor- ner- stones are crum- _ bled,",
+        "Through all Thy ran- somed na- _ tions"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d2 c2 E2 F2 | G6 |]",
+        "alto": "=F2 | E2 E2 D2 C2 | B,6 |]",
+        "tenor": "G,2 | G,2 G,2 F,2 A,2 | G,6 |]",
+        "bass": "B,,2 | C,2 C,2 D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "Have fa- vor in your sight?",
+      "additionalUnderlay": [
+        "The firm foun- da- tions shake.",
+        "Send now Thy jus- tice forth."
+      ]
+    }
+  ]
+}

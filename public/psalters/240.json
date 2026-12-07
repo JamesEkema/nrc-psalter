@@ -1,0 +1,147 @@
+{
+  "identifier": "240",
+  "title": "An Outpouring of Sorrow",
+  "psalm": 88,
+  "tune": "Irving",
+  "composer": "W. Irving Hartshorn",
+  "meter": "9/8",
+  "key": "Eb",
+  "bpm": 101,
+  "printPage": 206,
+  "scanLeaf": 211,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, the God of my salvation,\nDay and night I cry to Thee;\nLet my prayer now find acceptance,\nIn Thy mercy answer me.\nFull of troubles and affliction,\nNigh to death my soul is brought\nHelpless, like one cast forever\nFrom Thy care and from Thy thought.",
+    "Thou hast brought me down to darkness,\n’Neath Thy wrath I am oppressed;\nAll the billows of affliction\nOverwhelm my soul distressed.\nThou hast made my friends despise me,\nAnd companionless I go,\nBound, and helpless in my bondage,\nPining in my bitter woe.",
+    "Unto Thee with hands uplifted\nDaily I direct my cry;\nHear, O Lord, my supplication,\nHear and save me ere I die.\nWilt Thou wait to show Thy wonders\nAnd Thy mercy to the dead?\nLet me live to tell Thy praises,\nBy Thy lovingkindness led.",
+    "Still, O Lord, renewed each morning\nUnto Thee my prayer shall be;\nCast me not away forever,\nLet me now Thy favor see.\nAll my life is spent in sorrow,\nGrief and terror always nigh,\nWaves of wrath have surged about me;\nShow Thy mercy ere I die.",
+    "Friend and lover are departed,\nDark and lonely is my way;\nLord, be Thou my friend and helper,\nStill to Thee, O Lord, I pray.\nLord, the God of my salvation,\nDay and night I cry to Thee;\nLet my prayer now find acceptance,\nIn Thy mercy answer me."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 A | G3- G2 F GF E | G3 B3 |",
+        "alto": "G2 F | E3- E2 D E2 B, | E3 G3 |",
+        "tenor": "B,2 B, | B,3- B,2 B, B,A, G, | B,3 E3 |",
+        "bass": "E,2 E, | E,3- E,2 B,, E,2 E, | E,3 E,3 |"
+      },
+      "underlay": "1.~Lord, the God _ of my _ sal- va- tion,",
+      "additionalUnderlay": [
+        "2.~Thou hast bro’t _ me down _ to dark- ness,",
+        "3.~Un- to Thee _ with hands _ up- lift- ed",
+        "4.~Still, O Lord, _ re- newed _ each morn- ing",
+        "5.~Friend and lov- _ er are _ de- part- ed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c | B3- B2 G GF E | F3- F3 |",
+        "alto": "G2 A | G3- G2 E E D C | D3- D3 |",
+        "tenor": "E2 E | E3- E2 B, C2 G, | B,3- B,3 |",
+        "bass": "E,2 E, | E,3- E,2 E, C,2 C, | B,,3- B,,3 |"
+      },
+      "underlay": "Day and night _ I cry _ to Thee; _",
+      "additionalUnderlay": [
+        "’Neath Thy wrath _ I am _ op- pressed; _",
+        "Dai- ly I _ di- rect _ my cry; _",
+        "Un- to Thee _ my prayer _ shall be; _",
+        "Dark and lone- _ ly is _ my way; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A | G3- G2 F GF E | G3 B3 |",
+        "alto": "G2 F | E3- E2 D E2 B, | E3 G3 |",
+        "tenor": "B,2 B, | B,3- B,2 B, B,A, G, | B,3 E3 |",
+        "bass": "E,2 E, | E,3- E,2 E, E,2 E, | E,3 E,3 |"
+      },
+      "underlay": "Let my prayer _ now find _ ac- cept- ance,",
+      "additionalUnderlay": [
+        "All the bil- _ lows of _ af- flic- tion",
+        "Hear, O Lord, _ my sup- _ pli- ca- tion,",
+        "Cast me not _ a- way _ for- ev- er,",
+        "Lord, be Thou _ my friend _ and help- er,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A | G3- G2 E FG F | E3- E3 |",
+        "alto": "E2 F | E3- E2 E D2 D | B,3- B,3 |",
+        "tenor": "C2 C | B,3- B,2 G, A,B, A, | G,3- G,3 |",
+        "bass": "A,,2 A,, | B,,3- B,,2 B,, B,,2 B,, | E,3- E,3 |"
+      },
+      "underlay": "In Thy mer- _ cy an- _ swer me. _",
+      "additionalUnderlay": [
+        "O- ver- whelm _ my soul _ dis- tressed. _",
+        "Hear and save _ me ere _ I die. _",
+        "Let me now _ Thy fa- _ vor see. _",
+        "Still to Thee, _ O Lord, _ I pray. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 B | e3- e2 d ed c | B3 G3 |",
+        "alto": "E2 G | G3- G2 B c B A | G3 E3 |",
+        "tenor": "B,2 E | E3- E2 E E2 E | E3 E3 |",
+        "bass": "E,2 E, | E,3- E,2 E, A,2 A, | E,3 E,3 |"
+      },
+      "underlay": "Full of troub- _ les and _ af- flic- tion,",
+      "additionalUnderlay": [
+        "Thou hast made _ my friends _ de- spise me,",
+        "Wilt Thou wait _ to show _ Thy won- ders",
+        "All my life _ is spent _ in sor- row,",
+        "Lord, the God _ of my _ sal- va- tion,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c | B3- B2 G FG =A | B3- B3 |",
+        "alto": "G2 A | G3- G2 E E2 E | D3- D3 |",
+        "tenor": "E2 E | E3- E2 B, =A,B, C | B,3- B,3 |",
+        "bass": "E,2 E, | E,3- E,2 E, F,2 F, | B,,3- B,,3 |"
+      },
+      "underlay": "Nigh to death _ my soul _ is brought _",
+      "additionalUnderlay": [
+        "And com- pan- _ ion- less _ I go, _",
+        "And Thy mer- _ cy to _ the dead? _",
+        "Grief and ter- _ ror al- _ ways nigh, _",
+        "Day and night _ I cry _ to Thee; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A | G3- G2 F GF E | G3 B3 |",
+        "alto": "G2 F | E3- E2 D E2 B, | E3 G3 |",
+        "tenor": "B,2 B, | B,3- B,2 B, B,A, G, | B,3 E3 |",
+        "bass": "E,2 E, | E,3- E,2 B,, E,2 E, | E,3 E,3 |"
+      },
+      "underlay": "Help- less, like _ one cast _ for- ev- er",
+      "additionalUnderlay": [
+        "Bound, and help- _ less in _ my bond- age,",
+        "Let me live _ to tell _ Thy prais- es,",
+        "Waves of wrath _ have surged _ a- bout me;",
+        "Let my prayer _ now find _ ac- cept- ance,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A | G3- G2 E FG F | E3- E3 |]",
+        "alto": "E2 F | E3- E2 E D2 D | B,3- B,3 |]",
+        "tenor": "C2 C | B,3- B,2 G, A,B, A, | G,3- G,3 |]",
+        "bass": "A,,2 A,, | B,,3- B,,2 B,, B,,2 B,, | E,3- E,3 |]"
+      },
+      "underlay": "From Thy care _ and from _ Thy thought. _",
+      "additionalUnderlay": [
+        "Pin- ing in _ my bit- _ ter woe. _",
+        "By Thy lov- _ ing- kind- _ ness led. _",
+        "Show Thy mer- _ cy ere _ I die. _",
+        "In Thy mer- _ cy an- _ swer me. _"
+      ]
+    }
+  ]
+}

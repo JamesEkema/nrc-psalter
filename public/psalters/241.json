@@ -1,0 +1,90 @@
+{
+  "identifier": "241",
+  "title": "The Mercies and Faithfulness of God",
+  "psalm": 89,
+  "tune": "Maryton",
+  "composer": "H. Percy Smith",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 105,
+  "printPage": 207,
+  "scanLeaf": 212,
+  "stanzasInScore": 5,
+  "verses": [
+    "My song forever shall record\nThe tender mercies of the Lord;\nThy faithfulness will I proclaim,\nAnd every age shall know Thy Name.",
+    "I sing of mercies that endure,\nForever builded firm and sure,\nOf faithfulness that never dies,\nEstablished changeless in the skies.",
+    "Behold God’s truth and grace displayed,\nFor He has faithful covenant made,\nAnd He has sworn that David’s son\nShall ever sit upon his throne.",
+    "The heavens shall join in glad accord\nTo praise Thy wondrous works, O Lord;\nThy faithfulness shall praise command\nWhere holy ones assembled stand.",
+    "Who in the heavenly dwellings fair\nCan with the Lord Himself compare?\nOr who among the mighty shares\nThe likeness that Jehovah bears.",
+    "With fear and reverence at His feet\nGod’s holy ones in council meet;\nYea, more than all about His throne\nMust He be feared, and He alone.",
+    "O Thou Jehovah, God of Hosts,\nWhat mighty one Thy likeness boasts?\nIn all Thy works and vast designs\nThy faithfulness forever shines.",
+    "The swelling sea obeys Thy will,\nIts angry waves Thy voice can still;\nThy mighty enemies are slain,\nThy foes resist Thy power in vain.",
+    "The heavens and earth, by right divine,\nThe world and all therein are Thine;\nThe whole creation’s wondrous frame\nProclaims its Maker’s glorious Name."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | A4 G2 | F4 F2 | F6 |",
+        "alto": "E2 E2 E2 | E4 E2 | C4 C2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | C4 B,2 | C4 F,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,4 E,2 | A,,4 =A,,2 | B,,6 |"
+      },
+      "underlay": "1.~My song for- ev- er shall re- cord",
+      "additionalUnderlay": [
+        "2.~I sing of mer- cies that en- dure,",
+        "3.~Be- hold God’s truth and grace dis- played,",
+        "4.~The heavens shall join in glad ac- cord",
+        "5.~Who in the heaven- ly dwell- ings fair"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 A2 | G4 e2 | (e2 d2) c2 | B6 |",
+        "alto": "D2 E2 F2 | E4 G2 | (G2 F2) E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | =A,4 A,2 | B,6 |",
+        "bass": "B,,2 C,2 D,2 | E,4 C,2 | F,4 F,2 | B,,6 |"
+      },
+      "underlay": "The ten- der mer- cies of _ the Lord;",
+      "additionalUnderlay": [
+        "For- ev- er build- ed firm _ and sure,",
+        "For He has faith- ful cov- _ enant made,",
+        "To praise Thy won- drous works, _ O Lord;",
+        "Can with the Lord Him- self _ com- pare?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c2 B2 | e4 d2 | (d2 c2) B2 | A4 |",
+        "alto": "F2 F2 F2 | E4 E2 | E4 E2 | (E2 D2) |",
+        "tenor": "D2 C2 D2 | B,4 B,2 | A,4 B,2 | B,4 |",
+        "bass": "A,2 A,2 A,2 | G,4 G,2 | A,4 G,2 | F,4 |"
+      },
+      "underlay": "Thy faith- ful- ness will I _ pro- claim,",
+      "additionalUnderlay": [
+        "Of faith- ful- ness that nev- _ er dies,",
+        "And He has sworn that Da- _ vid’s son",
+        "Thy faith- ful- ness shall praise _ com- mand",
+        "Or who a- mong the might- _ y shares"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F4 E2 | A4 G2 | (F2 C2) D2 | E6 |]",
+        "alto": "E2 | D4 C2 | F4 E2 | C4 B,2 | B,6 |]",
+        "tenor": "B,2 | A,4 G,2 | B,4 B,2 | A,4 F,2 | G,6 |]",
+        "bass": "E,2 | B,,4 C,2 | D,4 E,2 | (A,,2 F,,2) B,,2 | E,6 |]"
+      },
+      "underlay": "And ev- ’ry age shall know _ Thy Name.",
+      "additionalUnderlay": [
+        "Es- tab- lished change- less in _ the skies.",
+        "Shall ev- er sit up- on _ his throne.",
+        "Where ho- ly ones as- sem- _ bled stand.",
+        "The like- ness that Je- ho- _ vah bears."
+      ]
+    }
+  ]
+}

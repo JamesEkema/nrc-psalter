@@ -1,0 +1,85 @@
+{
+  "identifier": "234",
+  "title": "Devout Prayers and Pleas",
+  "psalm": 86,
+  "tune": "Calm",
+  "composer": "John B. Dykes",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 100,
+  "printPage": 201,
+  "scanLeaf": 206,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord my God, my joyful heart\nWill give Thee praise forevermore,\nFor rich in grace to me Thou art,\nMy soul from death Thou didst restore.",
+    "O God, the proud against me rise,\nThe wicked who delight in strife;\nThey set not Thee before their eyes,\nThey seek to take away my life.",
+    "In Thee, O Lord, all grace is found,\nThy people shall Thy mercy know;\nThy truth and goodness still abound,\nTo wrath and anger Thou art slow.",
+    "In mercy turn and look on me,\nThy servant true, Thy chosen one;\nLet me Thy great salvation see,\nAnd strengthen me my course to run.",
+    "Some token of Thy love bestow,\nWhich they who hate me now may see;\nLet all, O Lord, be brought to know\nThat Thou dost help and comfort me."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | B4 B2 | A4 G2 | G6 |",
+        "alto": "F2 F2 F2 | G4 G2 | F4 F2 | E6 |",
+        "tenor": "C2 C2 C2 | C4 C2 | (C2 D2) =B,2 | C6 |",
+        "bass": "F,2 F,2 F,2 | E,4 E,2 | (F,2 D,2) G,2 | C,6 |"
+      },
+      "underlay": "1.~O Lord my God, my joy- ful heart",
+      "additionalUnderlay": [
+        "2.~O God, the proud a- gainst me rise,",
+        "3.~In Thee, O Lord, all grace is found,",
+        "4.~In mer- cy turn and look on me,",
+        "5.~Some to- ken of Thy love be- stow,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 A2 | B4 G2 | D4 E2 | F6 |",
+        "alto": "_E2 E2 E2 | D4 D2 | D4 C2 | C6 |",
+        "tenor": "C2 C2 C2 | B,4 B,2 | B,4 G,2 | A,6 |",
+        "bass": "C,2 C,2 F,2 | B,,4 B,,2 | G,,4 C,2 | F,6 |"
+      },
+      "underlay": "Will give Thee praise for ev- er- more,",
+      "additionalUnderlay": [
+        "The wick- ed who de- light in strife;",
+        "Thy peo- ple shall Thy mer- cy know;",
+        "Thy serv- ant true, Thy cho- sen one;",
+        "Which they who hate me now may see;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 | A4 d2 | c4 B2 | A6 |",
+        "alto": "F2 F2 C2 | C4 F2 | F4 E2 | F6 |",
+        "tenor": "A,2 A,2 C2 | C4 B,2 | A,4 G,2 | F,6 |",
+        "bass": "D,2 D,2 E,2 | F,4 B,,2 | C,4 ^C,2 | D,6 |"
+      },
+      "underlay": "For rich in grace to me Thou art,",
+      "additionalUnderlay": [
+        "They set not Thee be- fore their eyes,",
+        "Thy truth and good- ness still a- bound,",
+        "Let me Thy great sal- va- tion see,",
+        "Let all, O Lord, be brought to know"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | A4 F2 | G4 G2 | F6 |]",
+        "alto": "F2 F2 F2 | F4 F2 | (F2 D2) E2 | F6 |]",
+        "tenor": "D2 C2 =B,2 | C4 A,2 | C4 B,2 | A,6 |]",
+        "bass": "D,2 D,2 D,2 | C,4 C,2 | C,4 C,2 | F,6 |]"
+      },
+      "underlay": "My soul from death Thou didst re- store.",
+      "additionalUnderlay": [
+        "They seek to take a- way my life.",
+        "To wrath and an- ger Thou art slow.",
+        "And strength- en me my course to run.",
+        "That Thou dost help and com- fort me."
+      ]
+    }
+  ]
+}

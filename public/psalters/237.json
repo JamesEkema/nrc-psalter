@@ -1,0 +1,128 @@
+{
+  "identifier": "237",
+  "title": "The Church of God",
+  "psalm": 87,
+  "tune": "Zion",
+  "composer": "Thomas Hastings",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 72,
+  "printPage": 203,
+  "scanLeaf": 208,
+  "stanzasInScore": 3,
+  "verses": [
+    "Zion, founded on the mountains,\nGod, thy Maker, loves thee well;\nHe has chosen Thee, most precious,\nHe delights in Thee to dwell;\nGod’s own city,\nWho can all thy glory tell?\nGod’s own city,\nWho can all thy glory tell?",
+    "Heathen lands and hostile peoples\nSoon shall come the Lord to know;\nNations born again in Zion\nShall the Lord’s salvation show;\nGod Almighty\nShall on Zion strength bestow.\nGod Almighty\nShall on Zion strength bestow.",
+    "When the Lord shall count the nations,\nSons and daughters He shall see,\nBorn to endless life in Zion,\nAnd their joyful song shall be,\n\"Blessed Zion,\nAll our fountains are in Thee.\"\n\"Blessed Zion,\nAll our fountains are in Thee.\""
+  ],
+  "printSystemBreaks": [
+    7,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A3/2 A1/2 | A2 F2 d3/2 A1/2 | B2 A2 |",
+        "alto": "F3/2 F1/2 | F2 D2 F3/2 F1/2 | G2 F2 |",
+        "tenor": "D3/2 D1/2 | D2 A,2 A,3/2 D1/2 | D2 D2 |",
+        "bass": "D,3/2 D,1/2 | D,2 D,2 D,3/2 D,1/2 | G,2 D,2 |"
+      },
+      "underlay": "1.~Zi- on, found- ed on the moun- tains,",
+      "additionalUnderlay": [
+        "2.~Hea- then lands and hos- tile peo- ples",
+        "3.~When the Lord shall count the na- tions,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3/2 d1/2 | e3/2 e1/2 d2 c2 | d4 |",
+        "alto": "A3/2 A1/2 | G3/2 G1/2 F2 E2 | F4 |",
+        "tenor": "D3/2 D1/2 | B,3/2 B,1/2 A,2 A,2 | A,4 |",
+        "bass": "F,3/2 F,1/2 | G,3/2 G,1/2 A,2 A,,2 | D,4 |"
+      },
+      "underlay": "God, thy Mak- er, loves thee well;",
+      "additionalUnderlay": [
+        "Soon shall come the Lord to know;",
+        "Sons and daugh- ters He shall see,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 A1/2 | A2 F2 d3/2 A1/2 | B2 A2 |",
+        "alto": "F3/2 F1/2 | F2 D2 F3/2 F1/2 | G2 F2 |",
+        "tenor": "D3/2 D1/2 | D2 A,2 A,3/2 D1/2 | D2 D2 |",
+        "bass": "D,3/2 D,1/2 | D,2 D,2 D,3/2 D,1/2 | G,2 D,2 |"
+      },
+      "underlay": "He has cho- sen Thee, most pre- cious,",
+      "additionalUnderlay": [
+        "Na- tions born a- gain in Zi- on",
+        "Born to end- less life in Zi- on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3/2 d1/2 | e3/2 e1/2 d2 c2 | d4 |",
+        "alto": "A3/2 A1/2 | G3/2 G1/2 F2 E2 | F4 |",
+        "tenor": "D3/2 D1/2 | B,3/2 B,1/2 A,2 A,2 | A,4 |",
+        "bass": "F,3/2 F,1/2 | G,3/2 G,1/2 A,2 A,,2 | D,4 |"
+      },
+      "underlay": "He de- lights in Thee to dwell;",
+      "additionalUnderlay": [
+        "Shall the Lord’s sal- va- tion show;",
+        "And their joy- ful song shall be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2 F1/2 | F2 D2 |",
+        "alto": "D3/2 D1/2 | D2 D2 |",
+        "tenor": "A,3/2 A,1/2 | A,2 F,2 |",
+        "bass": "D,3/2 D,1/2 | D,2 D,2 |"
+      },
+      "underlay": "God’s own cit- y,",
+      "additionalUnderlay": [
+        "God Al- might- y",
+        "\"Bless- ed Zi- on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2 F1/2 | E3/2 E1/2 D2 C2 | D4 |",
+        "alto": "D3/2 =C1/2 | B,3/2 B,1/2 A,2 A,2 | A,4 |",
+        "tenor": "A,3/2 A,1/2 | G,3/2 G,1/2 F,2 E,2 | F,4 |",
+        "bass": "D,3/2 D,1/2 | G,,3/2 G,,1/2 A,,2 A,,2 | D,4 |"
+      },
+      "underlay": "Who can all thy glo- ry tell?",
+      "additionalUnderlay": [
+        "Shall on Zi- on strength be- stow.",
+        "All our foun- tains are in Thee.\""
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 A1/2 | A2 F2 |",
+        "alto": "F3/2 F1/2 | F2 D2 |",
+        "tenor": "D3/2 D1/2 | D2 A,2 |",
+        "bass": "D,3/2 D,1/2 | D,2 D,2 |"
+      },
+      "underlay": "God’s own cit- y,",
+      "additionalUnderlay": [
+        "God Al- might- y",
+        "Bless- ed Zi- on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 A1/2 | G3/2 G1/2 F2 E2 | F4 |]",
+        "alto": "D3/2 D1/2 | E3/2 E1/2 D2 C2 | D4 |]",
+        "tenor": "A,3/2 =C1/2 | B,3/2 B,1/2 A,2 A,2 | A,4 |]",
+        "bass": "F,3/2 F,1/2 | G,3/2 G,1/2 A,2 A,,2 | D,4 |]"
+      },
+      "underlay": "Who can all thy glo- ry tell?",
+      "additionalUnderlay": [
+        "Shall on Zi- on strength be- stow.",
+        "All our foun- tains are in Thee.\""
+      ]
+    }
+  ]
+}

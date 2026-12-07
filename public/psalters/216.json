@@ -1,0 +1,140 @@
+{
+  "identifier": "216",
+  "title": "The Church Under Discipline",
+  "psalm": 79,
+  "tune": "Salonica",
+  "composer": "Charles E. Pollock",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 70,
+  "printPage": 184,
+  "scanLeaf": 189,
+  "stanzasInScore": 4,
+  "verses": [
+    "In Thy heritage the heathen\nNow, O God, triumphant stand;\nThey defile Thy holy temple,\nThey destroy Thy chosen land;\nRuthless, they have slain Thy servants,\nThey have caused Thy saints to mourn,\nIn the sight of all about us\nWe endure reproach and scorn.",
+    "O how long against Thy people\nShall Thy anger burn, O Lord?\nOn Thy enemies, the heathen,\nBe Thy indignation poured;\nSmite the kingdoms that defy Thee,\nCalling not upon Thy Name;\nThey have long devoured Thy people,\nAnd have swept Thy land with flame.",
+    "O remember not against us\nEvil by our fathers wrought;\nHaste to help us in Thy mercy,\nNear to ruin we are brought;\nHelp us, God of our salvation,\nFor the glory of Thy Name;\nFor Thy Name’s sake come and save us,\nTake away our sin and shame.",
+    "Let Thy foes no longer scorn Thee,\nNow avenge Thy servants slain;\nLoose the prisoner, save the dying,\nAll Thy enemies restrain;\nThen Thy flock, Thy chosen people,\nUnto Thee their thanks shall raise,\nAnd to every generation\nWe will sing Thy glorious praise."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c B | A3 B A F | F2 E2 |",
+        "alto": "E D | C3 E F D | D2 C2 |",
+        "tenor": "A, E, | E,3 A, A, A, | A,2 A,2 |",
+        "bass": "A,, A,, | A,,3 C, D, D, | A,,2 A,,2 |"
+      },
+      "underlay": "1.~In Thy her- it- age the hea- then",
+      "additionalUnderlay": [
+        "2.~O how long a- gainst Thy peo- ple",
+        "3.~O re- mem- ber not a- gainst us",
+        "4.~Let Thy foes no lon- ger scorn Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A B | c3 B d c | B4 |",
+        "alto": "E E | E3 E E E | E4 |",
+        "tenor": "A, G, | A,3 G, B, A, | G,4 |",
+        "bass": "C, E, | A,3 E, G, A, | E,4 |"
+      },
+      "underlay": "Now, O God, tri- um- phant stand;",
+      "additionalUnderlay": [
+        "Shall Thy an- ger burn, O Lord?",
+        "E- vil by our fa- thers wrought;",
+        "Now a- venge Thy serv- ants slain;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c B | A3 B A F | F2 E2 |",
+        "alto": "E D | C3 E F D | D2 C2 |",
+        "tenor": "A, E, | E,3 A, A, A, | A,2 A,2 |",
+        "bass": "A,, A,, | A,,3 C, D, D, | A,,2 A,,2 |"
+      },
+      "underlay": "They de- file Thy ho- ly tem- ple,",
+      "additionalUnderlay": [
+        "On Thy en- e- mies, the hea- then,",
+        "Haste to help us in Thy mer- cy,",
+        "Loose the pris- ’ner, save the dy- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F G | A B c2 B2 | A4 |",
+        "alto": "D E | F F E2 D2 | C4 |",
+        "tenor": "A, A, | A, A, A,2 G,2 | A,4 |",
+        "bass": "D, D, | D, D, E,2 E,2 | A,,4 |"
+      },
+      "underlay": "They de- stroy Thy cho- sen land;",
+      "additionalUnderlay": [
+        "Be Thy in- dig- na- tion poured;",
+        "Near to ru- in we are brought;",
+        "All Thy en- e- mies re- strain;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c e | e3 c A c | c2 B2 |",
+        "alto": "E A | A3 E E E | E2 E2 |",
+        "tenor": "A, C | C3 A, C A, | A,2 G,2 |",
+        "bass": "A, A, | A,3 A, A, A, | E,2 E,2 |"
+      },
+      "underlay": "Ruth- less, they have slain Thy serv- ants,",
+      "additionalUnderlay": [
+        "Smite the king- doms that de- fy Thee,",
+        "Help- us, God of our sal- va- tion,",
+        "Then Thy flock, Thy cho- sen peo- ple,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c e | e3 c c B | B4 |",
+        "alto": "E A | A3 E E E | E4 |",
+        "tenor": "A, C | C3 A, A, G, | G,4 |",
+        "bass": "A, A, | A,3 A, E, E, | E,4 |"
+      },
+      "underlay": "They have caused Thy saints to mourn,",
+      "additionalUnderlay": [
+        "Call- ing not up- on Thy Name;",
+        "For the glo- ry of Thy Name;",
+        "Un- to Thee their thanks shall raise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c B | A3 B A F | F2 E2 |",
+        "alto": "E D | C3 E F D | D2 C2 |",
+        "tenor": "A, A, | A,3 A, A, A, | A,2 A,2 |",
+        "bass": "A,, A,, | A,,3 C, D, D, | A,,2 A,,2 |"
+      },
+      "underlay": "In the sight of all a- bout us",
+      "additionalUnderlay": [
+        "They have long de- voured Thy peo- ple,",
+        "For Thy Name’s sake come and save us,",
+        "And to ev- ’ry gen- er- a- tion"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F G | A B c2 B2 | A4 |]",
+        "alto": "D E | F F E2 D2 | C4 |]",
+        "tenor": "A, A, | A, A, A,2 G,2 | A,4 |]",
+        "bass": "D, D, | D, D, E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "We en- dure re- proach and scorn.",
+      "additionalUnderlay": [
+        "And have swept Thy land with flame.",
+        "Take a- way our sin and shame.",
+        "We will sing Thy glo- rious praise."
+      ]
+    }
+  ]
+}
