@@ -1,0 +1,129 @@
+{
+  "identifier": "227",
+  "title": "Delight in Church Ordinances",
+  "psalm": 84,
+  "tune": "St. Edith",
+  "composer": "Justin H. Knecht and Edward Husband",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 93,
+  "printPage": 194,
+  "scanLeaf": 199,
+  "stanzasInScore": 3,
+  "verses": [
+    "O Lord of Hosts, how lovely\nThy tabernacles are;\nFor them my heart is yearning\nIn banishment afar.\nMy soul is longing, fainting.\nThy sacred courts to see;\nMy heart and flesh are crying,\nO living God, for Thee.",
+    "Beneath Thy care the sparrow\nFinds place for peaceful rest;\nTo keep her young in safety\nThe swallow finds a nest;\nThen, Lord, my King Almighty,\nThy love will shelter me;\nBeside Thy holy altar\nMy dwelling place shall be.",
+    "Blest they who dwell in Zion,\nWhose joy and strength Thou art;\nForever they will praise Thee,\nThy ways are in their heart.\nThough tried, their tears like showers\nShall fill the springs of peace,\nAnd all the way to Zion\nTheir strength shall still increase."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E2 DE F2 F2 | F2 E4 |",
+        "alto": "B,2 | B,2 B,2 D2 D2 | D2 E4 |",
+        "tenor": "G,2 | G,2 F,G, A,2 A,2 | A,2 G,4 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | E,2 E,4 |"
+      },
+      "underlay": "1.~O Lord of _ Hosts, how love- ly",
+      "additionalUnderlay": [
+        "2.~Be- neath Thy _ care the spar- row",
+        "3.~Blest they who _ dwell in Zi- on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 FG A2 F2 | D6 |",
+        "alto": "B,2 | E2 E2 E2 C2 | B,6 |",
+        "tenor": "E2 | D2 _D2 C2 A,2 | F,6 |",
+        "bass": "E,2 | E,2 E,2 A,,2 A,,2 | B,,6 |"
+      },
+      "underlay": "Thy tab- er- _ na- cles are;",
+      "additionalUnderlay": [
+        "Finds place for _ peace- ful rest;",
+        "Whose joy and _ strength Thou art;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E2 DE G2 B2 | B4 A2 |",
+        "alto": "B,2 | B,2 B,2 E2 E2 | E4 E2 |",
+        "tenor": "G,2 | G,2 F,G, B,2 _D2 | _D4 C2 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | G,4 A,2 |"
+      },
+      "underlay": "For them my _ heart is yearn- ing",
+      "additionalUnderlay": [
+        "To keep her _ young in safe- ty",
+        "For- ev- er _ they will praise Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 GA G3 F | E6 |",
+        "alto": "E2 | C2 C2 D2 D2 | E6 |",
+        "tenor": "B,2 | A,2 G,F, B,3 A, | G,6 |",
+        "bass": "E,2 | A,,2 A,,2 B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "In ban- ish- _ ment a- far.",
+      "additionalUnderlay": [
+        "The swal- low _ finds a nest;",
+        "Thy ways are _ in their heart."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e3 d c2 G2 | B4 A2 |",
+        "alto": "E2 | G3 F G2 G2 | G4 F2 |",
+        "tenor": "G,2 | G,3 =B, C2 C2 | C4 C2 |",
+        "bass": "E,2 | C,3 D, E,2 E,2 | F,4 F,2 |"
+      },
+      "underlay": "My soul is long- ing, faint- ing.",
+      "additionalUnderlay": [
+        "Then, Lord, my King Al- might- y,",
+        "Though tried, their tears like show- ers"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 e2 e2 dc | B6 |",
+        "alto": "E2 | E2 EF G2 FE | D6 |",
+        "tenor": "B,2 | =A,2 B,2 A,2 A,2 | B,6 |",
+        "bass": "F,2 | F,2 G,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "Thy sa- cred courts to _ see;",
+      "additionalUnderlay": [
+        "Thy love will shel- ter _ me;",
+        "Shall fill the springs of _ peace,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 FG E2 GB | B4 A2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E4 E2 |",
+        "tenor": "B,2 | B,2 A,B, G,2 B,_D | _D4 C2 |",
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | A,4 A,2 |"
+      },
+      "underlay": "My heart and _ flesh are _ cry- ing,",
+      "additionalUnderlay": [
+        "Be- side Thy _ ho- ly _ al- tar",
+        "And all the _ way to _ Zi- on"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 E2 D2 EF | E6 |]",
+        "alto": "E2 | C2 C2 D2 B,2 | B,6 |]",
+        "tenor": "B,2 | A,2 G,2 F,2 G,A, | G,6 |]",
+        "bass": "E,2 | A,,2 A,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "O liv- ing God, for _ Thee.",
+      "additionalUnderlay": [
+        "My dwell- ing- place shall _ be.",
+        "Their strength shall still in- _ crease."
+      ]
+    }
+  ]
+}

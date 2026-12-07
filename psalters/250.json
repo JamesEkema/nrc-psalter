@@ -1,0 +1,117 @@
+{
+  "identifier": "250",
+  "title": "The Duty of Praise",
+  "psalm": 92,
+  "tune": "Christine",
+  "composer": "Ernest R. Kroeger",
+  "meter": "6/4",
+  "key": "Db",
+  "bpm": 115,
+  "printPage": 216,
+  "scanLeaf": 221,
+  "stanzasInScore": 5,
+  "verses": [
+    "How good it is to thank the Lord,\nAnd praise to Thee, Most High, accord,\nTo show Thy love with morning light,\nAnd tell Thy faithfulness each night;\nYea, good it is Thy praise to sing,\nAnd all our sweetest music bring.",
+    "O Lord, with joy my heart expands\nBefore the wonders of Thy hands;\nGreat works, Jehovah, Thou hast wrought,\nExceeding deep Thy every thought;\nA foolish man knows not their worth,\nNor he whose mind is of the earth.",
+    "When as the grass the wicked grow,\nWhen sinners flourish here below,\nThen is there endless ruin nigh,\nBut Thou, O Lord, art throned on high;\nThy foes shall fall before Thy might,\nThe wicked shall be put to flight.",
+    "Thou, Lord, hast high exalted me\nWith royal strength and dignity;\nWith Thy anointing I am blest,\nThy grace and favor on me rest;\nI thus exult o’er all my foes,\nO’er all that would my cause oppose.",
+    "The righteous man shall flourish well,\nAnd in the house of God shall dwell;\nHe shall be like a goodly tree,\nAnd all his life shall fruitful be;\nFor righteous is the Lord and just,\nHe is my Rock, in Him I trust."
+  ],
+  "printSystemBreaks": [
+    5,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "FG | A4 A2 d4 B2 | A4 F2 A4 |",
+        "alto": "D E | F4 F2 G4 G2 | F4 D2 F4 |",
+        "tenor": "A,2 | A,4 A,2 B,4 C2 | D4 A,2 D4 |",
+        "bass": "D,2 | D,4 D,2 D,4 D,2 | D,4 D,2 D,4 |"
+      },
+      "underlay": "1.~How _ good it is to thank the Lord,",
+      "additionalUnderlay": [
+        "2.~O _ Lord, with joy my heart ex- pands",
+        "3.~When _ as the grass the wick- ed grow,",
+        "4.~Thou, _ Lord, hast high ex- alt- ed me",
+        "5.~The _ right- eous man shall flour- ish well,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B4 B2 e4 d2 | c4 B2 A4 |",
+        "alto": "A2 | G4 G2 G4 =G2 | A4 =G2 E4 |",
+        "tenor": "D2 | D4 D2 E4 E2 | E4 D2 C4 |",
+        "bass": "F,2 | G,4 G,2 E,4 E,2 | A,4 A,2 A,4 |"
+      },
+      "underlay": "And praise to Thee, Most High, ac- cord,",
+      "additionalUnderlay": [
+        "Be- fore the won- ders of Thy hands;",
+        "When sin- ners flour- ish here be- low,",
+        "With roy- al strength and dig- ni- ty;",
+        "And in the house of God shall dwell;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FG | A4 A2 d4 B2 | A4 F2 A4 |",
+        "alto": "D E | F4 F2 G4 G2 | F4 D2 F4 |",
+        "tenor": "A,2 | D4 _C2 B,4 D2 | D4 A,2 D4 |",
+        "bass": "D,2 | D,4 D,2 G,,4 B,,2 | D,4 D,2 D,4 |"
+      },
+      "underlay": "To _ show Thy love with morn- ing light,",
+      "additionalUnderlay": [
+        "Great _ works, Je- ho- vah, Thou hast wrought,",
+        "Then _ is there end- less ru- in nigh,",
+        "With _ Thy a- noint- ing I am blest,",
+        "He _ shall be like a good- ly tree,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c4 c2 d4 c2 | (B2 c2) B2 A4 |",
+        "alto": "_F2 | E4 A2 A4 A2 | A4 =G2 E4 |",
+        "tenor": "D2 | (A,2 C2) E2 F4 E2 | =D4 _D2 C4 |",
+        "bass": "D,2 | E,4 E,2 E,4 E,2 | E,4 E,2 A,4 |"
+      },
+      "underlay": "And tell Thy faith- ful- ness _ each night;",
+      "additionalUnderlay": [
+        "Ex- ceed- ing deep Thy ev- _ ’ry thought;",
+        "But Thou, O Lord, art throned _ on high;",
+        "Thy grace and fa- vor on _ me rest;",
+        "And all his life shall fruit- _ ful be;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | e4 e2 B4 c2 | d4 B2 A4 |",
+        "alto": "A2 | G4 G2 G4 G2 | F4 G2 F4 |",
+        "tenor": "C2 | C4 C2 D4 E2 | D4 D2 D4 |",
+        "bass": "A,2 | A,4 A,2 A,4 A,2 | B,4 G,2 D,4 |"
+      },
+      "underlay": "Yea, good it is Thy praise to sing,",
+      "additionalUnderlay": [
+        "A fool- ish man knows not their worth,",
+        "Thy foes shall fall be- fore Thy might,",
+        "I thus ex- ult o’er all my foes,",
+        "For right- eous is the Lord and just,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B4 B2 (B2 e2) d2 | c4 c2 d4 |]",
+        "alto": "F2 | G4 A2 G4 =G2 | A4 G2 F4 |]",
+        "tenor": "D2 | D4 =D2 E4 E2 | E4 E2 D4 |]",
+        "bass": "D,2 | G,4 F,2 E,4 E,2 | A,4 A,2 D,4 |]"
+      },
+      "underlay": "And all our sweet- _ est mu- sic bring.",
+      "additionalUnderlay": [
+        "Nor he whose mind _ is of the earth.",
+        "The wick- ed shall _ be put to flight.",
+        "O’er all that would _ my cause op- pose.",
+        "He is my Rock, _ in Him I trust."
+      ]
+    }
+  ]
+}

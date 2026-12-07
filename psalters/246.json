@@ -1,0 +1,116 @@
+{
+  "identifier": "246",
+  "title": "A Pilgrim’s Prayers",
+  "psalm": 90,
+  "tune": "Sands",
+  "composer": "William J. Kirkpatrick",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 63,
+  "printPage": 212,
+  "scanLeaf": 217,
+  "stanzasInScore": 3,
+  "verses": [
+    "O teach Thou us to count our days\nAnd set our hearts on wisdom’s ways;\nTurn, Lord, to us in our distress,\nIn pity now Thy servants bless;\nLet mercy’s dawn dispel our night,\nAnd all our day with joy be bright.\nAnd all our day with joy be bright.",
+    "O send the day of joy and light,\nFor long has been our sorrow’s night;\nAfflicted through the weary years,\nWe wait until Thy help appears;\nWith us and with our sons abide,\nIn us let God be glorified.\nIn us let God be glorified.",
+    "So let there be on us bestowed\nThe beauty of the Lord our God;\nThe work accomplished by our hand\nEstablish Thou and make it stand;\nYea, let our hopeful labor be\nEstablished evermore by Thee.\nEstablished evermore by Thee."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E A B | c3 B A G | A3 |",
+        "alto": "C E E | E3 F E E | E3 |",
+        "tenor": "A, A, G, | A,3 D C B, | C3 |",
+        "bass": "A,, C, E, | A,3 D, E, E, | A,,3 |"
+      },
+      "underlay": "1.~O teach Thou us to count our days",
+      "additionalUnderlay": [
+        "2.~O send the day of joy and light,",
+        "3.~So let there be on us be- stowed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E A c | e3 c B A | B3 |",
+        "alto": "E E E | E3 E E =D | E3 |",
+        "tenor": "C C E | C3 A, B, B, | G,3 |",
+        "bass": "A, A, A, | A,3 A, G, F, | E,3 |"
+      },
+      "underlay": "And set our hearts on wis- dom’s ways;",
+      "additionalUnderlay": [
+        "For long has been our sor- row’s night;",
+        "The beau- ty of the Lord our God;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E A B | c3 A B c | d3 |",
+        "alto": "D C D | E3 E E E | D3 |",
+        "tenor": "G, A, A, | A,3 C B, A, | A,3 |",
+        "bass": "E, A,, A,, | A,,3 A, G, _G, | F,3 |"
+      },
+      "underlay": "Turn, Lord, to us in our dis- tress,",
+      "additionalUnderlay": [
+        "Af- flict- ed through the wea- ry years,",
+        "The work ac- com- plished by our hand"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F G A | c3 B A G | A3 |",
+        "alto": "F F F | E3 E E E | E3 |",
+        "tenor": "A, A, A, | A,3 D C B, | C3 |",
+        "bass": "D, D, D, | E,3 E, E, E, | A,,3 |"
+      },
+      "underlay": "In pit- y now Thy serv- ants bless;",
+      "additionalUnderlay": [
+        "We wait un- til Thy help ap- pears;",
+        "Es- tab- lish Thou and make it stand;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c c c | c3 G A B | c3 |",
+        "alto": "C C C | C3 =E F F | =E3 |",
+        "tenor": "C C C | C3 C C F, | G,3 |",
+        "bass": "C C C | C3 C, F, D, | C,3 |"
+      },
+      "underlay": "Let mer- cy’s dawn dis- pel our night,",
+      "additionalUnderlay": [
+        "With us and with our sons a- bide,",
+        "Yea, let our hope- ful la- bor be"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e e e | e3 B c d | c3 |",
+        "alto": "E A A | G3 E E E | E3 |",
+        "tenor": "C C C | B,3 G, A, B, | A,3 |",
+        "bass": "A, A, A, | E,3 E, E, E, | A,3 |"
+      },
+      "underlay": "And all our day with joy be bright.",
+      "additionalUnderlay": [
+        "In us let God be glo- ri- fied.",
+        "Es- tab- lished ev- er- more by Thee."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A A A | A A B2 G2 | A3 |]",
+        "alto": "F F F | F F F2 E2 | E3 |]",
+        "tenor": "C C C | D D D2 B,2 | C3 |]",
+        "bass": "F, F, F, | D, D, B,,2 E,2 | A,,3 |]"
+      },
+      "underlay": "And all our day with joy be bright.",
+      "additionalUnderlay": [
+        "In us let God be glo- ri- fied.",
+        "Es- tab- lished ev- er- more by Thee."
+      ]
+    }
+  ]
+}

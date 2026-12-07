@@ -1,0 +1,80 @@
+{
+  "identifier": "217",
+  "title": "Forgiving Mercy Besought",
+  "psalm": 79,
+  "tune": "Gorton",
+  "composer": "Arranged from Beethoven",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 88,
+  "printPage": 185,
+  "scanLeaf": 190,
+  "stanzasInScore": 4,
+  "verses": [
+    "Remember not, O God,\nThe sins of long ago;\nIn tender mercy visit us,\nDistressed and humbled low.",
+    "O Lord, our Saviour, help,\nAnd glorify Thy Name;\nDeliver us from all our sins\nAnd take away our shame.",
+    "In Thy compassion hear\nThy prisoner’s plaintive sigh,\nAnd in the greatness of Thy power\nSave those about to die.",
+    "Then, safe within Thy fold,\nWe will exalt Thy Name;\nOur thankful hearts with songs of joy\nThy goodness will proclaim."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E2 E2 F2 F2 | E6 |",
+        "alto": "C2 | C2 C2 D2 D2 | C6 |",
+        "tenor": "A,2 | A,2 A,2 A,2 A,2 | A,6 |",
+        "bass": "A,,2 | A,,2 A,,2 D,2 D,2 | A,,6 |"
+      },
+      "underlay": "1.~Re- mem- ber not, O God,",
+      "additionalUnderlay": [
+        "2.~O Lord, our Sav- iour, help,",
+        "3.~In Thy com- pas- sion hear",
+        "4.~Then, safe with- in Thy fold,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E2 E2 A2 A2 | B6 |",
+        "alto": "C2 | B,2 B,2 C2 C2 | E6 |",
+        "tenor": "A,2 | B,2 B,2 A,2 A,2 | G,6 |",
+        "bass": "A,2 | G,2 G,2 F,2 F,2 | E,6 |"
+      },
+      "underlay": "The sins of long a- go;",
+      "additionalUnderlay": [
+        "And glo- ri- fy Thy Name;",
+        "Thy pris- ’ner’s plain- tive sigh,",
+        "We will ex- alt Thy Name;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 c2 A2 A2 | B2 B2 A2 |",
+        "alto": "E2 | E2 E2 D2 D2 | F2 G2 A2 |",
+        "tenor": "G,2 | A,2 A,2 F,2 F,2 | D2 D2 C2 |",
+        "bass": "E,2 | A,,2 A,,2 D,2 D,2 | B,,2 E,2 A,,2 |"
+      },
+      "underlay": "In ten- der mer- cy vis- it us,",
+      "additionalUnderlay": [
+        "De- liv- er us from all our sins",
+        "And in the great- ness of Thy power",
+        "Our thank- ful hearts with songs of joy"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A2 A2 A2 G2 | A4 z2 |]",
+        "alto": "E2 | E2 E2 E2 E2 | E4 z2 |]",
+        "tenor": "C2 | C2 _C2 B,2 B,2 | C4 z2 |]",
+        "bass": "C,2 | E,2 E,2 E,2 E,2 | A,,4 z2 |]"
+      },
+      "underlay": "Dis- tressed and hum- bled low.",
+      "additionalUnderlay": [
+        "And take a- way our shame.",
+        "Save those a- bout to die.",
+        "Thy good- ness will pro- claim."
+      ]
+    }
+  ]
+}

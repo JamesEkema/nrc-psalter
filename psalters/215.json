@@ -1,0 +1,83 @@
+{
+  "identifier": "215",
+  "title": "Religious Training",
+  "psalm": 78,
+  "tune": "Heber",
+  "composer": "George Kingsley",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 69,
+  "printPage": 183,
+  "scanLeaf": 188,
+  "stanzasInScore": 4,
+  "verses": [
+    "O come, my people, to my law\nAttentively give ear;\nWith willing heart and teachable\nThe words of wisdom hear.",
+    "My mouth shall speak in parables\nOf hidden truths of old,\nWhich, handed down from age to age,\nTo us our fathers told.",
+    "We will not from their children hide\nJehovah’s worthy praise,\nBut tell the greatness of His strength,\nHis wondrous works and ways.",
+    "A testimony and a law\nThe Lord our God decreed,\nAnd bade our fathers teach their sons,\nThat they His ways might heed.",
+    "He willed that each succeeding race\nHis deeds might learn and know,\nThat children’s children to their sons\nMight all these wonders show.",
+    "Let children learn God’s righteous ways\nAnd on Him stay their heart,\nThat they may not forget His works\nNor from His ways depart."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "DE | F3/2 F1/2 F2 D2 | G3/2 G1/2 G2 |",
+        "alto": "B, C | D3/2 D1/2 D2 D2 | E3/2 E1/2 E2 |",
+        "tenor": "B,2 | B,3/2 B,1/2 B,2 B,2 | B,3/2 B,1/2 B,2 |",
+        "bass": "B,,2 | B,,3/2 B,,1/2 B,,2 B,,2 | E,3/2 E,1/2 E,2 |"
+      },
+      "underlay": "1.~O _ come, my peo- ple, to my law",
+      "additionalUnderlay": [
+        "2.~My _ mouth shall speak in par- a- bles",
+        "3.~We _ will not from their chil- dren hide",
+        "4.~A _ tes- ti- mo- ny and a law"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | d c BG FD | C4 |",
+        "alto": "D2 | F E D E D B, | C4 |",
+        "tenor": "B,2 | B, F, F,B, B,2 | A,4 |",
+        "bass": "B,,2 | B,, B,, B,,2 B,,D, | F,4 |"
+      },
+      "underlay": "At- ten- tive- ly _ give _ ear;",
+      "additionalUnderlay": [
+        "Of hid- den truths _ of _ old,",
+        "Je- ho- vah’s wor- _ thy _ praise,",
+        "The Lord our God _ de- _ creed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "DE | F3/2 F1/2 F2 d2 | c3/2 B1/2 G2 |",
+        "alto": "B, C | D3/2 D1/2 D2 F2 | E3/2 E1/2 E2 |",
+        "tenor": "B,2 | B,3/2 B,1/2 B,2 B,2 | G,3/2 G,1/2 B,2 |",
+        "bass": "B,,2 | B,,3/2 B,,1/2 B,,2 B,,2 | E,3/2 E,1/2 E,2 |"
+      },
+      "underlay": "With _ will- ing heart and teach- a- ble",
+      "additionalUnderlay": [
+        "Which, _ hand- ed down from age to age,",
+        "But _ tell the great- ness of His strength,",
+        "And _ bade our fa- thers teach their sons,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F B dc Bc | B4 |]",
+        "alto": "E2 | F D F E D E | D4 |]",
+        "tenor": "B,2 | B, F, F,2 F,2 | F,4 |]",
+        "bass": "E,2 | D, B,, F,2 F,,2 | B,,4 |]"
+      },
+      "underlay": "The words of wis- _ dom _ hear.",
+      "additionalUnderlay": [
+        "To us our fa- _ thers _ told.",
+        "His won- drous works _ and _ ways.",
+        "That they His ways _ might _ heed."
+      ]
+    }
+  ]
+}

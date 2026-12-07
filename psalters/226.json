@@ -1,0 +1,115 @@
+{
+  "identifier": "226",
+  "title": "Longings for Sanctuary Fellowship",
+  "psalm": 84,
+  "tune": "Audite Audientes Me",
+  "composer": "Arthur S. Sullivan",
+  "meter": "4/4",
+  "key": "Cm",
+  "bpm": 91,
+  "printPage": 193,
+  "scanLeaf": 198,
+  "stanzasInScore": 3,
+  "verses": [
+    "O Lord of Hosts, to Thee I cry,\nOur fathers’ God, to Thee;\nLet my petition reach Thy ear,\nMy prayer accepted be;\nO God our shield, look Thou on us,\nReveal Thyself in grace,\nAnd let Thy own anointed one\nBehold Thee face to face.",
+    "A single day within Thy courts,\nWhere I Thy beauty see,\nIs better than a thousand days,\nMy God, apart from Thee.\nA lowly station in Thy house\nWere dearer to my heart\nThan in the tents of wickedness\nTo claim the chiefest part.",
+    "A sun and shield is God, the Lord,\nTo lighten and defend;\nThe Lord to such as look to Him\nWill grace and glory send;\nTo those that walk in righteousness\nNo good will He deny;\nO Lord of Hosts, how blest are they\nWho on Thy grace rely."
+  ],
+  "printSystemBreaks": [
+    8,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "\"^Voices in Unison\" G2 | G2 G2 [FD]2 [GE]2 | A2 A2 G2 |",
+        "alto": "z2 | [C-E]4 [C]4 | [C-F]4 [CE]2 |",
+        "tenor": "z2 | G,4 F,2 G,2 | (A,4 G,2) |",
+        "bass": "z2 | C,4- C,4 | C,4- C,2 |"
+      },
+      "underlay": "1.~O Lord of Hosts, to Thee I cry,",
+      "additionalUnderlay": [
+        "2.~A sin- gle day with- in Thy courts,",
+        "3.~A sun and shield is God, the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c2 G2 E2 D2 | C6 |",
+        "alto": "z2 | c2 G2 E2 D2 | C6 |",
+        "tenor": "z2 | [CG,E,]6 [=B,G,F,]2 | C6 |",
+        "bass": "z2 | G,,8 | [G,E,C,,]6 |"
+      },
+      "underlay": "Our fa- thers’ God, to Thee;",
+      "additionalUnderlay": [
+        "Where I Thy beau- ty see,",
+        "To light- en and de- fend;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 G2 F2 G2 | A2 A2 G2 |",
+        "alto": "z2 | ([B,E-]4 [A,E-]2) [B,E]2 | ([CE-]4 [B,E]2) |",
+        "tenor": "z2 | E,4- E,4 | E,4- E,2 |",
+        "bass": "z2 | E,,4- E,,4 | (A,,4 E,,2) |"
+      },
+      "underlay": "Let my pe- ti- tion reach Thy ear,",
+      "additionalUnderlay": [
+        "Is bet- ter than a thou- sand days,",
+        "The Lord to such as look to Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 F2 c2 c2 | =B6 | [K:C] \"^Voices in Harmony\" G2 | G2 A2 G2 E2 | F2 G2 F2 |",
+        "alto": "z2 | ([FC-]4 [^FC]4) | [GD=B,]6 | [K:C] GF | E2 E2 E2 C2 | B,2 B,2 B,2 |",
+        "tenor": "z2 | F,4 ^F,4 | G,6 | [K:C] B,2 | C2 C2 C2 G,2 | G,2 G,2 G,2 |",
+        "bass": "z2 | _A,,4- A,,4 | G,,6 | [K:C] G,2 | C,2 G,,2 C,2 E,2 | D,2 G,,2 D,2 |"
+      },
+      "underlay": "My prayer ac- cept- ed be; O God our shield, look Thou on us,",
+      "additionalUnderlay": [
+        "My God, a- part from Thee. A low- ly sta- tion in Thy house",
+        "Will grace and glo- ry send; To those that walk in right- eous- ness"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G2 c2 B2 A2 | B6 |",
+        "alto": "B,2 | C2 G2 G2 ^F2 | G6 |",
+        "tenor": "G,2 | G,2 G,A, B,2 C2 | B,6 |",
+        "bass": "F,2 | E,2 _E,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "Re- veal Thy- self in grace,",
+      "additionalUnderlay": [
+        "Were dear- er to my heart",
+        "No good will He de- ny;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 e2 e2 d2 | c2 G2 B2 |",
+        "alto": "F2 | E2 G2 G2 G2 | G2 G2 G2 |",
+        "tenor": "D2 | C2 C2 B,2 B,2 | C2 C2 C2 |",
+        "bass": "B,2 | C2 G,2 F,2 F,2 | E,2 E,2 F,2 |"
+      },
+      "underlay": "And let Thy own a- noint- ed one",
+      "additionalUnderlay": [
+        "Than in the tents of wick- ed- ness",
+        "O Lord of Hosts, how blest are they"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 C2 E2 D2 | C6 |]",
+        "alto": "F2 | E2 C2 C2 B,2 | C6 |]",
+        "tenor": "C2 | C2 E,2 G,2 F,2 | E,6 |]",
+        "bass": "D,2 | G,2 G,,2 G,,2 G,,2 | C,6 |]"
+      },
+      "underlay": "Be- hold Thee face to face.",
+      "additionalUnderlay": [
+        "To claim the chief- est part.",
+        "Who on Thy grace re- ly."
+      ]
+    }
+  ]
+}

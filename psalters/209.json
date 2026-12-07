@@ -1,0 +1,92 @@
+{
+  "identifier": "209",
+  "title": "Doubts Overcome by Faith",
+  "psalm": 77,
+  "tune": "Sessions",
+  "composer": "Luther O. Emerson",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 119,
+  "printPage": 176,
+  "scanLeaf": 181,
+  "stanzasInScore": 5,
+  "verses": [
+    "To God for help will I repair,\nTo God will I direct my prayer,\nAnd surely He will answer me,\nHis great salvation I shall see.",
+    "In long-continued grief I stand\nAnd seek the Lord with out-stretched hand;\nI find no comfort for my soul,\nThe clouds of darkness o’er me roll.",
+    "I think of God and call to mind\nHis goodness, yet no peace I find;\nI still pour out my sad complaints,\nMy burdened spirit almost faints.",
+    "With sleepless eyes and speechless grief\nI search the past to find relief,\nThe former years when days were bright\nAnd songs of gladness cheered my night.",
+    "My constant meditations bring\nMy heart to anxious questioning:\nHas God cast off, and will He be\nNo longer merciful to me?",
+    "Has God forgotten to be kind?\nShall I His promise faithless find?\nFor me shall wrath henceforth replace\nHis tender mercies and His grace?",
+    "In weakness I was pressed with fear,\nBut better hopes my spirits cheer;\nPast mercies lead me to rely\nUpon the help of God Most High.",
+    "Thy deeds, O Lord, will I relate\nAnd on Thy wonders meditate;\nThy way, O God, is just and right,\nAnd none is like to Thee in might.",
+    "Among the nations Thou hast shown\nThy wondrous power and made it known;\nThou art the God that mightily\nRedeemed and set Thy people free.",
+    "At sight of Thee the waters fled,\nThe quaking clouds their torrents shed,\nThe lightnings flashed, the thunder pealed,\nThe trembling earth her fear revealed.",
+    "Thy way, O God, was in the sea,\nBut, though Thy paths mysterious be,\nThy people Thou didst safely keep\nAs shepherds lead their helpless sheep."
+  ],
+  "printSystemBreaks": [
+    5,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 | G2 F2 B4 | F4 G2 F2 | (B3 c) d4 |",
+        "alto": "D4 | E2 D2 D4 | D4 E2 D2 | (D3 E) F4 |",
+        "tenor": "B,4 | B,2 B,2 F,4 | B,4 B,2 B,2 | B,8 |",
+        "bass": "B,,4 | B,,2 B,,2 B,,4 | B,,4 B,,2 B,,2 | B,,8 |"
+      },
+      "underlay": "1.~To God for help will I re- pair, _ _",
+      "additionalUnderlay": [
+        "2.~In long- con- tin- ued grief I stand _ _",
+        "3.~I think of God and call to mind _ _",
+        "4.~With sleep- less eyes and speech- less grief _ _",
+        "5.~My con- stant med- i- ta- tions bring _ _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 c2 d2 | c4 c4 | d2 c2 B4 |",
+        "alto": "F4 F2 F2 | F4 F4 | F2 E2 D4 |",
+        "tenor": "A,4 A,2 B,2 | A,4 A,4 | B,2 A,2 B,4 |",
+        "bass": "F,4 F,2 F,2 | F,4 F,4 | F,2 F,2 B,,4 |"
+      },
+      "underlay": "To God will I di- rect my prayer,",
+      "additionalUnderlay": [
+        "And seek the Lord with out- stretched hand;",
+        "His good- ness, yet no peace I find;",
+        "I search the past to find re- lief,",
+        "My heart to anx- ious ques- tion- ing:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 G2 | B4 c4 | c2 d2 c4 |",
+        "alto": "D4 D2 D2 | D4 F4 | F2 F2 F4 |",
+        "tenor": "G,4 G,2 B,2 | G,4 A,4 | A,2 B,2 A,4 |",
+        "bass": "G,4 G,2 G,2 | G,4 F,4 | F,2 F,2 F,4 |"
+      },
+      "underlay": "And sure- ly He will an- swer me,",
+      "additionalUnderlay": [
+        "I find no com- fort for my soul,",
+        "I still pour out my sad com- plaints,",
+        "The for- mer years when days were bright",
+        "Has God cast off, and will He be"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 F2 | (B3 c) d4 | c4 (d2 c2) | B4 |]",
+        "alto": "D4 E2 D2 | (D3 E) F4 | F4 (F2 E2) | D4 |]",
+        "tenor": "B,4 B,2 B,2 | B,4 B,4 | A,4 (B,2 F,2) | F,4 |]",
+        "bass": "B,,4 B,,2 B,,2 | B,,4 B,,4 | F,4 F,4 | B,,4 |]"
+      },
+      "underlay": "His great sal- va- _ tion I shall _ see.",
+      "additionalUnderlay": [
+        "The clouds of dark- _ ness o’er me _ roll.",
+        "My bur- dened spir- _ it al- most _ faints.",
+        "And songs of glad- _ ness cheered my _ night.",
+        "No lon- ger mer- _ ci- ful to _ me?"
+      ]
+    }
+  ]
+}

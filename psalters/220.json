@@ -1,0 +1,92 @@
+{
+  "identifier": "220",
+  "title": "Prayer for Restoring Grace",
+  "psalm": 80,
+  "tune": "Sankey",
+  "composer": "Ira D. Sankey",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 107,
+  "printPage": 188,
+  "scanLeaf": 193,
+  "stanzasInScore": 6,
+  "verses": [
+    "Great Shepherd Who leadest Thy people in love,\n’Mid cherubim dwelling, shine Thou from above;\nIn might come and save us, Thy people restore,\nAnd we shall be saved when Thy face shines once more.",
+    "O haste, Lord, to hear us and pity our woes,\nAffliction our portion, despised by our foes;\nO Lord, God Almighty, in mercy restore,\nAnd we shall be saved when Thy face shines once more.",
+    "A place for Thy people Thou, Lord, didst prepare,\nThy vine deeply rooted rewarded Thy care;\nIts branches like cedars, majestic and free,\nSpread over the mountains from river to sea.",
+    "Thy vineyard no longer Thy tender care knows,\nDefenseless, the victim and spoil of her foes;\nO turn, we beseech Thee, all glory is Thine,\nLook down in Thy mercy and visit Thy vine.",
+    "The branch of Thy planting is burned and cut down,\nBrought nigh to destruction because of Thy frown;\nThe man of Thy right hand with wisdom endue,\nThe son of man strengthen Thy pleasure to do.",
+    "When Thou shalt revive us Thy Name we will praise,\nAnd nevermore, turning, depart from Thy ways;\nO Lord God almighty, in mercy restore,\nAnd we shall be saved when Thy face shines once more."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 | c4 B2 A2 | A4 G2 F2 | (F2 E2) D2 E2 | F6 |",
+        "alto": "F2 | F4 F2 F2 | F4 C2 C2 | B,4 D2 C2 | C6 |",
+        "tenor": "A,2 | A,4 D2 C2 | C4 B,2 A,2 | G,4 B,2 B,2 | A,6 |",
+        "bass": "F,2 | F,4 F,2 F,2 | F,4 F,2 F,2 | C,4 C,2 C,2 | F,6 |"
+      },
+      "underlay": "1.~Great Shep- herd Who lead- est Thy peo- _ ple in love,",
+      "additionalUnderlay": [
+        "2.~O haste, Lord, to hear us and pit- _ y our woes,",
+        "3.~A place for Thy peo- ple Thou, Lord, _ didst pre- pare,",
+        "4.~Thy vine- yard no lon- ger Thy ten- _ der care knows,",
+        "5.~The branch of Thy plant- ing is burned _ and cut down,",
+        "6.~When Thou shalt re- vive us Thy Name _ we will praise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B4 A2 d2 | c4 A2 F2 | G4 A2 =B2 | c6 |",
+        "alto": "F2 | F4 F2 F2 | F4 F2 F2 | E4 F2 F2 | E6 |",
+        "tenor": "A,2 | D4 C2 B,2 | A,4 C2 C2 | C4 C2 G,2 | G,6 |",
+        "bass": "F,2 | F,4 F,2 F,2 | F,4 F,2 A,,2 | C,4 F,2 D,2 | C,6 |"
+      },
+      "underlay": "’Mid cher- u- bim dwell- ing, shine Thou from a- bove;",
+      "additionalUnderlay": [
+        "Af- flic- tion our por- tion, de- spised by our foes;",
+        "Thy vine deep- ly root- ed re- ward- ed Thy care;",
+        "De- fense- less, the vic- tim and spoil of her foes;",
+        "Brought nigh to de- struc- tion be- cause of Thy frown;",
+        "And nev- er- more, turn- ing, de- part from Thy ways;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c4 B2 A2 | A4 G2 F2 | (F2 E2) D2 E2 | F6 |",
+        "alto": "E2 | F4 F2 F2 | F4 C2 C2 | B,4 D2 C2 | C6 |",
+        "tenor": "B,2 | A,4 D2 C2 | C4 B,2 A,2 | G,4 B,2 B,2 | A,6 |",
+        "bass": "C,2 | F,4 F,2 F,2 | F,4 F,2 F,2 | C,4 C,2 C,2 | F,6 |"
+      },
+      "underlay": "In might come and save us, Thy peo- _ ple re- store,",
+      "additionalUnderlay": [
+        "O Lord, God Al- might- y, in mer- _ cy re- store,",
+        "Its branch- es like ce- dars, ma- jes- _ tic and free,",
+        "O turn, we be- seech Thee, all glo- _ ry is Thine,",
+        "The man of Thy right hand with wis- _ dom en- due,",
+        "O Lord God al- might- y, in mer- _ cy re- store,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B4 A2 d2 | c4 A2 F2 | A4 A3 G | F6 |]",
+        "alto": "F2 | F4 F2 F2 | F4 F2 F2 | F4 E3 E | F6 |]",
+        "tenor": "A,2 | D4 C2 B,2 | A,4 F,2 A,2 | C4 C3 B, | A,6 |]",
+        "bass": "F,2 | F,4 F,2 F,2 | F,4 F,2 D,2 | C,4 C,3 C, | F,6 |]"
+      },
+      "underlay": "And we shall be saved when Thy face shines once more.",
+      "additionalUnderlay": [
+        "And we shall be saved when Thy face shines once more.",
+        "Spread o- ver the moun- tains from riv- er to sea.",
+        "Look down in Thy mer- cy and vis- it Thy vine.",
+        "The son of man strength- en Thy pleas- ure to do.",
+        "And we shall be saved when Thy face shines once more."
+      ]
+    }
+  ]
+}

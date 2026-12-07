@@ -1,0 +1,129 @@
+{
+  "identifier": "228",
+  "title": "True Blessedness",
+  "psalm": 84,
+  "tune": "Crux Christi",
+  "composer": "Arthur H. Mann",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 91,
+  "printPage": 195,
+  "scanLeaf": 200,
+  "stanzasInScore": 3,
+  "verses": [
+    "Lord God of Hosts, in mercy\nMy supplication hear;\nAlmighty and all-faithful,\nOur fathers’ God, give ear;\nOur shield and great defender,\nNo longer hide Thy face,\nBut look upon Thy servant,\nAnointed by Thy grace.",
+    "In Thy blest courts to worship,\nMy God, a single day\nIs better than a thousand\nWhile far from Thee I stray;\nThough in a lowly station,\nThe service of my Lord\nI choose above all pleasures\nThat sinful ways afford.",
+    "A sun and shield forever\nIs God, the Lord Most High;\nTo those who walk uprightly\nNo good will He deny;\nHis saints, His grace receiving,\nShall soon His glory see;\nO Lord of Hosts, most blessed\nAre they that trust in Thee."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B3 B A2 G2 | G4 F2 |",
+        "alto": "D2 | D3 D C2 B,D | D4 D2 |",
+        "tenor": "G,2 | D,2 E,2 F,2 G,2 | B,4 A,2 |",
+        "bass": "G,2 | G,,2 G,,2 G,,2 G,,B,, | D,4 D,2 |"
+      },
+      "underlay": "1.~Lord God of Hosts, in mer- cy",
+      "additionalUnderlay": [
+        "2.~In Thy blest courts to wor- ship,",
+        "3.~A sun and shield for- ev- er"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | c3 c B2 A2 | B6 |",
+        "alto": "D2 | D2 F2 G2 D2 | D6 |",
+        "tenor": "F,2 | F,2 A,2 G,2 C2 | B,6 |",
+        "bass": "D,2 | D,3 D, E,2 F,2 | G,6 |"
+      },
+      "underlay": "My sup- pli- ca- tion hear;",
+      "additionalUnderlay": [
+        "My God, a sin- gle day",
+        "Is God, the Lord Most High;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | d3 d c2 B2 | B4 c2 |",
+        "alto": "G2 | ^G3 G A2 E2 | E4 E2 |",
+        "tenor": "B,2 | B,3 B, E2 D2 | D4 C2 |",
+        "bass": "G,2 | E,3 E, F,2 ^G,2 | ^G,4 A,2 |"
+      },
+      "underlay": "Al- might- y and all- faith- ful,",
+      "additionalUnderlay": [
+        "Is bet- ter than a thou- sand",
+        "To those who walk up- right- ly"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A3 G F2 G2 | A6 |",
+        "alto": "E2 | E3 ^C C2 C2 | D6 |",
+        "tenor": "D2 | ^C3 B, A,2 G,2 | (G,4 F,2) |",
+        "bass": "A,2 | A,,3 A,, A,,2 A,,2 | D,6 |"
+      },
+      "underlay": "Our fa- thers’ God, give ear;",
+      "additionalUnderlay": [
+        "While far from Thee I stray;",
+        "No good will He de- ny;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "^A2 | B3 B A2 G2 | G4 F2 |",
+        "alto": "C2 | B,2 D2 C2 B,D | D4 D2 |",
+        "tenor": "F,2 | G,2 D, E, F,2 G,2 | B,4 A,2 |",
+        "bass": "D,2 | G,,2 G,,2 G,,2 G,,B,, | D,4 D,2 |"
+      },
+      "underlay": "Our shield and great de- fend- er,",
+      "additionalUnderlay": [
+        "Though in a low- ly sta- tion,",
+        "His saints, His grace re- ceiv- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | c3 c B2 A2 | B6 |",
+        "alto": "D2 | D2 F2 G2 D2 | D6 |",
+        "tenor": "F,2 | F,2 A,2 G,2 C2 | B,6 |",
+        "bass": "D,2 | D,3 D, E,2 F,2 | G,6 |"
+      },
+      "underlay": "No lon- ger hide Thy face,",
+      "additionalUnderlay": [
+        "The serv- ice of my Lord",
+        "Shall soon His glo- ry see;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e3 d c2 B2 | d4 c2 |",
+        "alto": "G2 | ^G3 G A2 E2 | E4 E2 |",
+        "tenor": "B,2 | B,3 B, E2 D2 | B,4 C2 |",
+        "bass": "G,2 | E,3 E, F,2 ^G,2 | ^G,4 A,2 |"
+      },
+      "underlay": "But look up- on Thy serv- ant,",
+      "additionalUnderlay": [
+        "I choose a- bove all pleas- ures",
+        "O Lord of Hosts, most bless- ed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G3 F E2 F2 | G6 |]",
+        "alto": "C2 | D3 C C2 C2 | B,6 |]",
+        "tenor": "A,2 | B,3 A, G,2 A,2 | G,6 |]",
+        "bass": "A,,2 | D,3 D, D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "A- noint- ed by Thy grace.",
+      "additionalUnderlay": [
+        "That sin- ful ways af- ford.",
+        "Are they that trust in Thee."
+      ]
+    }
+  ]
+}

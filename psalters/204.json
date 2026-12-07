@@ -1,0 +1,122 @@
+{
+  "identifier": "204",
+  "title": "God Our Only Good",
+  "psalm": 73,
+  "tune": "Olivet",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 102,
+  "printPage": 172,
+  "scanLeaf": 177,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, how good Thou art\nTo all the pure of heart,\nThough life seems vain;\nBurdened with anxious care,\nI groped in dark despair,\nTill in Thy house of prayer\nAll was made plain.",
+    "Ever, O Lord, with Thee,\nAll shall be well with me,\nHeld by Thy hand;\nAnd Thou wilt guide my feet\nBy Thy own counsel sweet,\nTill I, for glory meet,\nIn glory stand.",
+    "In earth or heaven above\nWho is there that I love\nCompared with Thee?\nMy heart may faint with fears,\nBut God my strength appears,\nAnd will to endless years\nMy portion be.",
+    "O it is good that I\nMay still to God draw nigh,\nAs oft before;\nThe Lord Jehovah blest,\nMy refuge and my rest,\nShall be in praise confessed\nFor evermore."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 G2 B2 | B3 A G4 |",
+        "alto": "E4 E2 E2 | F3 D E4 |",
+        "tenor": "G,4 E,2 G,2 | B,3 B, B,4 |",
+        "bass": "E,4 E,2 E,2 | D,3 B,, E,4 |"
+      },
+      "underlay": "1.~O God, how good Thou art",
+      "additionalUnderlay": [
+        "2.~Ev- er, O Lord, with Thee,",
+        "3.~In earth or heaven a- bove",
+        "4.~O it is good that I"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 A2 | A3 G F4 |",
+        "alto": "D4 D2 F2 | F3 E D4 |",
+        "tenor": "B,4 B,2 B,2 | B,3 B, B,4 |",
+        "bass": "B,,4 B,,2 B,,2 | D,3 E, B,,4 |"
+      },
+      "underlay": "To all the pure of heart,",
+      "additionalUnderlay": [
+        "All shall be well with me,",
+        "Who is there that I love",
+        "May still to God draw nigh,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 F2 c2 | B8 |",
+        "alto": "E4 D2 E2 | D8 |",
+        "tenor": "B,4 B,2 =A,2 | B,8 |",
+        "bass": "E,4 F,2 F,2 | B,,8 |"
+      },
+      "underlay": "Though life seems vain;",
+      "additionalUnderlay": [
+        "Held by Thy hand;",
+        "Com- pared with Thee?",
+        "As oft be- fore;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 G2 A2 | B3 c B4 |",
+        "alto": "E4 E2 E2 | E3 E E4 |",
+        "tenor": "G,4 E,2 F,2 | G,3 A, G,4 |",
+        "bass": "E,4 E,2 E,2 | E,3 E, E,4 |"
+      },
+      "underlay": "Bur- dened with anx- ious care,",
+      "additionalUnderlay": [
+        "And Thou wilt guide my feet",
+        "My heart may faint with fears,",
+        "The Lord Je- ho- vah blest,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 G2 A2 | B3 c B4 |",
+        "alto": "E4 E2 E2 | E3 E E4 |",
+        "tenor": "G,4 E,2 F,2 | G,3 A, G,4 |",
+        "bass": "E,4 E,2 E,2 | E,3 E, E,4 |"
+      },
+      "underlay": "I groped in dark de- spair,",
+      "additionalUnderlay": [
+        "By Thy own coun- sel sweet,",
+        "But God my strength ap- pears,",
+        "My ref- uge and my rest,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 d2 c2 | B3 A G2 |",
+        "alto": "E4 E2 E2 | E3 D E2 |",
+        "tenor": "(G,2 C2) B,2 A,2 | G,3 F, E,2 |",
+        "bass": "E,4 E,2 E,2 | E,3 B,, C,2 |"
+      },
+      "underlay": "Till in Thy house of prayer",
+      "additionalUnderlay": [
+        "Till I, for glo- ry meet,",
+        "And will to end- less years",
+        "Shall be in praise con- fessed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F4 B4 | E8 |]",
+        "alto": "E2 | E4 D4 | E8 |]",
+        "tenor": "G,2 | C4 B,4 | G,8 |]",
+        "bass": "C,2 | A,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "All was made plain.",
+      "additionalUnderlay": [
+        "In glo- ry stand.",
+        "My por- tion be.",
+        "For ev- er- more."
+      ]
+    }
+  ]
+}

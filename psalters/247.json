@@ -1,0 +1,90 @@
+{
+  "identifier": "247",
+  "title": "God Our Help and Hope",
+  "psalm": 90,
+  "tune": "Lafayette",
+  "composer": "John B. Herbert",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 96,
+  "printPage": 212,
+  "scanLeaf": 217,
+  "stanzasInScore": 6,
+  "verses": [
+    "O God, our help in ages past,\nOur hope for years to come,\nOur shelter from the stormy blast,\nAnd our eternal home.",
+    "Under the shadow of Thy throne\nThy saints have dwelt secure;\nSufficient is Thine arm alone,\nAnd our defense is sure.",
+    "Before the hills in order stood,\nOr earth received her frame,\nFrom everlasting Thou art God,\nTo endless years the same.",
+    "A thousand ages in Thy sight\nAre like an evening gone,\nShort as the watch that ends the night\nBefore the rising sun.",
+    "Time, like an everrolling stream,\nBears all its sons away;\nThey fly forgotten, as a dream\nDies at the opening day.",
+    "O God, our help in ages past,\nOur hope for years to come,\nBe Thou our guard while troubles last,\nAnd our eternal home."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 | c3 B A2 A2 | A3 G F2 |",
+        "alto": "A2 | A3 G F2 F2 | F3 C C2 |",
+        "tenor": "F,2 | F,3 F, F,2 C2 | C3 B, A,2 |",
+        "bass": "F,2 | F,3 F, F,2 F,2 | F,3 F, F,2 |"
+      },
+      "underlay": "1.~O God, our help in a- ges past,",
+      "additionalUnderlay": [
+        "2.~Un- der the shad- ow of Thy throne",
+        "3.~Be- fore the hills in or- der stood,",
+        "4.~A thou- sand a- ges in Thy sight",
+        "5.~Time, like an ev- er- roll- ing stream,",
+        "6.~O God, our help in a- ges past,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FE | D2 F2 B2 d2 | c6 |",
+        "alto": "C2 | B,2 D2 D2 F2 | F6 |",
+        "tenor": "F,2 | F,2 F,2 F,2 B,2 | A,6 |",
+        "bass": "A,,2 | B,,2 B,,2 B,,2 B,,2 | F,6 |"
+      },
+      "underlay": "Our _ hope for years to come,",
+      "additionalUnderlay": [
+        "Thy _ saints have dwelt se- cure;",
+        "Or _ earth re- ceived her frame,",
+        "Are _ like an eve- ning gone,",
+        "Bears _ all its sons a- way;",
+        "Our _ hope for years to come,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c3 B A2 A2 | A3 G F2 |",
+        "alto": "F2 | E3 E F2 D2 | ^C3 C D2 |",
+        "tenor": "A,2 | G,3 G, F,2 F,2 | E,3 E, D,2 |",
+        "bass": "F,2 | C,3 C, D,2 D,2 | A,,3 A,, B,,2 |"
+      },
+      "underlay": "Our shel- ter from the storm- y blast,",
+      "additionalUnderlay": [
+        "Suf- fi- cient is Thine arm a- lone,",
+        "From ev- er- last- ing Thou art God,",
+        "Short as the watch that ends the night",
+        "They fly for- got- ten, as a dream",
+        "Be Thou our guard while troub- les last,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c2 A2 G3 F | F6 |]",
+        "alto": "F2 | F2 F2 E3 F | F6 |]",
+        "tenor": "B,2 | A,2 C2 B,3 A, | A,6 |]",
+        "bass": "B,,2 | C,2 C,2 C,3 F, | F,6 |]"
+      },
+      "underlay": "And our e- ter- nal home.",
+      "additionalUnderlay": [
+        "And our de- fense is sure.",
+        "To end- less years the same.",
+        "Be- fore the ris- ing sun.",
+        "Dies at the ope- ning day.",
+        "And our e- ter- nal home."
+      ]
+    }
+  ]
+}

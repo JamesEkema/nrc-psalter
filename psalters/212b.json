@@ -1,0 +1,129 @@
+{
+  "identifier": "212b",
+  "title": "Hallowed Memories",
+  "psalm": 77,
+  "tune": "Auld Lang Syne",
+  "composer": "Scotch Melody",
+  "meter": "2/4",
+  "key": "F",
+  "bpm": 90,
+  "printPage": 179,
+  "scanLeaf": 184,
+  "stanzasInScore": 3,
+  "verses": [
+    "I thought upon the days of old,\nThe years departed long,\nI held communion with my heart,\nBy night recalled my song.\nMy heart inquired with anxious care,\nWill God forever spurn?\nShall we no more His favor see?\nWill mercy never return?",
+    "Forever shall His promise fail?\nHas God forgotten grace?\nHas He withdrawn His tender love,\nIn anger hid His face?\nThese doubts are my infirmity,\nMy thoughts at once reply:\nI call back years of God’s right hand,\nThe years of God Most High.",
+    "I will commemorate, O Lord,\nThy wondrous deeds of old,\nAnd meditate upon Thy works\nOf power and grace untold.\nO God, most holy is Thy way,\nMost perfect, good, and right;\nThou art the only living God,\nThe God of wondrous might."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C | F3/2 F1/2 F A | G3/2 F1/2 G |",
+        "alto": "C | C3/2 C1/2 C F | E3/2 D1/2 E |",
+        "tenor": "A, | A,3/2 A,1/2 A, C | C3/2 C1/2 C |",
+        "bass": "F, | F,3/2 F,1/2 F, F, | C,3/2 C,1/2 C, |"
+      },
+      "underlay": "1.~I thought up- on the days of old,",
+      "additionalUnderlay": [
+        "2.~For- ev- er shall His prom- ise fail?",
+        "3.~I will com- mem- o- rate, O Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | F3/2 F1/2 A c | d3 |",
+        "alto": "F | F3/2 F1/2 F F | F3 |",
+        "tenor": "C | A,3/2 A,1/2 C A, | B,3 |",
+        "bass": "C, | F,3/2 F,1/2 F, F, | B,,3 |"
+      },
+      "underlay": "The years de- part- ed long,",
+      "additionalUnderlay": [
+        "Has God for- got- ten grace?",
+        "Thy won- drous deeds of old,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | c3/2 A1/2 A F | G3/2 F1/2 G |",
+        "alto": "F | F3/2 F1/2 F F | E3/2 D1/2 E |",
+        "tenor": "B, | A,3/2 C1/2 C A, | C3/2 C1/2 C |",
+        "bass": "B,, | F,3/2 F,1/2 F, F, | C,3/2 C,1/2 C, |"
+      },
+      "underlay": "I held com- mun- ion with my heart,",
+      "additionalUnderlay": [
+        "Has He with- drawn His ten- der love,",
+        "And med- i- tate up- on Thy works"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | F3/2 D1/2 D C | F3 |",
+        "alto": "_E | D3/2 B,1/2 B, B, | A,3 |",
+        "tenor": "C | B,3/2 F,1/2 F, E, | F,3 |",
+        "bass": "F, | B,,3/2 B,,1/2 B,, C, | F,,3 |"
+      },
+      "underlay": "By night re- called my song.",
+      "additionalUnderlay": [
+        "In an- ger hid His face?",
+        "Of power and grace un- told."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | c3/2 A1/2 A F | G3/2 F1/2 G |",
+        "alto": "F | F3/2 F1/2 F C | E3/2 D1/2 E |",
+        "tenor": "B, | A,3/2 C1/2 C A, | C3/2 C1/2 C |",
+        "bass": "F, | F,3/2 F,1/2 F, F, | C,3/2 C,1/2 C, |"
+      },
+      "underlay": "My heart in- quired with anx- ious care,",
+      "additionalUnderlay": [
+        "These doubts are my in- firm- i- ty,",
+        "O God, most ho- ly is Thy way,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | c3/2 A1/2 A c | d3 |",
+        "alto": "E | F3/2 F1/2 F F | F3 |",
+        "tenor": "B, | A,3/2 C1/2 C A, | B,3 |",
+        "bass": "C, | F,3/2 F,1/2 F, F, | B,,3 |"
+      },
+      "underlay": "Will God for- ev- er spurn?",
+      "additionalUnderlay": [
+        "My thoughts at once re- ply:",
+        "Most per- fect, good, and right;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "f | c3/2 A1/2 A F | G3/2 F1/2 G |",
+        "alto": "B | A3/2 F1/2 F C | E3/2 D1/2 E |",
+        "tenor": "D | F3/2 C1/2 C A, | C3/2 C1/2 C |",
+        "bass": "B,, | F,3/2 F,1/2 F, F, | C,3/2 C,1/2 C, |"
+      },
+      "underlay": "Shall we no more His fa- vor see?",
+      "additionalUnderlay": [
+        "I call back years of God’s right hand,",
+        "Thou art the on- ly liv- ing God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | F3/2 D1/2 D C | F3 |]",
+        "alto": "_E | D3/2 B,1/2 B, B, | A,3 |]",
+        "tenor": "C | B,3/2 F,1/2 F, E, | F,3 |]",
+        "bass": "F, | B,,3/2 B,,1/2 B,, C, | F,,3 |]"
+      },
+      "underlay": "Will mer- cy never re- turn?",
+      "additionalUnderlay": [
+        "The years of God Most High.",
+        "The God of won- drous might."
+      ]
+    }
+  ]
+}

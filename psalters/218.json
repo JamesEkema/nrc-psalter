@@ -1,0 +1,124 @@
+{
+  "identifier": "218",
+  "title": "A Suppliant Church",
+  "psalm": 80,
+  "tune": "Langran",
+  "composer": "James Langran",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 112,
+  "printPage": 186,
+  "scanLeaf": 191,
+  "stanzasInScore": 6,
+  "verses": [
+    "O Thou great Shepherd of Thy chosen race,\nWho leadest like a flock Thy Israel dear,\nFrom out the cherubim reveal Thy face,\nBefore our host now let Thy might appear.\nCome Thou, O God, to save us and restore;\nWe shall be saved when shines Thy face once more.",
+    "How long, O Lord, wilt Thou disdain our prayer?\nFor Thou hast fed us with the bread of tears,\nAnd bitter sorrow Thou hast made us share;\nThe nations round us mock with scornful jeers.\nO God of Hosts, Thy people now restore;\nWe shall be saved when shines Thy face once more.",
+    "A vine Thou broughtest forth from Egypt’s land;\nThe nations were thrust out to give it room;\nIt took deep root, it spread on every hand,\nThe hills were covered with its shade and bloom;\nIts boughs were like great cedars spreading wide;\nThey reached the sea, its roots the riverside.",
+    "Why hast Thou broken down its circling wall\nThat they may pluck who pass along the way?\nWild beasts from out the wood destroy it all\nAnd feed upon Thy vine by night and day.\nO God of Hosts, we pray Thee now, restore;\nWe shall be saved when shines Thy face once more.",
+    "Look down, behold and visit this Thy vine\nWhich Thou hast planted with Thy own right hand,\nThe branch Thou madest strong and owned it Thine,\nFor it is burned with fire, no more to stand;\nThy people perish in Thy anger sore\nBecause Thy face not shines on them no more.",
+    "O let Thy hand Thy chosen one sustain,\nThe son of man Thou madest strong to be;\nSo we shall faithful to Thy cause remain;\nRevive Thou us, and we will call on Thee.\nJehovah, God of Hosts, again restore;\nWe shall be saved when shines Thy face once more."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 F2 G2 | A4 c4 | B2 A2 A2 G2 | F8 |",
+        "alto": "F4 F2 F2 | F4 F4 | F2 F2 F2 E2 | F8 |",
+        "tenor": "C4 A,2 B,2 | C4 C4 | D2 C2 C2 B,2 | A,8 |",
+        "bass": "F,4 F,2 F,2 | F,4 A,,4 | B,,2 F,2 C,2 C,2 | F,8 |"
+      },
+      "underlay": "1.~O Thou great Shep- herd of Thy cho- sen race,",
+      "additionalUnderlay": [
+        "2.~How long, O Lord, wilt Thou dis- dain our prayer?",
+        "3.~A vine Thou brought- est forth from E- gypt’s land;",
+        "4.~Why hast Thou bro- ken down its cir- cling wall",
+        "5.~Look down, be- hold and vis- it this Thy vine",
+        "6.~O let Thy hand Thy cho- sen one sus- tain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 G2 | c4 G4 | A2 G2 G2 F2 | E8 |",
+        "alto": "F4 D2 D2 | G4 C4 | C2 C2 C2 D2 | C8 |",
+        "tenor": "C4 =B,2 B,2 | C4 C4 | F,2 G,2 A,2 =B,2 | C8 |",
+        "bass": "F,4 F,2 F,2 | E,4 E,4 | F,2 E,2 D,2 G,,2 | C,8 |"
+      },
+      "underlay": "Who lead- est like a flock Thy Is- rael dear,",
+      "additionalUnderlay": [
+        "For Thou hast fed us with the bread of tears,",
+        "The na- tions were thrust out to give it room;",
+        "That they may pluck who pass a- long the way?",
+        "Which Thou hast plant- ed with Thy own right hand,",
+        "The son of man Thou mad- est strong to be;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 F2 G2 | A4 c4 | B2 A2 A2 G2 | F8 |",
+        "alto": "F4 F2 F2 | F4 F4 | F2 F2 F2 E2 | F8 |",
+        "tenor": "C4 A,2 B,2 | C4 C4 | D2 C2 C2 B,2 | A,8 |",
+        "bass": "F,4 F,2 F,2 | F,4 A,,4 | B,,2 F,2 C,2 C,2 | F,8 |"
+      },
+      "underlay": "From out the cher- u- bim re- veal Thy face,",
+      "additionalUnderlay": [
+        "And bit- ter sor- row Thou hast made us share;",
+        "It took deep root, it spread on ev- ’ry hand,",
+        "Wild beasts from out the wood de- stroy it all",
+        "The branch Thou mad- est strong and owned it Thine,",
+        "So we shall faith- ful to Thy cause re- main;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 G2 | c4 G4 | A2 G2 G2 F2 | E8 |",
+        "alto": "F4 D2 D2 | G4 C4 | C2 C2 C2 D2 | C8 |",
+        "tenor": "C4 =B,2 B,2 | C4 C4 | F,2 G,2 A,2 =B,2 | C8 |",
+        "bass": "F,4 F,2 F,2 | E,4 E,4 | F,2 E,2 D,2 G,,2 | C,8 |"
+      },
+      "underlay": "Be- fore our host now let Thy might ap- pear.",
+      "additionalUnderlay": [
+        "The na- tions round us mock with scorn- ful jeers.",
+        "The hills were cov- ered with its shade and bloom;",
+        "And feed up- on Thy vine by night and day.",
+        "For it is burned with fire, no more to stand;",
+        "Re- vive Thou us, and we will call on Thee."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | B4 A4 | c3 A G2 F2 | E8 |",
+        "alto": "F4 F2 F2 | E4 F4 | F3 F D2 D2 | C8 |",
+        "tenor": "C4 D2 C2 | C4 C4 | A,3 C B,2 A,2 | G,8 |",
+        "bass": "A,4 B,2 A,2 | G,4 F,4 | F,3 F, B,,2 B,,2 | C,8 |"
+      },
+      "underlay": "Come Thou, O God, to save us and re- store;",
+      "additionalUnderlay": [
+        "O God of Hosts, Thy peo- ple now re- store;",
+        "Its boughs were like great ce- dars spread- ing wide;",
+        "O God of Hosts, we pray Thee now, re- store;",
+        "Thy peo- ple per- ish in Thy an- ger sore",
+        "Je- ho- vah, God of Hosts, a- gain re- store;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 F2 | F2 G2 A2 B2 | A4 G4 | F8 |]",
+        "alto": "C4 C2 C2 | D2 E2 F2 F2 | F4 E4 | F8 |]",
+        "tenor": "C4 _E2 E2 | D2 _D2 C2 =D2 | C4 B,4 | A,8 |]",
+        "bass": "A,4 A,2 A,2 | B,2 B,2 A,2 G,2 | C4 C,4 | F,8 |]"
+      },
+      "underlay": "We shall be saved when shines Thy face once more.",
+      "additionalUnderlay": [
+        "We shall be saved when shines Thy face once more.",
+        "They reached the sea, its roots the riv- er- side.",
+        "We shall be saved when shines Thy face once more.",
+        "Be- cause Thy face now shines on them no more.",
+        "We shall be saved when shines Thy face once more."
+      ]
+    }
+  ]
+}

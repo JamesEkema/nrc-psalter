@@ -1,0 +1,123 @@
+{
+  "identifier": "236",
+  "title": "Desires and Aspirations",
+  "psalm": 86,
+  "tune": "Donora",
+  "composer": "William H. Doane",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 100,
+  "printPage": 202,
+  "scanLeaf": 207,
+  "stanzasInScore": 4,
+  "verses": [
+    "By all whom Thou hast made\nBe praise and worship paid\nThrough earth abroad;\nThy Name be glorified,\nThere is none great beside,\nMatchless Thy works abide,\nFor Thou art God.",
+    "Help me Thy will to do,\nThy truth I will pursue,\nTeach me to fear;\nGive me the single eye\nThy Name to glorify,\nO Lord, my God Most High,\nWith heart sincere.",
+    "How great Thy love appears\nThat bade death’s gloomy fears\nNo more dismay;\nO God, to anger slow,\nSave me from every foe,\nThy lovingkindness show,\nThy truth display.",
+    "Show me Thy mercy true,\nThy servant’s strength renew,\nDeliverance send;\nTo me Thy goodness show,\nThy comfort, Lord, bestow;\nLet those that hate me know\nThou art my friend."
+  ],
+  "printSystemBreaks": [
+    4,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 B2 A2 | G3 F E4 |",
+        "alto": "E4 E2 E2 | E3 D E4 |",
+        "tenor": "B,4 G,2 C2 | B,3 A, G,4 |",
+        "bass": "E,4 E,2 E,2 | E,3 B,, E,4 |"
+      },
+      "underlay": "1.~By all whom Thou hast made",
+      "additionalUnderlay": [
+        "2.~Help me Thy will to do,",
+        "3.~How great Thy love ap- pears",
+        "4.~Show me Thy mer- cy true,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 A2 c2 | c3 B B4 |",
+        "alto": "C4 E2 E2 | E3 E G4 |",
+        "tenor": "A,4 A,2 A,2 | A,3 G, B,4 |",
+        "bass": "A,,4 C,2 A,,2 | E,3 E, E,4 |"
+      },
+      "underlay": "Be praise and wor- ship paid",
+      "additionalUnderlay": [
+        "Thy truth I will pur- sue,",
+        "That bade death’s gloom- y fears",
+        "Thy serv- ant’s strength re- new,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 c2 =A2 | B6 z2 |",
+        "alto": "F4 F2 FE | D6 z2 |",
+        "tenor": "D4 E2 C2 | B,6 z2 |",
+        "bass": "F,4 F,2 F,2 | B,,6 z2 |"
+      },
+      "underlay": "Through earth a- broad;",
+      "additionalUnderlay": [
+        "Teach me to fear;",
+        "No more dis- may;",
+        "De- liv- ’rance send;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 =A2 _A2 | A3 G G4 |",
+        "alto": "D4 E2 F2 | F3 E E4 |",
+        "tenor": "B,4 F,2 B,2 | B,3 B, B,4 |",
+        "bass": "[F,B,,]4 C,2 D,2 | E,3 E, E,4 |"
+      },
+      "underlay": "Thy Name be glo- ri- fied,",
+      "additionalUnderlay": [
+        "Give me the sin- gle eye",
+        "O God, to an- ger slow,",
+        "To me Thy good- ness show,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 =A2 _A2 | A3 G G4 |",
+        "alto": "D4 E2 F2 | F3 E E4 |",
+        "tenor": "B,4 F,2 B,2 | B,3 B, B,4 |",
+        "bass": "[F,B,,]4 C,2 D,2 | E,3 E, E,4 |"
+      },
+      "underlay": "There is none great be- side,",
+      "additionalUnderlay": [
+        "Thy Name to glo- ri- fy,",
+        "Save me from ev- ’ry foe,",
+        "Thy com- fort, Lord, be- stow;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 B2 G2 | B2 A2 (G2 F2) |",
+        "alto": "G4 E2 E2 | G2 F2 (C2 _C2) |",
+        "tenor": "B,4 G,2 B,2 | _D2 C2 (B,2 A,2) |",
+        "bass": "E,4 E,2 E,2 | =E,2 F,2 A,,4 |"
+      },
+      "underlay": "Match- less Thy works a- bide, _",
+      "additionalUnderlay": [
+        "O Lord, my God Most High, _",
+        "Thy lov- ing- kind- ness show, _",
+        "Let those that hate me know _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 G2 F2 | E6 z2 |]",
+        "alto": "B,4 E2 B,2 | B,6 z2 |]",
+        "tenor": "G,4 B,2 A,2 | G,6 z2 |]",
+        "bass": "B,,4 B,,2 B,,2 | E,6 z2 |]"
+      },
+      "underlay": "For Thou art God.",
+      "additionalUnderlay": [
+        "With heart sin- cere.",
+        "Thy truth dis- play.",
+        "Thou art my friend."
+      ]
+    }
+  ]
+}

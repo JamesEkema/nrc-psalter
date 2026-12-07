@@ -1,0 +1,88 @@
+{
+  "identifier": "230",
+  "title": "Assurance of Blessing",
+  "psalm": 85,
+  "tune": "Rockingham Old",
+  "composer": "Arranged by Edward Miller",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 103,
+  "printPage": 197,
+  "scanLeaf": 202,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, Thou hast greatly blessed our land,\nThou hast brought back our captive band,\nThy pard’ning grace has made us free\nAnd covered our iniquity.",
+    "O Thou, Who in a former day\ndidst turn Thy dreadful wrath away,\nIn grace Thy people, Lord, return,\nAnd let Thy wrath no longer burn.",
+    "O will Thy anger never cease,\nForever shall Thy wrath increase?\nRevive and quicken us once more,\nAnd Thy salvation’s joy restore",
+    "To us Thy mercy now afford\nAnd show us Thy salvation, Lord;\nYea, Thou wilt answer us in peace,\nIf from our folly we will cease.",
+    "The Lord’s salvation will appear\nTo men of faith and godly fear,\nAnd glory in our land shall dwell\nWhen we shall heed God’s precepts well.",
+    "Now truth agrees with mercy mild,\nNow law and peace are reconciled;\nBehold the truth from earth arise,\nWith justice shining from the skies.",
+    "The Lord will send His blessing down,\nAnd harvests all our land shall crown;\nBefore Him righteousness abides,\nAnd in His steps our feet He guides."
+  ],
+  "printSystemBreaks": [
+    7,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | (G2 A2) F2 | E4 G2 | B4 c2 | B4 |",
+        "alto": "B,2 | E4 D2 | E4 E2 | E4 E2 | E4 |",
+        "tenor": "G,2 | (B,2 C2) A,2 | G,4 C2 | B,4 A,2 | G,4 |",
+        "bass": "E,2 | E,4 B,,2 | E,4 C,2 | G,,4 A,,2 | E,4 |"
+      },
+      "underlay": "1.~Lord, Thou _ hast great- ly blessed our land,",
+      "additionalUnderlay": [
+        "2.~O Thou, _ Who in a for- mer day",
+        "3.~O will _ Thy an- ger nev- er cease,",
+        "4.~To us _ Thy mer- cy now af- ford",
+        "5.~The Lord’s _ sal- va- tion will ap- pear"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e4 d2 | c4 B2 | (B2 A2) G2 | (G2 F2) |",
+        "alto": "E2 | E4 E2 | (E2 F2) G2 | F4 E2 | (E2 D2) |",
+        "tenor": "G,2 | (G,2 A,2) B,2 | (C2 D2) E2 | B,4 B,2 | B,4 |",
+        "bass": "E,2 | (E,2 F,2) G,2 | A,4 G,2 | D,4 E,2 | B,,4 |"
+      },
+      "underlay": "Thou hast brought back our cap- _ tive band, _",
+      "additionalUnderlay": [
+        "didst turn Thy dread- ful wrath _ a- way, _",
+        "For- ev- er shall Thy wrath _ in- crease? _",
+        "And show us Thy sal- va- _ tion, Lord; _",
+        "To men of faith and god- _ ly fear, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B4 c2 | d4 B2 | (e2 G2) =A2 | B4 |",
+        "alto": "D2 | F4 F2 | F4 D2 | E4 E2 | D4 |",
+        "tenor": "B,2 | D4 =A,2 | B,4 B,2 | (B,2 C2) C2 | B,4 |",
+        "bass": "B,,2 | (B,,2 D,2) F,2 | B,4 A,2 | (G,2 E,2) F,2 | B,,4 |"
+      },
+      "underlay": "Thy par- d’ning grace has made _ us free",
+      "additionalUnderlay": [
+        "In grace Thy peo- ple, Lord, _ re- turn,",
+        "Re- vive and quick- en us _ once more,",
+        "Yea, Thou wilt an- swer us _ in peace,",
+        "And glo- ry in our land _ shall dwell"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A4 G2 | F4 E2 | (E3/2F1/2 G2) F2 | E4 |]",
+        "alto": "B,2 | (C2 D2) E2 | D4 E2 | E4 D2 | E4 |]",
+        "tenor": "B,2 | A,4 B,2 | (B,2 A,2) G,2 | (C2 B,2) A,2 | G,4 |]",
+        "bass": "G,2 | F,4 E,2 | B,,4 C,2 | (A,,2 B,,2) B,,2 | E,4 |]"
+      },
+      "underlay": "And cov- ered our in- iq- _ _ ui- ty.",
+      "additionalUnderlay": [
+        "And let Thy wrath no lon- _ _ ger burn.",
+        "And Thy sal- va- tion’s joy _ _ re- store",
+        "If from our fol- ly we _ _ will cease.",
+        "When we shall heed God’s pre- _ _ cepts well."
+      ]
+    }
+  ]
+}

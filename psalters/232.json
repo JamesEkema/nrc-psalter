@@ -1,0 +1,103 @@
+{
+  "identifier": "232",
+  "title": "Expectancy of Grace",
+  "psalm": 85,
+  "tune": "Melita",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 87,
+  "printPage": 199,
+  "scanLeaf": 204,
+  "stanzasInScore": 3,
+  "verses": [
+    "O Lord, to us Thy mercy show,\nAnd Thy salvation now bestow;\nWe wait to hear what God will say;\nPeace to His people He will speak,\nAnd to His saints, but let them seek\nNo more in folly’s path to stray.",
+    "His saving help is surely near\nTo those His holy Name that fear;\nThus glory dwells in all our land.\nNow heavenly truth unites with grace,\nAnd righteousness and peace embrace,\nIn full accord they ever stand.",
+    "Truth springing forth the earth shall crown,\nAnd righteousness from heaven look down,\nAnd God on us His goodness shed;\nOur land shall then with plenty flow,\nBefore Him righteousness shall go,\nAnd cause us in His steps to tread."
+  ],
+  "printSystemBreaks": [
+    5,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 | E3 E G2 G2 | A2 A2 G2 |",
+        "alto": "C2 | C3 C E2 E2 | F2 F2 E2 |",
+        "tenor": "E,2 | G,3 G, C3 B, | A,B, CD E2 |",
+        "bass": "C,2 | C,3 C, C,2 C,2 | F, G, A, B, C2 |"
+      },
+      "underlay": "1.~O Lord, to us Thy mer- cy show,",
+      "additionalUnderlay": [
+        "2.~His sav- ing help is sure- ly near",
+        "3.~Truth spring- ing forth the earth shall crown,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c2 d2 B2 G2 | G2 ^F2 G2 |",
+        "alto": "G2 | G3 ^F G2 DE | D2 D2 D2 |",
+        "tenor": "D2 | C2 A,2 B,2 DC | A,2 A,2 B,2 |",
+        "bass": "B,2 | A,2 D,2 G,2 B,, C, | D,2 D,2 G,2 |"
+      },
+      "underlay": "And Thy sal- va- tion now be- stow;",
+      "additionalUnderlay": [
+        "To those His ho- ly Name that fear;",
+        "And right- eous- ness from heaven look down,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | F3 F E2 E2 | G3 G ^F2 |",
+        "alto": "B,2 | D3 D C2 C2 | E3 E D2 |",
+        "tenor": "G,2 | G,3 G, G,2 G,2 | A,3 A, A,2 |",
+        "bass": "G,2 | B,,3 B,, C,2 C,2 | ^C,3 C, D,2 |"
+      },
+      "underlay": "We wait to hear what God will say;",
+      "additionalUnderlay": [
+        "Thus glo- ry dwells in all our land.",
+        "And God on us His good- ness shed;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | G2 ^F2 E2 A2 | G2 ^F2 E2 |",
+        "alto": "^F2 | E3 ^D E3 ^F | E2 ^D2 E2 |",
+        "tenor": "B,2 | B,2 A,2 B,2 C2 | B,2 B,2 G,2 |",
+        "bass": "^D,2 | E,2 ^F,2 G,2 A,2 | B,2 B,,2 E,2 |"
+      },
+      "underlay": "Peace to His peo- ple He will speak,",
+      "additionalUnderlay": [
+        "Now heaven- ly truth u- nites with grace,",
+        "Our land shall then with plen- ty flow,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E3 E F2 F2 | ^F3 F G2 |",
+        "alto": "B,2 | _B,3 B, A,2 C2 | C3 C B,2 |",
+        "tenor": "G,2 | G,3 G, F,2 A,2 | A,3 A, G,2 |",
+        "bass": "E,2 | C,3 C, F,2 F,2 | D,3 D, G,2 |"
+      },
+      "underlay": "And to His saints, but let them seek",
+      "additionalUnderlay": [
+        "And right- eous- ness and peace em- brace,",
+        "Be- fore Him right- eous- ness shall go,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 A2 G2 E2 | D3 C C2 |]",
+        "alto": "F2 | E2 D2 E2 C2 | B,3 C C2 |]",
+        "tenor": "D2 | C2 C2 C2 G,2 | F,3 E, E,2 |]",
+        "bass": "B,,2 | C,2 ^F,,2 G,,2 G,,2 | G,,3 C, C,2 |]"
+      },
+      "underlay": "No more in fol- ly’s path to stray.",
+      "additionalUnderlay": [
+        "In full ac- cord they ev- er stand.",
+        "And cause us in His steps to tread."
+      ]
+    }
+  ]
+}

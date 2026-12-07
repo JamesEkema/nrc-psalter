@@ -1,0 +1,103 @@
+{
+  "identifier": "231",
+  "title": "Encouragement in Prayer",
+  "psalm": 85,
+  "tune": "Redal",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "C",
+  "bpm": 121,
+  "printPage": 198,
+  "scanLeaf": 203,
+  "stanzasInScore": 3,
+  "verses": [
+    "Lord, Thou hast favor shown Thy land,\nRestored again Thy captive band;\nThy people’s sins Thou pardoned hast,\nAnd all their guilt hast covered o’er,\nRemoved from them Thy anger sore,\nAll Thy fierce wrath behind Thee cast.",
+    "In grace Thy people, Lord, return,\nNor longer let Thy anger burn;\nWilt Thou forever angry be?\nThrough ages shall Thy wrath survive?\nWilt Thou not us again revive,\nThat so we may rejoice in Thee?",
+    "O Lord, to us Thy mercy show\nAnd Thy salvation now bestow;\nWe wait to hear what God will say;\nPeace to His people He will speak,\nAnd to His saints, but let them seek\nNo more in folly’s path to stray."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 E2 F2 | G6 G2 A2 B2 | c6 |",
+        "alto": "C2 E2 F2 | G6 G2 F2 F2 | E6 |",
+        "tenor": "C,2 E,2 F,2 | G,6 C2 C2 G,2 | G,6 |",
+        "bass": "C,2 E,2 F,2 | G,6 E,2 F,2 D,2 | C,6 |"
+      },
+      "underlay": "1.~Lord, Thou hast fa- vor shown Thy land,",
+      "additionalUnderlay": [
+        "2.~In grace Thy peo- ple, Lord, re- turn,",
+        "3.~O Lord, to us Thy mer- cy show"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | B6 B2 c2 A2 | B6 |",
+        "alto": "E2 E2 E2 | D6 G2 A2 ^F2 | G6 |",
+        "tenor": "G,2 G,2 G,2 | G,6 G,2 ^F,2 A,2 | G,6 |",
+        "bass": "C,2 C,2 C,2 | D,6 D,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "Re- stored a- gain Thy cap- tive band;",
+      "additionalUnderlay": [
+        "Nor lon- ger let Thy an- ger burn;",
+        "And Thy sal- va- tion now be- stow;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 c2 | B2 A2 G4 ^F4 | G6 |",
+        "alto": "^F2 F2 F2 | G2 E2 D4 D4 | D6 |",
+        "tenor": "A,2 A,2 A,2 | G,2 C2 B,4 A,4 | B,6 |",
+        "bass": "D,2 D,2 D,2 | G,2 C,2 D,4 D,4 | G,6 |"
+      },
+      "underlay": "Thy peo- ple’s sins Thou par- doned hast,",
+      "additionalUnderlay": [
+        "Wilt Thou for- ev- er an- gry be?",
+        "We wait to hear what God will say;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | c6 c2 d2 B2 | c6 |",
+        "alto": "G2 G2 G2 | G6 E2 F2 D2 | E6 |",
+        "tenor": "G,2 G,2 G,2 | G,6 G,2 G,2 G,2 | G,6 |",
+        "bass": "G,2 G,2 G,2 | E,6 C,2 G,2 G,2 | C,6 |"
+      },
+      "underlay": "And all their guilt hast cov- ered o’er,",
+      "additionalUnderlay": [
+        "Through a- ges shall Thy wrath sur- vive?",
+        "Peace to His peo- ple He will speak,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | A6 c2 B2 A2 | G6 |",
+        "alto": "E2 E2 E2 | F6 A2 G2 F2 | E6 |",
+        "tenor": "C2 C2 C2 | C6 C2 C2 C2 | C6 |",
+        "bass": "C,2 C,2 C,2 | F,6 F,2 F,2 F,2 | C,6 |"
+      },
+      "underlay": "Re- moved from them Thy an- ger sore,",
+      "additionalUnderlay": [
+        "Wilt Thou not us a- gain re- vive,",
+        "And to His saints, but let them seek"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 c2 d2 | e2 c2 d4 B4 | c6 |]",
+        "alto": "G2 G2 G2 | G2 G2 F4 D4 | E6 |]",
+        "tenor": "G,2 G,2 B,2 | C2 C2 A,4 G,4 | G,6 |]",
+        "bass": "G,2 E,2 G,2 | C,2 E,2 F,4 G,4 | C,6 |]"
+      },
+      "underlay": "All Thy fierce wrath be- hind Thee cast.",
+      "additionalUnderlay": [
+        "That so we may re- joice in Thee?",
+        "No more in fol- ly’s path to stray."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "identifier": "235",
+  "title": "Confiding Prayer",
+  "psalm": 86,
+  "tune": "Mason",
+  "composer": "William F. Sherwin",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 97,
+  "printPage": 202,
+  "scanLeaf": 207,
+  "stanzasInScore": 3,
+  "verses": [
+    "Lord, my petition heed,\nNow help me in my need,\nMy Saviour be;\nI am Thy Servant, Lord,\nMy trust is in Thy word,\nMercy to me afford,\nI cry to Thee.",
+    "Comfort Thy servant now,\nWhile at Thy throne I bow,\nFor Thou art love.\nThy pardoning grace is free;\nSinners who call on Thee\nThy tender mercy see,\nO God above.",
+    "Lord, hear me when I pray,\nWhile now in trouble’s day\nI seek Thy face.\nTo answer, Lord, is Thine;\nThou only art divine,\nMost bright Thy glories shine,\nO God of grace."
+  ],
+  "printSystemBreaks": [
+    4,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c4 B2 A2 | A3 G G4 |",
+        "alto": "(C2 E2) E2 E2 | D3 D D4 |",
+        "tenor": "A,4 D2 C2 | B,3 B, B,4 |",
+        "bass": "A,,4 A,,2 A,,2 | E,3 E, E,4 |"
+      },
+      "underlay": "1.~Lord, my pe- ti- tion heed,",
+      "additionalUnderlay": [
+        "2.~Com- fort Thy serv- ant now,",
+        "3.~Lord, hear me while I pray,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 B2 c2 | e3 d c4 |",
+        "alto": "C4 E2 E2 | E3 E E4 |",
+        "tenor": "A,4 G,2 A,2 | B,3 B, A,4 |",
+        "bass": "F,4 E,2 A,2 | G,3 G, A,4 |"
+      },
+      "underlay": "Now help me in my need,",
+      "additionalUnderlay": [
+        "While at Thy throne I bow,",
+        "While now in troub- le’s day"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 A2 F2 | E6 z2 |",
+        "alto": "G4 F2 =D2 | E6 z2 |",
+        "tenor": "(E2 B,2) B,2 A,2 | G,6 z2 |",
+        "bass": "B,4 B,,2 B,,2 | E,6 z2 |"
+      },
+      "underlay": "My Sav- iour be;",
+      "additionalUnderlay": [
+        "For Thou art love.",
+        "I seek Thy face."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 c2 | d3 c B4 |",
+        "alto": "E4 F2 F2 | F3 F F4 |",
+        "tenor": "G,4 F,2 =A,2 | B,3 =A, B,4 |",
+        "bass": "E,4 D,2 C,2 | B,,3 C, D,4 |"
+      },
+      "underlay": "I am Thy Serv- ant, Lord,",
+      "additionalUnderlay": [
+        "Thy par- d’ning grace is free;",
+        "To an- swer, Lord, is Thine;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 A2 B2 | c3 B A4 |",
+        "alto": "E4 E2 E2 | E3 E E4 |",
+        "tenor": "B,4 A,2 G,2 | A,3 G, A,4 |",
+        "bass": "(E,2 D,2) C,2 B,,2 | A,,3 B,, C,4 |"
+      },
+      "underlay": "My trust is in Thy word,",
+      "additionalUnderlay": [
+        "Sin- ners who call on Thee",
+        "Thou on- ly art di- vine,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 c2 d2 | e3 f e4 |",
+        "alto": "E4 E2 E2 | A3 A A4 |",
+        "tenor": "G,4 A,2 B,2 | C3 D C4 |",
+        "bass": "E,4 A,2 A,2 | A,3 A, A,4 |"
+      },
+      "underlay": "Mer- cy to me af- ford,",
+      "additionalUnderlay": [
+        "Thy ten- der mer- cy see,",
+        "Most bright Thy glo- ries shine,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 A2 B2 | A6 z2 |]",
+        "alto": "A4 A2 G2 | A6 z2 |]",
+        "tenor": "E4 C2 D2 | C6 z2 |]",
+        "bass": "E,4 E,2 E,2 | A,,6 z2 |]"
+      },
+      "underlay": "I cry to Thee.",
+      "additionalUnderlay": [
+        "O God a- bove.",
+        "O God of grace."
+      ]
+    }
+  ]
+}

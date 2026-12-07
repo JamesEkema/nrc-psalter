@@ -1,0 +1,117 @@
+{
+  "identifier": "245",
+  "title": "The Lord Our Dwelling-Place",
+  "psalm": 90,
+  "tune": "St. Catherine",
+  "composer": null,
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 108,
+  "printPage": 211,
+  "scanLeaf": 216,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, Thou hast been our dwelling-place\nThrough all the ages of our race;\nBefore the mountains had their birth,\nOr ever Thou hast formed the earth,\nFrom everlasting Thou art God,\nTo everlasting our abode.",
+    "At Thy command man fades and dies\nAnd newborn generations rise;\nA thousand years are passed away,\nAnd all to Thee are but a day;\nYea, like the watches of the night,\nWith Thee the ages wing their flight.",
+    "Man soon yields up his fleeting breath\nBefore the swelling tide of death;\nLike transient sleep his seasons pass,\nHis life is like the tender grass,\nLuxuriant ’neath the morning sun,\nAnd withered ere the day is done.",
+    "Man in Thy anger is consumed,\nAnd unto grief and sorrow doomed;\nBefore Thy clear and searching sight\nOur secret sins are brought to light;\nBeneath Thy wrath we pine and die,\nOur life expiring like a sigh.",
+    "For threescore years and ten we wait,\nOr fourscore years if strength be great;\nBut grief and toil attend life’s day,\nAnd soon our spirits fly away;\nO who with true and reverent thought\nCan fear Thy anger as he ought?"
+  ],
+  "printSystemBreaks": [
+    5,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 | (A2 G2) A2 | (B2 F2) G2 | A6 |",
+        "alto": "E2 E2 E2 | E4 E2 | F4 E2 | E6 |",
+        "tenor": "A,2 D2 C2 | (C2 D2) C2 | D4 B,2 | C6 |",
+        "bass": "A,2 A,2 A,2 | (A,2 B,2) A,2 | D,4 E,2 | A,,6 |"
+      },
+      "underlay": "1.~Lord, Thou hast been _ our dwell- _ ing- place",
+      "additionalUnderlay": [
+        "2.~At Thy com- mand _ man fades _ and dies",
+        "3.~Man soon yields up _ his fleet- _ ing breath",
+        "4.~Man in Thy an- _ ger is _ con- sumed,",
+        "5.~For three- score years _ and ten _ we wait,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 G2 F2 | E4 A2 | (A2 G2) A2 | B6 |",
+        "alto": "F2 E2 D2 | C4 E2 | =D4 D2 | E6 |",
+        "tenor": "A,2 A,2 A,2 | A,4 A,2 | B,4 A,2 | G,6 |",
+        "bass": "D,2 D,2 D,2 | A,,4 C,2 | B,,4 B,,2 | E,6 |"
+      },
+      "underlay": "Through all the a- ges of _ our race;",
+      "additionalUnderlay": [
+        "And new- born gen- er- a- _ tions rise;",
+        "Be- fore the swell- ing tide _ of death;",
+        "And un- to grief and sor- _ row doomed;",
+        "Or four- score years if strength _ be great;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 | (A2 G2) A2 | (B2 F2) G2 | A6 |",
+        "alto": "E2 E2 E2 | E4 E2 | F4 E2 | E6 |",
+        "tenor": "A,2 D2 C2 | (C2 D2) C2 | D4 D2 | C6 |",
+        "bass": "A,2 A,2 A,2 | (A,2 B,2) A,2 | D,4 E,2 | A,,6 |"
+      },
+      "underlay": "Be- fore the moun- _ tains had _ their birth,",
+      "additionalUnderlay": [
+        "A thou- sand years _ are passed _ a- way,",
+        "Like tran- sient sleep _ his sea- _ sons pass,",
+        "Be- fore Thy clear _ and search- _ ing sight",
+        "But grief and toil _ at- tend _ life’s day,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 G2 F2 | E4 c2 | (B2 c2) B2 | A6 |",
+        "alto": "F2 E2 D2 | C4 E2 | =D4 _D2 | C6 |",
+        "tenor": "A,2 A,2 A,2 | A,4 A,2 | A,4 G,2 | A,6 |",
+        "bass": "D,2 D,2 D,2 | A,4 F,2 | B,,4 E,2 | A,,6 |"
+      },
+      "underlay": "Or ev- er Thou hadst formed _ the earth,",
+      "additionalUnderlay": [
+        "And all to Thee are but _ a day;",
+        "His life is like the ten- _ der grass,",
+        "Our se- cret sins are brought _ to light;",
+        "And soon our spir- its fly _ a- way;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 d2 | c4 c2 | B4 B2 | c6 |",
+        "alto": "F2 F2 F2 | E4 A2 | G4 G2 | A6 |",
+        "tenor": "A,2 A,2 A,2 | A,4 E2 | E4 E2 | E6 |",
+        "bass": "D,2 D,2 D,2 | A,4 A,2 | E,4 E,2 | A,6 |"
+      },
+      "underlay": "From ev- er- last- ing Thou art God,",
+      "additionalUnderlay": [
+        "Yea, like the watch- es of the night,",
+        "Lux- u- riant ’neath the morn- ing sun,",
+        "Be- neath Thy wrath we pine and die,",
+        "O who with true and rev- ’rent thought"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 | F4 A2 | B4 B2 | A6 |]",
+        "alto": "E2 E2 E2 | F4 F2 | G4 G2 | A6 |]",
+        "tenor": "E2 D2 C2 | D4 C2 | (E2 B,2) D2 | C6 |]",
+        "bass": "A,2 A,2 A,2 | D,4 F,2 | E,4 E,2 | A,,6 |]"
+      },
+      "underlay": "To ev- er- last- ing our a- bode.",
+      "additionalUnderlay": [
+        "With Thee the a- ges wing their flight.",
+        "And with- ered ere the day is done.",
+        "Our life ex- pir- ing like a sigh.",
+        "Can fear Thy an- ger as he ought?"
+      ]
+    }
+  ]
+}

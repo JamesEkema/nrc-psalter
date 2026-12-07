@@ -1,0 +1,81 @@
+{
+  "identifier": "242",
+  "title": "God the Source of Joy",
+  "psalm": 89,
+  "tune": "Lux Cœlestis",
+  "composer": "Henry Basford",
+  "meter": "4/4",
+  "key": "Db",
+  "bpm": 68,
+  "printPage": 208,
+  "scanLeaf": 213,
+  "stanzasInScore": 4,
+  "verses": [
+    "Almighty God, Thy lofty throne\nHas justice for its cornerstone,\nAnd shining bright before Thy face\nAre truth and love and boundless grace.",
+    "With blessing is the nation crowned\nWhose people know the joyful sound;\nThey in the light, O Lord, shall live,\nThe light Thy face and favor give.",
+    "Thy Name with gladness they confess,\nExalted in Thy righteousness;\nTheir fame and might to Thee belong,\nFor in Thy favor they are strong.",
+    "All glory unto God we yield,\nJehovah is our help and shield;\nAll praise and honor we will bring\nTo Israel’s Holy One, our King."
+  ],
+  "printSystemBreaks": [
+    3,
+    5
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A A A3 G | F2 =E2 F4 |",
+        "alto": "F2 F F D3 D | D2 D2 D4 |",
+        "tenor": "D2 D C B,3 B, | A,2 B,2 A,4 |",
+        "bass": "D,2 D, D, D,3 D, | D,2 D,2 D,4 |"
+      },
+      "underlay": "1.~Al- might- y God, Thy loft- y throne",
+      "additionalUnderlay": [
+        "2.~With bless- ing is the na- tion crowned",
+        "3.~Thy Name with glad- ness they con- fess,",
+        "4.~All glo- ry un- to God we yield,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 c B A3 A | Bd cB A4 |",
+        "alto": "F2 F F E3 A | =G2 G2 A4 |",
+        "tenor": "B,2 =A, B, C3 C | DF ED C4 |",
+        "bass": "B,,2 C, D, E,3 E, | E,2 E,2 A,,4 |"
+      },
+      "underlay": "Has jus- tice for its cor- _ ner- _ stone,",
+      "additionalUnderlay": [
+        "Whose peo- ple know the joy- _ ful _ sound;",
+        "Ex- alt- ed in Thy right- _ eous- _ ness;",
+        "Je- ho- vah is our help _ and _ shield;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F G A2 A2 | B2 B2 B4 |",
+        "alto": "C2 D D D2 D2 | =DE FG E4 |",
+        "tenor": "A,2 A, G, F,2 F,2 | F,G, A,B, G,4 |",
+        "bass": "A,G, F, E, D,2 _C,2 | B,,2 B,,2 E,4 |"
+      },
+      "underlay": "And shin- ing bright be- fore Thy face",
+      "additionalUnderlay": [
+        "They in the light, O Lord, shall live,",
+        "Their fame and might to Thee be- long,",
+        "All praise and hon- or we will bring"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B A A2 d2 | A2 A2 A4 |]",
+        "alto": "E2 D C D2 F2 | E2 DE F4 |]",
+        "tenor": "A,2 A, A, A,2 A,2 | C2 B,C D4 |]",
+        "bass": "A,2 G, G, F,2 D,F, | A,2 A,,2 D,4 |]"
+      },
+      "underlay": "Are truth and love and bound- less grace.",
+      "additionalUnderlay": [
+        "The light Thy face and fa- vor give.",
+        "For in Thy fa- vor they are strong.",
+        "To Is- rael’s Ho- ly One, our King."
+      ]
+    }
+  ]
+}

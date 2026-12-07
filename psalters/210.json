@@ -1,0 +1,117 @@
+{
+  "identifier": "210",
+  "title": "Questionings and Comfort",
+  "psalm": 77,
+  "tune": "Fillmore",
+  "composer": "Jeremiah Ingalls",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 103,
+  "printPage": 177,
+  "scanLeaf": 182,
+  "stanzasInScore": 5,
+  "verses": [
+    "To God will I direct my prayer,\nAnd He will make my needs His care;\nI trust Him still, though in my grief\nNo answer yet has brought relief;\nWith hands stretched out through all the night,\nUncomforted I sought for light.",
+    "The thought of God brought me no peace,\nBut rather made my fears increase;\nWith sleepless eyes and speechless pain\nMy fainting spirit grieved in vain;\nThe blessedness of long ago\nMade deeper still my present woe.",
+    "Recalling days when faith was bright,\nWhen songs of gladness filled my night,\nI pondered o’er my grievous woes\nAnd searching questioning arose:\nWill God cast off, and nevermore\nHis favor to my soul restore?",
+    "I asked in fear and bitterness,\nWill God forsake me in distress?\nShall I His promise faithless find?\nHas God forgotten to be kind?\nHas He in anger hopelessly\nRemoved His love and grace from me?",
+    "These doubts and fears that troubled me\nWere born of my infirmity;\nThough I am weak, God is most high,\nAnd on His goodness I rely;\nOf all His wonders I will tell,\nAnd on His deeds my thoughts shall dwell."
+  ],
+  "printSystemBreaks": [
+    7,
+    15,
+    22
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | (A3 G) F2 | G4 A2 | G4 F2 | G4 |",
+        "alto": "F2 | F4 F2 | E4 E2 | E4 D2 | E4 |",
+        "tenor": "A,2 | (C3 B,) A,2 | B,4 C2 | B,4 A,2 | C4 |",
+        "bass": "F,2 | F,4 F,2 | C,4 C,2 | C,4 D,2 | C,4 |"
+      },
+      "underlay": "1.~To God _ will I di- rect my prayer,",
+      "additionalUnderlay": [
+        "2.~The thought _ of God brought me no peace,",
+        "3.~Re- call- _ ing days when faith was bright,",
+        "4.~I asked _ in fear and bit- ter- ness,",
+        "5.~These doubts _ and fears that troub- led me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c4 c2 | (c2 d2) c2 | A4 G2 | F4 |",
+        "alto": "F2 | F4 F2 | F4 F2 | F4 E2 | F4 |",
+        "tenor": "C2 | A,4 A,2 | (A,2 B,2) A,2 | C4 B,2 | A,4 |",
+        "bass": "F,2 | F,4 F,2 | F,4 F,2 | C,4 C,2 | F,4 |"
+      },
+      "underlay": "And He will make _ my needs His care;",
+      "additionalUnderlay": [
+        "But rath- er made _ my fears in- crease;",
+        "When songs of glad- _ ness filled my night,",
+        "Will God for- sake _ me in dis- tress?",
+        "Were born of my _ in- firm- i- ty;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d4 d2 | (d3 e) f2 | c4 c2 | A4 |",
+        "alto": "F2 | F4 F2 | F4 F2 | A4 A2 | F4 |",
+        "tenor": "A,2 | B,4 B,2 | (B,3 C) D2 | F4 F2 | C4 |",
+        "bass": "F,2 | B,4 B,2 | B,4 B,,2 | F,4 F,2 | F,4 |"
+      },
+      "underlay": "I trust Him still, _ though in my grief",
+      "additionalUnderlay": [
+        "With sleep- less eyes _ and speech- less pain",
+        "I pon- dered o’er _ my griev- ous woes",
+        "Shall I His prom- _ ise faith- less find?",
+        "Though I am weak, _ God is most high,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d4 d2 | (d3 e) f2 | c4 c2 | (A2 G2) |",
+        "alto": "F2 | F4 F2 | F4 F2 | F4 F2 | (F2 E2) |",
+        "tenor": "A,2 | B,4 B,2 | (B,3 C) D2 | A,4 A,2 | C4 |",
+        "bass": "F,2 | B,4 B,2 | B,4 B,,2 | F,4 F,2 | (F,2 C,2) |"
+      },
+      "underlay": "No an- swer yet _ has brought re- lief; _",
+      "additionalUnderlay": [
+        "My faint- ing spir- _ it grieved in vain; _",
+        "And search- ing ques- _ tion- ing a- rose: _",
+        "Has God for- got- _ ten to be kind? _",
+        "And on His good- _ ness I re- ly; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | (A3 G) F2 | G4 A2 | G4 F2 | G4 |",
+        "alto": "F2 | F4 F2 | E4 E2 | E4 D2 | E4 |",
+        "tenor": "A,2 | (C3 B,) A,2 | B,4 C2 | B,4 A,2 | C4 |",
+        "bass": "F,2 | F,4 F,2 | C,4 C,2 | C,4 D,2 | C,4 |"
+      },
+      "underlay": "With hands _ stretched out through all the night,",
+      "additionalUnderlay": [
+        "The bless- _ ed- ness of long a- go",
+        "Will God _ cast off, and nev- er- more",
+        "Has He _ in an- ger hope- less- ly",
+        "Of all _ His won- ders I will tell,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c4 c2 | (c2 d2) c2 | A4 G2 | F4 |]",
+        "alto": "F2 | F4 F2 | F4 F2 | F4 E2 | F4 |]",
+        "tenor": "C2 | A,4 A,2 | (A,2 B,2) A,2 | C4 B,2 | A,4 |]",
+        "bass": "F,2 | F,4 F,2 | F,4 F,2 | C,4 C,2 | F,4 |]"
+      },
+      "underlay": "Un- com- fort- ed _ I sought for light.",
+      "additionalUnderlay": [
+        "Made deep- er still _ my pres- ent woe.",
+        "His fa- vor to _ my soul re- store?",
+        "Re- moved His love _ and grace from me?",
+        "And on His deeds _ my thoughts shall dwell."
+      ]
+    }
+  ]
+}

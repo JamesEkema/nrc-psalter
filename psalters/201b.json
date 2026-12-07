@@ -1,0 +1,85 @@
+{
+  "identifier": "201b",
+  "title": "A Vindication of God’s Ways",
+  "psalm": 73,
+  "tune": "St. Denio",
+  "composer": "Welsh melody",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 169,
+  "scanLeaf": 174,
+  "stanzasInScore": 4,
+  "verses": [
+    "God loveth the righteous, His goodness is sure,\nHe never forsaketh the good and the pure;\nYet once my faith faltered, I envied the proud,\nIn doubt and disquiet my spirit was bowed.",
+    "The wicked are prospered and firm in their strength,\nNo pangs do they suffer, though death come at length;\nThey are not in trouble as other men are,\nThe plagues of their fellows they view from afar.",
+    "In garments of boasting and violence decked,\nWith wealth more abundant than heart could expect,\nThey scoff, and the helpless they proudly oppress,\nThe heavens and the earth they assume to possess.",
+    "Despising God’s people, they cause them to drain\nThe cup of oppression, injustice, and pain;\nThey question God’s knowledge and boldly defy\nThe might and the justice of God the Most High.",
+    "The wicked, grown wealthy, have comfort and peace,\nWhile I, daily chastened, see troubles increase,\nAnd, wronging God’s children, I cried in my pain,\nThat clean hearts are worthless and pure hearts are vain.",
+    "I went to God’s temple: my doubts were dispelled,\nThe end of life’s journey I clearly beheld;\nI saw in what peril ungodly men stand\nWith sudden destruction and ruin at hand.",
+    "As when one awaking forgetteth his dream,\nSo God will despise them, though great they may seem;\nMy envy was senseless, my grief was for nought,\nBecause I was faithless, and foolish my thought."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | F2 D2 B2 | G2 E2 A2 | c2 c2 B2 | A4 |",
+        "alto": "C2 | D2 D2 F2 | E2 E2 C2 | E2 E2 ED | C4 |",
+        "tenor": "A,2 | A,2 F,2 D2 | B,2 G,2 A,2 | A,2 A,2 G,2 | A,4 |",
+        "bass": "A,,2 | D,2 D,2 B,,2 | E,2 E,2 F,2 | E,2 E,2 E,2 | A,,4 |"
+      },
+      "underlay": "1.~God lov- eth the right- eous, His good- ness is sure,",
+      "additionalUnderlay": [
+        "2.~The wick- ed are pros- pered and firm in their strength,",
+        "3.~In gar- ments of boast- ing and vi- o- lence decked,",
+        "4.~De- spis- ing God’s peo- ple, they cause them to drain"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 D2 B2 | G2 E2 A2 | c2 c2 B2 | A4 |",
+        "alto": "C2 | D2 D2 F2 | E2 E2 C2 | E2 E2 ED | C4 |",
+        "tenor": "A,2 | A,2 F,2 D2 | B,2 G,2 A,2 | A,2 A,2 G,2 | A,4 |",
+        "bass": "A,,2 | D,2 D,2 B,,2 | E,2 E,2 F,2 | E,2 E,2 E,2 | A,,4 |"
+      },
+      "underlay": "He nev- er for- sak- eth the good and the pure;",
+      "additionalUnderlay": [
+        "No pangs do they suf- fer, though death come at length;",
+        "With wealth more a- bun- dant than heart could ex- pect,",
+        "The cup of op- pres- sion, in- jus- tice, and pain;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c2 c2 e2 | c2 A2 A2 | c2 c2 e2 | B4 |",
+        "alto": "C2 | E2 E2 E2 | E2 E2 F2 | E2 E2 E2 | E4 |",
+        "tenor": "A,2 | A,2 A,2 B,2 | C2 C2 C2 | C2 C2 A,2 | G,4 |",
+        "bass": "A,,2 | A,2 A,2 G,2 | A,2 A,2 F,2 | A,2 A,2 C,D, | E,4 |"
+      },
+      "underlay": "Yet once my faith fal- tered, I en- vied the proud,",
+      "additionalUnderlay": [
+        "They are not in troub- le as oth- er men are,",
+        "They scoff, and the help- less they proud- ly op- press,",
+        "They ques- tion God’s knowl- edge and bold- ly de- fy"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | A2 F2 B2 | G2 E2 A2 | c2 c2 B2 | A4 |]",
+        "alto": "E2 | F2 D2 F2 | E2 E2 C2 | E2 E2 ED | C4 |]",
+        "tenor": "A,2 | A,2 A,2 D2 | B,2 G,2 A,2 | A,2 A,2 G,2 | A,4 |]",
+        "bass": "A,,2 | D,2 D,2 B,,2 | E,2 E,2 F,2 | E,2 E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "In doubt and dis- qui- et my spir- it was bowed.",
+      "additionalUnderlay": [
+        "The plagues of their fel- lows they view from a- far.",
+        "The heavens and the earth they as- sume to pos- sess.",
+        "The might and the jus- tice of God the Most High."
+      ]
+    }
+  ]
+}

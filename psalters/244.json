@@ -1,0 +1,147 @@
+{
+  "identifier": "244",
+  "title": "The Cry of the Mortal",
+  "psalm": 90,
+  "tune": "Armstrong",
+  "composer": "Arranged from Brinley Richards",
+  "meter": "3/2",
+  "key": "F",
+  "bpm": 132,
+  "printPage": 210,
+  "scanLeaf": 215,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, through all the generations\nOf the children of our race,\nIn our fears and tribulations,\nThou hast been our dwellingplace.\nEre the vast and wide creation\nBy Thy word was caused to be,\nOr the mountains held their station,\nThou art God eternally.",
+    "Each succeeding generation\nAt Thy mighty word appears;\nThou dost count in time’s duration\nOne day as a thousand years.\nDeath, with swift and sudden warning,\nCalls us from life’s dream away,\nLike the grass, green in the morning,\nWithered ere the close of day.",
+    "In Thy wrath our spirits languish,\nSinful ’neath Thy searching eye;\nAll our days are passed in anguish,\nIn Thy wrath we pine and die.\nThreescore years and ten we tarry,\nFourscore years the strong may stay,\nLong the load of grief to carry,\nTill at last we fly away.",
+    "Who can weigh Thy just displeasure,\nWho can fear Thee as he ought?\nTeach us now our days to measure\nAnd to wisdom turn our thought.\nLord, return, regard our sadness;\nWith Thy servants now abide;\nFill our days with joy and gladness,\nWith Thy mercy satisfied.",
+    "Long the clouds of evil lower;\nBless us now with gladsome days;\nLet Thy servants see Thy power,\nLet their children learn Thy praise.\nOn us let the grace and beauty\nOf the Lord our God remain,\nStrengthen us for noble duty\nThat our work be not in vain."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 B2 | c6 c2 d3 c | c4 A4 |",
+        "alto": "F2 G2 | F6 F2 F3 E | F4 F4 |",
+        "tenor": "C2 B,2 | A,6 A,2 B,3 B, | A,4 C4 |",
+        "bass": "F,2 F,2 | F,6 F,2 F,3 F, | F,4 F,4 |"
+      },
+      "underlay": "1.~Lord, thro’ all the gen- er- a- tions",
+      "additionalUnderlay": [
+        "2.~Each suc- ceed- ing gen- er- a- tion",
+        "3.~In Thy wrath our spir- its lan- guish,",
+        "4.~Who can weigh Thy just dis- pleas- ure,",
+        "5.~Long the clouds of e- vil low- er;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 | c6 G2 ^F2 G2 | A8 |",
+        "alto": "F2 F2 | E6 E2 ^D2 E2 | C8 |",
+        "tenor": "C2 C2 | B,6 B,2 A,2 B,2 | A,8 |",
+        "bass": "F,2 F,2 | C,6 C,2 C,2 C,2 | F,8 |"
+      },
+      "underlay": "Of the chil- dren of our race,",
+      "additionalUnderlay": [
+        "At Thy might- y word ap- pears;",
+        "Sin- ful ’neath Thy search- ing eye;",
+        "Who can fear Thee as he ought?",
+        "Bless us now with glad- some days;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 B2 | c6 c2 d3 c | c4 A4 |",
+        "alto": "F2 E2 | F6 F2 F3 F | F4 F4 |",
+        "tenor": "C2 B,2 | A,6 A,2 B,3 A, | A,4 C4 |",
+        "bass": "F,2 G,2 | A,6 F,2 F,3 F, | F,4 F,4 |"
+      },
+      "underlay": "In our fears and trib- u- la- tions,",
+      "additionalUnderlay": [
+        "Thou dost count in time’s du- ra- tion",
+        "All our days are passed in an- guish,",
+        "Teach us now our days to meas- ure",
+        "Let Thy serv- ants see Thy pow- er,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 | c6 G2 B3 A | F8 |",
+        "alto": "F2 F2 | E6 E2 F3 E | C8 |",
+        "tenor": "C2 C2 | C6 C2 D3 C | A,8 |",
+        "bass": "F,2 F,2 | C,6 C,2 C,3 C, | F,8 |"
+      },
+      "underlay": "Thou hast been our dwell- ing- place.",
+      "additionalUnderlay": [
+        "One day as a thou- sand years.",
+        "In Thy wrath we pine and die.",
+        "And to wis- dom turn our thought.",
+        "Let their chil- dren learn Thy praise."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 | d6 d2 e3 d | d4 c4 |",
+        "alto": "F2 F2 | F6 F2 G3 F | F4 F4 |",
+        "tenor": "A,2 A,2 | B,6 B,2 B,3 B, | A,4 A,4 |",
+        "bass": "z4 | z12 | z8 |"
+      },
+      "underlay": "Ere the vast and wide cre- a- tion",
+      "additionalUnderlay": [
+        "Death, with swift and sud- den warn- ing,",
+        "Three- score years and ten we tar- ry,",
+        "Lord, re- turn, re- gard our sad- ness;",
+        "On us let the grace and beau- ty"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 | F6 F2 E2 F2 | (A4 G4) |",
+        "alto": "C2 C2 | =B,6 B,2 C2 D2 | (F4 E4) |",
+        "tenor": "A,2 A,2 | G,6 G,2 G,2 =B,2 | C4- C4 |",
+        "bass": "z4 | z12 | z8 |"
+      },
+      "underlay": "By Thy word was caused to be, _",
+      "additionalUnderlay": [
+        "Calls us from life’s dream a- way, _",
+        "Four- score years the strong may stay, _",
+        "With Thy serv- ants now a- bide; _",
+        "Of the Lord our God re- main, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 B2 | c6 c2 d3 c | c4 A4 |",
+        "alto": "F2 E2 | F6 F2 F3 F | F4 F4 |",
+        "tenor": "C2 B,2 | A,6 A,2 B,3 A, | A,4 C4 |",
+        "bass": "F,2 G,2 | A,6 F,2 F,3 F, | F,4 F,4 |"
+      },
+      "underlay": "Or the moun- tains held their sta- tion,",
+      "additionalUnderlay": [
+        "Like the grass, green in the morn- ing,",
+        "Long the load of grief to car- ry,",
+        "Fill our days with joy and glad- ness,",
+        "Strength- en us for no- ble du- ty"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 | c6 G2 B3 A | F8 |]",
+        "alto": "F2 F2 | E6 E2 F3 E | C8 |]",
+        "tenor": "C2 C2 | C6 C2 D3 C | A,8 |]",
+        "bass": "F,2 F,2 | C,6 C,2 C,3 C, | F,8 |]"
+      },
+      "underlay": "Thou art God e- ter- nal- ly.",
+      "additionalUnderlay": [
+        "With- ered ere the close of day.",
+        "Till at last we fly a- way.",
+        "With Thy mer- cy sat- is- fied.",
+        "That our work be not in vain."
+      ]
+    }
+  ]
+}
