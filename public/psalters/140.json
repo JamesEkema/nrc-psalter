@@ -1,0 +1,109 @@
+{
+  "identifier": "140",
+  "title": "Penitential Prayers",
+  "psalm": 51,
+  "tune": "Ajalon",
+  "composer": "Richard Redhead",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 89,
+  "printPage": 120,
+  "scanLeaf": 125,
+  "stanzasInScore": 4,
+  "verses": [
+    "God be merciful to me,\nOn Thy grace I rest my plea.\nPlenteous in compassion Thou,\nBlot out my transgressions now;\nWash me, make me pure within,\nCleanse, O cleanse me from my sin.",
+    "My transgressions I confess,\nGrief and guilt my soul oppress;\nI have sinned against Thy grace\nAnd provoked Thee to Thy face;\nI confess Thy judgment just,\nSpeechless, I Thy mercy trust.",
+    "I am evil, born in sin;\nThou desirest truth within.\nThou alone my Saviour art,\nTeach Thy wisdom to my heart;\nMake me pure, Thy grace bestow,\nWash me whiter than the snow.",
+    "Broken, humbled to the dust\nBy Thy wrath and judgment just,\nLet my contrite heart rejoice\nAnd in gladness hear Thy voice;\nFrom my sins O hide Thy face,\nBlot them out in boundless grace."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 F2 G2 | A3 A G4 |",
+        "alto": "B,2 B,2 D2 E2 | E3 E E4 |",
+        "tenor": "G,2 G,2 B,2 B,2 | C3 C B,4 |",
+        "bass": "E,2 E,2 B,,2 E,2 | A,,3 A,, E,4 |"
+      },
+      "underlay": "1.~God be mer- ci- ful to me,",
+      "additionalUnderlay": [
+        "2.~My trans- gres- sions I con- fess,",
+        "3.~I am e- vil, born in sin;",
+        "4.~Bro- ken, hum- bled to the dust"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 F2 G2 | F2 F2 E4 |",
+        "alto": "B,2 C2 D2 E2 | E2 D2 E4 |",
+        "tenor": "G,2 G,2 B,2 B,2 | C2 B,2 G,4 |",
+        "bass": "E,2 C,2 B,,2 E,2 | A,,2 B,,2 E,4 |"
+      },
+      "underlay": "On Thy grace I rest my plea.",
+      "additionalUnderlay": [
+        "Grief and guilt my soul op- press;",
+        "Thou de- sir- est truth with- in.",
+        "By Thy wrath and judg- ment just,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 G2 B2 B2 | c2 c2 B4 |",
+        "alto": "E2 E2 F2 G2 | E2 F2 G4 |",
+        "tenor": "G,2 C2 D2 E2 | C2 D2 E4 |",
+        "bass": "E,2 C,2 B,,2 E,2 | A,2 A,2 E,4 |"
+      },
+      "underlay": "Plen- teous in com- pas- sion Thou,",
+      "additionalUnderlay": [
+        "I have sinned a- gainst Thy grace",
+        "Thou a- lone my Sav- iour art,",
+        "Let my con- trite heart re- joice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 G2 B2 B2 | c2 c2 B4 |",
+        "alto": "E2 E2 F2 D2 | G2 FE D4 |",
+        "tenor": "B,2 B,2 B,2 B,2 | B,2 =A,2 B,4 |",
+        "bass": "G,2 E,2 D,2 G,2 | E,2 F,2 B,,4 |"
+      },
+      "underlay": "Blot out my trans- gres- sions now;",
+      "additionalUnderlay": [
+        "And pro- voked Thee to Thy face;",
+        "Teach Thy wis- dom to my heart;",
+        "And in glad- ness hear Thy voice;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 F2 G2 | A3 A G4 |",
+        "alto": "E2 E2 D2 E2 | E3 E E4 |",
+        "tenor": "B,2 B,2 A,2 B,2 | C3 C B,4 |",
+        "bass": "G,2 G,2 F,2 E,2 | A,,3 A,, E,4 |"
+      },
+      "underlay": "Wash me, make me pure with- in,",
+      "additionalUnderlay": [
+        "I con- fess Thy judg- ment just,",
+        "Make me pure, Thy grace be- stow,",
+        "From my sins O hide Thy face,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 F2 | E2 D2 E4 |]",
+        "alto": "E2 D2 E2 C2 | B,2 B,2 B,4 |]",
+        "tenor": "B,2 A,2 B,2 A,2 | G,2 F,2 G,4 |]",
+        "bass": "G,2 F,2 E,2 A,,2 | B,,2 B,,2 E,4 |]"
+      },
+      "underlay": "Cleanse, O cleanse me from my sin.",
+      "additionalUnderlay": [
+        "Speech- less, I Thy mer- cy trust.",
+        "Wash me whit- er than the snow.",
+        "Blot them out in bound- less grace."
+      ]
+    }
+  ]
+}

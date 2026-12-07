@@ -1,0 +1,102 @@
+{
+  "identifier": "133",
+  "title": "The Church of the Living God",
+  "psalm": 48,
+  "tune": "Windermere",
+  "composer": "Ernest R. Kroeger",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 100,
+  "printPage": 113,
+  "scanLeaf": 118,
+  "stanzasInScore": 3,
+  "verses": [
+    "Within Thy temple, Lord,\nWe think on mercies past;\nLet earth all praise accord,\nLong as Thy name shall last;\nThe righteous judgments of her King\nLet Zion and her daughters sing.",
+    "About Mount Zion go,\nHer towers and ramparts tell;\nThat ye her strength may know,\nMark her defenses well;\nHer royal palaces behold\nThat ye her glories may unfold.",
+    "To all the coming race\nRepeat the message o’er:\nThis mighty God of grace\nIs ours for evermore;\nYea, He our Saviour will abide,\nAnd unto death will be our guide."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | G2 A2 G2 cA | G6 |",
+        "alto": "C2 | E2 F2 E2 F2 | E6 |",
+        "tenor": "G,2 | C2 C2 C2 A,B, | C6 |",
+        "bass": "C,2 | C,2 C,2 C,2 F,,2 | C,6 |"
+      },
+      "underlay": "1.~With- in Thy tem- ple, _ Lord,",
+      "additionalUnderlay": [
+        "2.~A- bout Mount Zi- on _ go,",
+        "3.~To all the com- ing _ race"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C2 | E2 E2 F2 F2 | E6 |",
+        "alto": "C2 | C2 C2 D2 B,2 | C6 |",
+        "tenor": "E,2 | G,2 G,2 G,2 G,2 | G,6 |",
+        "bass": "C,2 | G,2 G,2 G,,2 G,,2 | C,6 |"
+      },
+      "underlay": "We think on mer- cies past;",
+      "additionalUnderlay": [
+        "Her tow’rs and ram- parts tell;",
+        "Re- peat the mes- sage o’er:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G2 A2 G2 cA | G6 |",
+        "alto": "C2 | E2 ^D2 E2 F2 | E6 |",
+        "tenor": "G,2 | C2 ^F,2 G,2 A,B, | C6 |",
+        "bass": "C,2 | C,2 C,2 C,2 F,,2 | C,6 |"
+      },
+      "underlay": "Let earth all praise ac- _ cord,",
+      "additionalUnderlay": [
+        "That ye her strength may _ know,",
+        "This might- y God of _ grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 B2 c2 ^F2 | G4- G z |",
+        "alto": "_E2 | D2 G2 ^F2 D2 | D4- D z |",
+        "tenor": "C2 | G,2 B,D D2 C2 | B,4- B, z |",
+        "bass": "C,2 | D,2 D,2 D,2 D,2 | G,4- G, z |"
+      },
+      "underlay": "Long as Thy name shall last; _",
+      "additionalUnderlay": [
+        "Mark her de- fens- es well; _",
+        "Is ours for ev- er- more; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | d3 d A2 B2 | c2 A2 G2 |",
+        "alto": "G2 | F3 F F2 F2 | E2 F2 E2 |",
+        "tenor": "B,2 | B,3 B, C2 D2 | C2 C2 C2 |",
+        "bass": "G,2 | G,3 G, G,2 G,2 | A,2 F,2 C,2 |"
+      },
+      "underlay": "The right- eous judg- ments of her King",
+      "additionalUnderlay": [
+        "Her roy- al pal- a- ces be- hold",
+        "Yea, He our Sav- iour will a- bide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G3 G G2 F2 | D4 G4 | E6 |]",
+        "alto": "C2 | C3 E E2 D2 | C4 B,4 | C6 |]",
+        "tenor": "G,2 | E,3 G, _B,2 A,2 | G,4 G,4 | G,6 |]",
+        "bass": "C,2 | C,3 C, ^C,2 D,2 | G,4 G,,4 | C,6 |]"
+      },
+      "underlay": "Let Zi- on and her daugh- ters sing.",
+      "additionalUnderlay": [
+        "That ye her glo- ries may un- fold.",
+        "And un- to death will be our guide."
+      ]
+    }
+  ]
+}

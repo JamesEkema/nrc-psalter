@@ -1,0 +1,147 @@
+{
+  "identifier": "126",
+  "title": "God a Very Present Help",
+  "psalm": 46,
+  "tune": "Materna",
+  "composer": "Samuel A. Ward",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 93,
+  "printPage": 108,
+  "scanLeaf": 113,
+  "stanzasInScore": 5,
+  "verses": [
+    "God is our refuge and our strength,\nOur ever present aid,\nAnd, therefore, though the earth remove,\nWe will not be afraid;\nThough hills amidst the seas be cast,\nThough foaming waters roar,\nYea, though the mighty billows shake\nThe mountains on the shore.",
+    "A river flows whose streams make glad\nThe city of our God,\nThe holy place wherein the Lord\nMost High has His abode;\nSince God is in the midst of her,\nUnmoved her walls shall stand,\nFor God will be her early help,\nWhen trouble is at hand.",
+    "The nations raged, the kingdoms moved,\nBut when His voice was heard\nThe troubled earth was stilled to peace\nBefore His mighty word.\nThe Lord of Hosts is on our side,\nOur safety to secure;\nThe God of Jacob is for us\nA refuge strong and sure.",
+    "O come, behold what wondrous works\nJehovah’s hand has wrought;\nCome, see what desolation great\nHe on the earth has brought.\nTo utmost ends of all the earth\nHe causes war to cease;\nThe weapons of the strong destroyed,\nHe makes abiding peace.",
+    "Be still and know that I am God,\nO’er all exalted high;\nThe subject nations of the earth\nMy Name shall magnify.\nThe Lord of Hosts is on our side,\nOur safety to secure;\nThe God of Jacob is for us\nA refuge strong and sure."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3 E E2 G2 | G3 D D2 |",
+        "alto": "E2 | E3 C C2 E2 | D3 B, B,2 |",
+        "tenor": "C2 | C3 G, G,2 C2 | B,3 G, G,2 |",
+        "bass": "C,2 | C,3 C, C,2 G,,2 | D,3 D, D,2 |"
+      },
+      "underlay": "1.~God is our ref- uge and our strength,",
+      "additionalUnderlay": [
+        "2.~A riv- er flows whose streams make glad",
+        "3.~The na- tions raged, the king- doms moved,",
+        "4.~O come, be- hold what won- drous works",
+        "5.~Be still and know that I am God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 G2 A2 B2 | G6 |",
+        "alto": "B,2 | D2 D2 F2 F2 | (E4 F2) |",
+        "tenor": "G,2 | B,2 B,2 D2 D2 | C2 ^A,2 B,2 |",
+        "bass": "G,,2 | D,2 D,2 G,,2 G,,2 | (C,2 ^C,2 D,2) |"
+      },
+      "underlay": "Our ev- er pres- ent aid,",
+      "additionalUnderlay": [
+        "The cit- y of our God,",
+        "But when His voice was heard",
+        "Je- ho- vah’s hand has wrought;",
+        "O’er all ex- alt- ed high;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G3 E E2 G2 | G3 D D2 |",
+        "alto": "D2 | E3 C C2 E2 | D3 D D2 |",
+        "tenor": "B,2 | C3 G, G,2 A,2 | B,3 B, B,2 |",
+        "bass": "G,,2 | C,3 C, C,2 A,,2 | D,3 D, D,2 |"
+      },
+      "underlay": "And, there- fore, though the earth re- move,",
+      "additionalUnderlay": [
+        "The ho- ly place where- in the Lord",
+        "The troub- led earth was stilled to peace",
+        "Come, see what des- o- la- tion great",
+        "The sub- ject na- tions of the earth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | ^c2 d2 e2 A2 | d6 |",
+        "alto": "G2 | G2 G2 ^F2 A2 | (G2 ^F2 =F2) |",
+        "tenor": "B,2 | B,2 B,2 C2 C2 | B,2 C2 D2 |",
+        "bass": "D,2 | D,2 D,2 D,2 ^F,2 | (G,2 A,2 B,2) |"
+      },
+      "underlay": "We will not be a- fraid;",
+      "additionalUnderlay": [
+        "Most High has His a- bode;",
+        "Be- fore His might- y word.",
+        "He on the earth has brought.",
+        "My Name shall mag- ni- fy."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e3 e d2 c2 | c3 B B2 |",
+        "alto": "G2 | G3 G G2 E2 | F3 G G2 |",
+        "tenor": "G,2 | C3 C C2 C2 | D3 D D2 |",
+        "bass": "G,2 | G,3 E, E,2 G,2 | G,3 D, D,2 |"
+      },
+      "underlay": "Though hills a- midst the seas be cast,",
+      "additionalUnderlay": [
+        "Since God is in the midst of her,",
+        "The Lord of Hosts is on our side,",
+        "To ut- most ends of all the earth",
+        "The Lord of Hosts is on our side,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d2 B2 A2 G2 | c6 |",
+        "alto": "G2 | G2 G2 F2 F2 | (E4 F2) |",
+        "tenor": "C2 | B,2 B,2 C2 D2 | (C2 G,2) A,2 |",
+        "bass": "E,2 | F,2 G,2 A,2 B,2 | (C2 C,4) |"
+      },
+      "underlay": "Though foam- ing wa- ters roar,",
+      "additionalUnderlay": [
+        "Un- moved her walls shall stand,",
+        "Our safe- ty to se- cure;",
+        "He caus- es war to cease;",
+        "Our safe- ty to se- cure;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c3 A A2 c2 | c3 G G2 |",
+        "alto": "G2 | F3 F F2 F2 | E3 E E2 |",
+        "tenor": "_B,2 | A,3 A, A,2 A,2 | G,3 C C2 |",
+        "bass": "C,2 | F,3 F, F,2 D,2 | G,3 G, G,2 |"
+      },
+      "underlay": "Yea, though the might- y bil- lows shake",
+      "additionalUnderlay": [
+        "For God will be her ear- ly help,",
+        "The God of Ja- cob is for us",
+        "The weap- ons of the strong de- stroyed,",
+        "The God of Ja- cob is for us"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 c2 G2 d2 | c6 |]",
+        "alto": "G2 | A2 c2 G2 F2 | E6 |]",
+        "tenor": "G,2 | A,2 C2 G,2 B,2 | C6 |]",
+        "bass": "G,2 | A,2 C2 G,2 G,,2 | C,6 |]"
+      },
+      "underlay": "The moun- tains on the shore.",
+      "additionalUnderlay": [
+        "When troub- le is at hand.",
+        "A ref- uge strong and sure.",
+        "He makes a- bid- ing peace.",
+        "A ref- uge strong and sure."
+      ]
+    }
+  ]
+}

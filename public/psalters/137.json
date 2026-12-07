@@ -1,0 +1,111 @@
+{
+  "identifier": "137",
+  "title": "Acceptable Worship",
+  "psalm": 50,
+  "tune": "St. Petersburg",
+  "composer": "Arranged from Bortniansky",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 111,
+  "printPage": 117,
+  "scanLeaf": 122,
+  "stanzasInScore": 4,
+  "verses": [
+    "The mighty God, Jehovah, speaks\nAnd calls the earth from sea to sea;\nFrom beauteous Zion God shines forth,\nHe comes and will not silent be;\nDevouring flame before Him goes,\nAnd dark the tempest round Him grows.",
+    "He calls aloud to heaven and earth\nThat He may justly judge His own;\nMy chosen saints together bring\nWho sacrifice to Me alone;\nThe heavens His righteousness declare,\nFor God Himself as Judge is there.",
+    "Hear, O my people, I will speak,\nAgainst thee I will testify;\nGive ear to me, O Israel,\nFor God, thy covenant God, am I;\nI do not spurn thy sacrifice,\nThy offerings are before My eyes.",
+    "I will receive from out thy fold\nNo offering for My holy shrine;\nThe cattle on a thousand hills\nAnd all the forest beasts are Mine;\nEach mountain bird to Me is known,\nWhatever roams the field I own.",
+    "Behold, if I should hungry grow,\nI would not tell My need to thee,\nFor all the world itself is Mine,\nAnd all its wealth belongs to Me;\nWhy should I aught of thee receive,\nMy thirst or hunger to relieve?",
+    "Bring thou to God the gift of thanks,\nAnd pay thy vows to God Most High;\nCall ye upon My holy Name\nIn days when sore distress is nigh;\nDeliverance I will send to thee,\nAnd praises thou shalt give to Me."
+  ],
+  "printSystemBreaks": [
+    10,
+    20
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | E4 F2 | G4 c2 | (d2 c2) B2 | c4 |",
+        "alto": "E2 | C4 D2 | E4 G2 | F4 F2 | E4 |",
+        "tenor": "G,2 | (G,2 C2) C2 | C4 C2 | (B,2 C2) D2 | C4 |",
+        "bass": "C,2 | C,4 C,2 | C,4 E,2 | G,4 G,2 | C,4 |"
+      },
+      "underlay": "1.~The might- y God, Je- ho- _ vah, speaks",
+      "additionalUnderlay": [
+        "2.~He calls a- loud to heaven _ and earth",
+        "3.~Hear, O my peo- ple, I _ will speak,",
+        "4.~I will re- ceive from out _ thy fold"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | (A2 c2) A2 | G4 E2 | (G2 F2) E2 | D4 |",
+        "alto": "G2 | (F2 A2) F2 | E4 C2 | D4 C2 | B,4 |",
+        "tenor": "C2 | C4 C2 | C4 G,2 | G,4 G,2 | G,4 |",
+        "bass": "E,2 | F,4 F,2 | C,4 C,2 | B,,4 C,2 | G,,4 |"
+      },
+      "underlay": "And calls _ the earth from sea _ to sea;",
+      "additionalUnderlay": [
+        "That He _ may just- ly judge _ His own;",
+        "A- gainst _ thee I will tes- _ ti- fy;",
+        "No of- _ f’ring for My ho- _ ly shrine;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | E4 F2 | G4 c2 | (d2 c2) B2 | c4 |",
+        "alto": "E2 | C4 D2 | E4 G2 | F4 F2 | E4 |",
+        "tenor": "G,2 | (G,2 C2) C2 | C4 C2 | (B,2 C2) D2 | C4 |",
+        "bass": "C,2 | C,4 C,2 | C,4 E,2 | G,4 G,2 | C,4 |"
+      },
+      "underlay": "From beau- teous Zi- on God _ shines forth,",
+      "additionalUnderlay": [
+        "My cho- sen saints to- geth- _ er bring",
+        "Give ear to me, O Is- _ ra- el,",
+        "The cat- tle on a thou- _ sand hills"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | (A2 c2) A2 | G4 E2 | (G2 F2) E2 | D4 |",
+        "alto": "G2 | (F2 A2) F2 | E4 C2 | D4 C2 | B,4 |",
+        "tenor": "C2 | C4 C2 | C4 G,2 | G,4 G,2 | G,4 |",
+        "bass": "E,2 | F,4 F,2 | C,4 C,2 | B,,4 C,2 | G,,4 |"
+      },
+      "underlay": "He comes _ and will not si- _ lent be;",
+      "additionalUnderlay": [
+        "Who sac- _ ri- fice to Me _ a- lone;",
+        "For God, _ thy cov- enant God, _ am I;",
+        "And all _ the for- est beasts _ are Mine;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B4 G2 | c4 G2 | (e2 d2) c2 | (c2 B2) |",
+        "alto": "G2 | F4 F2 | E4 E2 | (G2 F2) E2 | (E2 D2) |",
+        "tenor": "G,2 | D4 B,2 | C4 C2 | (G,2 B,2) C2 | G,4 |",
+        "bass": "G,2 | G,4 G,2 | G,4 G,2 | G,4 G,2 | G,4 |"
+      },
+      "underlay": "De- vour- ing flame be- fore _ Him goes, _",
+      "additionalUnderlay": [
+        "The heavens His right- eous- ness _ de- clare, _",
+        "I do not spurn thy sac- _ ri- fice, _",
+        "Each moun- tain bird to Me _ is known, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (c2 B2) A2 | G4 F2 | E4 D2 | C4 |]",
+        "alto": "DF | (E2 G2) F2 | E4 D2 | C4 B,2 | C4 |]",
+        "tenor": "G,2 | G,4 A,B, | (C2 _B,2) A,2 | G,4 F,2 | E,4 |]",
+        "bass": "G,2 | C,4 C,2 | C,4 F,2 | G,4 G,,2 | C,4 |]"
+      },
+      "underlay": "And dark _ the tem- pest round Him grows.",
+      "additionalUnderlay": [
+        "For God _ Him- self as Judge is there.",
+        "Thy of- _ f’rings are be- fore My eyes.",
+        "What- ev- _ er roams the field I own."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "identifier": "134",
+  "title": "Praise and Trust",
+  "psalm": 48,
+  "tune": "Diademata",
+  "composer": "George J. Elvey",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 102,
+  "printPage": 114,
+  "scanLeaf": 119,
+  "stanzasInScore": 3,
+  "verses": [
+    "Within Thy temple, Lord,\nin that most holy place,\nWe on Thy lovingkindness dwell,\nThe wonders of Thy grace.\nMen sing Thy praise, O God,\nWhere’er Thy Name is known;\nBy every deed Thy hand hath wrought\nThy righteousness is shown.",
+    "Let Zion now rejoice,\nAnd all her children sing;\nLet them with thankfulness proclaim\nThe judgments of their King.\nMount Zion’s walls behold,\nAbout her ramparts go,\nAnd number ye the lofty towers\nThat guard her from the foe.",
+    "Observe her palaces,\nMark her defenses well,\nThat to the sons that follow you\nHer glories you may tell;\nFor God as our own God\nForever will abide,\nAnd till life’s journey close in death\nWill be our faithful guide."
+  ],
+  "printSystemBreaks": [
+    5,
+    11,
+    17
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E E G2 G2 | c6 |",
+        "alto": "B,2 B, B, E2 E2 | E6 |",
+        "tenor": "G,2 G, G, G,2 G,2 | A,6 |",
+        "bass": "E,2 E, E, C,2 C,2 | A,,6 |"
+      },
+      "underlay": "1.~With- in Thy tem- ple, Lord,",
+      "additionalUnderlay": [
+        "2.~Let Zi- on now re- joice,",
+        "3.~Ob- serve her pal- a- ces,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 E2 A2 G2 | F6 |",
+        "alto": "E2 | E2 E2 D2 E2 | D6 |",
+        "tenor": "A,2 | B,2 C2 A,2 B,2 | B,6 |",
+        "bass": "A,2 | G,2 A,2 F,2 E,2 | B,,6 |"
+      },
+      "underlay": "in that most ho- ly place,",
+      "additionalUnderlay": [
+        "And all her chil- dren sing;",
+        "Mark her de- fens- es well,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 B2 c2 B2 | =A2 GF B2 |",
+        "alto": "D2 | E2 F2 E2 E2 | C2 C2 F2 |",
+        "tenor": "B,2 | B,2 B,2 G,2 G,2 | =A,2 A,2 B,2 |",
+        "bass": "B,,2 | E,2 D,2 C,2 E,2 | F,2 E,2 D,2 |"
+      },
+      "underlay": "We on Thy lov- ing- kind- ness _ dwell,",
+      "additionalUnderlay": [
+        "Let them with thank- ful- ness pro- _ claim",
+        "That to the sons that fol- low _ you"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | d2 e2 c2 c2 | B6 |",
+        "alto": "E2 | F2 G2 C2 F2 | D6 |",
+        "tenor": "=A,2 | B,2 B,2 B,2 =A,2 | B,6 |",
+        "bass": "C,2 | B,,2 E,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "The won- ders of Thy grace.",
+      "additionalUnderlay": [
+        "The judg- ments of their King.",
+        "Her glo- ries you may tell;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 G2 F2 E2 | c6 |",
+        "alto": "D2 | E2 E2 D2 E2 | E6 |",
+        "tenor": "B,2 | B,2 B,2 A,2 B,2 | C6 |",
+        "bass": "A,2 | G,2 E,2 F,2 G,2 | A,6 |"
+      },
+      "underlay": "Men sing Thy praise, O God,",
+      "additionalUnderlay": [
+        "Mount Zi- on’s walls be- hold,",
+        "For God as our own God"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 =A2 G2 F2 | d6 |",
+        "alto": "=E2 | F2 F2 E2 F2 | F6 |",
+        "tenor": "B,2 | =A,2 C2 B,2 C2 | B,6 |",
+        "bass": "G,2 | F,2 F,2 G,2 =A,2 | B,6 |"
+      },
+      "underlay": "Wher- e’er Thy Name is known;",
+      "additionalUnderlay": [
+        "A- bout her ram- parts go,",
+        "For- ev- er will a- bide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | e3 d c2 B2 | A2 F2 G2 |",
+        "alto": "F2 | E2 E2 E2 E2 | E2 D2 E2 |",
+        "tenor": "B,2 | B,2 B,2 A,2 B,2 | C2 B,2 B,2 |",
+        "bass": "A,2 | G,2 G,2 A,2 G,2 | F,2 B,2 E,2 |"
+      },
+      "underlay": "By ev- ’ry deed Thy hand hath wrought",
+      "additionalUnderlay": [
+        "And num- ber ye the loft- y tow’rs",
+        "And till life’s jour- ney close in death"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 G2 F2 F2 | E8 |]",
+        "alto": "E2 | E2 E2 E2 D2 | E8 |]",
+        "tenor": "B,2 | C2 B,2 B,3 A, | G,8 |]",
+        "bass": "G,,2 | A,,2 E,2 B,,2 B,,2 | E,8 |]"
+      },
+      "underlay": "Thy right- eous- ness is shown.",
+      "additionalUnderlay": [
+        "That guard her from the foe.",
+        "Will be our faith- ful guide."
+      ]
+    }
+  ]
+}

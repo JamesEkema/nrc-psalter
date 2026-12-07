@@ -1,0 +1,109 @@
+{
+  "identifier": "141",
+  "title": "Gracious Renewal and Testimony",
+  "psalm": 51,
+  "tune": "Gethsemane",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 77,
+  "printPage": 121,
+  "scanLeaf": 126,
+  "stanzasInScore": 4,
+  "verses": [
+    "Gracious God, my heart renew,\nMake my spirit right and true;\nCast me not away from Thee,\nLet Thy Spirit dwell in me;\nThy salvation’s joy impart,\nSteadfast make my willing heart.",
+    "Sinners then shall learn from me\nAnd return, O God, to Thee;\nSaviour, all my guilt remove,\nAnd my tongue shall sing Thy love;\nTouch my silent lips, O Lord,\nAnd my mouth shall praise accord.",
+    "Not the formal sacrifice\nHath acceptance in Thy eyes;\nBroken hearts are in Thy sight\nMore than sacrificial rite;\nContrite spirit, pleading cries,\nThou, O God, wilt not despise.",
+    "Prosper Zion in Thy grace\nAnd her broken walls replace;\nThen our righteous sacrifice\nShall delight Thy holy eyes;\nFreewill offerings, gladly made,\nOn Thy altar shall be laid."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G3 F | E2 E2 D4 |",
+        "alto": "E2 _D2 C3 C | B,2 =A,2 B,4 |",
+        "tenor": "B,2 B,2 A,3 A, | G,2 F,2 F,4 |",
+        "bass": "E,2 E,2 A,,3 A,, | B,,2 C,2 B,,4 |"
+      },
+      "underlay": "1.~Gra- cious God, my heart re- new,",
+      "additionalUnderlay": [
+        "2.~Sin- ners then shall learn from me",
+        "3.~Not the for- mal sac- ri- fice",
+        "4.~Pros- per Zi- on in Thy grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "EG B2 c2 B2 | B2 E2 (G2 F2) |",
+        "alto": "G,2 E2 E2 E2 | ED E2 (E2 D2) |",
+        "tenor": "E,2 G,2 A,2 G,2 | A,2 B,C B,4 |",
+        "bass": "C,2 B,,2 A,,C, E,2 | F,2 G, A, B,,4 |"
+      },
+      "underlay": "Make _ my spir- it right and true; _",
+      "additionalUnderlay": [
+        "And _ re- turn, O God, to Thee; _",
+        "Hath _ ac- cept- ance in Thy eyes; _",
+        "And _ her bro- ken walls re- place; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 A3 A | E2 E2 G4 |",
+        "alto": "D2 F2 F3 F | C2 E2 E4 |",
+        "tenor": "D2 _D2 C3 C | C2 _C2 B,4 |",
+        "bass": "B,2 B,2 F,3 G, | A,2 A,2 E,4 |"
+      },
+      "underlay": "Cast me not a- way from Thee,",
+      "additionalUnderlay": [
+        "Sav- iour, all my guilt re- move,",
+        "Bro- ken hearts are in Thy sight",
+        "Then our right- eous sac- ri- fice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 F2 B2 | B2 =A2 (B2 _A2) |",
+        "alto": "E2 E2 E2 D2 | G2 FE EDCD |",
+        "tenor": "B,2 B,2 =A,2 B,2 | C2 C2 B,4 |",
+        "bass": "E,2 C,2 F,3 G, | E,2 F,2 B,,4 |"
+      },
+      "underlay": "Let Thy Spir- it dwell in me; _",
+      "additionalUnderlay": [
+        "And my tongue shall sing Thy love; _",
+        "More than sac- ri- fi- cial rite; _",
+        "Shall de- light Thy ho- ly eyes; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G3 F | E2 E2 D4 |",
+        "alto": "E2 _D2 C3 C | B,2 =A,2 B,4 |",
+        "tenor": "B,2 B,2 A,3 A, | G,2 F,E, F,4 |",
+        "bass": "E,2 E,2 A,,3 A,, | B,,2 C,2 (B,,2 A,,2) |"
+      },
+      "underlay": "Thy sal- va- tion’s joy im- part,",
+      "additionalUnderlay": [
+        "Touch my si- lent lips, O Lord,",
+        "Con- trite spir- it, plead- ing cries,",
+        "Free- will of- f’rings, glad- ly made,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "EG B2 EA c2 | E2 G3/2F1/2 E4 |]",
+        "alto": "B,3 _D C2 C2 | G,B, D2 E4 |]",
+        "tenor": "E,2 E,2 E,3 F, | G,2 A,2 G,4 |]",
+        "bass": "G,,2 G,,2 A,,3 =A,, | B,,2 B,,2 E,4 |]"
+      },
+      "underlay": "Stead- _ fast make _ my will- ing _ heart.",
+      "additionalUnderlay": [
+        "And _ my mouth _ shall praise ac- _ cord.",
+        "Thou, _ O God, _ wilt not de- _ spise.",
+        "On _ Thy al- _ tar shall be _ laid."
+      ]
+    }
+  ]
+}

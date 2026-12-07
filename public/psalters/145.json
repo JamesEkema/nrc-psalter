@@ -1,0 +1,90 @@
+{
+  "identifier": "145",
+  "title": "The Vindication of Righteousness",
+  "psalm": 52,
+  "tune": "Luton",
+  "composer": "George Burder",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 108,
+  "printPage": 124,
+  "scanLeaf": 129,
+  "stanzasInScore": 6,
+  "verses": [
+    "O mighty man, why wilt thou boast\nThyself in hateful cruelty,\nWhen God Almighty is most kind,\nAnd ever merciful is He?",
+    "Thy tongue deviseth wickedness,\nA weapon treacherous and keen;\nThou lovest evil more than good,\nAnd falsehood in thy sight is clean.",
+    "Since, O thou false, deceitful tongue,\nIn deadly words Thou findest joy,\nThe Lord shall pluck thee from thy place\nAnd all thy wickedness destroy.",
+    "The good, confirmed in godly fear,\nThe pride and folly shall confess\nOf those who make not God their strength,\nBut trust in wealth and wickedness.",
+    "I put my trust in God alone,\nFor evermore I trust His grace,\nAnd like the trees within His courts\nI flourish in a favored place.",
+    "With endless thanks, O Lord, to Thee,\nThy wondrous works will I proclaim,\nAnd in the presence of Thy saints\nWill ever hope in Thy good name."
+  ],
+  "printSystemBreaks": [
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B4 c2 | B4 A2 | G4 F2 | E4 |",
+        "alto": "E2 | E4 E2 | E4 F2 | E4 D2 | E4 |",
+        "tenor": "G,2 | G,4 A,2 | G,4 C2 | B,4 A,2 | G,4 |",
+        "bass": "E,2 | E,4 A,,2 | E,4 A,,2 | B,,4 B,,2 | E,4 |"
+      },
+      "underlay": "1.~O might- y man, why wilt thou boast",
+      "additionalUnderlay": [
+        "2.~Thy tongue de- vis- eth wick- ed- ness,",
+        "3.~Since, O thou false, de- ceit- ful tongue,",
+        "4.~The good, con- firmed in god- ly fear,",
+        "5.~I put my trust in God a- lone,",
+        "6.~With end- less thanks, O Lord, to Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | (e2 d2) c2 | (B2 A2) G2 | (A2 {/G}F2) E2 | B6 |",
+        "alto": "G2 | (G2 F2) F2 | (G2 D2) E2 | (F2 {/E}D2) E2 | D6 |",
+        "tenor": "B,2 | B,4 D2 | (E2 B,2) B,2 | B,4 =A,2 | B,6 |",
+        "bass": "E,2 | B,4 A,2 | (G,2 F,2) E,2 | D,4 C,2 | B,,6 |"
+      },
+      "underlay": "Thy- self _ in hate- _ ful cru- _ el- ty,",
+      "additionalUnderlay": [
+        "A weap- _ on treach- _ er- ous _ and keen;",
+        "In dead- _ ly words _ Thou find- _ est joy,",
+        "The pride _ and fol- _ ly shall _ con- fess",
+        "For ev- _ er- more _ I trust _ His grace,",
+        "Thy won- _ drous works _ will I _ pro- claim,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | c4 c2 | d4 d2 | e4 |",
+        "alto": "E2 E2 E2 | E4 F2 | F4 A2 | G4 |",
+        "tenor": "G,2 B,2 G,2 | A,4 A,2 | B,4 B,2 | B,4 |",
+        "bass": "E,2 G,2 E,2 | A,4 F,2 | B,4 B,,2 | E,4 |"
+      },
+      "underlay": "When God Al- might- y is most kind,",
+      "additionalUnderlay": [
+        "Thou lov- est e- vil more than good,",
+        "The Lord shall pluck thee from thy place",
+        "Of those who make not God their strength,",
+        "And like the trees with- in His courts",
+        "And in the pres- ence of Thy saints"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | (B2 A2) G2 | (A2 c2) A2 | G4 F2 | E4 |]",
+        "alto": "G2 | (E2 D2) E2 | E4 F2 | E4 D2 | E4 |]",
+        "tenor": "B,2 | B,4 B,2 | (C2 A,2) C2 | B,4 A,2 | G,4 |]",
+        "bass": "E,2 | (G,2 F,2) E,2 | A,,4 F,2 | B,4 B,,2 | E,4 |]"
+      },
+      "underlay": "And ev- _ er mer- _ ci- ful is He?",
+      "additionalUnderlay": [
+        "And false- _ hood in _ thy sight is clean.",
+        "And all _ thy wick- _ ed- ness de- stroy.",
+        "But trust _ in wealth _ and wick- ed- ness.",
+        "I flour- _ ish in _ a fa- vored place.",
+        "Will ev- _ er hope _ in Thy good name."
+      ]
+    }
+  ]
+}

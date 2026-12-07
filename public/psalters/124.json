@@ -1,0 +1,90 @@
+{
+  "identifier": "124",
+  "title": "The Royal Majesty of Christ",
+  "psalm": 45,
+  "tune": "Mornington",
+  "composer": "Earl of Mornington",
+  "meter": "2/2",
+  "key": "Eb",
+  "bpm": 142,
+  "printPage": 106,
+  "scanLeaf": 111,
+  "stanzasInScore": 5,
+  "verses": [
+    "My heart doth overflow,\nA goodly theme is mine;\nMy eager tongue with joyful song\nDoth praise the King Divine.",
+    "Supremely fair Thou art,\nThy lips with grace o’erflow;\nHis richest blessings evermore\nDoth God on Thee bestow.",
+    "Now gird Thee with Thy sword,\nO strong and mighty One,\nIn splendid majesty arrayed,\nMore glorious than the sun.",
+    "Triumphantly ride forth\nFor meekness, truth, and right;\nThy arm shall gain the victory\nIn wondrous deeds of might.",
+    "Thy strength shall overcome\nAll those that hate the King,\nAnd under Thy dominion strong\nThe nations Thou shalt bring.",
+    "Thy royal throne, O God,\nFor evermore shall stand;\nEternal truth and justice wield\nThe scepter in Thy hand.",
+    "Since Thou art sinless found,\nThe Lord, Thy God confessed,\nAnointeth Thee with perfect joy,\nThou art supremely blest.",
+    "Thy garments breathe of myrrh\nAnd spices sweet and rare;\nGlad strains of heavenly music ring\nThroughout Thy palace fair.",
+    "Amid Thy glorious train\nKing’s daughters waiting stand,\nAnd fairest gems bedeck Thy bride,\nThe queen at Thy right hand."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 B2 A2 | G4 F4 | E4 |",
+        "alto": "E4 E2 F2 | E4 D4 | E4 |",
+        "tenor": "G,4 B,2 C2 | B,4 (B,2 A,2) | G,4 |",
+        "bass": "E,4 G,2 A,2 | B,4 B,,4 | E,4 |"
+      },
+      "underlay": "1.~My heart doth o- ver- flow,",
+      "additionalUnderlay": [
+        "2.~Su- preme- ly fair Thou art,",
+        "3.~Now gird Thee with Thy sword,",
+        "4.~Tri- um- phant- ly ride forth",
+        "5.~Thy strength shall o- ver- come"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(e3 d) | c4 (B2 c2) | B4 A4 | G8 |",
+        "alto": "E4 | E4 E4 | E4 D4 | E8 |",
+        "tenor": "B,4 | A,4 E4 | B,4 B,4 | B,8 |",
+        "bass": "G,4 | A,4 (G,2 A,2) | G,4 F,4 | E,8 |"
+      },
+      "underlay": "A _ good- ly _ theme is mine;",
+      "additionalUnderlay": [
+        "Thy _ lips with _ grace o’er- flow;",
+        "O _ strong and _ might- y One,",
+        "For _ meek- ness, _ truth, and right;",
+        "All _ those that _ hate the King,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | (A4 G2) A2 | B4 c4 | F6 |",
+        "alto": "E4 E2 F2 | E6 D2 | E4 E4 | D6 |",
+        "tenor": "C4 C2 B,2 | B,6 B,2 | E4 C4 | B,6 |",
+        "bass": "A,,4 C,2 D,2 | E,6 F,2 | G,4 A,4 | B,6 |"
+      },
+      "underlay": "My ea- ger tongue _ with joy- ful song",
+      "additionalUnderlay": [
+        "His rich- est bless- _ ings ev- er- more",
+        "In splen- did maj- _ es- ty ar- rayed,",
+        "Thy arm shall gain _ the vic- to- ry",
+        "And un- der Thy _ do- min- ion strong"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G4 (F2 E2) | E4 D4 | E4 |]",
+        "alto": "F2 | E4 C4 | B,4 B,4 | B,4 |]",
+        "tenor": "B,2 | B,4 A,4 | G,4 (F,2 G,A,) | G,4 |]",
+        "bass": "D,2 | E,4 A,,4 | B,,4 B,,4 | E,4 |]"
+      },
+      "underlay": "Doth praise the _ King Di- vine.",
+      "additionalUnderlay": [
+        "Doth God on _ Thee be- stow.",
+        "More glo- rious _ than the sun.",
+        "In won- drous _ deeds of might.",
+        "The na- tions _ Thou shalt bring."
+      ]
+    }
+  ]
+}

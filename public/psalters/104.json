@@ -1,0 +1,95 @@
+{
+  "identifier": "104",
+  "title": "The Frailty of Life",
+  "psalm": 39,
+  "tune": "Bera",
+  "composer": "John E. Gould",
+  "meter": "2/2",
+  "key": "Eb",
+  "bpm": 129,
+  "printPage": 89,
+  "scanLeaf": 94,
+  "stanzasInScore": 6,
+  "verses": [
+    "With firm resolve I held my peace\nAnd spake not either bad or good,\nLest I should utter sinful thoughts\nWhile wicked men before me stood.",
+    "While I was dumb my grief was stirred,\nMy heart grew hot with thought suppressed;\nThe while I mused the fire increased,\nThen to the Lord I made request.",
+    "Make me, O Lord, to know my end,\nTeach me the measure of my days,\nThat I may know how frail I am\nAnd turn from pride and sinful ways.",
+    "My time is nothing in Thy sight,\nBehold, my days are but a span;\nYea, truly at his best estate,\nA breath, a fleeting breath, is man.",
+    "Man’s life is passed in vain desire\nIf troubled years be spent for gain;\nHe knows not whose his wealth shall be,\nAnd all his toil is but in vain.",
+    "And now, O Lord, what wait I for?\nI have no hope except in Thee;\nLet not ungodly men reproach,\nFrom all transgression set me free.",
+    "Because Thou didst it I was dumb,\nI spoke no word of rash complaint;\nRemove Thy stroke away from me,\nBeneath Thy chastisement I faint.",
+    "When Thou for his iniquity\nRebukest and correctest man,\nHis beauty is consumed away,\nHow weak his strength, how vain his plan.",
+    "Lord, hear my prayer, regard my cry,\nI weep, be Thou my comforter;\nI am a stranger here below,\nA pilgrim as my fathers were.",
+    "O spare me, Lord, avert Thy wrath\nDeal gently with me, I implore,\nThat I may yet recover strength\nEre I go hence, and be no more."
+  ],
+  "printSystemBreaks": [
+    5,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 G2 F2 | E4 B4 | (B2 F2) (G2 A2) | G8 |",
+        "alto": "E4 E2 B,2 | B,4 G4 | (F2 D2) (E2 F2) | E8 |",
+        "tenor": "B,4 B,2 A,2 | G,4 E4 | (D2 B,2) B,4 | B,8 |",
+        "bass": "E,4 E,2 E,2 | E,4 E,4 | B,,4 B,,4 | E,8 |"
+      },
+      "underlay": "1.~With firm re- solve I held _ my _ peace",
+      "additionalUnderlay": [
+        "2.~While I was dumb my grief _ was _ stirred,",
+        "3.~Make me, O Lord, to know _ my _ end,",
+        "4.~My time is noth- ing in _ Thy _ sight,",
+        "5.~Man’s life is passed in vain _ de- _ sire",
+        "6.~And now, O Lord, what wait _ I _ for?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 e2 c2 | B4 G4 | (F2 d2) (d2 c2) | B8 |",
+        "alto": "G4 A2 A2 | G4 E4 | (D2 F2) F4 | F8 |",
+        "tenor": "B,4 C2 E2 | E4 B,4 | B,4 (=A,2 E2) | D8 |",
+        "bass": "E,4 E,2 E,2 | E,4 E,4 | F,4 F,4 | B,,8 |"
+      },
+      "underlay": "And spake not ei- ther bad _ or _ good,",
+      "additionalUnderlay": [
+        "My heart grew hot with thought _ sup- _ pressed;",
+        "Teach me the meas- ure of _ my _ days,",
+        "Be- hold, my days are but _ a _ span;",
+        "If troub- led years be spent _ for _ gain;",
+        "I have no hope ex- cept _ in _ Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 c2 | A4 (A2 B2) | G4 (G2 A2) | F8 |",
+        "alto": "G4 G2 A2 | F4 (F2 G2) | E4 (E2 F2) | D8 |",
+        "tenor": "B,4 B,2 B,2 | B,4 B,4 | B,4 B,4 | B,8 |",
+        "bass": "B,,4 B,,2 B,,2 | B,,4 B,,4 | B,,4 B,,4 | B,,8 |"
+      },
+      "underlay": "Lest I should ut- ter _ sin- ful _ thoughts",
+      "additionalUnderlay": [
+        "The while I mused the _ fire in- _ creased,",
+        "That I may know how _ frail I _ am",
+        "Yea, tru- ly at his _ best es- _ tate,",
+        "He knows not whose his _ wealth shall _ be,",
+        "Let not un- god- ly _ men re- _ proach,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(G3 F) E2 E2 | E4 E4 | (D2 A2) (A2 D2) | E8 |]",
+        "alto": "(E3 B,) B,2 B,2 | C4 B,4 | (B,2 D2) (D2 B,2) | B,8 |]",
+        "tenor": "(B,3 A,) G,2 G,2 | A,4 G,4 | F,4 (F,2 A,2) | G,8 |]",
+        "bass": "E,4 E,2 E,2 | A,,4 E,4 | B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "While _ wick- ed men be- fore _ me _ stood.",
+      "additionalUnderlay": [
+        "Then _ to the Lord I made _ re- _ quest.",
+        "And _ turn from pride and sin- _ ful _ ways.",
+        "A _ breath, a fleet- ing breath, _ is _ man.",
+        "And _ all his toil is but _ in _ vain.",
+        "From _ all trans- gres- sion set _ me _ free."
+      ]
+    }
+  ]
+}

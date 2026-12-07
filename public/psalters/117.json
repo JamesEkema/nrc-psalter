@@ -1,0 +1,81 @@
+{
+  "identifier": "117",
+  "title": "Our Support Amidst Distress",
+  "psalm": 42,
+  "tune": "Raynolds",
+  "composer": "Arranged from Mendelssohn",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 102,
+  "printPage": 100,
+  "scanLeaf": 105,
+  "stanzasInScore": 4,
+  "verses": [
+    "As pants the hart for streams of living water,\nSo longs my soul, O living God, for Thee;\nI thirst for Thee, for Thee my heart is yearning;\nWhen shall I come Thy gracious face to see?",
+    "O Lord my God, o’erwhelmed in deep affliction,\nFar from Thy rest, to Thee I lift my soul;\nDeep calls to deep and storms of trouble thunder,\nWhile o’er my head the waves and billows roll.",
+    "Thou wilt command Thy servant’s consolation,\nThy lovingkindness yet shall cheer my day,\nAnd in the night Thy song shall be my comfort;\nGod of my life, to Thee I still will pray.",
+    "Why, O my soul, art thou cast down within me,\nWhy art thou troubled and oppressed with grief?\nHope thou in God, the God of thy salvation,\nHope, and thy God will surely send relief."
+  ],
+  "printSystemBreaks": [
+    5,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 F2 E2 | (B2 A4) G2 | F2 E2 D2 E2 | G4 F4 |",
+        "alto": "B,4 B,2 B,2 | E6 E2 | F2 B,2 B,2 E2 | E4 D4 |",
+        "tenor": "B,4 A,2 G,2 | A,6 B,2 | C2 B,2 A,2 G,2 | B,4 B,4 |",
+        "bass": "E,4 E,2 E,2 | C,6 E,2 | A,2 G,2 F,2 E,2 | B,,4 B,,4 |"
+      },
+      "underlay": "1.~As pants the hart _ for streams of liv- ing wa- ter,",
+      "additionalUnderlay": [
+        "2.~O Lord my God, _ o’er- whelmed in deep af- flic- tion,",
+        "3.~Thou wilt com- mand _ Thy serv- ant’s con- so- la- tion,",
+        "4.~Why, O my soul, _ art thou cast down with- in me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 G2 | A6 F2 | C2 D2 G3 F | E8 |",
+        "alto": "_D4 C2 =E2 | F6 C2 | C2 B,2 D3 D | E8 |",
+        "tenor": "B,4 C2 B,2 | C6 A,2 | A,2 A,2 A,3 A, | G,8 |",
+        "bass": "B,4 A,2 G,2 | F,6 F,2 | F,2 F,2 B,,3 B,, | E,8 |"
+      },
+      "underlay": "So longs my soul, O liv- ing God, for Thee;",
+      "additionalUnderlay": [
+        "Far from Thy rest, to Thee I lift my soul;",
+        "Thy lov- ing- kind- ness yet shall cheer my day,",
+        "Why art thou troub- led and op- pressed with grief?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 F2 E2 | e6 d2 | c2 B2 A2 G2 | c4 F4 |",
+        "alto": "B,4 B,2 B,2 | E6 F2 | E2 _D2 C2 =E2 | =E4 F4 |",
+        "tenor": "B,4 A,2 G,2 | G,6 G,2 | G,2 G,2 A,2 B,2 | B,4 C4 |",
+        "bass": "E,4 E,2 E,2 | C,6 D,2 | E,2 =E,2 F,2 G,2 | G,4 A,4 |"
+      },
+      "underlay": "I thirst for Thee, for Thee my heart is yearn- ing;",
+      "additionalUnderlay": [
+        "Deep calls to deep and storms of troub- le thun- der,",
+        "And in the night Thy song shall be my com- fort;",
+        "Hope thou in God, the God of thy sal- va- tion,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 G2 | A6 F2 | C2 D2 G3 F | E8 |]",
+        "alto": "F4 F2 =E2 | F6 C2 | C2 B,2 D3 D | E8 |]",
+        "tenor": "_D4 C2 B,2 | C6 A,2 | A,2 A,2 A,3 A, | G,8 |]",
+        "bass": "B,4 A,2 G,2 | F,6 F,2 | F,2 F,2 B,,3 B,, | E,8 |]"
+      },
+      "underlay": "When shall I come Thy gra- cious face to see?",
+      "additionalUnderlay": [
+        "While o’er my head the waves and bil- lows roll.",
+        "God of my life, to Thee I still will pray.",
+        "Hope, and thy God will sure- ly send re- lief."
+      ]
+    }
+  ]
+}

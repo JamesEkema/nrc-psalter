@@ -1,0 +1,80 @@
+{
+  "identifier": "103",
+  "title": "A Plea for Salvation",
+  "psalm": 38,
+  "tune": "Mount Vernon",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 88,
+  "printPage": 88,
+  "scanLeaf": 93,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, in Thee am I confiding;\nThou wilt answer when I call,\nLest my foes, the good deriding,\nTriumph in Thy servant’s fall.",
+    "I am prone to halt and stumble,\nGrief and sorrow dwell within,\nShame and guilt my spirit humble,\nI am sorry for my sin.",
+    "Foes about my soul are closing,\nFull of hatred, false and strong;\nChoosing good, I find opposing\nAll who love and do the wrong.",
+    "Lord, my God, do not forsake me,\nLet me know that Thou art near,\nUnder Thy protection take me,\nAs my Saviour now appear."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 G2 E2 | F2 A2 A2 G2 |",
+        "alto": "C2 C2 E2 C2 | C2 F2 F2 E2 |",
+        "tenor": "G,2 G,2 C2 G,2 | A,2 C2 C2 C2 |",
+        "bass": "C,2 C,2 C,2 C,2 | C,2 C,2 C,2 C,2 |"
+      },
+      "underlay": "1.~Lord, in Thee am I con- fid- ing;",
+      "additionalUnderlay": [
+        "2.~I am prone to halt and stum- ble,",
+        "3.~Foes a- bout my soul are clos- ing,",
+        "4.~Lord, my God, do not for- sake me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 E2 E2 DE | F2 E2 D4 |",
+        "alto": "E2 C2 C2 B, C | D2 C2 B,4 |",
+        "tenor": "G,2 G,2 G,2 G,2 | G,2 G,2 G,4 |",
+        "bass": "C,2 E,2 G,2 G,2 | G,2 G,2 G,4 |"
+      },
+      "underlay": "Thou wilt an- swer _ when I call,",
+      "additionalUnderlay": [
+        "Grief and sor- row _ dwell with- in,",
+        "Full of ha- tred, _ false and strong;",
+        "Let me know that _ Thou art near,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 e2 c2 | A2 c2 A2 G2 |",
+        "alto": "E2 E2 G2 E2 | F2 A2 F2 E2 |",
+        "tenor": "G,2 C2 C2 C2 | C2 C2 C2 C2 |",
+        "bass": "C,2 C,2 C,2 C,2 | F,2 F,2 C,2 C,2 |"
+      },
+      "underlay": "Lest my foes, the good de- rid- ing,",
+      "additionalUnderlay": [
+        "Shame and guilt my spir- it hum- ble,",
+        "Choos- ing good, I find op- pos- ing",
+        "Un- der Thy pro- tec- tion take me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 e2 d2 c2 | A2 G2 E4 |]",
+        "alto": "E2 G2 F2 E2 | F2 DB, C4 |]",
+        "tenor": "C2 G,2 B,2 C2 | C2 B,G, G,4 |]",
+        "bass": "C,2 C,2 G,,2 A,,2 | F,,2 G,,2 C,4 |]"
+      },
+      "underlay": "Tri- umph in Thy serv- ant’s fall.",
+      "additionalUnderlay": [
+        "I am sor- ry for my sin.",
+        "All who love and do the wrong.",
+        "As my Sav- iour now ap- pear."
+      ]
+    }
+  ]
+}

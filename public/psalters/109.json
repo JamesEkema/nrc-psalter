@@ -1,0 +1,80 @@
+{
+  "identifier": "109",
+  "title": "Personal Devotion to God",
+  "psalm": 40,
+  "tune": "Belmont",
+  "composer": "William Gardiner",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 109,
+  "printPage": 92,
+  "scanLeaf": 97,
+  "stanzasInScore": 4,
+  "verses": [
+    "The offering on the altar burned\nGives no delight to Thee;\nThe hearing ear, the willing heart,\nThou givest unto me.",
+    "Then, O my God, I come, I come,\nThy purpose to fulfill;\nThy law is written in my heart,\n’Tis joy to do Thy will.",
+    "Before Thy people I will now\nThy righteousness proclaim;\nThou knowest, Lord, I will not cease\nTo praise Thy holy Name.",
+    "I never have within my heart\nThy faithfulness concealed,\nBut Thy salvation and Thy truth\nTo men I have revealed."
+  ],
+  "printSystemBreaks": [
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | B4 A2 | G4 F2 | (F2 E2) G2 | D4 |",
+        "alto": "D2 | G4 F2 | G4 D2 | C4 C2 | B,4 |",
+        "tenor": "B,2 | D4 C2 | B,4 B,2 | G,4 G,2 | G,4 |",
+        "bass": "G,2 | G,4 D,2 | E,4 B,,2 | C,4 E,2 | G,4 |"
+      },
+      "underlay": "1.~The of- f’ring on the al- _ tar burned",
+      "additionalUnderlay": [
+        "2.~Then, O my God, I come, _ I come,",
+        "3.~Be- fore Thy peo- ple I _ will now",
+        "4.~I nev- er have with- in _ my heart"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (d2 c2) B2 | (B2 A2) G2 | (G6 |",
+        "alto": "D2 | F4 G2 | E4 E2 | D6- |",
+        "tenor": "B,2 | C4 D2 | C4 A,2 | (B,6 |",
+        "bass": "G,,2 | A,,4 B,,2 | C,4 ^C,2 | D,6- |"
+      },
+      "underlay": "Gives no _ de- light _ to Thee;",
+      "additionalUnderlay": [
+        "Thy pur- _ pose to _ ful- fill;",
+        "Thy right- _ eous- ness _ pro- claim;",
+        "Thy faith- _ ful- ness _ con- cealed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4) | D2 | B4 A2 | G4 F2 | (F2 E2) G2 | D4 |",
+        "alto": "D4 | D2 | D4 C2 | B,4 D2 | C4 C2 | D4 |",
+        "tenor": "A,4) | C2 | B,4 F,2 | G,4 G,2 | G,4 G,2 | B,4 |",
+        "bass": "D,4 | F,2 | G,4 D,2 | E,4 B,,2 | C,4 E,2 | G,4 |"
+      },
+      "underlay": "_ The hear- ing ear, the will- _ ing heart,",
+      "additionalUnderlay": [
+        "_ Thy law is writ- ten in _ my heart,",
+        "_ Thou know- est, Lord, I will _ not cease",
+        "_ But Thy sal- va- tion and _ Thy truth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (d2 c2) A2 | (G2 B2) A2 | (G6- | G4) |]",
+        "alto": "D2 | E4 E2 | (D2 G2) F2 | (G6- | G4) |]",
+        "tenor": "G,2 | (G,2 A,2) C2 | (B,2 D2) C2 | B,6- | B,4 |]",
+        "bass": "B,,2 | C,4 C,2 | D,4 D,2 | G,6- | G,4 |]"
+      },
+      "underlay": "Thou giv- _ est un- _ to me. _",
+      "additionalUnderlay": [
+        "’Tis joy _ to do _ Thy will. _",
+        "To praise _ Thy ho- _ ly Name. _",
+        "To men _ I have _ re- vealed. _"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "identifier": "122",
+  "title": "The Martyr Church",
+  "psalm": 44,
+  "tune": "Good Shepherd",
+  "composer": "Joseph Barnby",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 96,
+  "printPage": 104,
+  "scanLeaf": 109,
+  "stanzasInScore": 5,
+  "verses": [
+    "Thou, Lord, hast forsaken, to shame brought our boasts;\nNo more to the field dost Thou go with our hosts;\nThou turnest us back from the foe in dismay,\nAnd spoilers who hate us have made us their prey.",
+    "Like sheep to the slaughter Thy people are given,\nDispersed through the nations afar we are driven;\nThou sellest Thy people to strangers for naught,\nTheir price to Thy treasure no increase has brought.",
+    "Thou makest our neighbors reproach us in pride,\nAnd those that are near us to scoff and deride;\nA byword the nations have made of our name,\nWith scorn and derision they put us to shame.",
+    "Yea, all the day long I behold my disgrace,\nAnd covered am I with confusion of face;\nThe voice of blasphemers and scoffers I hear,\nThe foe and avenger against me appear.",
+    "All this have we suffered, and never forgot\nTo serve Thee, Jehovah, nor falsely have wrought;\nOur heart is not turned and our steps have not strayed,\nThough crushed amid ruins and under death’s shade."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | d2 A2 F2 | E2 D2 E2 | F2 A2 E2 | F4 |",
+        "alto": "F2 | F2 D2 C2 | C2 D2 D2 | D2 D2 C2 | D4 |",
+        "tenor": "A,2 | A,2 F,2 A,2 | G,2 F,2 B,2 | A,2 F,2 G,2 | F,4 |",
+        "bass": "D,2 | D,2 D,2 A,,2 | B,,2 B,,2 G,,2 | A,,2 A,,2 A,,2 | D,4 |"
+      },
+      "underlay": "1.~Thou, Lord, hast for- sak- en, to shame brought our boasts;",
+      "additionalUnderlay": [
+        "2.~Like sheep to the slaugh- ter Thy peo- ple are giv’n,",
+        "3.~Thou mak- est our neigh- bors re- proach us in pride,",
+        "4.~Yea, all the day long I be- hold my dis- grace,",
+        "5.~All this have we suf- fered, and nev- er for- got"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G2 G2 F2 | E2 B2 A2 | d2 c2 B2 | A4 |",
+        "alto": "D2 | D2 D2 D2 | D2 E2 A2 | F2 ^G2 G2 | A4 |",
+        "tenor": "D,2 | D,2 G,2 A,2 | B,2 C2 D2 | D2 E2 D2 | C4 |",
+        "bass": "D,2 | B,,2 B,,2 A,,2 | G,,2 G,2 F,2 | B,2 E,2 E,2 | A,4 |"
+      },
+      "underlay": "No more to the field dost Thou go with our hosts;",
+      "additionalUnderlay": [
+        "Dis- persed through the na- tions a- far we are driv’n;",
+        "And those that are near us to scoff and de- ride;",
+        "And cov- ered am I with con- fu- sion of face;",
+        "To serve Thee, Je- ho- vah, nor false- ly have wrought;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | e2 c2 A2 | B2 A2 A2 | d2 B2 A2 | G4 |",
+        "alto": "A2 | A2 A2 E2 | D2 D2 C2 | D2 F2 F2 | G4 |",
+        "tenor": "A,2 | C2 E2 C2 | D2 A,2 G,2 | F,2 D2 =C2 | B,4 |",
+        "bass": "A,2 | G,2 A,2 G,2 | F,2 F,2 E,2 | D,2 D,2 ^D,2 | E,4 |"
+      },
+      "underlay": "Thou turn- est us back from the foe in dis- may,",
+      "additionalUnderlay": [
+        "Thou sell- est Thy peo- ple to stran- gers for naught,",
+        "A by- word the na- tions have made of our name,",
+        "The voice of blas- phem- ers and scoff- ers I hear,",
+        "Our heart is not turned and our steps have not strayed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 F2 E2 | D2 E2 G2 | F2 D2 E2 | D4 |]",
+        "alto": "C2 | D2 D2 C2 | D2 D2 D2 | D2 A,2 C2 | D4 |]",
+        "tenor": "G,2 | A,2 A,2 ^A,2 | B,2 B,2 B,2 | A,2 F,2 G,2 | F,4 |]",
+        "bass": "E,2 | F,2 F,2 [F,F,,]2 | B,,2 [G,G,,]2 [E,E,,]2 | A,,2 A,,2 A,,2 | D,4 |]"
+      },
+      "underlay": "And spoil- ers who hate us have made us their prey.",
+      "additionalUnderlay": [
+        "Their price to Thy treas- ure no in- crease has brought.",
+        "With scorn and de- ri- sion they put us to shame.",
+        "The foe and a- ven- ger a- gainst me ap- pear.",
+        "Though crushed a- mid ru- ins and un- der death’s shade."
+      ]
+    }
+  ]
+}

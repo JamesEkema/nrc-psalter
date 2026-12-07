@@ -1,0 +1,90 @@
+{
+  "identifier": "149",
+  "title": "Confession of Trust",
+  "psalm": 55,
+  "tune": "Ascription",
+  "composer": "Luther O. Emerson",
+  "meter": "3/2",
+  "key": "Bb",
+  "bpm": 127,
+  "printPage": 127,
+  "scanLeaf": 132,
+  "stanzasInScore": 6,
+  "verses": [
+    "On God alone my soul relies,\nAnd He will soon relieve;\nThe Lord will hear my plaintive cries\nAt morning, noon, and eve.",
+    "He has redeemed my soul in peace,\nFrom conflict set me free;\nMy many foes are made to cease,\nAnd strive no more with me.",
+    "The living God in righteousness\nWill recompense with shame\nThe men who, hardened with success,\nForget to fear His Name.",
+    "All treacherous friends who overreach\nAnd break their plighted troth,\nWho hide their hate with honeyed speech\nWith such the Lord is wroth",
+    "Upon the Lord thy burden cast,\nTo Him bring all thy care;\nHe will sustain and hold thee fast,\nAnd give thee strength to bear.",
+    "God will not let His saints be moved;\nProtected, they shall see\nTheir foes cut off and sin reproved;\nO God, I trust in Thee."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 | F2 d2 B4 G4 | F2 D2 F4 |",
+        "alto": "D4 | D2 D2 D4 E4 | D2 B,2 D4 |",
+        "tenor": "B,4 | B,2 F,2 F,4 B,4 | B,2 F,2 B,4 |",
+        "bass": "B,,4 | B,,2 B,,2 B,,4 B,,4 | B,,2 B,,2 B,,4 |"
+      },
+      "underlay": "1.~On God a- lone my soul re- lies,",
+      "additionalUnderlay": [
+        "2.~He has re- deemed my soul in peace,",
+        "3.~The liv- ing God in right- eous- ness",
+        "4.~All treach- ’rous friends who o- ver- reach",
+        "5.~Up- on the Lord thy bur- den cast,",
+        "6.~God will not let His saints be moved;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 | B2 B2 d4 B4 | c8 |",
+        "alto": "D4 | D2 D2 F4 (D2 =E2) | F8 |",
+        "tenor": "B,4 | F,2 F,2 B,4 B,4 | A,8 |",
+        "bass": "B,,4 | B,,2 B,,2 B,,4 G,4 | F,8 |"
+      },
+      "underlay": "And He will soon re- lieve;",
+      "additionalUnderlay": [
+        "From con- flict set me free;",
+        "Will rec- om- pense with shame",
+        "And break their plight- ed troth,",
+        "To Him bring all thy care;",
+        "Pro- tect- ed, they shall see"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | d2 c2 B4 F4 | G2 G2 B4 |",
+        "alto": "F4 | F2 E2 F4 D4 | E2 E2 G4 |",
+        "tenor": "A,4 | B,2 A,2 B,4 B,4 | B,2 B,2 B,4 |",
+        "bass": "F,4 | B,,2 C,2 D,4 B,,4 | E,2 E,2 E,4 |"
+      },
+      "underlay": "The Lord will hear my plain- tive cries",
+      "additionalUnderlay": [
+        "My man- y foes are made to cease,",
+        "The men who, hard- ened by suc- cess,",
+        "Who hide their hate with hon- eyed speech",
+        "He will sus- tain and hold thee fast,",
+        "Their foes cut off and sin re- proved;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | F2 B2 d4 c4 | B8 |]",
+        "alto": "E4 | D2 D2 F4 E4 | D8 |]",
+        "tenor": "B,4 | B,2 B,2 B,4 F,4 | F,8 |]",
+        "bass": "E,4 | F,2 F,2 F,4 F,,4 | B,,8 |]"
+      },
+      "underlay": "At morn- ing, noon, and eve.",
+      "additionalUnderlay": [
+        "And strive no more with me.",
+        "For- get to fear His Name.",
+        "With such the Lord is wroth",
+        "And give thee strength to bear.",
+        "O God, I trust in Thee."
+      ]
+    }
+  ]
+}

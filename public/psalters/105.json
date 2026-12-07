@@ -1,0 +1,90 @@
+{
+  "identifier": "105",
+  "title": "The Brevity of Human Life",
+  "psalm": 39,
+  "tune": "Aylesbury",
+  "composer": "Harvey Camp",
+  "meter": "6/8",
+  "key": "Ab",
+  "bpm": 71,
+  "printPage": 90,
+  "scanLeaf": 95,
+  "stanzasInScore": 6,
+  "verses": [
+    "I constant care will take,\nLest sinful words they hear;\nMy lips their silence shall not break\nWhile wicked men are near.",
+    "I dumb and silent stood,\nNo words of mine were heard;\nI e’en refrained from speaking good,\nTill sorrow’s deeps were stirred.",
+    "My heart was all on fire,\nWith burning thoughts suppressed;\nMy tongue was loosed, my soul’s desire\nI then to God addressed.",
+    "My end, Lord, make me know,\nMy days, how soon they fail;\nAnd to my thoughtful spirit show\nHow weak I am and frail.",
+    "To Thy eternal thought\nMy days are but a span;\nTo Thee my years appear as nought,\nA breath at best is man.",
+    "Man lives in empty show,\nHis anxious care is vain,\nHe hoards his wealth, and does not know\nWho shall possess his gain."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E | c2 B AG F | E3- E2 |",
+        "alto": "C | E2 D F E D | C3- C2 |",
+        "tenor": "A, | A,2 A, A,2 A, | A,3- A,2 |",
+        "bass": "A,, | A,,2 A,, D,2 D, | A,,3- A,,2 |"
+      },
+      "underlay": "1.~I con- stant care _ will take, _",
+      "additionalUnderlay": [
+        "2.~I dumb and si- _ lent stood, _",
+        "3.~My heart was all _ on fire, _",
+        "4.~My end, Lord, make _ me know, _",
+        "5.~To Thy e- ter- _ nal thought _",
+        "6.~Man lives in emp- _ ty show, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E | A2 A AB c | B3- B2 |",
+        "alto": "C | C2 C =D2 D | E3- E2 |",
+        "tenor": "A, | A,2 A, F,2 F, | G,3- G,2 |",
+        "bass": "A,, | F,2 F, B,,2 B,, | E,3- E,2 |"
+      },
+      "underlay": "Lest sin- ful words _ they hear; _",
+      "additionalUnderlay": [
+        "No words of mine _ were heard; _",
+        "With burn- ing thoughts _ sup- pressed; _",
+        "My days, how soon _ they fail; _",
+        "My days are but _ a span; _",
+        "His anx- ious care _ is vain, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | c2 c cB A | F2 F BA |",
+        "alto": "G | A2 A E D C | D2 D D2 |",
+        "tenor": "B, | A,2 A, A,2 A, | A,2 A, F,2 |",
+        "bass": "E, | A,,2 A,, A,,2 A,, | D,2 D, D,2 |"
+      },
+      "underlay": "My lips their si- _ lence shall not break _",
+      "additionalUnderlay": [
+        "I e’en re- frained _ from speak- ing good, _",
+        "My tongue was loosed, _ my soul’s de- sire _",
+        "And to my thought- _ ful spir- it show _",
+        "To Thee my years _ ap- pear as nought, _",
+        "He hoards his wealth, _ and does not know _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F | E2 A GA B | A3- A2 |]",
+        "alto": "D | C2 C B, C D | C3- C2 |]",
+        "tenor": "A, | A,2 A, B,A, G, | A,3- A,2 |]",
+        "bass": "D, | A,,2 A,, E,2 E, | A,,3- A,,2 |]"
+      },
+      "underlay": "While wick- ed men _ are near. _",
+      "additionalUnderlay": [
+        "Till sor- row’s deeps _ were stirred. _",
+        "I then to God _ ad- dressed. _",
+        "How weak I am _ and frail. _",
+        "A breath at best _ is man. _",
+        "Who shall pos- sess _ his gain. _"
+      ]
+    }
+  ]
+}

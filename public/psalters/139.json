@@ -1,0 +1,83 @@
+{
+  "identifier": "139",
+  "title": "The Eternal Judgment",
+  "psalm": 50,
+  "tune": "Boylston",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 74,
+  "printPage": 119,
+  "scanLeaf": 124,
+  "stanzasInScore": 4,
+  "verses": [
+    "The mighty God, the Lord,\nHas spoken unto all;\nFrom rising to the setting sun\nThe nations hear His call.",
+    "From Zion His abode,\nWhere perfect beauty dwells,\nThe Lord His glory has displayed\nIn brightness that excels.",
+    "Our God shall surely come,\nNor silence shall He keep;\nDevouring fire shall herald Him,\nAbout Him storms shall sweep.",
+    "Then to the heavens above\nHe from His throne shall call,\nThe earth His kingly voice shall hear,\nHe is the Judge of all.",
+    "Let all my chosen saints\nBefore Me gathered be,\nThose that by sacrifice have sealed\nTheir promise unto Me.",
+    "Then shall the heavens declare\nHis righteousness abroad,\nBecause the Lord Himself is Judge,\nYea, none is Judge but God."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | E F G2 A2 | G4 |",
+        "alto": "E2 | C D E2 F2 | E4 |",
+        "tenor": "G,2 | G, G, G,C C2 | C4 |",
+        "bass": "C,2 | C, C, C,2 F,2 | C,4 |"
+      },
+      "underlay": "1.~The might- y God, the Lord,",
+      "additionalUnderlay": [
+        "2.~From Zi- on His a- bode,",
+        "3.~Our God shall sure- ly come,",
+        "4.~Then to the heavens a- bove"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c B A2 A2 | G4 |",
+        "alto": "E2 | ^F D E2 D2 | D4 |",
+        "tenor": "C2 | A, G, G,2 ^F,C | B,4 |",
+        "bass": "C,2 | D, G, C,2 D,2 | G,4 |"
+      },
+      "underlay": "Has spo- ken un- to all;",
+      "additionalUnderlay": [
+        "Where per- fect beau- ty dwells,",
+        "Nor si- lence shall He keep;",
+        "He from His throne shall call,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | E F G2 G2 | A B c2 |",
+        "alto": "E2 | C B, C2 E2 | F F E2 |",
+        "tenor": "G,2 | G, G, G,2 C2 | C G, G,2 |",
+        "bass": "C,2 | C, D, E,2 C,2 | F, D, C,2 |"
+      },
+      "underlay": "From ris- ing to the set- ting sun",
+      "additionalUnderlay": [
+        "The Lord His glo- ry has dis- played",
+        "De- vour- ing fire shall her- ald Him,",
+        "The earth His king- ly voice shall hear,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c A G2 G2 | G4 |]",
+        "alto": "D2 | C F D2 F2 | E4 |]",
+        "tenor": "G,2 | G, C B,2 D2 | C4 |]",
+        "bass": "G,2 | E, F, G,2 G,,2 | C,4 |]"
+      },
+      "underlay": "The na- tions hear His call.",
+      "additionalUnderlay": [
+        "In bright- ness that ex- cels.",
+        "A- bout Him storms shall sweep.",
+        "He is the Judge of all."
+      ]
+    }
+  ]
+}

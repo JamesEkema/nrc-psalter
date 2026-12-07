@@ -1,0 +1,85 @@
+{
+  "identifier": "147",
+  "title": "Our Saviour in Trial",
+  "psalm": 54,
+  "tune": "Capello",
+  "composer": "Lowell Mason",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 141,
+  "printPage": 126,
+  "scanLeaf": 131,
+  "stanzasInScore": 5,
+  "verses": [
+    "O save me by Thy Name\nAnd judge me in Thy might;\nO God, now grant my urgent claim,\nAcceptance in Thy sight.",
+    "Strong foes against me rise,\nOppressors seek my soul,\nWho set not God before their eyes,\nNor own His just control.",
+    "Lo, God my helper is,\nThe Lord, my mighty friend;\nHe shall requite my enemies,\nTheir just destruction send.",
+    "My sacrifice of praise\nTo Thee I freely bring;\nMy thanks, O Lord, to Thee I raise\nAnd of Thy goodness sing.",
+    "From troubles and from woes\nThou hast delivered me,\nThe overthrow of all my foes\nHast given me to see."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 E2 | E8 F4 | G6 |",
+        "alto": "B,2 B,2 B,2 | C8 D4 | E6 |",
+        "tenor": "G,2 G,2 G,2 | G,8 B,4 | B,6 |",
+        "bass": "E,2 E,2 E,2 | C,8 B,,4 | E,6 |"
+      },
+      "underlay": "1.~O save me by Thy Name",
+      "additionalUnderlay": [
+        "2.~Strong foes a- gainst me rise,",
+        "3.~Lo, God my help- er is,",
+        "4.~My sac- ri- fice of praise",
+        "5.~From troub- les and from woes"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | G8 =A4 | B6 |",
+        "alto": "E2 E2 E2 | E8 E4 | D6 |",
+        "tenor": "B,2 B,2 B,2 | C8 C4 | B,6 |",
+        "bass": "E,2 E,2 E,2 | C,8 F,4 | B,,6 |"
+      },
+      "underlay": "And judge me in Thy might;",
+      "additionalUnderlay": [
+        "Op- press- ors seek my soul,",
+        "The Lord, my might- y friend;",
+        "To Thee I free- ly bring;",
+        "Thou hast de- liv- ered me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | c6 c2 e2 c2 | B6 |",
+        "alto": "E2 E2 E2 | E6 E2 E2 E2 | E6 |",
+        "tenor": "G,2 G,2 G,2 | A,6 A,2 C2 A,2 | G,6 |",
+        "bass": "E,2 E,2 E,2 | A,6 A,2 A,2 A,2 | E,6 |"
+      },
+      "underlay": "O God, now grant my ur- gent claim,",
+      "additionalUnderlay": [
+        "Who set not God be- fore their eyes,",
+        "He shall re- quite my en- e- mies,",
+        "My thanks, O Lord, to Thee I raise",
+        "The o- ver- throw of all my foes"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 F2 | E8 F4 | G6 |]",
+        "alto": "E2 E2 D2 | C8 D4 | E6 |]",
+        "tenor": "B,2 B,2 B,2 | G,8 B,4 | B,6 |]",
+        "bass": "E,2 E,2 B,,2 | C,8 B,,4 | E,6 |]"
+      },
+      "underlay": "Ac- cept- ance in Thy sight.",
+      "additionalUnderlay": [
+        "Nor own His just con- trol.",
+        "Their just de- struc- tion send.",
+        "And of Thy good- ness sing.",
+        "Hast giv- en me to see."
+      ]
+    }
+  ]
+}

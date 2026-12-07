@@ -1,0 +1,85 @@
+{
+  "identifier": "101",
+  "title": "The Prosperity of the Upright",
+  "psalm": 37,
+  "tune": "Downs",
+  "composer": "Lowell Mason",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 134,
+  "printPage": 87,
+  "scanLeaf": 92,
+  "stanzasInScore": 5,
+  "verses": [
+    "The steps of those whom He approves\nAre ordered by the Lord;\nAnd though they fall, held by His hand,\nThey yet shall be restored.",
+    "I have not seen, though since my youth\nFull many years have fled,\nThe saint forsaken, nor beheld\nHis children begging bread.",
+    "The children of the merciful\nFind blessing kept in store;\nDepart from evil and do good,\nAnd live forevermore.",
+    "Wait on the Lord and keep His way,\nAnd then, by Him approved,\nThy heritage shall still remain\nWhen sinners are removed.",
+    "Mark well the perfect, upright man,\nAs still his years increase;\nBehold his life, and thou shalt see\nHis journey end in peace."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | G2 B2 c4 B4 | B2 A2 G4 |",
+        "alto": "E4 | E2 E2 E4 E4 | F2 D2 E4 |",
+        "tenor": "G,4 | B,2 G,2 A,4 G,4 | F,2 B,2 B,4 |",
+        "bass": "E,4 | E,2 E,2 E,4 E,4 | D,2 B,,2 E,4 |"
+      },
+      "underlay": "1.~The steps of those whom He ap- proves",
+      "additionalUnderlay": [
+        "2.~I have not seen, tho’ since my youth",
+        "3.~The chil- dren of the mer- ci- ful",
+        "4.~Wait on the Lord and keep His way,",
+        "5.~Mark well the per- fect, up- right man,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | c2 e2 B4 =A4 | B8 |",
+        "alto": "E4 | E2 E2 F4 E4 | D8 |",
+        "tenor": "B,4 | A,2 B,2 D4 C4 | B,8 |",
+        "bass": "G,4 | A,2 G,2 F,4 F,4 | B,,8 |"
+      },
+      "underlay": "Are or- dered by the Lord;",
+      "additionalUnderlay": [
+        "Full man- y years have fled,",
+        "Find bless- ings kept in store;",
+        "And then, by Him ap- proved,",
+        "As still his years in- crease;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | d2 c2 B4 c4 | B2 A2 G4 |",
+        "alto": "E4 | E2 E2 E4 E4 | E2 D2 E4 |",
+        "tenor": "C4 | B,2 A,2 G,4 A,4 | B,2 B,2 B,4 |",
+        "bass": "E,4 | E,2 E,2 E,4 A,4 | G,2 F,2 E,4 |"
+      },
+      "underlay": "And though they fall, held by His hand,",
+      "additionalUnderlay": [
+        "The saint for- sak- en, nor be- held",
+        "De- part from e- vil and do good,",
+        "Thy her- it- age shall still re- main",
+        "Be- hold his life, and thou shalt see"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | E2 A2 G4 F4 | E8 |]",
+        "alto": "D4 | E2 F2 E4 D4 | E8 |]",
+        "tenor": "B,4 | G,2 C2 B,4 A,4 | G,8 |]",
+        "bass": "B,,4 | C,2 A,,2 B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "They yet shall be re- stored.",
+      "additionalUnderlay": [
+        "His chil- dren beg- ging bread.",
+        "And live for ev- er- more.",
+        "When sin- ners are re- moved.",
+        "His jour- ney end in peace."
+      ]
+    }
+  ]
+}

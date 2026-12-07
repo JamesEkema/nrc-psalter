@@ -1,0 +1,79 @@
+{
+  "identifier": "140b",
+  "title": "Penitential Prayers",
+  "psalm": 51,
+  "tune": "Toplady",
+  "composer": "Thomas Hastings",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 92,
+  "printPage": 120,
+  "scanLeaf": 125,
+  "stanzasInScore": 1,
+  "verses": [
+    "God be merciful to me,\nOn Thy grace I rest my plea.\nPlenteous in compassion Thou,\nBlot out my transgressions now;\nWash me, make me pure within,\nCleanse, O cleanse me from my sin.",
+    "My transgressions I confess,\nGrief and guilt my soul oppress;\nI have sinned against Thy grace\nAnd provoked Thee to Thy face;\nI confess Thy judgment just,\nSpeechless, I Thy mercy trust.",
+    "I am evil, born in sin;\nThou desirest truth within.\nThou alone my Saviour art,\nTeach Thy wisdom to my heart;\nMake me pure, Thy grace bestow,\nWash me whiter than the snow.",
+    "Broken, humbled to the dust\nBy Thy wrath and judgment just,\nLet my contrite heart rejoice\nAnd in gladness hear Thy voice;\nFrom my sins O hide Thy face,\nBlot them out in boundless grace."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3/2 G1/2 | F2 D2 B3/2 G1/2 | F4 |",
+        "alto": "D3/2 E1/2 | D2 B,2 D3/2 E1/2 | D4 |",
+        "tenor": "B,3/2 B,1/2 | B,2 F,2 F,3/2 B,1/2 | B,4 |",
+        "bass": "B,,3/2 B,,1/2 | B,,2 B,,2 B,,3/2 B,,1/2 | B,,4 |"
+      },
+      "underlay": "God be mer- ci- ful to me,"
+    },
+    {
+      "notes": {
+        "soprano": "B3/2 c1/2 | d3 c B A | B4 |",
+        "alto": "F3/2 G1/2 | F3 E D C | D4 |",
+        "tenor": "B,3/2 B,1/2 | B,3 F, F, F, | F,4 |",
+        "bass": "D,3/2 E,1/2 | F,3 F, F,, F,, | B,,4 |"
+      },
+      "underlay": "On Thy grace I rest my plea."
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c3 c A F | B4 |",
+        "alto": "C3/2 D1/2 | E3 E E E | D4 |",
+        "tenor": "F,3/2 B,1/2 | A,3 A, C A, | B,4 |",
+        "bass": "F,3/2 F,1/2 | F,3 F, F, F, | B,,4 |"
+      },
+      "underlay": "Plen- teous in com- pas- sion Thou,"
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c3 c A F | B4 |",
+        "alto": "C3/2 D1/2 | E3 E E E | D4 |",
+        "tenor": "F,3/2 B,1/2 | A,3 A, C A, | B,4 |",
+        "bass": "F,3/2 F,1/2 | F,3 F, F, F, | B,,4 |"
+      },
+      "underlay": "Blot out my trans- gres- sions now;"
+    },
+    {
+      "notes": {
+        "soprano": "F3/2 G1/2 | F2 D2 B3/2 G1/2 | F4 |",
+        "alto": "D3/2 E1/2 | D2 B,2 D3/2 E1/2 | D4 |",
+        "tenor": "B,3/2 B,1/2 | B,2 F,2 F,3/2 B,1/2 | B,4 |",
+        "bass": "B,,3/2 B,,1/2 | B,,2 B,,2 B,,3/2 B,,1/2 | B,,4 |"
+      },
+      "underlay": "Wash me, make me pure with- in,"
+    },
+    {
+      "notes": {
+        "soprano": "B3/2 c1/2 | d3 c B A | B4 |]",
+        "alto": "F3/2 G1/2 | F3 E D C | D4 |]",
+        "tenor": "B,3/2 B,1/2 | B,3 F, F, F, | F,4 |]",
+        "bass": "D,3/2 E,1/2 | F,3 F, F,, F,, | B,,4 |]"
+      },
+      "underlay": "Cleanse, O cleanse me from my sin."
+    }
+  ]
+}

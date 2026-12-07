@@ -1,0 +1,110 @@
+{
+  "identifier": "111",
+  "title": "Grace and Gratitude",
+  "psalm": 40,
+  "tune": "Dunstan",
+  "composer": "Joseph Barnby",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 119,
+  "printPage": 94,
+  "scanLeaf": 99,
+  "stanzasInScore": 4,
+  "verses": [
+    "I waited for the Lord Most High,\nAnd He inclined to hear my cry;\nHe took me from destruction’s pit\nAnd from the miry clay;\nUpon a rock He set my feet,\nAnd steadfast made my way.",
+    "A new and joyful song of praise\nHe taught my thankful heart to raise;\nAnd many, seeing me restored,\nShall fear the Lord and trust;\nAnd blest are they that trust the Lord,\nThe humble and the just.",
+    "O Lord my God, how manifold\nThy wondrous works which I behold,\nAnd all Thy loving, gracious thought\nThou hast bestowed on man;\nTo count Thy mercies I have sought,\nBut boundless is their span.",
+    "Not sacrifice delights the Lord,\nBut he who hears and keeps His word;\nThou gavest me to hear Thy will,\nThy law is in my heart;\nI come the Scripture to fulfill,\nGlad tidings to impart."
+  ],
+  "printSystemBreaks": [
+    5,
+    11,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 F2 A2 | G4 E2 | A4 B2 | c6 |",
+        "alto": "C2 C2 C2 | D4 B,2 | E4 E2 | E6 |",
+        "tenor": "E,2 F,2 A,2 | G,4 G,2 | A,4 G,2 | A,6 |",
+        "bass": "A,,2 A,,2 A,,2 | B,,4 D,2 | C,4 E,2 | A,6 |"
+      },
+      "underlay": "1.~I wait- ed for the Lord Most High,",
+      "additionalUnderlay": [
+        "2.~A new and joy- ful song of praise",
+        "3.~O Lord my God, how man- i- fold",
+        "4.~Not sac- ri- fice de- lights the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | d4 c2 | B4 A2 | G6 |",
+        "alto": "E2 E2 E2 | F4 E2 | D4 =D2 | E6 |",
+        "tenor": "C2 B,2 B,2 | =A,4 A,2 | B,4 B,2 | B,6 |",
+        "bass": "A,2 _G,2 G,2 | F,4 F,2 | B,,4 B,,2 | E,6 |"
+      },
+      "underlay": "And He in- clined to hear my cry;",
+      "additionalUnderlay": [
+        "He taught my thank- ful heart to raise;",
+        "Thy won- drous works which I be- hold,",
+        "But he who hears and keeps His word;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 A2 | G4 E2 | A4 B2 | c6 |",
+        "alto": "C2 C2 C2 | D4 B,2 | E4 E2 | E6 |",
+        "tenor": "E,2 F,2 A,2 | G,4 G,2 | A,4 G,2 | A,6 |",
+        "bass": "A,,2 A,,2 A,,2 | B,,4 D,2 | C,4 E,2 | A,6 |"
+      },
+      "underlay": "He took me from de- struc- tion’s pit",
+      "additionalUnderlay": [
+        "And man- y, see- ing me re- stored,",
+        "And all Thy lov- ing, gra- cious thought",
+        "Thou gav- est me to hear Thy will,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | d4 c2 | B6 |",
+        "alto": "E2 E2 E2 | F4 E2 | D6 |",
+        "tenor": "C2 B,2 B,2 | =A,4 A,2 | B,6 |",
+        "bass": "A,2 _G,2 G,2 | F,4 F,2 | B,,6 |"
+      },
+      "underlay": "And from the mir- y clay;",
+      "additionalUnderlay": [
+        "Shall fear the Lord and trust;",
+        "Thou hast be- stowed on man;",
+        "Thy law is in my heart;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c2 d2 | e4 c2 | A4 G2 | F4- F2 |",
+        "alto": "E2 E2 E2 | E4 E2 | E4 =E2 | (F4 E2) |",
+        "tenor": "G,2 G,2 G,2 | A,4 A,2 | A,4 B,2 | (A,4 =A,2) |",
+        "bass": "D,2 E,2 D,2 | C,4 A,,2 | C,4 C,2 | (D,4 F,2) |"
+      },
+      "underlay": "Up- on a rock He set my feet, _",
+      "additionalUnderlay": [
+        "And blest are they that trust the Lord, _",
+        "To count Thy mer- cies I have sought, _",
+        "I come the Scrip- ture to ful- fill, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 | c4 B2 | A6 |]",
+        "alto": "D6 | [EC]4 D2 | C6 |]",
+        "tenor": "F,2 G,2 A,2 | C4 G,2 | A,6 |]",
+        "bass": "B,,6 | [G,E,]4 E,2 | [E,A,,]6 |]"
+      },
+      "underlay": "And stead- fast made my way.",
+      "additionalUnderlay": [
+        "The hum- ble and the just.",
+        "But bound- less is their span.",
+        "Glad ti- dings to im- part."
+      ]
+    }
+  ]
+}

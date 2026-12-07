@@ -1,0 +1,96 @@
+{
+  "identifier": "113",
+  "title": "The Friend of the Poor",
+  "psalm": 41,
+  "tune": "Southport",
+  "composer": "George Kingsley",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 148,
+  "printPage": 96,
+  "scanLeaf": 101,
+  "stanzasInScore": 6,
+  "verses": [
+    "How blest the man who thoughtfully\nThe poor and weak befriends;\nDeliverance in the evil day\nTo him Jehovah sends.",
+    "The Lord will keep him, guard his life,\nOn earth he shall be blest;\nThe Lord will not surrender him\nBy foes to be distressed.",
+    "Upon the bed of suffering\nJehovah will sustain,\nAnd in his sickness God will soothe\nThe weariness and pain.",
+    "O Lord, to Thee my cry ascends,\nLet me Thy mercy see;\nHeal Thou my soul, for I have sinned,\nI have offended Thee.",
+    "My enemies against me speak,\nAnd they my life have scorned;\nThey wish my name to pass away,\nUnhonored and unmourned.",
+    "My foe, deceitful, visits me,\nBy seeming kindness led,\nHis heart intent on gathering\nSome hurtful news to spread.",
+    "My foes, together whispering,\nTheir evil plans devise;\nDisease, they say, cleaves fast to him,\nLaid low, he shall not rise.",
+    "Yea, he who was my chosen friend,\nIn whom I put my trust,\nWho ate my bread, now turns in wrath\nTo crush me in the dust.",
+    "Do Thou, Jehovah, show me grace,\nAnd raise me up again,\nThat I with justice may requite\nThese base and wicked men.",
+    "By this I know assuredly\nThat I am loved by Thee,\nBecause my foe does not exult\nIn triumph over me.",
+    "And as for me, in uprightness\nThou dost uphold me well,\nAnd settest me before Thy face\nFor evermore to dwell.",
+    "Blest be Jehovah, Israel’s God\nFor evermore.  Amen.\nLet age to age eternally\nRepeat His praise.  Amen."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "(E2 F2) | G3 G G4 B4 | c3 A A4 |",
+        "alto": "B,4 | E3 E E4 E4 | E3 E E4 |",
+        "tenor": "(G,2 A,2) | B,3 B, B,4 G,4 | A,3 C C4 |",
+        "bass": "E,4 | E,3 E, E,4 E,4 | A,,3 A,, A,,4 |"
+      },
+      "underlay": "1.~How _ blest the man who thought- ful- ly",
+      "additionalUnderlay": [
+        "2.~The _ Lord will keep him, guard his life,",
+        "3.~Up- _ on the bed of suf- fer- ing",
+        "4.~O _ Lord, to Thee my cry as- cends,",
+        "5.~My _ en- e- mies a- gainst me speak,",
+        "6.~My _ foe, de- ceit- ful, vi- sits me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | B3 F F4 (G2 A2) | G8 |",
+        "alto": "E4 | D3 D D4 (E2 F2) | E8 |",
+        "tenor": "A,4 | F,3 B, B,4 B,4 | B,8 |",
+        "bass": "A,,4 | B,,3 B,, B,,4 B,,4 | E,8 |"
+      },
+      "underlay": "The poor and weak be- _ friends;",
+      "additionalUnderlay": [
+        "On earth he shall be _ blest;",
+        "Je- ho- vah will sus- _ tain,",
+        "Let me Thy mer- cy _ see;",
+        "And they my life have _ scorned;",
+        "By seem- ing kind- ness _ led,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(G2 A2) | B3 B B4 e4 | e3 c c4 |",
+        "alto": "(E2 F2) | G3 G G4 G4 | A3 A A4 |",
+        "tenor": "B,4 | E3 E E4 B,4 | C3 E E4 |",
+        "bass": "E,4 | E,3 E, E,4 E,4 | A,3 A, A,4 |"
+      },
+      "underlay": "De- _ liv- ’rance in the e- vil day",
+      "additionalUnderlay": [
+        "The _ Lord will not sur- ren- der him",
+        "And _ in his sick- ness God will soothe",
+        "Heal _ Thou my soul, for I have sinned,",
+        "They _ wish my name to pass a- way,",
+        "His _ heart in- tent on gath- er- ing"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | B3 F (F2 B2) (A2 F2) | E8 |]",
+        "alto": "A4 | F3 D D4 D4 | E8 |]",
+        "tenor": "E4 | D3 B, B,4 (B,2 A,2) | G,8 |]",
+        "bass": "A,,4 | B,,3 B,, B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "To him Je- ho- _ vah _ sends.",
+      "additionalUnderlay": [
+        "By foes to be _ dis- _ tressed.",
+        "The wea- ri- ness _ and _ pain.",
+        "I have of- fend- _ ed _ Thee.",
+        "Un- hon- ored and _ un- _ mourned.",
+        "Some hurt- ful news _ to _ spread."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "identifier": "130",
+  "title": "The Ascended King",
+  "psalm": 47,
+  "tune": "Silver Street",
+  "composer": "Isaac Smith",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 144,
+  "printPage": 111,
+  "scanLeaf": 116,
+  "stanzasInScore": 5,
+  "verses": [
+    "All nations, clap your hands,\nLet shouts of triumph ring,\nFor mighty over all the lands\nThe Lord Most High is King.",
+    "Above our mighty foes\nHe gave us power to stand,\nAnd as our heritage He chose\nThe goodly promised land.",
+    "With shouts ascends our King,\nWith trumpet’s stirring call;\nPraise God, praise God, His praises sing,\nFor God is Lord of all.",
+    "O sing in joyful strains,\nAnd make His glory known;\nGod over all the nations reigns,\nAnd holy is His throne.",
+    "Our fathers’ God to own\nThe kings of earth draw nigh,\nFor none can save but God alone,\nHe is the Lord Most High."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c4 G2 G2 | E4 G4 | c6 |",
+        "alto": "C4 G2 G2 | E4 G4 | E6 |",
+        "tenor": "C4 G,2 G,2 | E,4 G,4 | G,6 |",
+        "bass": "C,4 G,2 G,2 | E,4 G,4 | C,6 |"
+      },
+      "underlay": "1.~All na- tions, clap your hands,",
+      "additionalUnderlay": [
+        "2.~A- bove our might- y foes",
+        "3.~With shouts as- cends our King,",
+        "4.~O sing in joy- ful strains,",
+        "5.~Our fa- thers’ God to own"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | d4 G4 | (c2 A2) (G2 ^F2) | G6 |",
+        "alto": "G2 | G4 G4 | E4 D4 | D6 |",
+        "tenor": "C2 | D4 B,4 | (A,2 C2) (B,2 A,2) | B,6 |",
+        "bass": "C,2 | B,,4 E,4 | C,4 D,4 | G,,6 |"
+      },
+      "underlay": "Let shouts of tri- _ umph _ ring,",
+      "additionalUnderlay": [
+        "He gave us power _ to _ stand,",
+        "With trump- et’s stir- _ ring _ call;",
+        "And make His glo- _ ry _ known;",
+        "The kings of earth _ draw _ nigh,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c4 e4 | c6 G2 | (A2 G2) (AB c2) | B6 |",
+        "alto": "E2 | E4 G4 | E6 G2 | (F2 G2) (F2 G2) | G6 |",
+        "tenor": "C2 | G,4 C4 | G,6 C2 | C4 (F2 E2) | D6 |",
+        "bass": "C,2 | C,4 C,4 | C,6 E,2 | (F,2 E,2) (D,2 C,2) | G,6 |"
+      },
+      "underlay": "For might- y o- ver all _ the _ _ lands",
+      "additionalUnderlay": [
+        "And as our her- it- age _ He _ _ chose",
+        "Praise God, praise God, His prais- _ es _ _ sing,",
+        "God o- ver all the na- _ tions _ _ reigns,",
+        "For none can save but God _ a- _ _ lone,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 B2 c2 d2 | e4 d4 | c8 |]",
+        "alto": "G2 | (F2 G4) A2 | G4 (G2 F2) | E8 |]",
+        "tenor": "C2 | (C2 D2 C2) C2 | C4 B,4 | C8 |]",
+        "bass": "E,2 | (F,4 E,2) F,2 | G,4 G,,4 | C,8 |]"
+      },
+      "underlay": "The Lord _ _ Most High is King.",
+      "additionalUnderlay": [
+        "The good- _ _ ly prom- ised land.",
+        "For God _ _ is Lord of all.",
+        "And ho- _ _ ly is His throne.",
+        "He is _ _ the Lord Most High."
+      ]
+    }
+  ]
+}

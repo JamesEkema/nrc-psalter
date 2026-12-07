@@ -1,0 +1,85 @@
+{
+  "identifier": "135b",
+  "title": "The Vanity of Trust in Riches",
+  "psalm": 49,
+  "tune": "Ferrier",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 104,
+  "printPage": 115,
+  "scanLeaf": 120,
+  "stanzasInScore": 5,
+  "verses": [
+    "Hear this, all ye people, hear,\nEarth’s inhabitants, give ear;\nAll of high and low degree,\nRich and poor, give heed to me.",
+    "Truth with all my heart I seek,\nAnd my mouth shall wisdom speak;\nHearken while in lyric strain\nI make hidden wisdom plain.",
+    "Why should I to fear give way\nWhen I see the evil day,\nWhen with wickedness my foes\nShall surround me and oppose?",
+    "They that trust in treasured gold,\nThough they boast of wealth untold,\nNone can bid his brother live,\nNone to God a ransom give.",
+    "If from death one would be free\nAnd corruption never see,\nCostly is life’s ransom price.\nFar beyond all sacrifice."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 D2 | A2 B2 A4 |",
+        "alto": "F2 D2 D2 D2 | F2 DE F4 |",
+        "tenor": "D2 A,2 F,2 A,2 | D2 B,C D4 |",
+        "bass": "D,2 D,2 D,2 F,2 | D,2 G,2 D,4 |"
+      },
+      "underlay": "1.~Hear this, all ye peo- ple, hear,",
+      "additionalUnderlay": [
+        "2.~Truth with all my heart I seek,",
+        "3.~Why should I to fear give way",
+        "4.~They that trust in treas- ured gold,",
+        "5.~If from death one would be free"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 Bc d2 c2 | B2 cB A4 |",
+        "alto": "C2 D E F2 E2 | D2 E D C4 |",
+        "tenor": "A,2 ^G,2 A,2 A,2 | ^G,2 G,2 A,4 |",
+        "bass": "F,2 E,2 D,2 A,,2 | E,2 E,2 A,,4 |"
+      },
+      "underlay": "Earth’s in- _ hab- it- ants, give _ ear;",
+      "additionalUnderlay": [
+        "And my _ mouth shall wis- dom _ speak;",
+        "When I _ see the e- vil _ day,",
+        "Though they _ boast of wealth un- _ told,",
+        "And cor- _ rup- tion nev- er _ see,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 D2 | A2 Bc d4 |",
+        "alto": "D2 D2 D2 D2 | F2 E2 F4 |",
+        "tenor": "A,2 A,2 A,2 A,2 | A,2 E2 D4 |",
+        "bass": "D,2 A,,2 D,2 F,2 | D,2 C,2 B,,4 |"
+      },
+      "underlay": "All of high and low de- _ gree,",
+      "additionalUnderlay": [
+        "Heark- en while in lyr- ic _ strain",
+        "When with wick- ed- ness my _ foes",
+        "None can bid his broth- er _ live,",
+        "Cost- ly is life’s ran- som _ price."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 B2 A2 F2 | E2 FE D4 |]",
+        "alto": "B2 G2 F2 D2 | D2 C2 D4 |]",
+        "tenor": "D2 D2 D2 A,2 | A,2 G,2 F,4 |]",
+        "bass": "G,,2 B,,2 D,2 F,2 | A,2 A,,2 D,4 |]"
+      },
+      "underlay": "Rich and poor, give heed to _ me.",
+      "additionalUnderlay": [
+        "I make hid- den wis- dom _ plain.",
+        "Shall sur- round me and op- _ pose?",
+        "None to God a ran- som _ give.",
+        "Far be- yond all sac- ri- _ fice."
+      ]
+    }
+  ]
+}
