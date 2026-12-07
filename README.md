@@ -4,6 +4,12 @@ An installable Angular 21 practice app with Psalters 1–150 from the 1912 print
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, Psalm index, and favorites. Lyric results show a highlighted excerpt and its stanza number. Use the star beside the Psalter number to save a favorite in this browser. **Sound** contains the playback settings. The reverb slider blends in a generated church response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
+## Development and release branches
+
+`release` is the default source branch. Commit directly to it through v1. A demo publish can build directly from a `release` commit using `npm run build -- --base-href /nrc-psalter/` and publish the contents of `dist/browser` to `gh-pages`.
+
+After v1, start feature branches from `dev`, merge tested changes into `dev`, and merge `dev` into `release` when ready to publish. Build a feature branch or `dev` on demand using the commands below. GitHub Pages serves `gh-pages`, so pushing a source branch by itself leaves the published demo on its current build.
+
 ## Run in Codex Cloud or on your computer
 
 ```sh
