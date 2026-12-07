@@ -38,6 +38,7 @@ export class AppComponent {
   private readonly focusSelection = signal<string | null>(null);
   private installPrompt?: InstallPrompt;
   private lastUpdateCheck = 0;
+  private checkingUpdate = false;
 
   readonly installed = signal(matchMedia('(display-mode: standalone)').matches ||
     (navigator as Navigator & { standalone?: boolean }).standalone === true);
@@ -45,9 +46,6 @@ export class AppComponent {
   readonly offlineReady = signal(false);
   readonly buildId = signal('');
   readonly updateReady = signal(false);
-  readonly checkingUpdate = signal(false);
-  readonly updateMessage = signal('');
-  readonly updatesEnabled = this.updates.isEnabled;
   readonly showInstallHelp = signal(false);
   readonly compact = signal(matchMedia('(max-width: 760px)').matches);
   readonly readerView = signal<'score' | 'lyrics'>('score');
@@ -110,7 +108,7 @@ export class AppComponent {
       fetch('build.txt').then(response => response.ok ? response.text() : '')
         .then(build => this.buildId.set(build.trim()))
         .catch(() => {});
-      void this.checkForUpdates(false);
+      void this.checkForUpdates();
 
       // Angular serves this endpoint from the cache assigned to the current client.
       fetch('offline-ready.txt', { cache: 'no-store' })
@@ -127,27 +125,22 @@ export class AppComponent {
   @HostListener('document:visibilitychange')
   @HostListener('window:online')
   checkForUpdatesWhenVisible(): void {
-    if (document.visibilityState === 'visible') void this.checkForUpdates(false);
+    if (document.visibilityState === 'visible') void this.checkForUpdates();
   }
 
-  async checkForUpdates(manual = true): Promise<void> {
-    if (!this.updatesEnabled || this.updateReady() || this.checkingUpdate()) return;
-    if (!navigator.onLine || !navigator.serviceWorker.controller) {
-      if (manual) this.updateMessage.set(navigator.onLine ? 'Update service is starting. Try again shortly.' : 'Connect to check for updates.');
-      return;
-    }
+  private async checkForUpdates(): Promise<void> {
+    if (!this.updates.isEnabled || this.updateReady() || this.checkingUpdate ||
+      !navigator.onLine || !navigator.serviceWorker.controller) return;
     const now = Date.now();
-    if (!manual && now - this.lastUpdateCheck < 60_000) return;
+    if (now - this.lastUpdateCheck < 60_000) return;
     this.lastUpdateCheck = now;
-    this.checkingUpdate.set(true);
-    this.updateMessage.set('');
+    this.checkingUpdate = true;
     try {
       if (await this.updates.checkForUpdate()) this.updateReady.set(true);
-      else if (manual && !this.updateReady()) this.updateMessage.set('No update found.');
     } catch {
-      if (manual) this.updateMessage.set('Could not check for updates. Try again shortly.');
+      // Keep using the current build if the server is unreachable.
     } finally {
-      this.checkingUpdate.set(false);
+      this.checkingUpdate = false;
     }
   }
 
