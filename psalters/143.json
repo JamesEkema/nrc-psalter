@@ -1,0 +1,138 @@
+{
+  "identifier": "143",
+  "title": "Prayer for Pardon and Cleansing",
+  "psalm": 51,
+  "tune": "Vox Dilecti",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 90,
+  "printPage": 123,
+  "scanLeaf": 128,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, according to Thy grace\nBe merciful to me,\nIn Thy abounding love blot out\nAll my iniquity;\nO wash me wholly from my guilt\nAnd make me clean within,\nFor my transgressions I confess,\nI ever see my sin.",
+    "Against Thee only have I sinned,\nDone evil in Thy sight;\nLord, in Thy judgment Thou art just,\nAnd in Thy sentence right.\nBehold, in evil I was formed,\nAnd I was born in sin,\nBut Thou wilt make me wise in heart,\nThou seekest truth within.",
+    "From all pollution make me clean,\nYea, whiter than the snow;\nO let my broken heart rejoice\nAnd gladness make me know;\nBlot out all my iniquities,\nAnd hide my sins from view;\nCreate in me a spirit right,\nO God, my heart renew.",
+    "From out Thy presence cast me not,\nThy face no more to see;\nThy Holy Spirit and His grace\nTake not away from me.\nRestore me Thy salvation’s joy,\nMy willing heart uphold;\nThen sinners shall be turned to Thee\nWhen I Thy ways unfold."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | D2 G2 G2 A2 | B3 B A2 |",
+        "alto": "D2 | [DB,]6 [FC]2 | [FD]4 [FC]2 |",
+        "tenor": "D,2 | D,2 G,2 G,2 A,2 | B,3 B, A,2 |",
+        "bass": "D,2 | [G,,G,]6 [F,,F,]2 | [B,,F,]4 [F,,F,]2 |"
+      },
+      "underlay": "1.~O God, ac- cord- ing to Thy grace",
+      "additionalUnderlay": [
+        "2.~A- gainst Thee on- ly have I sinned,",
+        "3.~From all pol- lu- tion make me clean,",
+        "4.~From out Thy pres- ence cast me not,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 G2 G2 G2 | ^F6 |",
+        "alto": "E2 | D2 D2 C2 E2 | D6 |",
+        "tenor": "C2 | B,2 B,2 G,2 C2 | A,6 |",
+        "bass": "F,2 | G,2 G,2 E,2 C,2 | D,6 |"
+      },
+      "underlay": "Be mer- ci- ful to me,",
+      "additionalUnderlay": [
+        "Done e- vil in Thy sight;",
+        "Yea, whit- er than the snow;",
+        "Thy face no more to see;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 G2 G2 A2 | B3 c A2 |",
+        "alto": "D2 | D2 D2 E2 E2 | D3 D D2 |",
+        "tenor": "A,2 | B,2 B,2 B,2 C2 | B,2 G,2 A,2 |",
+        "bass": "^F,2 | G,2 G,2 E,2 C,2 | G,,2 G,2 F,2 |"
+      },
+      "underlay": "In Thy a- bound- ing love blot out",
+      "additionalUnderlay": [
+        "Lord, in Thy judg- ment Thou art just,",
+        "O let my bro- ken heart re- joice",
+        "Thy Ho- ly Spir- it and His grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c2 B2 A2 G2 | D6 |",
+        "alto": "D2 | G2 D2 E2 =E2 | D6 |",
+        "tenor": "A,2 | G,2 G,2 A,2 A,G, | ^F,6 |",
+        "bass": "F,2 | E,2 D,2 C,2 ^C,2 | D,6 |"
+      },
+      "underlay": "All my in- iq- ui- ty;",
+      "additionalUnderlay": [
+        "And in Thy sen- tence right.",
+        "And glad- ness make me know;",
+        "Take not a- way from me."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 =B2 A2 G2 | G2 =E2 D2 |",
+        "alto": "DC | =B,2 D2 C2 B,2 | =E2 C2 =B,2 |",
+        "tenor": "=B,A, | G,3 D, =E,^F, G,2 | G,2 G,2 G,2 |",
+        "bass": "D,2 | G,3 G,, G,,2 G,,2 | C,2 =E,2 G,2 |"
+      },
+      "underlay": "O wash me whol- ly from my guilt",
+      "additionalUnderlay": [
+        "Be- hold, in e- vil I was formed,",
+        "Blot out all my in- iq- ui- ties,",
+        "Re- store me Thy sal- va- tion’s joy,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G2 A=B c2 BA | A6 |",
+        "alto": "A,2 | =B,2 CD =E^F G2 | ^F6 |",
+        "tenor": "A,2 | G,2 G,^F, G,A, =B,C | D6 |",
+        "bass": "^F,2 | =E,2 E,D, C,2 G,2 | D,6 |"
+      },
+      "underlay": "And make me _ clean with- _ in,",
+      "additionalUnderlay": [
+        "And I was _ born in _ sin,",
+        "And hide my _ sins from _ view;",
+        "My will- ing _ heart up- _ hold;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | d3 c =B2 B2 | =e3 d c2 |",
+        "alto": "D2 | D3 D D2 =E2 | =E3 E E2 |",
+        "tenor": "^F,G, | A,3 A, G,2 ^G,A, | =B,3 B, A,2 |",
+        "bass": "D, =E, | ^F,3 F, G,2 =E, F, | ^G,3 G, A,2 |"
+      },
+      "underlay": "For my trans- gres- sions I con- fess,",
+      "additionalUnderlay": [
+        "But Thou wilt make me wise in heart,",
+        "Cre- ate in me a spir- it right,",
+        "Then sin- ners shall be turned to Thee"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 =B2 d3 ^F | G6 |]",
+        "alto": "=E^F | G2 G2 ^F3 D | D6 |]",
+        "tenor": "C2 | =B,2 D2 C3 C | =B,6 |]",
+        "bass": "C,2 | D,2 D,2 D,3 D, | G,,6 |]"
+      },
+      "underlay": "I ev- er see my sin.",
+      "additionalUnderlay": [
+        "Thou seek- est truth with- in.",
+        "O God, my heart re- new.",
+        "When I Thy ways un- fold."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "identifier": "146",
+  "title": "The Folly of Unbelief",
+  "psalm": 53,
+  "tune": "Badea",
+  "composer": "German Melody",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 101,
+  "printPage": 125,
+  "scanLeaf": 130,
+  "stanzasInScore": 6,
+  "verses": [
+    "Fools in their heart have said,\nThere is no God of might;\nCorrupt are they and base their deeds,\nIn evil they delight.",
+    "God looked from heaven above\nOn all the human race,\nTo see if any understood,\nIf any sought His face.",
+    "They all are gone aside,\nCorruption doth abound;\nThere is not one that doeth good.\nNot even one is found.",
+    "These men of evil deeds,\nWill they no knowledge gain,\nWho feed upon my people’s woes,\nAnd prayer to God disdain?",
+    "The day is drawing nigh\nWhen they shall fear and quail,\nFor God shall scatter and destroy\nThose who His saints assail.",
+    "Yea, God will put to shame\nAnd make them flee away,\nFor He will cast them off in wrath\nAnd fill them with dismay.",
+    "O would that Israel’s help\nWere out of Zion come!\nO would that God might early bring\nHis captive people home.",
+    "When God from distant lands\nHis exiled ones shall bring,\nHis people shall exultant be,\nAnd gladly they shall sing."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 | c2 A2 F2 G2 | A6 |",
+        "alto": "F2 | F2 C2 D2 E2 | F6 |",
+        "tenor": "A,2 | A,2 A,2 A,2 C2 | C6 |",
+        "bass": "F,2 | F,2 F,2 D,2 C,2 | F,6 |"
+      },
+      "underlay": "1.~Fools in their heart have said,",
+      "additionalUnderlay": [
+        "2.~God looked from heaven a- bove",
+        "3.~They all are gone a- side,",
+        "4.~These men of e- vil deeds,",
+        "5.~The day is draw- ing nigh",
+        "6.~Yea, God will put to shame"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 G2 G2 | F6 |",
+        "alto": "F2 | F2 F2 F2 E2 | F6 |",
+        "tenor": "C2 | D2 C2 C2 B,2 | A,6 |",
+        "bass": "A,,2 | B,,2 F,2 C,2 C,2 | F,6 |"
+      },
+      "underlay": "There is no God of might;",
+      "additionalUnderlay": [
+        "On all the hu- man race,",
+        "Cor- rup- tion doth a- bound;",
+        "Will they no knowl- edge gain,",
+        "When they shall fear and quail,",
+        "And make them flee a- way,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 d2 B2 c2 | A2 B2 G2 |",
+        "alto": "F2 | F2 F2 D2 G2 | F2 F2 E2 |",
+        "tenor": "A,2 | A,2 A,2 B,2 G,2 | A,2 D2 C2 |",
+        "bass": "F,2 | F,2 D,2 G,2 E,2 | F,2 B,,2 C,2 |"
+      },
+      "underlay": "Cor- rupt are they and base their deeds,",
+      "additionalUnderlay": [
+        "To see if an- y un- der- stood,",
+        "There is not one that do- eth good.",
+        "Who feed up- on my peo- ple’s woes,",
+        "For God shall scat- ter and de- stroy",
+        "For He will cast them off in wrath"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | A2 A2 G2 G2 | F6 |]",
+        "alto": "E2 | F2 F2 F2 E2 | F6 |]",
+        "tenor": "C2 | C2 D2 D2 CB, | A,6 |]",
+        "bass": "C,2 | F,2 D,2 B,,2 C,2 | F,6 |]"
+      },
+      "underlay": "In e- vil they de- light.",
+      "additionalUnderlay": [
+        "If an- y sought His face.",
+        "Not e- ven one is found.",
+        "And prayer to God dis- dain?",
+        "Those who His saints as- sail.",
+        "And fill them with dis- may."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "identifier": "125",
+  "title": "The Church the Bride of Christ",
+  "psalm": 45,
+  "tune": "Gerar",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 103,
+  "printPage": 107,
+  "scanLeaf": 112,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Royal Bride, give heed,\nAnd to my words attend;\nFor Christ the King forsake the world\nAnd every former friend.",
+    "Thy beauty and Thy grace\nShall then delight the King;\nHe only is thy rightful Lord,\nTo Him thy worship bring.",
+    "To Thee, since thou art His,\nGreat honor shall be shown;\nThe rich shall bring their gifts to thee,\nThy glory they shall own.",
+    "Enthroned in royal state,\nAll glorious thou shalt dwell,\nWith garments fair, inwrought with gold,\nThe Church He loveth well.",
+    "And they that honor thee\nShall in thy train attend;\nAnd to the palace of the King\nShall joyfully ascend.",
+    "O King of royal race,\nThy sons of heavenly birth\nThou wilt endow with kingly gifts\nAs princes in the earth.",
+    "Thy Name shall be proclaimed\nThrough all succeeding days,\nAnd all the nations of the earth\nShall give Thee endless praise."
+  ],
+  "printSystemBreaks": [
+    5,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 A2 F2 | c4 E2 | F4 |",
+        "alto": "F2 A2 F2 | E4 C2 | C4 |",
+        "tenor": "F,2 A,2 F,2 | G,4 B,2 | A,4 |",
+        "bass": "F,2 A,2 F,2 | C,4 C,2 | F,4 |"
+      },
+      "underlay": "1.~O Roy- al Bride, give heed,",
+      "additionalUnderlay": [
+        "2.~Thy beau- ty and Thy grace",
+        "3.~To Thee, since thou art His,",
+        "4.~En- throned in roy- al state,",
+        "5.~And they that hon- or thee"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | (A2 G2) c2 | (c2 =B2) d2 | c4 |",
+        "alto": "F2 | (F2 E2) G2 | G4 F2 | E4 |",
+        "tenor": "C2 | C4 E2 | (E2 D2) =B,2 | C4 |",
+        "bass": "F,2 | C,4 C,2 | G,4 G,2 | C,4 |"
+      },
+      "underlay": "And to _ my words _ at- tend;",
+      "additionalUnderlay": [
+        "Shall then _ de- light _ the King;",
+        "Great hon- _ or shall _ be shown;",
+        "All glo- _ rious thou _ shalt dwell,",
+        "Shall in _ thy train _ at- tend;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c3/2B1/2 A2 A2 | B3/2c1/2 d2 B2 | B3/2A1/2 G2 G2 | A3/2B1/2 c2 |",
+        "alto": "A2 | A3/2 G1/2 F2 F2 | G3/2 A1/2 B2 G2 | G3/2 F1/2 E2 E2 | F3/2 G1/2 A2 |",
+        "tenor": "C2 | C3/2B,1/2 A,2 A,2 | B,3/2C1/2 D2 B,2 | B,3/2A,1/2 G,2 G,2 | A,3/2B,1/2 C2 |",
+        "bass": "A,2 | (A,3/2G,1/2) F,2 F,2 | (G,3/2A,1/2 B,2) G,2 | (G,3/2F,1/2 E,2) E,2 | (F,3/2G,1/2 A,2) |"
+      },
+      "underlay": "For Christ _ _ the King _ _ for- sake _ _ the world _ _",
+      "additionalUnderlay": [
+        "He on- _ _ ly is _ _ thy right- _ _ ful Lord, _ _",
+        "The rich _ _ shall bring _ _ their gifts _ _ to thee, _ _",
+        "With gar- _ _ ments fair, _ _ in- wrought _ _ with gold, _ _",
+        "And to _ _ the pal- _ _ ace of _ _ the King _ _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (f2 c2) A2 | (A2 F2) G2 | F6 |]",
+        "alto": "F2 | (A2 F2) F2 | (F2 C2) C2 | C6 |]",
+        "tenor": "A,2 | (C2 A,2) C2 | (C2 A,2) B,2 | A,6 |]",
+        "bass": "F,2 | F,4 F,2 | C,4 C,2 | F,6 |]"
+      },
+      "underlay": "And ev- _ ’ry for- _ mer friend.",
+      "additionalUnderlay": [
+        "To Him _ thy wor- _ ship bring.",
+        "Thy glo- _ ry they _ shall own.",
+        "The Church _ He lov- _ eth well.",
+        "Shall joy- _ ful- ly _ as- cend."
+      ]
+    }
+  ]
+}

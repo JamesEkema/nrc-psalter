@@ -1,0 +1,93 @@
+{
+  "identifier": "127",
+  "title": "The Protective Power of God",
+  "psalm": 46,
+  "tune": "Waltham",
+  "composer": "J. Baptiste Calkin",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 92,
+  "printPage": 109,
+  "scanLeaf": 114,
+  "stanzasInScore": 6,
+  "verses": [
+    "God will our strength and refuge prove,\nIn all distress a present aid,\nAnd, though the trembling earth remove,\nWe will not fear nor be dismayed.",
+    "Our trust in God shall still abide\nThough hills be shaken from their seat,\nAnd though the ocean’s swelling tide\nAgainst the trembling mountains beat.",
+    "A river flows, whose living streams\nMake glad the city of our God,\nThe holy place where glory beams,\nWhere God Most High has His abode.",
+    "God has in her His dwelling made,\nAnd she shall nevermore be moved;\nHer God shall early give her aid,\nHer constant helper He has proved.",
+    "The kings and nations raged in pride;\nHe spake, the earth did melt away;\nThe Lord of Hosts is on our side,\nOur fathers’ God, our strength and stay.",
+    "Come, see the works of God displayed,\nThe wonders of His mighty hand,\nWhat desolations He has made,\nWhat ruin spread through all the land.",
+    "Through all the peopled earth He makes\nThe dreadful scourge of war to cease,\nThe implements of battle breaks,\nAnd makes the nations dwell in peace.",
+    "Be still, ye nations, bow in fear,\nAnd know that I alone am God;\nTo us the Lord of Hosts is near,\nOur fathers’ God is our abode."
+  ],
+  "printSystemBreaks": [
+    5,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | G3 ^F G2 G2 | A3 G A2 |",
+        "alto": "E2 | E3 E E2 _D2 | D3 D D2 |",
+        "tenor": "G,2 | B,3 B, B,2 B,2 | B,3 B, B,2 |",
+        "bass": "E,2 | E,2 B,,2 E,2 =E,2 | F,2 B,,2 F,2 |"
+      },
+      "underlay": "1.~God will our strength and ref- uge prove,",
+      "additionalUnderlay": [
+        "2.~Our trust in God shall still a- bide",
+        "3.~A riv- er flows, whose liv- ing streams",
+        "4.~God has in her His dwell- ing made,",
+        "5.~The kings and na- tions raged in pride;",
+        "6.~Come, see the works of God dis- played,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "=A2 | B2 e2 d2 c2 | c3 B B2 |",
+        "alto": "E2 | E2 G2 G2 E2 | F3 F F2 |",
+        "tenor": "C2 | B,2 B,2 B,2 E2 | D3 D D2 |",
+        "bass": "^F,2 | G,2 B,,2 E,2 G,2 | A,3 A, A,2 |"
+      },
+      "underlay": "In all dis- tress a pres- ent aid,",
+      "additionalUnderlay": [
+        "Though hills be shak- en from their seat,",
+        "Make glad the cit- y of our God,",
+        "And she shall nev- er- more be moved;",
+        "He spake, the earth did melt a- way;",
+        "The won- ders of His might- y hand,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B3 A G2 A2 | G3 F E2 |",
+        "alto": "E2 | E3 E E2 B,2 | =B,3 B, C2 |",
+        "tenor": "E2 | C3 C B,2 E,2 | G,3 G, G,2 |",
+        "bass": "G,2 | A,3 A, E,2 E,2 | D,3 D, C,2 |"
+      },
+      "underlay": "And, though the trem- bling earth re- move,",
+      "additionalUnderlay": [
+        "And though the o- cean’s swell- ing tide",
+        "The ho- ly place where glo- ry beams,",
+        "Her God shall ear- ly give her aid,",
+        "The Lord of Hosts is on our side,",
+        "What des- o- la- tions He has made,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 A2 B2 c2 | D3 F E2 |]",
+        "alto": "E2 | E2 E2 E2 E2 | D3 D E2 |]",
+        "tenor": "A,2 | B,2 C2 B,2 F,2 | F,3 A, G,2 |]",
+        "bass": "F,,2 | B,,2 A,,2 G,,2 A,,2 | B,,3 B,, E,2 |]"
+      },
+      "underlay": "We will not fear nor be dis- mayed.",
+      "additionalUnderlay": [
+        "A- gainst the trem- bling moun- tains beat.",
+        "Where God Most High has His a- bode.",
+        "Her con- stant help- er He has proved.",
+        "Our fa- thers’ God, our strength and stay.",
+        "What ru- in spread through all the land."
+      ]
+    }
+  ]
+}

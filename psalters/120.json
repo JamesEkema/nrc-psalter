@@ -1,0 +1,118 @@
+{
+  "identifier": "120",
+  "title": "Hope and Trust",
+  "psalm": 43,
+  "tune": "Amara",
+  "composer": "William O. Perkins",
+  "meter": "9/8",
+  "key": "Eb",
+  "bpm": 101,
+  "printPage": 102,
+  "scanLeaf": 107,
+  "stanzasInScore": 4,
+  "verses": [
+    "Judge me, God of my salvation,\nPlead my cause, for Thee I trust;\nHear my earnest supplication,\nSave me from my foes unjust.\n\nO my soul, why art thou grieving?\nWhat disquiets and dismays?\nHope in God; His help receiving,\nI shall yet my Saviour praise.",
+    "On Thy strength alone relying,\nWhy am I cast off by Thee,\nIn my helpless sorrow sighing,\nWhile the foe oppresses me?\n\nO my soul, why art thou grieving?\nWhat disquiets and dismays?\nHope in God; His help receiving,\nI shall yet my Saviour praise.",
+    "Light and truth, my way attending,\nSend thou forth to be my guide,\nTill Thy holy mount ascending,\nI within Thy house abide.\n\nO my soul, why art thou grieving?\nWhat disquiets and dismays?\nHope in God; His help receiving,\nI shall yet my Saviour praise.",
+    "At Thy sacred altar bending,\nGod, my God, my boundless joy,\nHarp and voice, in worship blending,\nFor Thy praise will I employ.\n\nO my soul, why art thou grieving?\nWhat disquiets and dismays?\nHope in God; His help receiving,\nI shall yet my Saviour praise."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 F | G3 G3 BA G | F3 F3 |",
+        "alto": "E2 E | E3 E3 G F E | D3 D3 |",
+        "tenor": "G,2 A, | B,3 B,3 E2 B, | B,3 B,3 |",
+        "bass": "E,2 E, | E,3 E,3 E,2 E, | B,,3 B,,3 |"
+      },
+      "underlay": "1.~Judge me, God of my _ sal- va- tion,",
+      "additionalUnderlay": [
+        "2.~On Thy strength a- lone _ re- ly- ing,",
+        "3.~Light and truth, my way _ at- tend- ing,",
+        "4.~At Thy sa- cred al- _ tar bend- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G | A3 A3 cB A | G6 |",
+        "alto": "D2 E | F3 F3 A G F | E6 |",
+        "tenor": "B,2 B, | B,3 B,3 B,2 B, | B,6 |",
+        "bass": "B,,2 B,, | B,,3 B,,3 B,,2 B,, | E,6 |"
+      },
+      "underlay": "Plead my cause, for Thee _ I trust;",
+      "additionalUnderlay": [
+        "Why am I cast off _ by Thee,",
+        "Send thou forth to be _ my guide,",
+        "God, my God, my bound- _ less joy,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 F | G3 G3 BA G | F3 F3 |",
+        "alto": "E2 E | E3 E3 G F E | D3 D3 |",
+        "tenor": "G,2 A, | B,3 B,3 E2 B, | B,3 B,3 |",
+        "bass": "E,2 E, | E,3 E,3 E,2 E, | B,,3 B,,3 |"
+      },
+      "underlay": "Hear my ear- nest sup- _ pli- ca- tion,",
+      "additionalUnderlay": [
+        "In my help- less sor- _ row sigh- ing,",
+        "Till Thy ho- ly mount _ as- cend- ing,",
+        "Harp and voice, in wor- _ ship blend- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G | A3- A2 A AG F | E6 |",
+        "alto": "D2 E | F3- F2 F F E D | E6 |",
+        "tenor": "B,2 B, | B,3- B,2 B, B,2 A, | G,6 |",
+        "bass": "B,,2 B,, | B,,3- B,,2 B,, B,,2 B,, | E,6 |"
+      },
+      "underlay": "Save me from _ my foes _ un- just.",
+      "additionalUnderlay": [
+        "While the foe _ op- press- _ es me?",
+        "I with- in _ Thy house _ a- bide.",
+        "For Thy praise _ will I _ em- ploy."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Chorus\" B2 B | c3 c3 AB c | B3 G3 |",
+        "alto": "E2 E | E3 E3 E2 E | E3 E3 |",
+        "tenor": "G,2 G, | A,3 A,3 CB, A, | G,3 B,3 |",
+        "bass": "E,2 E, | A,3 A,3 A,,2 C, | E,3 E,3 |"
+      },
+      "underlay": "O my soul, why art _ thou griev- ing?"
+    },
+    {
+      "notes": {
+        "soprano": "BA G | F3- F2 F FE F | G6 |",
+        "alto": "G F E | D3- D2 D D C D | E6 |",
+        "tenor": "B,2 B, | B,3- B,2 B, B,2 B, | B,6 |",
+        "bass": "E,2 E, | B,,3- B,,2 B,, B,,2 B,, | E,6 |"
+      },
+      "underlay": "What _ dis- qui- _ ets and _ dis- mays?"
+    },
+    {
+      "notes": {
+        "soprano": "B2 B | c3 c3 AB c | B3 G3 |",
+        "alto": "E2 E | E3 E3 E2 E | E3 E3 |",
+        "tenor": "G,2 G, | A,3 A,3 CB, A, | G,3 B,3 |",
+        "bass": "E,2 E, | A,3 A,3 A,,2 C, | E,3 E,3 |"
+      },
+      "underlay": "Hope in God; His help _ re- ceiv- ing,"
+    },
+    {
+      "notes": {
+        "soprano": "BA G | F3- F2 F FG F | E6 |]",
+        "alto": "G F E | D3- D2 D D2 D | E6 |]",
+        "tenor": "B,2 B, | B,3- B,2 B, B,2 A, | G,6 |]",
+        "bass": "E,2 E, | B,,3- B,,2 B,, B,,2 B,, | E,6 |]"
+      },
+      "underlay": "I _ shall yet _ my Sav- _ iour praise."
+    }
+  ]
+}

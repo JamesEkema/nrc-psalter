@@ -1,0 +1,110 @@
+{
+  "identifier": "138",
+  "title": "Sins of Hypocrisy",
+  "psalm": 50,
+  "tune": "Rakem",
+  "composer": "Isaac B. Woodbury",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 117,
+  "printPage": 118,
+  "scanLeaf": 123,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thus speaks the Lord to wicked men:\nMy statutes why do ye declare?\nWhy take My covenant in your mouth,\nSince ye for wisdom do not care?\nFor ye my holy words profane\nAnd cast them from you in disdain.",
+    "Ye have consented with the thief,\nYe have partaken with the vile,\nYour mouths to evil words ye give,\nYour tongues proclaim deceit and guile,\nYe glory in your brother’s shame,\nYour mother’s son do ye defame.",
+    "Thus have ye done; I silence kept,\nAnd this has been your secret thought,\nThat I was wholly as yourselves,\nTo take your evil deeds as nought;\nI will reprove you and array\nYour deeds before your eyes this day.",
+    "Consider this, who God forget,\nLest I destroy with none to free;\nWho offers sacrifice of thanks,\nHe glorifies and honors Me;\nTo him who orders well his way\nSalvation free I will display."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | B6 G2 E2 F2 | G6 |",
+        "alto": "E2 E2 E2 | G6 E2 E2 D2 | E6 |",
+        "tenor": "B,2 B,2 B,2 | E6 B,2 B,2 B,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,6 E,2 G,,2 B,,2 | E,6 |"
+      },
+      "underlay": "1.~Thus speaks the Lord to wick- ed men:",
+      "additionalUnderlay": [
+        "2.~Ye have con- sent- ed with the thief,",
+        "3.~Thus have ye done; I si- lence kept,",
+        "4.~Con- sid- er this, who God for- get,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 G2 | A2 c2 B4 A4 | G6 |",
+        "alto": "E2 E2 E2 | E2 A2 G4 F4 | E6 |",
+        "tenor": "B,2 C2 B,2 | C2 E2 (E2 B,2) B,4 | B,6 |",
+        "bass": "E,2 E,2 E,2 | A,,2 A,,2 B,,4 B,,4 | E,6 |"
+      },
+      "underlay": "My stat- utes why do ye de- clare?",
+      "additionalUnderlay": [
+        "Ye have par- tak- en with the vile,",
+        "And this has been your se- cret thought,",
+        "Lest I de- stroy with none to free;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 e2 | G6 B2 B2 =A2 | B6 |",
+        "alto": "E2 E2 G2 | E6 F2 E2 E2 | D6 |",
+        "tenor": "G,2 G,2 B,2 | B,6 B,2 C2 C2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,6 D,2 C,2 F,2 | B,,6 |"
+      },
+      "underlay": "Why take My cov- enant in your mouth,",
+      "additionalUnderlay": [
+        "Your mouths to e- vil words ye give,",
+        "That I was whol- ly as your- selves,",
+        "Who of- fers sac- ri- fice of thanks,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 e2 | G6 e2 d2 c2 | B6 |",
+        "alto": "E2 E2 G2 | E6 E2 F2 E2 | D6 |",
+        "tenor": "G,2 G,2 B,2 | B,6 =A,2 B,2 A,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,6 C,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "Since ye for wis- dom do not care?",
+      "additionalUnderlay": [
+        "Your tongues pro- claim de- ceit and guile,",
+        "To take your e- vil deeds as nought;",
+        "He glo- ri- fies and hon- ors Me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | B6 G2 E2 F2 | G6 |",
+        "alto": "E2 E2 E2 | G6 E2 E2 D2 | E6 |",
+        "tenor": "B,2 B,2 B,2 | E6 B,2 B,2 B,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,6 E,2 G,,2 B,,2 | E,6 |"
+      },
+      "underlay": "For ye my ho- ly words pro- fane",
+      "additionalUnderlay": [
+        "Ye glo- ry in your broth- er’s shame,",
+        "I will re- prove you and ar- ray",
+        "To him who or- ders well his way"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 G2 | A2 c2 B4 A4 | G6 |]",
+        "alto": "E2 E2 E2 | E2 A2 G4 F4 | E6 |]",
+        "tenor": "B,2 C2 B,2 | C2 E2 (E2 B,2) B,4 | B,6 |]",
+        "bass": "E,2 E,2 E,2 | A,,2 A,,2 B,,4 B,,4 | E,6 |]"
+      },
+      "underlay": "And cast them from you in dis- dain.",
+      "additionalUnderlay": [
+        "Your moth- er’s son do ye de- fame.",
+        "Your deeds be- fore your eyes this day.",
+        "Sal- va- tion free I will dis- play."
+      ]
+    }
+  ]
+}

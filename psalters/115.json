@@ -1,0 +1,82 @@
+{
+  "identifier": "115",
+  "title": "Longing After God",
+  "psalm": 42,
+  "tune": "Sandringham",
+  "composer": "Arranged from Joseph Barnby",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 109,
+  "printPage": 98,
+  "scanLeaf": 103,
+  "stanzasInScore": 4,
+  "verses": [
+    "As pants the hart for streams of living water,\nSo longs my soul, O living God, for Thee;\nI thirst for Thee, for Thee my heart is yearning;\nWhen shall I come Thy gracious face to see?",
+    "O Lord my God, o’erwhelmed in deep affliction,\nFar from Thy rest, to Thee I lift my soul;\nDeep calls to deep and storms of trouble thunder,\nWhile o’er my head the waves and billows roll.",
+    "Thou wilt command Thy servant’s consolation,\nThy lovingkindness yet shall cheer my day,\nAnd in the night Thy song shall be my comfort;\nGod of my life, to Thee I still will pray.",
+    "Why, O my soul, art Thou cast down within me,\nWhy art thou troubled and oppressed with grief?\nHope thou in God, the God of thy salvation,\nHope, and thy God will surely send relief."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 G2 B2 | B6 B2 | B2 B2 e2 d2 | d4 c4 |",
+        "alto": "B,4 E2 E2 | D4 D4 | E2 E2 E2 E2 | E4 E4 |",
+        "tenor": "G,4 B,2 B,2 | A,4 A,4 | B,2 G,2 A,2 B,2 | B,4 A,4 |",
+        "bass": "E,4 E,2 G,2 | F,4 F,4 | G,2 E,2 F,2 G,2 | A,4 A,4 |"
+      },
+      "underlay": "1.~As pants the hart for streams of liv- ing wa- ter,",
+      "additionalUnderlay": [
+        "2.~O Lord my God, o’er- whelmed in deep af- flic- tion,",
+        "3.~Thou wilt com- mand Thy serv- ant’s con- so- la- tion,",
+        "4.~Why, O my soul, art Thou cast down with- in me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 A2 | B4 G4 | E2 E2 G2 F2 | D8 |",
+        "alto": "C4 D2 D2 | E4 D4 | C2 C2 C2 C2 | B,8 |",
+        "tenor": "C4 B,2 B,2 | B,4 =B,4 | C2 G,2 B,2 A,2 | F,8 |",
+        "bass": "A,4 A,2 A,2 | G,4 G,4 | C,2 C,2 [F,F,,]2 [F,F,,]2 | B,,8 |"
+      },
+      "underlay": "So longs my soul, O liv- ing God, for Thee;",
+      "additionalUnderlay": [
+        "Far from Thy rest, to Thee I lift my soul;",
+        "Thy lov- ing- kind- ness yet shall cheer my day,",
+        "Why art thou troub- led and op- pressed with grief?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 G2 B2 | B4 B4 | B2 B2 e2 d2 | d4 c4 |",
+        "alto": "B,4 E2 E2 | D4 D4 | E2 E2 G2 F2 | F4 E4 |",
+        "tenor": "G,4 B,2 B,2 | A,4 B,4 | B,2 B,2 =B,2 B,2 | =B,4 C4 |",
+        "bass": "E,4 E,2 G,2 | F,4- F,2 A,2 | G,2 G,2 G,2 G,2 | A,4 A,4 |"
+      },
+      "underlay": "I thirst for Thee, for Thee my heart is yearn- ing;",
+      "additionalUnderlay": [
+        "Deep calls to deep and storms of troub- le thun- der,",
+        "And in the night Thy song shall be my com- fort;",
+        "Hope thou in God, the God of thy sal- va- tion,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 B2 A2 | G2 B2 A2 F2 | C4 D4 | E8 |]",
+        "alto": "A4 G2 F2 | E2 =E2 F2 C2 | C4 B,4 | B,8 |]",
+        "tenor": "C4 D2 D2 | E2 _D2 C2 A,2 | A,4 A,4 | G,8 |]",
+        "bass": "A,,4 B,,2 B,,2 | C,2 G,,2 A,,2 A,,2 | B,,4 B,,4 | E,8 |]"
+      },
+      "underlay": "When shall I come Thy gra- cious face to see?",
+      "additionalUnderlay": [
+        "While o’er my head the waves and bil- lows roll.",
+        "God of my life, to Thee I still will pray.",
+        "Hope, and thy God will sure- ly send re- lief."
+      ]
+    }
+  ]
+}

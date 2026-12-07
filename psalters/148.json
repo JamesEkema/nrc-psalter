@@ -1,0 +1,93 @@
+{
+  "identifier": "148",
+  "title": "Earnest Appeal Against Enemies",
+  "psalm": 55,
+  "tune": "Give",
+  "composer": "Joseph Grigg",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 106,
+  "printPage": 126,
+  "scanLeaf": 131,
+  "stanzasInScore": 6,
+  "verses": [
+    "Jehovah, to my prayer give ear,\nNor hide Thee from my cry;\nAttend my sad complaint, and hear\nMy restless moan and sigh.",
+    "My enemies lift up their voice,\nThe violent oppress;\nTo do me wrong my foes rejoice,\nAnd love my soul’s distress.",
+    "Sore pained in heart I find no ease,\nDeath’s terrors fill my soul,\nGreat fear and trembling on me seize,\nAnd horrors o’er me roll.",
+    "O had I wings, I sigh and say,\nLike some swift dove to roam,\nThen would I hasten far away\nAnd find a peaceful home.",
+    "Lo, wandering far my rest should be\nIn some lone desert waste;\nI from the stormy wind would flee,\nAnd to a shelter haste.",
+    "O Lord, their malice recompense,\nTheir wicked tongues confound,\nFor in the city violence\nAnd bitter strife abound.",
+    "They walk her walls both night and day,\nWithin all vices meet;\nOppression, fraud, and crime hold sway,\nNor leave the crowded street.",
+    "No foreign foe provokes alarm,\nBut enemies within;\nMay God destroy their power to harm\nAnd recompense their sin."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | G4 B2 | d4 B2 | (A2 G2) A2 | B4 |",
+        "alto": "D2 | D4 G2 | G4 G2 | (F2 G2) F2 | G4 |",
+        "tenor": "B,2 | B,4 D2 | B,4 D2 | (C2 B,2) D2 | D4 |",
+        "bass": "G,2 | G,4 G,2 | G,4 G,2 | D,4 D,2 | G,4 |"
+      },
+      "underlay": "1.~Je- ho- vah, to my prayer _ give ear,",
+      "additionalUnderlay": [
+        "2.~My en- e- mies lift up _ their voice,",
+        "3.~Sore pained in heart I find _ no ease,",
+        "4.~O had I wings, I sigh _ and say,",
+        "5.~Lo, wan- d’ring far my rest _ should be",
+        "6.~O Lord, their mal- ice rec- _ om- pense,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | (G2 A2) B2 | c4 B2 | A4 |",
+        "alto": "F2 | (G2 F2) G2 | G4 G2 | F4 |",
+        "tenor": "D2 | D4 D2 | E4 D2 | D4 |",
+        "bass": "D,2 | (B,,2 D,2) G,2 | C,4 G,,2 | D,4 |"
+      },
+      "underlay": "Nor hide _ Thee from my cry;",
+      "additionalUnderlay": [
+        "The vi- _ o- lent op- press;",
+        "Death’s ter- _ rors fill my soul,",
+        "Like some _ swift dove to roam,",
+        "In some _ lone des- ert waste;",
+        "Their wick- _ ed tongues con- found,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G4 B2 | d4 B2 | A4 B2 | c4 |",
+        "alto": "D2 | D4 G2 | G4 G2 | F4 G2 | G4 |",
+        "tenor": "B,2 | B,4 D2 | B,4 D2 | D4 D2 | E4 |",
+        "bass": "G,2 | G,4 G,2 | G,4 G,2 | D,4 G,2 | C,4 |"
+      },
+      "underlay": "At- tend my sad com- plaint, and hear",
+      "additionalUnderlay": [
+        "To do me wrong my foes re- joice,",
+        "Great fear and trem- bling on me seize,",
+        "Then would I has- ten far a- way",
+        "I from the storm- y wind would flee,",
+        "For in the cit- y vi- o- lence"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "BA | (G2 B2) d2 | (d2 A2) B2 | G4 |]",
+        "alto": "G2 | G4 G2 | F4 F2 | G4 |]",
+        "tenor": "DC | (B,2 D2) D2 | D4 C2 | B,4 |]",
+        "bass": "D,2 | G,4 B,,2 | D,4 D,2 | G,,4 |]"
+      },
+      "underlay": "My _ rest- _ less moan _ and sigh.",
+      "additionalUnderlay": [
+        "And _ love _ my soul’s _ dis- tress.",
+        "And _ hor- _ rors o’er _ me roll.",
+        "And _ find _ a peace- _ ful home.",
+        "And _ to _ a shel- _ ter haste.",
+        "And _ bit- _ ter strife _ a- bound."
+      ]
+    }
+  ]
+}

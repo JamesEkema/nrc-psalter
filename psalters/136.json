@@ -1,0 +1,138 @@
+{
+  "identifier": "136",
+  "title": "The Issues of Life",
+  "psalm": 49,
+  "tune": "Watchman",
+  "composer": "Lowell Mason",
+  "meter": "6/8",
+  "key": "D",
+  "bpm": 87,
+  "printPage": 116,
+  "scanLeaf": 121,
+  "stanzasInScore": 4,
+  "verses": [
+    "Dust to dust, the mortal dies,\nBoth the foolish and the wise;\nNone forever can remain,\nEach must leave his hoarded gain.\nYet within their heart they say\nThat their houses are for aye,\nThat their dwellingplaces grand\nShall for generations stand.",
+    "To their lands they give their name\nIn the hope of lasting fame,\nBut man’s honor quickly flies,\nLike the lowly beast he dies.\nThough such folly mark their way,\nMen approve of what they say;\nDeath their shepherd, they the sheep\nHe within his fold will keep.",
+    "O’er them soon shall rule the just,\nAll their beauty turn to dust;\nGod my waiting soul shall save,\nHe will raise me from the grave.\nLet no fear disturb your peace\nThough one’s house and wealth increase;\nDeath shall end his fleeting day,\nHe shall carry naught away.",
+    "Though in life he wealth attained,\nThough the praise of men he gained,\nHe shall join those gone before,\nWhere the light shall shine no more.\nCrowned with honor though he be,\nHighly gifted, strong and free,\nIf he be not truly wise,\nMan is like the beast that dies."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 E F2 E | F2 G A3 |",
+        "alto": "D2 D D2 D | D2 D D3 |",
+        "tenor": "F,2 G, A,2 G, | A,2 E, F,3 |",
+        "bass": "D,2 D, D,2 D, | D,2 D, D,3 |"
+      },
+      "underlay": "1.~Dust to dust, the mor- tal dies,",
+      "additionalUnderlay": [
+        "2.~To their lands they give their name",
+        "3.~O’er them soon shall rule the just,",
+        "4.~Though in life he wealth at- tained,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 F A2 B | A2 F E3 |",
+        "alto": "D2 D D2 D | D2 D C3 |",
+        "tenor": "F,2 A, F,2 G, | F,2 A, A,3 |",
+        "bass": "D,2 D, D,2 D, | D,2 F, A,3 |"
+      },
+      "underlay": "Both the fool- ish and the wise;",
+      "additionalUnderlay": [
+        "In the hope of last- ing fame,",
+        "All their beau- ty turn to dust;",
+        "Though the praise of men he gained,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 E F2 E | F2 G A3 |",
+        "alto": "D2 D D2 D | D2 D D3 |",
+        "tenor": "F,2 G, A,2 G, | A,2 E, F,3 |",
+        "bass": "D,2 D, D,2 D, | D,2 D, D,3 |"
+      },
+      "underlay": "None for- ev- er can re- main,",
+      "additionalUnderlay": [
+        "But man’s hon- or quick- ly flies,",
+        "God my wait- ing soul shall save,",
+        "He shall join those gone be- fore,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 B A2 E | F2 E D3 |",
+        "alto": "D2 D D2 D | D2 C D3 |",
+        "tenor": "A,2 G, A,2 B, | A,2 G, F,3 |",
+        "bass": "F,2 G, F,2 G, | A,2 A,, D,3 |"
+      },
+      "underlay": "Each must leave his hoard- ed gain.",
+      "additionalUnderlay": [
+        "Like the low- ly beast he dies.",
+        "He will raise me from the grave.",
+        "Where the light shall shine no more."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 F d2 B | A2 F d3 |",
+        "alto": "D2 D D2 D | D2 D D3 |",
+        "tenor": "F,2 A, F,2 G, | F,2 A, F,3 |",
+        "bass": "D,2 D, D,2 D, | D,2 D, D,3 |"
+      },
+      "underlay": "Yet with- in their heart they say",
+      "additionalUnderlay": [
+        "Though such fol- ly mark their way,",
+        "Let no fear dis- turb your peace",
+        "Crowned with hon- or tho’ he be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 F d2 B | c2 B A3 |",
+        "alto": "D2 D F2 F | E2 D C3 |",
+        "tenor": "F,2 A, B,2 F, | A,2 ^G, A,3 |",
+        "bass": "D,2 D, B,,2 D, | E,2 E, A,,3 |"
+      },
+      "underlay": "That their hous- es are for aye,",
+      "additionalUnderlay": [
+        "Men ap- prove of what they say;",
+        "Though one’s house and wealth in- crease;",
+        "High- ly gift- ed, strong and free,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 E D2 E | F2 G A3 |",
+        "alto": "D2 C D2 D | D2 D D3 |",
+        "tenor": "A,2 G, F,2 G, | A,2 A, A,3 |",
+        "bass": "D,2 D, D,2 D, | D,2 E, F,3 |"
+      },
+      "underlay": "That their dwell- ing pla- ces grand",
+      "additionalUnderlay": [
+        "Death their shep- herd, they the sheep",
+        "Death shall end his fleet- ing day,",
+        "If he be not tru- ly wise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d e2 e | d3 c3 | d6 |]",
+        "alto": "A2 A G2 G | F3 E3 | F6 |]",
+        "tenor": "A,2 D B,2 B, | A,3 A,3 | A,6 |]",
+        "bass": "F,2 F, G,2 G, | A,3 A,,3 | D,6 |]"
+      },
+      "underlay": "Shall for gen- er- a- tions stand.",
+      "additionalUnderlay": [
+        "He with- in his fold will keep.",
+        "He shall car- ry naught a- way.",
+        "Man is like the beast that dies."
+      ]
+    }
+  ]
+}

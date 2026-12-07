@@ -1,0 +1,129 @@
+{
+  "identifier": "110",
+  "title": "The Mercy of God Besought",
+  "psalm": 40,
+  "tune": "Ruth",
+  "composer": "W. Irving Hartshorn",
+  "meter": "6/8",
+  "key": "Ab",
+  "bpm": 62,
+  "printPage": 93,
+  "scanLeaf": 98,
+  "stanzasInScore": 3,
+  "verses": [
+    "Thy tender mercies, O my Lord,\nWithhold not, I implore;\nBut let Thy kindness and Thy truth\nPreserve me evermore.\nFor countless ills have compassed me,\nMy sinful deeds arise;\nYea, they have overtaken me;\nI dare not raise my eyes.",
+    "My sins are more than I can count,\nMy heart has failed for grief;\nBe pleased, O Lord, to rescue me,\nO haste to my relief.\nBe those who seek to hurt my soul\nDismayed and put to flight,\nAnd they themselves be put to shame\nWho in my woe delight.",
+    "Let all who seek Thee now rejoice,\nYea, glad in Thee abide,\nAnd, loving Thy salvation, say,\nThe Lord be magnified.\nMy lowly state and bitter need\nThe Lord has not forgot;\nThou art my Saviour and my help,\nCome, Lord, and tarry not."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E | c=B c d2 c | c2 B A2 |",
+        "alto": "C | E =D E F2 E | E2 D C2 |",
+        "tenor": "A, | A,2 A, A,2 A, | A,2 G, A,2 |",
+        "bass": "A,, | A,,2 A,, A,,2 A,, | E,2 E, F,2 |"
+      },
+      "underlay": "1.~Thy ten- _ der mer- cies, O my Lord,",
+      "additionalUnderlay": [
+        "2.~My sins _ are more than I can count,",
+        "3.~Let all _ who seek Thee now re- joice,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | AG F E2 c | B3- B2 |",
+        "alto": "E | F E D E2 E | E3- E2 |",
+        "tenor": "A, | A,2 A, A,2 A, | G,3- G,2 |",
+        "bass": "C, | D,2 D, C,2 A,, | E,3- E,2 |"
+      },
+      "underlay": "With- hold _ not, I im- plore; _",
+      "additionalUnderlay": [
+        "My heart _ has failed for grief; _",
+        "Yea, glad _ in Thee a- bide, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E | c=B c d2 c | c2 B A2 |",
+        "alto": "E | E =D E F2 E | E2 D C2 |",
+        "tenor": "G, | A,2 A, A,2 A, | A,2 G, A,2 |",
+        "bass": "E, | A,,2 A,, A,,2 A,, | E,2 E, F,2 |"
+      },
+      "underlay": "But let _ Thy kind- ness and Thy truth",
+      "additionalUnderlay": [
+        "Be pleased, _ O Lord, to res- cue me,",
+        "And, lov- _ ing Thy sal- va- tion, say,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F | E2 E EF G | A3- A2 |",
+        "alto": "D | CB, C D2 D | C3- C2 |",
+        "tenor": "A, | A,G, A, B,2 B, | A,3- A,2 |",
+        "bass": "D, | E,2 E, E,2 E, | A,,3- A,,2 |"
+      },
+      "underlay": "Pre- serve me ev- _ er- more. _",
+      "additionalUnderlay": [
+        "O haste to my _ re- lief. _",
+        "The Lord be mag- _ ni- fied. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | A2 A G2 G | F2 =E F2 |",
+        "alto": "E | F2 F =E2 E | F2 D D2 |",
+        "tenor": "C | C2 C C2 B, | A,2 A, A,2 |",
+        "bass": "A, | F,2 F, C,2 C, | D,2 D, D,2 |"
+      },
+      "underlay": "For count- less ills have com- passed me,",
+      "additionalUnderlay": [
+        "Be those who seek to hurt my soul",
+        "My low- ly state and bit- ter need"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F | E2 E A2 c | B3- B2 |",
+        "alto": "D | C2 C E2 E | E3- E2 |",
+        "tenor": "A, | A,2 A, C2 A, | G,3- G,2 |",
+        "bass": "D, | A,,2 A,, A,,2 A,, | E,3- E,2 |"
+      },
+      "underlay": "My sin- ful deeds a- rise; _",
+      "additionalUnderlay": [
+        "Dis- mayed and put to flight, _",
+        "The Lord has not for- got; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | c=B c d2 c | c2 B A2 |",
+        "alto": "E | E =D E F2 E | E2 D C2 |",
+        "tenor": "G, | A,2 A, A,2 A, | A,2 G, A,2 |",
+        "bass": "E, | A,,2 A,, A,,2 A,, | E,2 E, F,2 |"
+      },
+      "underlay": "Yea, they _ have o- ver- tak- en me;",
+      "additionalUnderlay": [
+        "And they _ them- selves be put to shame",
+        "Thou art _ my Sav- iour and my help,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F | E2 E EF G | A3- A2 |]",
+        "alto": "D | CB, C D2 D | C3- C2 |]",
+        "tenor": "A, | A,G, A, B,2 B, | A,3- A,2 |]",
+        "bass": "D, | E,2 E, E,2 E, | A,,3- A,,2 |]"
+      },
+      "underlay": "I dare not raise _ my eyes. _",
+      "additionalUnderlay": [
+        "Who in my woe _ de- light. _",
+        "Come, Lord, and tar- _ ry not. _"
+      ]
+    }
+  ]
+}

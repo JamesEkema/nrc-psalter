@@ -1,0 +1,85 @@
+{
+  "identifier": "102",
+  "title": "Penitential Grief and Supplication",
+  "psalm": 38,
+  "tune": "St Sylvester",
+  "composer": "John B. Dykes",
+  "meter": "3/2",
+  "key": "F",
+  "bpm": 113,
+  "printPage": 88,
+  "scanLeaf": 93,
+  "stanzasInScore": 5,
+  "verses": [
+    "In Thy wrath and hot displeasure,\nChasten not Thy servant, Lord;\nLet Thy mercy, without measure,\nHelp and peace to me afford.",
+    "Heavy is my tribulation,\nSore my punishment has been;\nBroken by Thy indignation,\nI am troubled by my sin.",
+    "With my burden of transgression\nHeavy laden, overborne,\nHumbled low I make confession,\nFor my folly now I mourn.",
+    "Weak and wounded, I implore Thee;\nLord, to me Thy mercy show;\nAll my prayer is now before Thee,\nAll my trouble Thou dost know.",
+    "Darkness gathers, foes assail me,\nBut I answer not a word;\nAll my friends desert and fail me,\nOnly Thou my cry hast heard."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A3 A A2 A2 G2 A2 | (B2 c2) A8 |",
+        "alto": "F3 F F2 F2 E2 F2 | (F2 E2) F8 |",
+        "tenor": "C3 C C2 A,2 B,2 A,2 | G,4 (A,4 C4) |",
+        "bass": "F,3 F, F,2 F,2 G,2 F,2 | C,4 F,8 |"
+      },
+      "underlay": "1.~In Thy wrath and hot dis- pleas- _ ure,",
+      "additionalUnderlay": [
+        "2.~Heav- y is my trib- u- la- _ tion,",
+        "3.~With my bur- den of trans- gres- _ sion",
+        "4.~Weak and wound- ed, I im- plore _ Thee;",
+        "5.~Dark- ness gath- ers, foes as- sail _ me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3 A A2 A2 A2 G2 | G12 |",
+        "alto": "F3 F F2 F2 F2 F2 | E12 |",
+        "tenor": "D3 D D2 C2 =B,2 B,2 | (C4 G,4 B,4) |",
+        "bass": "D,3 D, D,2 D,2 G,2 G,2 | C,12 |"
+      },
+      "underlay": "Chas- ten not Thy serv- ant, Lord;",
+      "additionalUnderlay": [
+        "Sore my pun- ish- ment has been;",
+        "Heav- y la- den, o- ver- borne,",
+        "Lord, to me Thy mer- cy show;",
+        "But I an- swer not a word;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3 F F2 F2 A2 c2 | (c2 B2) A8 |",
+        "alto": "F3 D C2 F2 F2 F2 | F4 F8 |",
+        "tenor": "A,3 B, A,2 A,2 C2 _E2 | D4 (C4 A,4) |",
+        "bass": "F,3 F, F,2 F,2 F,2 F,2 | B,,4 F,8 |"
+      },
+      "underlay": "Let Thy mer- cy, with- out meas- _ ure,",
+      "additionalUnderlay": [
+        "Bro- ken by Thy in- dig- na- _ tion,",
+        "Hum- bled low I make con- fes- _ sion,",
+        "All my prayer is now be- fore _ Thee,",
+        "All my friends de- sert and fail _ me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G3 G G2 G2 A2 G2 | F12 |]",
+        "alto": "F3 F F2 F2 E2 E2 | F12 |]",
+        "tenor": "=B,3 B, B,2 B,2 C2 _B,2 | A,12 |]",
+        "bass": "G,3 G, G,2 D,2 C,2 C,2 | F,12 |]"
+      },
+      "underlay": "Help and peace to me af- ford.",
+      "additionalUnderlay": [
+        "I am troub- led by my sin.",
+        "For my fol- ly now I mourn.",
+        "All my troub- le Thou dost know.",
+        "On- ly Thou my cry hast heard."
+      ]
+    }
+  ]
+}

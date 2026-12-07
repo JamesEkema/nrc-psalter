@@ -1,0 +1,82 @@
+{
+  "identifier": "121",
+  "title": "God the Giver of Victory",
+  "psalm": 44,
+  "tune": "Resignation",
+  "composer": "Anonymous",
+  "meter": "2/2",
+  "key": "Bb",
+  "bpm": 120,
+  "printPage": 103,
+  "scanLeaf": 108,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, we have heard, and our fathers have told\nWhat wonders Thou didst in the great days of old;\nThe nations were crushed and expelled by Thy hand,\nCast out that Thy people might dwell in their land.",
+    "They gained not the land by the edge of the sword,\nTheir own arm to them could no safety afford,\nBut Thy right hand saved, and the light of Thy face,\nBecause of Thy favor and wonderful grace.",
+    "Command, and Thy word shall deliverance bring,\nO God, to Thy chosen, for Thou art our King;\nThrough Thee we will surely defeat all our foes,\nThrough Thy Name will triumph o’er those that oppose.",
+    "No trust will I place in my strength to defend,\nNor yet on my sword as a safeguard depend;\nIn Thee, Who hast saved us and put them to shame,\nWe boast all the day, ever praising Thy Name."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | F4 G2 F2 | F4 D2 F2 | G4 B2 G2 | F6 |",
+        "alto": "D2 | D4 E2 D2 | D4 B,2 D2 | E4 G2 E2 | D6 |",
+        "tenor": "B,2 | B,4 B,2 B,2 | B,4 B,2 B,2 | B,4 B,2 B,2 | B,6 |",
+        "bass": "B,,2 | B,,4 B,,2 B,,2 | B,,4 B,,2 B,,2 | E,4 E,2 E,2 | B,,6 |"
+      },
+      "underlay": "1.~O God, we have heard, and our fa- thers have told",
+      "additionalUnderlay": [
+        "2.~They gained not the land by the edge of the sword,",
+        "3.~Com- mand, and Thy word shall de- liv- er- ance bring,",
+        "4.~No trust will I place in my strength to de- fend,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B4 c2 d2 | G4 c2 B2 | A4 B2 G2 | F6 |",
+        "alto": "D2 | F4 F2 F2 | E4 G2 G2 | F4 G2 =E2 | F6 |",
+        "tenor": "B,2 | B,4 A,2 B,2 | B,4 G,2 C2 | C4 C2 B,2 | A,6 |",
+        "bass": "B,,2 | D,4 C,2 B,,2 | E,4 E,2 =E,2 | F,4 C,2 C,2 | F,6 |"
+      },
+      "underlay": "What won- ders Thou didst in the great days of old;",
+      "additionalUnderlay": [
+        "Their own arm to them could no safe- ty af- ford,",
+        "O God, to Thy cho- sen, for Thou art our King;",
+        "Nor yet on my sword as a safe- guard de- pend;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F4 G2 F2 | F4 D2 F2 | G4 B2 G2 | F6 |",
+        "alto": "D2 | D4 E2 D2 | D4 B,2 D2 | E4 G2 E2 | D6 |",
+        "tenor": "B,2 | B,4 B,2 B,2 | B,4 F,2 B,2 | B,4 B,2 B,2 | B,6 |",
+        "bass": "B,,2 | B,,4 B,,2 B,,2 | B,,4 B,,2 B,,2 | E,4 E,2 E,2 | B,,6 |"
+      },
+      "underlay": "The na- tions were crushed and ex- pelled by Thy hand,",
+      "additionalUnderlay": [
+        "But Thy right hand saved, and the light of Thy face,",
+        "Through Thee we will sure- ly de- feat all our foes,",
+        "In Thee, Who hast saved us and put them to shame,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | d4 c2 B2 | e4 d2 c2 | B4 A2 A2 | B6 |]",
+        "alto": "D2 | F4 F2 F2 | G4 F2 G2 | F4 E2 E2 | D6 |]",
+        "tenor": "B,2 | B,4 A,2 B,2 | (G,2 C2) B,2 B,2 | D4 C2 C2 | B,6 |]",
+        "bass": "B,,2 | B,,4 C,2 D,2 | C,4 D,2 E,2 | F,4 F,2 F,2 | B,,6 |]"
+      },
+      "underlay": "Cast out that Thy peo- ple might dwell in their land.",
+      "additionalUnderlay": [
+        "Be- cause of Thy fa- vor and won- der- ful grace.",
+        "Through Thy Name will tri- umph o’er those that op- pose.",
+        "We boast all the day, ev- er prais- ing Thy Name."
+      ]
+    }
+  ]
+}

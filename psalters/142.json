@@ -1,0 +1,138 @@
+{
+  "identifier": "142",
+  "title": "A Penitent’s Plea",
+  "psalm": 51,
+  "tune": "Refuge",
+  "composer": "Joseph P. Holbrook",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 68,
+  "printPage": 122,
+  "scanLeaf": 127,
+  "stanzasInScore": 4,
+  "verses": [
+    "God be merciful to me,\nOn Thy grace I rest my plea;\nPlenteous in compassion Thou,\nBlot out my transgressions now;\nWash me, make me pure within,\nCleanse, O cleanse me from my sin.\nWash me, make me pure within,\nCleanse, O cleanse me from my sin.",
+    "I am evil, born in sin;\nThou desirest truth within.\nThou alone my Saviour art,\nTeach Thy wisdom to my heart;\nMake me pure, Thy grace bestow,\nWash me whiter than the snow.\nMake me pure, Thy grace bestow,\nWash me whiter than the snow.",
+    "Gracious God, my heart renew,\nMake my spirit right and true;\nCast me not away from Thee,\nLet Thy Spirit dwell in me;\nThy salvation’s joy impart,\nSteadfast make my willing heart.\nThy salvation’s joy impart,\nSteadfast make my willing heart.",
+    "Sinners then shall learn from me\nAnd return, O God, to Thee;\nSaviour, all my guilt remove,\nAnd my tongue shall sing Thy love;\nTouch my silent lips, O Lord,\nAnd my mouth shall praise accord.\nTouch my silent lips, O Lord,\nAnd my mouth shall praise accord."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3/2 F1/2 | F3 D G3/2 F1/2 | (F2 D2) |",
+        "alto": "F3/2 F1/2 | F3 D G3/2 F1/2 | (F2 D2) |",
+        "tenor": "A,3/2 A,1/2 | A,3 F, B,3/2 A,1/2 | A,2 F,2 |",
+        "bass": "A,3/2 A,1/2 | A,3 F, B,3/2 A,1/2 | A,2 F,2 |"
+      },
+      "underlay": "1.~God be mer- ci- ful to me, _",
+      "additionalUnderlay": [
+        "2.~I am e- vil, born in sin; _",
+        "3.~Gra- cious God, my heart re- new, _",
+        "4.~Sin- ners then shall learn from me _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(3:2:3DE F | G3 B A3/2 G1/2 | F4 |",
+        "alto": "(3:2:3DE F | G3 B A3/2 G1/2 | F4 |",
+        "tenor": "(3:2:3F,G, A, | B,3 D C3/2 B,1/2 | A,4 |",
+        "bass": "(3:2:3F,G, A, | B,3 D C3/2 B,1/2 | A,4 |"
+      },
+      "underlay": "On _ Thy grace I rest my plea;",
+      "additionalUnderlay": [
+        "Thou _ de- sir- est truth with- in.",
+        "Make _ my spir- it right and true;",
+        "And _ re- turn, O God, to Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
+        "alto": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
+        "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | A,2 F,2 |",
+        "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | A,2 F,2 |"
+      },
+      "underlay": "Plen- teous in _ _ com- pas- _ sion Thou, _",
+      "additionalUnderlay": [
+        "Thou a- lone _ _ my Sav- _ iour art, _",
+        "Cast me not _ _ a- way _ from Thee, _",
+        "Sav- iour, all _ _ my guilt _ re- move, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3EG F | D4 |",
+        "alto": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3EG F | D4 |",
+        "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,B, A, | F,4 |",
+        "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,B, A, | F,4 |"
+      },
+      "underlay": "Blot out my _ _ trans- gres- _ sions now;",
+      "additionalUnderlay": [
+        "Teach Thy wis- _ _ dom to _ my heart;",
+        "Let Thy Spir- _ _ it dwell _ in me;",
+        "And my tongue _ _ shall sing _ Thy love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 A1/2 | f3 e (3:2:3ed B | A2 F2 |",
+        "alto": "F3/2 F1/2 | A3 G (3:2:2G2 G | (F2 D2) |",
+        "tenor": "A,3/2 A,1/2 | D3 C (3:2:2B,2 D | D2 A,2 |",
+        "bass": "D,3/2 D,1/2 | D,3 D, (3:2:2G,2 G,, | D,4 |"
+      },
+      "underlay": "Wash me, make me pure _ with- in, _",
+      "additionalUnderlay": [
+        "Make me pure, Thy grace _ be- stow, _",
+        "Thy sal- va- tion’s joy _ im- part, _",
+        "Touch my si- lent lips, _ O Lord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3/2 B1/2 | A3 F E3/2 F1/2 | G4 |",
+        "alto": "F3/2 G1/2 | F3 D C3/2 D1/2 | E4 |",
+        "tenor": "A,3/2 B,1/2 | D3 A, A,3/2 D1/2 | C4 |",
+        "bass": "D,3/2 D,1/2 | D,3 D, A,,3/2 A,,1/2 | A,,4 |"
+      },
+      "underlay": "Cleanse, O cleanse me from my sin.",
+      "additionalUnderlay": [
+        "Wash me whit- er than the snow.",
+        "Stead- fast make my will- ing heart.",
+        "And my mouth shall praise ac- cord."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2 A1/2 | f3 e (3:2:3ed B | A2 F2 |",
+        "alto": "D3/2 F1/2 | A3 G (3:2:2G2 G | (F2 D2) |",
+        "tenor": "A,3/2 A,1/2 | D3 C (3:2:2B,2 D | D2 A,2 |",
+        "bass": "D,3/2 D,1/2 | D,3 D, (3:2:2G,2 G,, | D,4 |"
+      },
+      "underlay": "Wash me, make me pure _ with- in, _",
+      "additionalUnderlay": [
+        "Make me pure, Thy grace _ be- stow, _",
+        "Thy sal- va- tion’s joy _ im- part, _",
+        "Touch my si- lent lips, _ O Lord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3/2 B1/2 | A3 D F3/2 E1/2 | D4 |]",
+        "alto": "F3/2 G1/2 | F3 D D3/2 C1/2 | D4 |]",
+        "tenor": "A,3/2 B,1/2 | D3 F, A,3/2 G,1/2 | F,4 |]",
+        "bass": "D,3/2 D,1/2 | D,3 D, A,,3/2 A,,1/2 | D,4 |]"
+      },
+      "underlay": "Cleanse, O cleanse me from my sin.",
+      "additionalUnderlay": [
+        "Wash me whit- er than the snow.",
+        "Stead- fast make my will- ing heart.",
+        "And my mouth shall praise ac- cord."
+      ]
+    }
+  ]
+}

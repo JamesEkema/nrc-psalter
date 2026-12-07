@@ -1,0 +1,87 @@
+{
+  "identifier": "108",
+  "title": "A Recital of Gracious Experience",
+  "psalm": 40,
+  "tune": "Elizabethtown",
+  "composer": "George Kingsley",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 78,
+  "printPage": 92,
+  "scanLeaf": 97,
+  "stanzasInScore": 5,
+  "verses": [
+    "I waited for the Lord my God,\nYea, patiently drew near,\nAnd He at length inclined to me,\nMy pleading cry to hear.",
+    "He took me from destruction’s pit,\nFrom out the miry clay;\nHe set my feet upon a rock,\nAnd steadfast made my way.",
+    "A new and joyful song of praise\nMy thankful heart he taught,\nA song of glory to our God\nFor all that He has wrought.",
+    "And many who behold how good\nThe Lord has been to me\nShall learn to fear, and in His Name\nTheir trust henceforth shall be.",
+    "O truly blessed is the man\nThat on the Lord relies,\nRespecting not the proud, nor such\nAs turn aside to lies.",
+    "Lord my God, how manifold\nThe works which Thou hast wrought,\nOfttimes Thou hast bestowed on us\nThy care and gracious thought.",
+    "Thy works and thoughts most wonderful,\nIf I of them would speak,\nCannot be numbered, and in vain\nTo set them forth I seek."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G G G G | (B2 G2) E2 | F4 |",
+        "alto": "E2 E E E E | (G2 E2) E2 | D4 |",
+        "tenor": "B,2 B, B, B, B, | B,4 G,2 | B,4 |",
+        "bass": "E,2 E, E, E, E, | E,4 E,2 | B,,4 |"
+      },
+      "underlay": "1.~I wait- ed for the Lord _ my God,",
+      "additionalUnderlay": [
+        "2.~He took me from de- struc- _ tion’s pit,",
+        "3.~A new and joy- ful song _ of praise",
+        "4.~And man- y who be- hold _ how good",
+        "5.~O tru- ly bless- ed is _ the man"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E3 E E F | G4 |",
+        "alto": "D2 | C3 C C D | E4 |",
+        "tenor": "B,2 | G,3 G, G, B, | B,4 |",
+        "bass": "B,,2 | C,3 C, C, B,, | E,4 |"
+      },
+      "underlay": "Yea, pa- tient- ly drew near,",
+      "additionalUnderlay": [
+        "From out the mir- y clay;",
+        "My thank- ful heart he taught,",
+        "The Lord has been to me",
+        "That on the Lord re- lies,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G A B2 G2 | e4 c2 | B4 |",
+        "alto": "D2 | E F G2 E2 | E4 A2 | G4 |",
+        "tenor": "B,2 | B, B, B,2 B,2 | B,4 E2 | E4 |",
+        "bass": "B,,2 | E, E, E,2 E,2 | G,4 A,2 | E,4 |"
+      },
+      "underlay": "And He at length in- clined to me,",
+      "additionalUnderlay": [
+        "He set my feet up- on a rock,",
+        "A song of glo- ry to our God",
+        "Shall learn to fear, and in His Name",
+        "Re- spect- ing not the proud, nor such"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B G E2 F2 | E6 |]",
+        "alto": "E2 | G E B,2 B,2 | B,6 |]",
+        "tenor": "B,2 | E B, G,2 A,2 | G,6 |]",
+        "bass": "E,2 | E, E, E,2 B,,2 | E,6 |]"
+      },
+      "underlay": "My plead- ing cry to hear.",
+      "additionalUnderlay": [
+        "And stead- fast made my way.",
+        "For all that He has wrought.",
+        "Their trust hence- forth shall be.",
+        "As turn a- side to lies."
+      ]
+    }
+  ]
+}

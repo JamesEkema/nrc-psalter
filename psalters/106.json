@@ -1,0 +1,90 @@
+{
+  "identifier": "106",
+  "title": "Chastened Submission",
+  "psalm": 39,
+  "tune": "Dulce Domum",
+  "composer": "Robert S. Ambrose",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 74,
+  "printPage": 90,
+  "scanLeaf": 95,
+  "stanzasInScore": 6,
+  "verses": [
+    "What wait I for but Thee?\nMy hope is in Thy Name;\nFrom all my sins deliver me,\nNor put my soul to shame.",
+    "I suffered silently,\nBecause Thy will is best;\nRemove Thy heavy stroke from me,\nFor I am sore distressed.",
+    "When sin Thou dost repay\nAnd chasten and restrain,\nMan’s beauty quickly fades away;\nYea, human life is vain.",
+    "O Lord, regard my fears,\nAnd answer my request;\nTurn not in silence from my tears,\nBut give the mourner rest.",
+    "I am a stranger here,\nDependent on Thy grace,\nA pilgrim, as my fathers were,\nWith no abiding place.",
+    "O spare me and restore\nMy failing strength, I pray;\nEre I go hence and be no more,\nThe hand of judgment stay."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B B B2 B2 | B8 |",
+        "alto": "G2 F E F2 D2 | E8 |",
+        "tenor": "B,2 A, G, A,2 F,2 | G,8 |",
+        "bass": "E,2 E, E, B,,2 B,,2 | E,8 |"
+      },
+      "underlay": "1.~What wait I for but Thee?",
+      "additionalUnderlay": [
+        "2.~I suf- fered si- lent- ly,",
+        "3.~When sin Thou dost re- pay",
+        "4.~O Lord, re- gard my fears,",
+        "5.~I am a stran- ger here,",
+        "6.~O spare me and re- store"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c c B2 G2 | F8 |",
+        "alto": "E2 E F G2 E2 | D8 |",
+        "tenor": "A,2 A, A, G,2 B,2 | B,8 |",
+        "bass": "A,,2 C, D, E,2 G,2 | B,8 |"
+      },
+      "underlay": "My hope is in Thy Name;",
+      "additionalUnderlay": [
+        "Be- cause Thy will is best;",
+        "And chas- ten and re- strain,",
+        "And an- swer my re- quest;",
+        "De- pend- ent on Thy grace,",
+        "My fail- ing strength, I pray;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G G A2 =A2 | B2 e2 e2 |",
+        "alto": "E2 E E F2 ^F2 | G2 G2 A2 |",
+        "tenor": "B,2 E E D2 C2 | B,2 _D2 C2 |",
+        "bass": "E,2 E, E, E,2 E,2 | E,2 E,2 A,,2 |"
+      },
+      "underlay": "From all my sins de- liv- er me,",
+      "additionalUnderlay": [
+        "Re- move Thy heav- y stroke from me,",
+        "Man’s beau- ty quick- ly fades a- way;",
+        "Turn not in si- lence from my tears,",
+        "A pil- grim, as my fa- thers were,",
+        "Ere I go hence and be no more,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "dc | B2 EF G2 F2 | E8 |]",
+        "alto": "E2 | E2 E2 E2 D2 | E8 |]",
+        "tenor": "B,A, | G,2 G,=A, B,2 _A,2 | G,8 |]",
+        "bass": "A,,2 | B,,2 C,2 B,,2 B,,2 | E,8 |]"
+      },
+      "underlay": "Nor _ put my _ soul to shame.",
+      "additionalUnderlay": [
+        "For _ I am _ sore dis- tressed.",
+        "Yea, _ hu- man _ life is vain.",
+        "But _ give the _ mourn- er rest.",
+        "With _ no a- _ bid- ing place.",
+        "The _ hand of _ judg- ment stay."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "identifier": "119",
+  "title": "Devout Longings",
+  "psalm": 43,
+  "tune": "Edmeston",
+  "composer": "Isaac B. Woodbury",
+  "meter": "2/4",
+  "key": "C",
+  "bpm": 69,
+  "printPage": 101,
+  "scanLeaf": 106,
+  "stanzasInScore": 6,
+  "verses": [
+    "Judge me, O God, and plead my cause\nAgainst a godless race;\nFrom men deceitful and unjust\nDeliver in Thy grace.\nDeliver in Thy grace.",
+    "O Thou the God of all my strength,\nWhy hast Thou cast me off?\nWhy go I mourning all the day,\nWhile foes oppress and scoff?\nWhile foes oppress and scoff?",
+    "O send Thou forth Thy light and truth,\nLet them be guides to me,\nAnd bring me to Thy holy hill,\nThy dwellingplace to see.\nThy dwellingplace to see.",
+    "Then will I to God’s altar go,\nTo God, my boundless joy;\nYea, God, my God, Thy Name to praise\nMy harp I will employ.\nMy harp I will employ.",
+    "Why art thou then cast down, my soul,\nWhat should discourage thee?\nAnd why with vexing thoughts art thou\nDisquieted in me?\nDisquieted in me?",
+    "Hope thou in God; His praise shall yet\nMy thankful lips employ;\nHe is the spring of all my health,\nMy God, my boundless joy.\nMy God, my boundless joy."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E G | E3 E | F2 D2 | E3 |",
+        "alto": "C2 C E | C3 C | D2 B,2 | C3 |",
+        "tenor": "G,2 G, C | G,3 G, | G,2 G,2 | G,3 |",
+        "bass": "C,2 C, C, | C,3 C, | G,,2 G,,2 | C,3 |"
+      },
+      "underlay": "1.~Judge me, O God, and plead my cause",
+      "additionalUnderlay": [
+        "2.~O Thou the God of all my strength,",
+        "3.~O send Thou forth Thy light and truth,",
+        "4.~Then will I to God’s al- tar go,",
+        "5.~Why art thou then cast down, my soul,",
+        "6.~Hope thou in God; His praise shall yet"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | cG AG | G2 ^F2 | G2 z2 |",
+        "alto": "E | E2 FE | D2 D2 | D2 z2 |",
+        "tenor": "C | C2 C2 | B,2 A,2 | B,2 z2 |",
+        "bass": "C, | C,2 C,2 | D,2 D,2 | G,,2 z2 |"
+      },
+      "underlay": "A- gainst _ a _ god- less race;",
+      "additionalUnderlay": [
+        "Why hast _ Thou _ cast me off?",
+        "Let them _ be _ guides to me,",
+        "To God, _ my _ bound- less joy;",
+        "What should _ dis- _ cour- age thee?",
+        "My thank- _ ful _ lips em- ploy;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E G | E3 E | FE FG | E3 |",
+        "alto": "C2 C E | C3 C | D C D E | C3 |",
+        "tenor": "G,2 G, C | G,3 G, | G,2 G,2 | G,3 |",
+        "bass": "C,2 C, C, | C,3 C, | G,2 G,,2 | C,3 |"
+      },
+      "underlay": "From men de- ceit- ful and _ un- _ just",
+      "additionalUnderlay": [
+        "Why go I mourn- ing all _ the _ day,",
+        "And bring me to Thy ho- _ ly _ hill,",
+        "Yea, God, my God, Thy Name _ to _ praise",
+        "And why with vex- ing thoughts _ art _ thou",
+        "He is the spring of all _ my _ health,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | A3/2B1/2c A | GE D2 | E3 |",
+        "alto": "G | F3/2 G1/2 A F | E C B,2 | C3 |",
+        "tenor": "C | C3 C | CG, G,2 | G,3 |",
+        "bass": "E, | F,3 F, | G,2 G,,2 | C,3 |"
+      },
+      "underlay": "De- liv- _ _ er in _ Thy grace.",
+      "additionalUnderlay": [
+        "While foes _ _ op- press _ and scoff?",
+        "Thy dwell- _ _ ing- place _ to see.",
+        "My harp _ _ I will _ em- ploy.",
+        "Dis- qui- _ _ et- ed _ in me?",
+        "My God, _ _ my bound- _ less joy."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E | D3 E | GF ED | E4 |]",
+        "alto": "C | B,3 C | E D C B, | C4 |]",
+        "tenor": "G, | G,3 G, | G,2 G,2 | G,4 |]",
+        "bass": "C, | G,,3 G,, | G,,2 G,,2 | C,4 |]"
+      },
+      "underlay": "De- liv- er in _ Thy _ grace.",
+      "additionalUnderlay": [
+        "While foes op- press _ and _ scoff?",
+        "Thy dwell- ing- place _ to _ see.",
+        "My harp I will _ em- _ ploy.",
+        "Dis- qui- et- ed _ in _ me?",
+        "My God, my bound- _ less _ joy."
+      ]
+    }
+  ]
+}

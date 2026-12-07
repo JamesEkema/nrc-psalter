@@ -1,0 +1,85 @@
+{
+  "identifier": "132",
+  "title": "Meditation and Joyful Gratitude",
+  "psalm": 48,
+  "tune": "St. John’S Highlands",
+  "composer": "Anonymous",
+  "meter": "4/4",
+  "key": "Db",
+  "bpm": 153,
+  "printPage": 112,
+  "scanLeaf": 117,
+  "stanzasInScore": 5,
+  "verses": [
+    "Within Thy temple’s sacred courts,\nWith loving and adoring thought,\nWe contemplate Thy grace, O God,\nAnd all Thy deeds with mercy fraught.",
+    "Where’er Thy Name, O God, is known,\nWhere’er Thy glorious fame extends,\nThere also is Thy praise proclaimed,\nFar as the earth’s remotest ends.",
+    "Thy hand is full of righteousness;\nLet Zion’s gladness then be great,\nAnd let her daughters sing for joy\nAnd all Thy judgments celebrate.",
+    "Encompass Zion, count her towers,\nAnd mark her strong defenses well;\nConsider all her palaces,\nAnd to your sons her glory tell.",
+    "This mighty God forever lives\nOur God and Saviour to abide,\nAnd till our pilgrim days shall end\nWill ever be our faithful guide."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 G2 =G2 | A4 d4 | d4 c4 | G8 |",
+        "alto": "D4 E2 =E2 | F4 A4 | G4 G4 | E8 |",
+        "tenor": "A,4 A,2 A,2 | A,4 A,4 | A,4 A,4 | A,8 |",
+        "bass": "D,4 D,2 D,2 | D,4 F,4 | E,4 E,4 | C,8 |"
+      },
+      "underlay": "1.~With- in Thy tem- ple’s sa- cred courts,",
+      "additionalUnderlay": [
+        "2.~Wher- e’er Thy Name, O God, is known,",
+        "3.~Thy hand is full of right- eous- ness;",
+        "4.~En- com- pass Zi- on, count her tow’rs,",
+        "5.~This might- y God for- ev- er lives"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | F4 B4 | B4 E4 | E8 |",
+        "alto": "D4 E2 E2 | D4 D4 | D4 D4 | C8 |",
+        "tenor": "A,4 =A,2 A,2 | B,4 B,4 | E,4 B,4 | A,8 |",
+        "bass": "D,4 C,2 C,2 | B,,4 B,,4 | G,,4 =G,,4 | A,,8 |"
+      },
+      "underlay": "With lov- ing and a- dor- ing tho’t,",
+      "additionalUnderlay": [
+        "Wher- e’er Thy glo- rious fame ex- tends,",
+        "Let Zi- on’s glad- ness then be great,",
+        "And mark her strong de- fens- es well;",
+        "Our God and Sav- iour to a- bide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 =G2 | A4 d4 | d4 c4 | G8 |",
+        "alto": "D4 E2 =E2 | F4 D4 | G4 G4 | E8 |",
+        "tenor": "A,4 A,2 A,2 | A,4 A,4 | A,4 A,4 | A,8 |",
+        "bass": "D,4 D,2 D,2 | D,4 F,4 | E,4 E,4 | C,8 |"
+      },
+      "underlay": "We con- tem- plate Thy grace, O God,",
+      "additionalUnderlay": [
+        "There al- so is Thy praise pro- claimed,",
+        "And let her daugh- ters sing for joy",
+        "Con- sid- er all her pal- a- ces,",
+        "And till our pil- grim days shall end"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | A4 G4 | F4 (E2 A2) | D8 |]",
+        "alto": "D4 D2 D2 | F4 E4 | D4 (D2 C2) | D8 |]",
+        "tenor": "A,4 _C2 C2 | B,4 B,4 | A,4 G,4 | F,8 |]",
+        "bass": "D,4 D,2 D,2 | G,,4 G,,4 | A,,4 A,,4 | D,8 |]"
+      },
+      "underlay": "And all Thy deeds with mer- cy _ fraught.",
+      "additionalUnderlay": [
+        "Far as the earth’s re- mot- est _ ends.",
+        "And all Thy judg- ments cel- e- _ brate.",
+        "And to your sons her glo- ry _ tell.",
+        "Will ev- er be our faith- ful _ guide."
+      ]
+    }
+  ]
+}

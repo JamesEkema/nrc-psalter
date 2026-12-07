@@ -1,0 +1,80 @@
+{
+  "identifier": "116",
+  "title": "Remembrance of God",
+  "psalm": 42,
+  "tune": "Kathrine",
+  "composer": "Charles H. Gabriel",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 66,
+  "printPage": 99,
+  "scanLeaf": 104,
+  "stanzasInScore": 4,
+  "verses": [
+    "As pants the hart for cooling streams,\nWhen heated in the chase,\nSo longs my soul, O God, for Thee\nAnd Thy refreshing grace.",
+    "For Thee, my God, the living God,\nMy thirsty soul doth pine;\nO when shall I behold Thy face,\nThou Majesty Divine?",
+    "Why restless, why cast down, my soul?\nTrust God, Who will employ\nHis aid for thee, and change these sighs\nTo thankful hymns of joy.",
+    "Why restless, why cast down, my soul?\nHope still, and thou shalt sing\nThe praise of Him Who is thy God,\nThy health’s eternal spring."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | c3 E E E | G3/2 F1/2 F2 |",
+        "alto": "E2 | E3 C C C | E3/2 D1/2 D2 |",
+        "tenor": "C2 | G,3 G, G, G, | G,3/2 B,1/2 B,2 |",
+        "bass": "C,2 | C,3 C, C, C, | G,,3/2 G,,1/2 G,,2 |"
+      },
+      "underlay": "1.~As pants the hart for cool- ing streams,",
+      "additionalUnderlay": [
+        "2.~For Thee, my God, the liv- ing God,",
+        "3.~Why rest- less, why cast down, my soul?",
+        "4.~Why rest- less, why cast down, my soul?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | d3 B A B | c4 |",
+        "alto": "D2 | F3 F F F | E4 |",
+        "tenor": "B,2 | B,3 D D G, | G,4 |",
+        "bass": "G,,2 | G,3 G, G, G, | C,4 |"
+      },
+      "underlay": "When heat- ed in the chase,",
+      "additionalUnderlay": [
+        "My thirst- y soul doth pine;",
+        "Trust God, Who will em- ploy",
+        "Hope still, and thou shalt sing"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e3 d c G | B3/2 A1/2 A2 |",
+        "alto": "E2 | G3 G G G | G3/2 F1/2 F2 |",
+        "tenor": "C2 | C3 B, C C | C3/2 C1/2 C2 |",
+        "bass": "C,2 | C,3 D, E, E, | F,3/2 F,1/2 F,2 |"
+      },
+      "underlay": "So longs my soul, O God, for Thee",
+      "additionalUnderlay": [
+        "O when shall I be- hold Thy face,",
+        "His aid for thee, and change these sighs",
+        "The praise of Him Who is thy God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | G3 c B d | c4 |]",
+        "alto": "^D2 | E3 E D F | E4 |]",
+        "tenor": "A,2 | C3 G, G, G, | G,4 |]",
+        "bass": "^F,2 | G,3 G, G, G,, | C,4 |]"
+      },
+      "underlay": "And Thy re- fresh- ing grace.",
+      "additionalUnderlay": [
+        "Thou Maj- es- ty Di- vine?",
+        "To thank- ful hymns of joy.",
+        "Thy health’s e- ter- nal spring."
+      ]
+    }
+  ]
+}

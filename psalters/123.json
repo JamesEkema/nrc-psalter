@@ -1,0 +1,96 @@
+{
+  "identifier": "123",
+  "title": "An Importunate Prayer",
+  "psalm": 44,
+  "tune": "Magnus",
+  "composer": "John B. Herbert",
+  "meter": "6/8",
+  "key": "Eb",
+  "bpm": 64,
+  "printPage": 105,
+  "scanLeaf": 110,
+  "stanzasInScore": 3,
+  "verses": [
+    "If we have forgotten the Name of our God,\nOr unto an idol our hands spread abroad,\nShall not the Almighty uncover this sin?\nHe knows all our hearts and the secrets within.\n\nRise, help, and redeem us, Thy mercy we trust.\nRise, help, and redeem us, Thy mercy we trust.",
+    "We all the day long for Thy sake are consumed,\nDefeated and helpless, to death we are doomed;\nThen why dost Thou tarry? Jehovah, awake,\nNor spurn us forever; arise for our sake.\n\nRise, help, and redeem us, Thy mercy we trust.\nRise, help, and redeem us, Thy mercy we trust.",
+    "O why art Thou hiding the light of Thy face,\nForgetting our burden of grief and disgrace?\nOur soul is bowed down, yea, we cleave to the dust;\nRise, help, and redeem us, Thy mercy we trust.\n\nRise, help, and redeem us, Thy mercy we trust.\nRise, help, and redeem us, Thy mercy we trust."
+  ],
+  "printSystemBreaks": [
+    5,
+    8,
+    12,
+    17
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E | G G G F E G | B B c B2 |",
+        "alto": "E | E E E B, B, E | G G A G2 |",
+        "tenor": "G, | B, B, B, A, G, B, | E E E E2 |",
+        "bass": "E, | E, E, E, E, E, E, | E, E, E, E,2 |"
+      },
+      "underlay": "1.~If we have for- got- ten the Name of our God,",
+      "additionalUnderlay": [
+        "2.~We all the day long for Thy sake are con- sumed,",
+        "3.~O why art Thou hid- ing the light of Thy face,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | F F G A d c | c B =A B2 |",
+        "alto": "E | D D E F B A | A G ^F G2 |",
+        "tenor": "B, | B, B, B, B, B, D | E E E E2 |",
+        "bass": "E, | B,, B,, B,, B,, B,, B,, | E, E, E, E,2 |"
+      },
+      "underlay": "Or un- to an i- dol our hands spread a- broad,",
+      "additionalUnderlay": [
+        "De- feat- ed and help- less, to death we are doomed;",
+        "For- get- ting our bur- den of grief and dis- grace?"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | G G G F E G | B B c d2 |",
+        "alto": "F | E E E B, B, E | G G G F2 |",
+        "tenor": "B, | B, B, B, A, G, B, | E B, B, B,2 |",
+        "bass": "E, | E, E, E, E, E, E, | E, E, E, B,,2 |"
+      },
+      "underlay": "Shall not the Al- might- y un- cov- er this sin?",
+      "additionalUnderlay": [
+        "Then why dost Thou tar- ry? Je- ho- vah, a- wake,",
+        "Our soul is bowed down, yea, we cleave to the dust;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | e d c B F d | c G =A B3 |",
+        "alto": "A | G G G F D F | E E E (D2 A) |",
+        "tenor": "B, | B, B, C D B, B, | =A, B, C (B,2 D) |",
+        "bass": "B,, | E, E, E, F, F, F, | F, F, F, B,,3 |"
+      },
+      "underlay": "He knows all our hearts and the se- crets with- in.",
+      "additionalUnderlay": [
+        "Nor spurn us for- ev- er; a- rise for our sake.",
+        "Rise, help, and re- deem us, Thy mer- cy we trust."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Chorus\" B3 G F E | F3 E2 | B | c3- c d e | B3- B3 |",
+        "alto": "G3 E B, B, | B,3 B,2 | G | A3 A2 A | G3- G3 |",
+        "tenor": "E3 B, A, G, | A,3 G,2 | E | E3- E D C | E3- E3 |",
+        "bass": "E,3 E, E, E, | B,,3 E,2 | E, | A,3 A,2 A, | E,3- E,3 |"
+      },
+      "underlay": "Rise, help, and re- deem us, Thy mer- _ cy we trust. _"
+    },
+    {
+      "notes": {
+        "soprano": "e3 f e c | B3 e2 | F | G3 FE F | E3- E2 |]",
+        "alto": "B3 A A A | G3 F2 | E | E3 D C B, | B,3- B,2 |]",
+        "tenor": "_D3 C C E | E3 =A,2 | A, | B,3 A,2 A, | G,3- G,2 |]",
+        "bass": "G,3 A, A, A, | E,3 C,2 | C, | B,,3 B,,2 B,, | E,3- E,2 |]"
+      },
+      "underlay": "Rise, help, and re- deem us, Thy mer- cy _ we trust. _"
+    }
+  ]
+}

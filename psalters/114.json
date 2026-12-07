@@ -1,0 +1,111 @@
+{
+  "identifier": "114",
+  "title": "Thirstings for God",
+  "psalm": 42,
+  "tune": "Baca",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 114,
+  "printPage": 97,
+  "scanLeaf": 102,
+  "stanzasInScore": 6,
+  "verses": [
+    "As thirsts the hart for water brooks,\nSo thirsts my soul, O God, for Thee;\nIt seeks for God, and ever looks\nAnd longs the living God to see.\nAnd longs the living God to see.",
+    "Far from the courts of God, my tears\nHave been my food by night and day,\nWhile constantly with bitter sneers,\nWhere is thy God, the scoffers say.\nWhere is thy God, the scoffers say.",
+    "With grief I think of days gone by,\nWhen oft I trod the hallowed way\nTo Zion, praising God on high\nWith throngs who kept the holy day.\nWith throngs who kept the holy day.",
+    "O why art thou cast down, my soul,\nAnd why so troubled shouldst thou be?\nHope thou in God, and Him extol,\nWho gives His saving help to me.\nWho gives His saving help to me.",
+    "Since, O my God, my soul is bowed,\nIn exile far, with bitter grief,\nI turn my thoughts to Thy abode\nFor consolation and relief.\nFor consolation and relief.",
+    "With mighty voice deep calls to deep,\nWhile raging storms Thy judgments tell;\nThe angry billows o’er me leap,\nThe waves of sorrow near me swell.\nThe waves of sorrow near me swell.",
+    "Though troubles surge, yet through the day\nThe Lord His gracious help will give,\nAnd in the night my heart shall pray\nAnd sing to Him in Whom I live.\nAnd sing to Him in Whom I live.",
+    "To God my Rock I cry and say,\nO why hast Thou forgotten me?\nWhy go I mourning on my way,\nOppressed by foes that know not Thee?\nOppressed by foes that know not Thee?",
+    "With anguish as from piercing sword\nReproach of bitter foes I hear,\nWhile day by day, with taunting word\nWhere is thy God, the scoffers sneer.\nWhere is thy God, the scoffers sneer.",
+    "O why art thou cast down, my soul,\nAnd why so troubled shouldst thou be?\nHope thou in God, and Him extol,\nWho gives his saving help to me.\nWho gives his saving help to me."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | G6 E2 E2 E2 | F6 |",
+        "alto": "E2 E2 E2 | E6 C2 C2 C2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | C6 G,2 G,2 G,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | C,6 C,2 C,2 C,2 | B,,6 |"
+      },
+      "underlay": "1.~As thirsts the hart for wa- ter brooks,",
+      "additionalUnderlay": [
+        "2.~Far from the courts of God, my tears",
+        "3.~With grief I think of days gone by,",
+        "4.~O why art thou cast down, my soul,",
+        "5.~Since, O my God, my soul is bowed,",
+        "6.~With might- y voice deep calls to deep,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 | A6 A2 G2 F2 | G6 |",
+        "alto": "D2 D2 E2 | F6 F2 E2 D2 | E6 |",
+        "tenor": "B,2 B,2 B,2 | B,6 B,2 B,2 B,2 | B,6 |",
+        "bass": "B,,2 B,,2 B,,2 | B,,6 B,,2 B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "So thirsts my soul, O God, for Thee;",
+      "additionalUnderlay": [
+        "Have been my food by night and day,",
+        "When oft I trod the hal- lowed way",
+        "And why so troub- led shouldst thou be?",
+        "In ex- ile far, with bit- ter grief,",
+        "While rag- ing storms Thy judg- ments tell;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | c6 c2 B2 G2 | B6 |",
+        "alto": "G2 G2 G2 | A6 A2 G2 E2 | G6 |",
+        "tenor": "E,2 E,2 E,2 | E,6 E,2 E,2 E,2 | E,6 |",
+        "bass": "E,2 E,2 E,2 | E,6 E,2 E,2 E,2 | E,6 |"
+      },
+      "underlay": "It seeks for God, and ev- er looks",
+      "additionalUnderlay": [
+        "While con- stant- ly with bit- ter sneers,",
+        "To Zi- on, prais- ing God on high",
+        "Hope thou in God, and Him ex- tol,",
+        "I turn my thoughts to Thy a- bode",
+        "The an- gry bil- lows o’er me leap,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | A6 A2 G2 E2 | F6 |",
+        "alto": "E2 E2 E2 | E6 E2 E2 E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | C6 C2 B,2 G,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | E,6 E,2 E,2 E,2 | B,,6 |"
+      },
+      "underlay": "And longs the liv- ing God to see.",
+      "additionalUnderlay": [
+        "Where is thy God, the scoff- ers say.",
+        "With throngs who kept the ho- ly day.",
+        "Who gives His sav- ing help to me.",
+        "For con- so- la- tion and re- lief.",
+        "The waves of sor- row near me swell."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 | A2 F2 E4 D4 | E6 |]",
+        "alto": "D2 D2 E2 | E2 C2 B,4 B,4 | B,6 |]",
+        "tenor": "B,2 B,2 B,2 | C2 A,2 G,4 F,4 | G,6 |]",
+        "bass": "B,,2 B,,2 E,2 | A,,2 A,,2 B,,4 B,,4 | E,6 |]"
+      },
+      "underlay": "And longs the liv- ing God to see.",
+      "additionalUnderlay": [
+        "Where is thy God, the scoff- ers say.",
+        "With throngs who kept the ho- ly day.",
+        "Who gives His sav- ing help to me.",
+        "For con- so- la- tion and re- lief.",
+        "The waves of sor- row near me swell."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "identifier": "144",
+  "title": "Pardon and Testimony",
+  "psalm": 51,
+  "tune": "Cooling",
+  "composer": "Alonzo J. Abbey",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 72,
+  "printPage": 124,
+  "scanLeaf": 129,
+  "stanzasInScore": 6,
+  "verses": [
+    "O God, the God that saveth me,\nRemove my guilty stains,\nAnd I will sing Thy righteousness\nIn grateful, joyous strains.",
+    "O Lord, now open Thou my lips,\nLong closed by sin and shame;\nMy mouth shall show before the world\nThe glory of Thy Name.",
+    "No sacrifice dost Thou desire,\nElse would I give it Thee;\nNor with appointed offerings\nWilt Thou delighted be.",
+    "A broken spirit is to God\nA pleasing sacrifice;\nA broken and a contrite heart\nThou, Lord, wilt not despise.",
+    "Do good to Zion in Thy grace,\nHer ruined walls restore;\nThen sacrifice of righteousness\nShall please Thee as of yore.",
+    "Thy people then with willing hands\nAnd hearts that Thou hast blessed\nShall bring in thankful sacrifice\nTheir choicest gifts and best."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "FG | A3 A ^G A | B A A2 |",
+        "alto": "D E | F3 F ^E F | G F F2 |",
+        "tenor": "D2 | D3 D D D | D D D2 |",
+        "bass": "D,2 | D,3 D, D, D, | D, D, D,2 |"
+      },
+      "underlay": "1.~O _ God, the God that sav- eth me,",
+      "additionalUnderlay": [
+        "2.~O _ Lord, now o- pen Thou my lips,",
+        "3.~No _ sac- ri- fice dost Thou de- sire,",
+        "4.~A _ bro- ken spir- it is to God",
+        "5.~Do _ good to Zi- on in Thy grace,",
+        "6.~Thy _ peo- ple then with will- ing hands"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "GF | E3 F A G | (G2 F2) |",
+        "alto": "E D | C3 D F E | (E2 D2) |",
+        "tenor": "A,2 | A,3 A, A, A, | A,4 |",
+        "bass": "D,2 | A,,3 A,, A,, A,, | D,4 |"
+      },
+      "underlay": "Re- _ move my guilt- y stains, _",
+      "additionalUnderlay": [
+        "Long _ closed by sin and shame; _",
+        "Else _ would I give it Thee; _",
+        "A _ pleas- ing sac- ri- fice; _",
+        "Her _ ru- ined walls re- store; _",
+        "And _ hearts that Thou hast blessed _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Ad | d3 d c B | B A A2 |",
+        "alto": "D2 | D3 D D D | G F F2 |",
+        "tenor": "F,2 | A,3 A, B, D | D D D2 |",
+        "bass": "D,2 | F,3 F, G, G, | D, D, D,2 |"
+      },
+      "underlay": "And _ I will sing Thy right- eous- ness",
+      "additionalUnderlay": [
+        "My _ mouth shall show be- fore the world",
+        "Nor _ with ap- point- ed of- fer- ings",
+        "A _ bro- ken and a con- trite heart",
+        "Then _ sac- ri- fice of right- eous- ness",
+        "Shall _ bring in thank- ful sac- ri- fice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FA | E3 E D E | F4 |]",
+        "alto": "D2 | C3 C D C | D4 |]",
+        "tenor": "A,F, | G,3 G, F, A, | A,4 |]",
+        "bass": "D,2 | A,,3 A,, B,, A,, | D,4 |]"
+      },
+      "underlay": "In _ grate- ful, joy- ous strains.",
+      "additionalUnderlay": [
+        "The _ glo- ry of Thy Name.",
+        "Wilt _ Thou de- light- ed be.",
+        "Thou, _ Lord, wilt not de- spise.",
+        "Shall _ please Thee as of yore.",
+        "Their _ choic- est gifts and best."
+      ]
+    }
+  ]
+}

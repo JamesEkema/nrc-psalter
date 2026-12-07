@@ -1,0 +1,80 @@
+{
+  "identifier": "150",
+  "title": "Desire for Rest",
+  "psalm": 55,
+  "tune": "Assiut",
+  "composer": "George C. Stebbins",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 76,
+  "printPage": 128,
+  "scanLeaf": 133,
+  "stanzasInScore": 4,
+  "verses": [
+    "O God, give Thou ear to my plea,\nAnd hide not Thyself from my cry;\nO hearken and answer Thou me,\nAs restless and weary I sigh.",
+    "O that I had wings like a dove,\nFor then I would fly far away\nAnd seek for the rest that I love,\nWhere trouble no more could dismay.",
+    "Nay, soul, call on God all the day;\nThe Lord for Thy help will appear;\nAt eve, morn, and noon humbly pray,\nAnd He thy petition will hear.",
+    "Thy burden now cast on the Lord,\nAnd He shall thy weakness sustain;\nThe righteous who trust in His word\nUnmoved shall forever remain."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | G2 G A B2 E F | (E4 D2) |",
+        "alto": "B,2 | E2 E F G2 B, B, | B,6 |",
+        "tenor": "G,2 | B,2 B, B, E2 G, A, | (G,4 F,2) |",
+        "bass": "E,2 | E,2 E, E, E,2 E, E, | B,,6 |"
+      },
+      "underlay": "1.~O God, give Thou ear to my plea, _",
+      "additionalUnderlay": [
+        "2.~O that I had wings like a dove, _",
+        "3.~Nay, soul, call on God all the day; _",
+        "4.~Thy bur- den now cast on the Lord, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 F G A2 B c | B6 |",
+        "alto": "B,2 | D2 D E F2 G A | G6 |",
+        "tenor": "G,2 | B,2 B, B, B,2 B, B, | B,6 |",
+        "bass": "B,,2 | B,,2 B,, B,, B,,2 B,, D, | E,6 |"
+      },
+      "underlay": "And hide not Thy- self from my cry;",
+      "additionalUnderlay": [
+        "For then I would fly far a- way",
+        "The Lord for Thy help will ap- pear;",
+        "And He shall thy weak- ness sus- tain;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e2 d d c2 G B | (B4 A2) |",
+        "alto": "G2 | G2 F F E2 =E G | (G4 F2) |",
+        "tenor": "B,2 | B,2 =B, B, C2 C C | C6 |",
+        "bass": "E,2 | E,2 G, G, A,2 C, C, | (F,4 F,,2) |"
+      },
+      "underlay": "O heark- en and an- swer Thou me, _",
+      "additionalUnderlay": [
+        "And seek for the rest that I love, _",
+        "At eve, morn, and noon hum- bly pray, _",
+        "The right- eous who trust in His word _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G2 F E E2 D3/2 E1/2 | E6 |]",
+        "alto": "E2 | C2 C C B,2 B,3/2 B,1/2 | B,6 |]",
+        "tenor": "C2 | B,2 A, F, G,2 A,3/2 G,1/2 | G,6 |]",
+        "bass": "G,,2 | A,,2 A,, A,, B,,2 B,,3/2 E,1/2 | E,6 |]"
+      },
+      "underlay": "As rest- less and wea- ry I sigh.",
+      "additionalUnderlay": [
+        "Where troub- le no more could dis- may.",
+        "And He thy pe- ti- tion will hear.",
+        "Un- moved shall for- ev- er re- main."
+      ]
+    }
+  ]
+}
