@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796746858788,
+  "timestamp": 1796757272508,
   "index": "/nrc-psalter/index.html",
   "assetGroups": [
     {
@@ -19,7 +19,7 @@
         "/nrc-psalter/instruments/steinway-b-model-v1.bin",
         "/nrc-psalter/instruments/vcsl-pipe-organ-full-v1.bin",
         "/nrc-psalter/instruments/vcsl-pipe-organ-quiet-v1.bin",
-        "/nrc-psalter/main-KVFWPJ5D.js",
+        "/nrc-psalter/main-FA45IFOI.js",
         "/nrc-psalter/manifest.webmanifest",
         "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2",
         "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2",
@@ -489,15 +489,15 @@
   ],
   "dataGroups": [],
   "hashTable": {
-    "/nrc-psalter/build.txt": "ab44f15411f3cbe2f7a0a08b123774953b7cef24",
+    "/nrc-psalter/build.txt": "24db95f4dfddd8a88e6aceb317a60b7c45ce9f4d",
     "/nrc-psalter/icons/psalter-plum-192.png": "7cdbc8238825dd3fc0154c7cd8342ff32e31e546",
     "/nrc-psalter/icons/psalter-plum-512.png": "74c9a0f879d356eb6751fae8212e9b09457a458f",
     "/nrc-psalter/icons/psalter-plum-maskable-512.png": "09098e40bcc5ccea2253f8751e7fc19900e2e474",
-    "/nrc-psalter/index.html": "80bfbbc3703db008205bc1acfd61f3a137ce874e",
+    "/nrc-psalter/index.html": "4cfbeab804c2ac40c68aeea8c3e7f95878286fd4",
     "/nrc-psalter/instruments/steinway-b-model-v1.bin": "12e08248372acc05306988ee868770f4a360d3cf",
     "/nrc-psalter/instruments/vcsl-pipe-organ-full-v1.bin": "fee9fee74c68686d544957cb3705cddf1195e175",
     "/nrc-psalter/instruments/vcsl-pipe-organ-quiet-v1.bin": "8e8f469ec2b5635e18ffea3135c4ed790e99a91a",
-    "/nrc-psalter/main-KVFWPJ5D.js": "4cd1cd0f9ea96d86c90915daca6cc3373d497daf",
+    "/nrc-psalter/main-FA45IFOI.js": "475e70f07aadfbe82d686661a1c6b0b902d1f03e",
     "/nrc-psalter/manifest.webmanifest": "dd51cc86fca94b036d7aea7e5da1ba6d0dc01ff4",
     "/nrc-psalter/media/dm-sans-latin-ext-wght-normal-7P2MDJRX.woff2": "f78180b12b6a10916c19c50b9f8e7736d63bed4a",
     "/nrc-psalter/media/dm-sans-latin-wght-normal-X7UMQEPN.woff2": "c57593e0adc4cf99dd9e67cb782242220a061a9d",
