@@ -100,9 +100,9 @@
     },
     {
       "notes": {
-        "soprano": "A3/2 A1/2 | A2 F2 |",
+        "soprano": "A3/2 A1/2 | A2 !fermata!F2 |",
         "alto": "F3/2 F1/2 | F2 D2 |",
-        "tenor": "D3/2 D1/2 | D2 A,2 |",
+        "tenor": "D3/2 D1/2 | D2 !invertedfermata!A,2 |",
         "bass": "D,3/2 D,1/2 | D,2 D,2 |"
       },
       "underlay": "God’s own cit- y,",

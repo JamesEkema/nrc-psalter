@@ -40,10 +40,10 @@
     },
     {
       "notes": {
-        "soprano": "B2 | c2 A2 G2 A2 | G2 F2 E2 |",
+        "soprano": "B2 | c2 A2 G2 A2 | G2 F2 !fermata!E2 |",
         "alto": "E2 | E2 =D2 E2 E2 | E2 =D2 E2 |",
         "tenor": "G,2 | A,2 A,2 B,2 A,2 | B,3 A, G,2 |",
-        "bass": "E,2 | A,2 F,2 E,2 C,2 | B,,2 B,,2 E,2 |"
+        "bass": "E,2 | A,2 F,2 E,2 C,2 | B,,2 B,,2 !invertedfermata!E,2 |"
       },
       "underlay": "And all the isles their joy make known;",
       "additionalUnderlay": [
@@ -72,9 +72,9 @@
     },
     {
       "notes": {
-        "soprano": "E2 | F2 A2 E2 c2 | B2 B2 A2 |]",
+        "soprano": "E2 | F2 A2 E2 c2 | B2 B2 !fermata!A2 |]",
         "alto": "E2 | E2 D2 C2 E2 | F2 ED C2 |]",
-        "tenor": "E,A, | A,2 A,2 A,2 A,2 | A,2 G,2 A,2 |]",
+        "tenor": "E,A, | A,2 A,2 A,2 A,2 | A,2 G,2 !invertedfermata!A,2 |]",
         "bass": "C,2 | D,2 F,2 A,2 C,2 | D,2 E,2 A,,2 |]"
       },
       "underlay": "On truth and jus- tice rests His throne.",

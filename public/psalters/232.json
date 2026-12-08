@@ -88,9 +88,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 | G2 A2 G2 E2 | D3 C C2 |]",
+        "soprano": "G2 | G2 A2 G2 E2 | D3 C !fermata!C2 |]",
         "alto": "F2 | E2 D2 E2 C2 | B,3 C C2 |]",
-        "tenor": "D2 | C2 C2 C2 G,2 | F,3 E, E,2 |]",
+        "tenor": "D2 | C2 C2 C2 G,2 | F,3 E, !invertedfermata!E,2 |]",
         "bass": "B,,2 | C,2 ^F,,2 G,,2 G,,2 | G,,3 C, C,2 |]"
       },
       "underlay": "No more in fol- ly’s path to stray.",

@@ -36,10 +36,10 @@
     },
     {
       "notes": {
-        "soprano": "A2 | F2 G2 A2 d2 | c3 B A2 |",
+        "soprano": "A2 | F2 G2 A2 d2 | c3 B !fermata!A2 |",
         "alto": "E2 | D2 E2 E2 F2 | E3 D C2 |",
         "tenor": "A,2 | A,2 B,2 A,2 A,2 | (A,2 G,) G, A,2 |",
-        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,3 E, A,,2 |"
+        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,3 E, !invertedfermata!A,,2 |"
       },
       "underlay": "And let us see Thy shin- ing face,",
       "additionalUnderlay": [
@@ -62,10 +62,10 @@
     },
     {
       "notes": {
-        "soprano": "G2 | F2 G2 A2 c2 | B3 =D E2 |",
+        "soprano": "G2 | F2 G2 A2 c2 | B3 =D !fermata!E2 |",
         "alto": "E2 | E2 E2 E2 E2 | E2 =D B, B,2 |",
         "tenor": "B,2 | C2 C2 C2 F,2 | (G,2 F,) A, G,2 |",
-        "bass": "G,2 | A,2 G,2 F,2 A,,2 | B,,3 B,, E,2 |"
+        "bass": "G,2 | A,2 G,2 F,2 A,,2 | B,,3 B,, !invertedfermata!E,2 |"
       },
       "underlay": "And all men taste Thy sav- ing grace.",
       "additionalUnderlay": [
@@ -88,10 +88,10 @@
     },
     {
       "notes": {
-        "soprano": "A2 | F2 G2 A2 d2 | c3 B A2 |]",
+        "soprano": "A2 | F2 G2 A2 d2 | c3 B !fermata!A2 |]",
         "alto": "E2 | D2 E2 E2 F2 | E3 D C2 |]",
         "tenor": "A,2 | A,2 B,2 A,2 A,2 | (A,2 G,) G, A,2 |]",
-        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,3 E, A,,2 |]"
+        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,3 E, !invertedfermata!A,,2 |]"
       },
       "underlay": "Let all give thanks with glad ac- cord.",
       "additionalUnderlay": [

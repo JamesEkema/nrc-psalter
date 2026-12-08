@@ -50,6 +50,7 @@ The catalog has measured defaults for 413 settings. Nos. 2b, 17, 23b, 33, 46, 91
 
 ## Regression checks
 
+- On No. 16, check the mid-verse fermata. On No. 54, check the final hold before the verse gap. Fermatas double the marked written duration for every enabled voice, including on repeat passes. Verify that transposition and zoom retain the symbols and that seeking and pause/resume use the longer timeline.
 - On Nos. 142 and 346, check that voices sharing a triplet on the same staff display one marking. Switch to a single voice and verify that its triplet markings remain visible.
 - On No. 226, check that both staves cancel the C minor key signature at the change to C major. Zoom and transpose up two semitones, then verify that D major continues on later systems and the score contains no `element type keySignature` text.
 - For new scores, verify the default key against the older score images and preserve the printed beams, aligned opening syllables, and numbered stanzas. On No. 10, check that the repeat braces span the full repeat and the stanza numbers sit beside the centers of the opening braces. Check at phone and desktop widths.

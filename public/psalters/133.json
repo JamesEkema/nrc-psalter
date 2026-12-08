@@ -74,9 +74,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 | d3 d A2 B2 | c2 A2 G2 |",
+        "soprano": "G2 | d3 d A2 B2 | c2 A2 !fermata!G2 |",
         "alto": "G2 | F3 F F2 F2 | E2 F2 E2 |",
-        "tenor": "B,2 | B,3 B, C2 D2 | C2 C2 C2 |",
+        "tenor": "B,2 | B,3 B, C2 D2 | C2 C2 !invertedfermata!C2 |",
         "bass": "G,2 | G,3 G, G,2 G,2 | A,2 F,2 C,2 |"
       },
       "underlay": "The right- eous judg- ments of her King",
@@ -87,9 +87,9 @@
     },
     {
       "notes": {
-        "soprano": "E2 | G3 G G2 F2 | D4 G4 | E6 |]",
+        "soprano": "E2 | G3 G G2 F2 | D4 G4 | !fermata!E6 |]",
         "alto": "C2 | C3 E E2 D2 | C4 B,4 | C6 |]",
-        "tenor": "G,2 | E,3 G, _B,2 A,2 | G,4 G,4 | G,6 |]",
+        "tenor": "G,2 | E,3 G, _B,2 A,2 | G,4 G,4 | !invertedfermata!G,6 |]",
         "bass": "C,2 | C,3 C, ^C,2 D,2 | G,4 G,,4 | C,6 |]"
       },
       "underlay": "Let Zi- on and her daugh- ters sing.",

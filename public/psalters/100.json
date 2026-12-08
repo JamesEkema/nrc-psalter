@@ -34,10 +34,10 @@
     },
     {
       "notes": {
-        "soprano": "B4 | A6 F2 D2 G2 | (F4 E2) |",
-        "alto": "G4 | F6 C2 D2 D2 | C6 |",
-        "tenor": "C4 | C6 C2 B,2 B,2 | (A,4 G,2) |",
-        "bass": "C,4 | F,6 A,,2 B,,2 G,,2 | C,6 |"
+        "soprano": "B4 | A6 F2 D2 G2 | (F4 !fermata!E2) |",
+        "alto": "G4 | F6 C2 D2 D2 | !fermata!C6 |",
+        "tenor": "C4 | C6 C2 B,2 B,2 | (A,4 !invertedfermata!G,2) |",
+        "bass": "C,4 | F,6 A,,2 B,,2 G,,2 | !invertedfermata!C,6 |"
       },
       "underlay": "Take heed to do His will; _",
       "additionalUnderlay": [

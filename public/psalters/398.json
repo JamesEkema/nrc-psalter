@@ -23,9 +23,9 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "D | D2 G G2 A | B2 c d2 |",
+        "soprano": "D | D2 G G2 A | B2 c !fermata!d2 |",
         "alto": "D | D2 D D2 F | G2 G G2 |",
-        "tenor": "B, | B,2 B, B,2 D | D2 A, B,2 |",
+        "tenor": "B, | B,2 B, B,2 D | D2 A, !invertedfermata!B,2 |",
         "bass": "G, | G,2 G, G,2 D, | G,2 G, G,2 |"
       },
       "underlay": "1.~The Lord up- holds the fal- t’ring feet",
@@ -49,9 +49,9 @@
     },
     {
       "notes": {
-        "soprano": "D | D2 G G2 A | B2 c d2 |",
+        "soprano": "D | D2 G G2 A | B2 c !fermata!d2 |",
         "alto": "D | D2 D D2 F | G2 G G2 |",
-        "tenor": "C | B,2 B, B,2 D | D2 A, B,2 |",
+        "tenor": "C | B,2 B, B,2 D | D2 A, !invertedfermata!B,2 |",
         "bass": "D, | G,2 G, G,2 D, | G,2 G, G,2 |"
       },
       "underlay": "The bur- dened ones, bowed down with grief,",

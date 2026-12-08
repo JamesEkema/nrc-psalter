@@ -36,9 +36,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 | A4 Bd | c4 B2 | A4 |",
+        "soprano": "B2 | A4 Bd | c4 B2 | !fermata!A4 |",
         "alto": "G2 | F4 G2 | G4 G2 | F4 |",
-        "tenor": "D2 | D4 D2 | E4 D2 | D4 |",
+        "tenor": "D2 | D4 D2 | E4 D2 | !invertedfermata!D4 |",
         "bass": "G,2 | D,4 G,B,, | C,4 G,2 | D,4 |"
       },
       "underlay": "And learn Je- _ ho- vah’s fear;",

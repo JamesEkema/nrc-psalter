@@ -38,9 +38,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 G2 | F2 FG | A2 Gc | (c2 F2) |",
-        "alto": "D2 E2 | F2 F2 | F2 =E2 | E4 |",
-        "tenor": "B,2 B,2 | B,2 =B,2 | C2 B,2 | A,4 |",
+        "soprano": "B2 G2 | F2 FG | A2 Gc | (c2 !fermata!F2) |",
+        "alto": "D2 E2 | F2 F2 | F2 =E2 | !fermata!E4 |",
+        "tenor": "B,2 B,2 | B,2 =B,2 | C2 B,2 | !invertedfermata!A,4 |",
         "bass": "G,2 E,2 | D,2 D,2 | C,2 C,2 | F,4 |"
       },
       "underlay": "Lord, to me in- _ cline Thy _ ear; _",

@@ -1,4 +1,4 @@
-import { AudioTrackNoteItem, parseOnly, TuneObject, VoiceItem } from 'abcjs';
+import { AudioTrackNoteItem, parseOnly, synth, TuneObject, VoiceItem } from 'abcjs';
 import { Psalter, Voice, voices } from './psalter.service';
 
 export interface VerseMusic {
@@ -27,6 +27,33 @@ export function transpositionOptions(key: string): readonly { shift: number; lab
   });
 }
 
+function fermataTimeline(tune: TuneObject): (time: number) => number {
+  const holds = new Map<number, number>();
+  for (const voice of synth.sequence(tune, {})) {
+    let time = 0;
+    for (const event of voice) {
+      if (event.el_type !== 'note') continue;
+      const end = Math.round((time + event.duration) * 1_000_000) / 1_000_000;
+      const note = event.elem as unknown as { decoration?: readonly string[] };
+      if (note.decoration?.includes('fermata') || note.decoration?.includes('invertedfermata')) {
+        // A shared hold starts when the last voice arrives on the marked chord.
+        holds.set(end, Math.max(time, holds.get(end) ?? 0));
+      }
+      time += event.duration;
+    }
+  }
+  const intervals = [...holds].sort(([a], [b]) => a - b);
+  return time => {
+    let extra = 0;
+    let previousEnd = 0;
+    for (const [end, start] of intervals) {
+      extra += Math.max(0, Math.min(time, end) - Math.max(start, previousEnd));
+      previousEnd = end;
+    }
+    return time + extra;
+  };
+}
+
 export function readVerse(
   psalter: Psalter, semitones: number, enabled: ReadonlySet<Voice>,
 ): VerseMusic {
@@ -53,6 +80,10 @@ export function readVerse(
   // Rewriting the ABC can lose an accidental cancellation inside a measure.
   const display = semitones === 0 ? original : parseOnly(abc, { visualTranspose: semitones })[0];
   const audio = original.setUpAudio({ midiTranspose: semitones });
+  const stretch = /!(?:inverted)?fermata!/.test(abc) ? fermataTimeline(original) : undefined;
+  const notes = audio.tracks.flatMap((track, index) =>
+    enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
+  );
   const repeatMeasures: boolean[] = [];
   const phraseBreaks: number[] = [];
   for (const phrase of psalter.phrases) {
@@ -70,10 +101,11 @@ export function readVerse(
   return {
     abc,
     key: keyName(display),
-    notes: audio.tracks.flatMap((track, index) =>
-      enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
-    ),
-    duration: audio.totalDuration,
+    notes: stretch ? notes.map(note => {
+      const start = stretch(note.start);
+      return { ...note, start, duration: stretch(note.start + note.duration) - start };
+    }) : notes,
+    duration: stretch ? stretch(audio.totalDuration) : audio.totalDuration,
     printSystemBreaks: [...systemBreaks].filter(end => end > 0 && end < repeatMeasures.length).sort((a, b) => a - b),
     phraseBreaks,
     repeatMeasures,

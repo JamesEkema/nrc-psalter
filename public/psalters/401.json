@@ -38,9 +38,9 @@
     },
     {
       "notes": {
-        "soprano": "c2 | (B3 c) BA | (G2 A2) B2 | (A2 G2) F2 | E3 |",
+        "soprano": "c2 | (B3 c) BA | (G2 A2) B2 | (A2 G2) F2 | !fermata!E3 |",
         "alto": "A2 | (G3 A) GF | E4 E2 | (F2 E2) =D2 | E3 |",
-        "tenor": "E2 | E4 B,2 | (B,2 C2) B,2 | (C2 B,2) B,A, | G,3 |",
+        "tenor": "E2 | E4 B,2 | (B,2 C2) B,2 | (C2 B,2) B,A, | !invertedfermata!G,3 |",
         "bass": "A,,2 | E,4 E,2 | (E,2 C,2) G,,2 | (A,,2 B,,2) B,,2 | E,3 |"
       },
       "underlay": "And, O _ my _ soul, _ bless thou _ His Name;",

@@ -45,9 +45,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 | A3/2 B1/2 c2 A2 | B3/2 c1/2 d2 |",
+        "soprano": "G2 | A3/2 B1/2 c2 A2 | B3/2 c1/2 !fermata!d2 |",
         "alto": "E2 | F3/2 G1/2 A2 F2 | F3/2 F1/2 F2 |",
-        "tenor": "C2 | C3/2 C1/2 F2 C2 | D3/2 A,1/2 B,2 |",
+        "tenor": "C2 | C3/2 C1/2 F2 C2 | D3/2 A,1/2 !invertedfermata!B,2 |",
         "bass": "C,2 | F,3/2 F,1/2 F,2 F,_E, | D,3/2 C,1/2 B,,2 |"
       },
       "underlay": "Thou art my Lord and King Most High;",

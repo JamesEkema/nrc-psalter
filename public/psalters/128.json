@@ -23,9 +23,9 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "d2 | d2 d2 | AB c2 | dc B2 | A2 |",
+        "soprano": "d2 | d2 d2 | AB c2 | dc B2 | !fermata!A2 |",
         "alto": "F2 | F2 F2 | E2 A2 | D2 E2 | C2 |",
-        "tenor": "A,2 | A,2 A,2 | C2 A,2 | B,2 ^G,2 | A,2 |",
+        "tenor": "A,2 | A,2 A,2 | C2 A,2 | B,2 ^G,2 | !fermata!A,2 |",
         "bass": "D,2 | D,2 D,2 | A,2 F,2 | B,,2 E,2 | A,,2 |"
       },
       "underlay": "1.~God is our ref- _ uge and _ our strength,",
@@ -36,9 +36,9 @@
     },
     {
       "notes": {
-        "soprano": "d2 | c2 B2 | A2 B2 | (GF E2) | D2 |",
+        "soprano": "d2 | c2 B2 | A2 B2 | (GF E2) | !fermata!D2 |",
         "alto": "D2 | F2 D2 | D2 D2 | (B,2 C2) | D2 |",
-        "tenor": "F,2 | A,2 G,2 | F,2 F,2 | (G,2 A,2) | F,2 |",
+        "tenor": "F,2 | A,2 G,2 | F,2 F,2 | (G,2 A,2) | !fermata!F,2 |",
         "bass": "B,,2 | F,2 G,2 | D,2 B,,2 | (E,2 A,,2) | D,2 |"
       },
       "underlay": "A help- er ev- er near _ _ us;",
@@ -49,9 +49,9 @@
     },
     {
       "notes": {
-        "soprano": "d2 | d2 d2 | AB c2 | dc B2 | A2 |",
+        "soprano": "d2 | d2 d2 | AB c2 | dc B2 | !fermata!A2 |",
         "alto": "F2 | F2 F2 | E2 A2 | D2 E2 | C2 |",
-        "tenor": "A,2 | A,2 A,2 | C2 A,2 | B,2 ^G,2 | A,2 |",
+        "tenor": "A,2 | A,2 A,2 | C2 A,2 | B,2 ^G,2 | !fermata!A,2 |",
         "bass": "D,2 | D,2 D,2 | A,2 F,2 | B,,2 E,2 | A,,2 |"
       },
       "underlay": "We will not fear _ tho’ earth _ be moved,",
@@ -62,9 +62,9 @@
     },
     {
       "notes": {
-        "soprano": "d2 | c2 B2 | A2 B2 | (GF E2) | D2 |",
+        "soprano": "d2 | c2 B2 | A2 B2 | (GF E2) | !fermata!D2 |",
         "alto": "D2 | F2 D2 | D2 D2 | (B,2 C2) | D2 |",
-        "tenor": "F,2 | A,2 G,2 | F,2 F,2 | (G,2 A,2) | F,2 |",
+        "tenor": "F,2 | A,2 G,2 | F,2 F,2 | (G,2 A,2) | !fermata!F,2 |",
         "bass": "B,,2 | F,2 G,2 | D,2 B,,2 | (E,2 A,,2) | D,2 |"
       },
       "underlay": "For God is nigh to cheer _ _ us.",
@@ -75,9 +75,9 @@
     },
     {
       "notes": {
-        "soprano": "D2 | A2 B2 | A2 ^G2 | A2 |",
+        "soprano": "D2 | A2 B2 | A2 ^G2 | !fermata!A2 |",
         "alto": "D2 | D2 F2 | E2 E2 | E2 |",
-        "tenor": "F,2 | F,2 D2 | C2 B,2 | C2 |",
+        "tenor": "F,2 | F,2 D2 | C2 B,2 | !fermata!C2 |",
         "bass": "D,2 | D,2 B,,2 | C,D, E,2 | A,,2 |"
       },
       "underlay": "Al- though the moun- tains quake",
@@ -88,10 +88,10 @@
     },
     {
       "notes": {
-        "soprano": "D2 | A2 A2 | B2 c2 | d2 |",
+        "soprano": "D2 | A2 A2 | B2 c2 | !fermata!d2 |",
         "alto": "D2 | E2 F2 | G2 G2 | F2 |",
         "tenor": "F,2 | A,2 A,2 | G,2 A,2 | B,2 |",
-        "bass": "B,,2 | C,2 D,2 | G,2 E,2 | B,2 |"
+        "bass": "B,,2 | C,2 D,2 | G,2 E,2 | !fermata!B,2 |"
       },
       "underlay": "And earth’s foun- da- tions shake,",
       "additionalUnderlay": [
@@ -101,9 +101,9 @@
     },
     {
       "notes": {
-        "soprano": "c2 | d2 c2 | B2 B2 | A2 |",
+        "soprano": "c2 | d2 c2 | B2 B2 | !fermata!A2 |",
         "alto": "F2 | D2 E2 | F2 E2 | C2 |",
-        "tenor": "A,2 | B,2 A,2 | A,2 ^G,2 | A,2 |",
+        "tenor": "A,2 | B,2 A,2 | A,2 ^G,2 | !fermata!A,2 |",
         "bass": "F,2 | B,,2 C,2 | D,2 E,2 | A,,2 |"
       },
       "underlay": "Though an- gry bil- lows roar",
@@ -114,9 +114,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 | B2 A2 | B2 G2 | F2 |",
+        "soprano": "B2 | B2 A2 | B2 G2 | !fermata!F2 |",
         "alto": "G2 | G2 F2 | F2 E2 | C2 |",
-        "tenor": "D2 | E2 C2 | D2 B,2 | ^A,2 |",
+        "tenor": "D2 | E2 C2 | D2 B,2 | !fermata!^A,2 |",
         "bass": "G,2 | E,2 F,2 | B,,2 E,2 | F,2 |"
       },
       "underlay": "And break a- gainst the shore,",
@@ -127,9 +127,9 @@
     },
     {
       "notes": {
-        "soprano": "d2 | c2 B2 | A2 B2 | (GF E2) | D2 |]",
+        "soprano": "d2 | c2 B2 | A2 B2 | (GF E2) | !fermata!D2 |]",
         "alto": "D2 | F2 D2 | D2 D2 | (B,2 C2) | D2 |]",
-        "tenor": "F,2 | A,2 G,2 | F,2 F,2 | (G,2 A,2) | F,2 |]",
+        "tenor": "F,2 | A,2 G,2 | F,2 F,2 | (G,2 A,2) | !fermata!F,2 |]",
         "bass": "B,,2 | F,2 G,2 | D,2 B,,2 | (E,2 A,,2) | D,2 |]"
       },
       "underlay": "Our might- y God will hear _ _ us.",

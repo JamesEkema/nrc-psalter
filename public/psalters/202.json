@@ -64,9 +64,9 @@
     },
     {
       "notes": {
-        "soprano": "A3 A B c | B3 D3 | C3 C C C | C3- C3 |",
+        "soprano": "A3 A B c | B3 !fermata!D3 | C3 C C C | C3- C3 |",
         "alto": "F3 F F F | F3 B,3 | A,3 G, A, B, | A,3- A,3 |",
-        "tenor": "C3 C C A, | B,3 F,3 | F,3 E, F, G, | F,3- F,3 |",
+        "tenor": "C3 C C A, | B,3 !invertedfermata!F,3 | F,3 E, F, G, | F,3- F,3 |",
         "bass": "F,3 _E, E, E, | D,3 B,,3 | C,3 C, C, C, | F,,3- F,,3 |"
       },
       "underlay": "And aft- er- ward make me in glo- ry a- bide. _",
@@ -86,9 +86,9 @@
     },
     {
       "notes": {
-        "soprano": "c | c2 B A2 G | F2 G A2 |",
+        "soprano": "c | c2 B A2 G | F2 G !fermata!A2 |",
         "alto": "E | F2 F F2 E | D2 D ^C2 |",
-        "tenor": "B, | A,2 D C2 B, | A,2 G, E,2 |",
+        "tenor": "B, | A,2 D C2 B, | A,2 G, !invertedfermata!E,2 |",
         "bass": "C, | F,2 F, F,2 C, | D,2 B,, A,,2 |"
       },
       "underlay": "Each day will I give thanks to Thee"

@@ -114,9 +114,9 @@
     },
     {
       "notes": {
-        "soprano": "F | F2 F2 A3 G | G2 F2 z2 |]",
+        "soprano": "F | F2 F2 A3 G | G2 !fermata!F2 z2 |]",
         "alto": "D | C2 C2 F3 E | E2 F2 z2 |]",
-        "tenor": "B, | A,2 A,2 C3 B, | B,2 A,2 z2 |]",
+        "tenor": "B, | A,2 A,2 C3 B, | B,2 !invertedfermata!A,2 z2 |]",
         "bass": "B,, | C,2 C,2 C,3 C, | C,2 F,2 z2 |]"
       },
       "underlay": "Whose mer- cy fail- eth nev- er.",

@@ -40,9 +40,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 | F2 E2 | E2 D2 | E2 |",
+        "soprano": "G2 | F2 E2 | E2 D2 | !fermata!E2 |",
         "alto": "E2 | D2 C2 | C2 B,2 | B,2 |",
-        "tenor": "B,2 | B,2 G,2 | A,2 F,2 | G,2 |",
+        "tenor": "B,2 | B,2 G,2 | A,2 F,2 | !invertedfermata!G,2 |",
         "bass": "E,2 | B,,2 C,2 | A,,2 B,,2 | E,2 |"
       },
       "underlay": "Our hope for years to come,",
@@ -72,9 +72,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 | F2 E2 | E2 D2 | E2 |]",
+        "soprano": "G2 | F2 E2 | E2 D2 | !fermata!E2 |]",
         "alto": "E2 | D2 C2 | C2 B,2 | B,2 |]",
-        "tenor": "B,2 | B,2 G,2 | F,2 F,2 | G,2 |]",
+        "tenor": "B,2 | B,2 G,2 | F,2 F,2 | !invertedfermata!G,2 |]",
         "bass": "E,2 | B,,2 C,2 | A,,2 B,,2 | E,2 |]"
       },
       "underlay": "And our e- ter- nal home.",

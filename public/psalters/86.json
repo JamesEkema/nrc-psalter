@@ -84,9 +84,9 @@
     },
     {
       "notes": {
-        "soprano": "E2 | F2 d2 c2 B2 | A6 |]",
+        "soprano": "E2 | F2 d2 !fermata!c2 !fermata!B2 | A6 |]",
         "alto": "E2 | D2 F2 E2 D2 | C6 |]",
-        "tenor": "A,2 | A,2 A,2 A,2 G,2 | A,6 |]",
+        "tenor": "A,2 | A,2 A,2 !invertedfermata!A,2 !invertedfermata!G,2 | A,6 |]",
         "bass": "C,2 | D,2 B,,2 E,2 E,2 | A,,6 |]"
       },
       "underlay": "Stood fast at His com- mand.",

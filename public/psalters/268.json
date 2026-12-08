@@ -22,9 +22,9 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "G2 | G2 F2 E2 D2 | G2 A2 B2 |",
+        "soprano": "G2 | G2 F2 E2 D2 | G2 A2 !fermata!B2 |",
         "alto": "D2 | D2 D2 B,2 B,2 | B,2 D2 D2 |",
-        "tenor": "B,2 | B,2 A,2 G,2 F,2 | E,2 F,2 G,2 |",
+        "tenor": "B,2 | B,2 A,2 G,2 F,2 | E,2 F,2 !invertedfermata!G,2 |",
         "bass": "G,2 | G,2 D,2 E,2 B,,2 | E,2 D,2 G,,2 |"
       },
       "underlay": "1.~All peo- ple that on earth do dwell,",
@@ -36,9 +36,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 | B2 B2 A2 G2 | c2 B2 A2 |",
+        "soprano": "B2 | B2 B2 A2 G2 | c2 B2 !fermata!A2 |",
         "alto": "D2 | D2 G2 F2 G2 | G2 G2 F2 |",
-        "tenor": "G,2 | B,2 D2 D2 B,2 | E2 D2 D2 |",
+        "tenor": "G,2 | B,2 D2 D2 B,2 | E2 D2 !invertedfermata!D2 |",
         "bass": "G,2 | G,2 G,2 D,2 E,2 | C,2 G,,2 D,2 |"
       },
       "underlay": "Sing to the Lord with cheer- ful voice;",
@@ -50,10 +50,10 @@
     },
     {
       "notes": {
-        "soprano": "G2 | A2 B2 A2 G2 | E2 F2 G2 |",
+        "soprano": "G2 | A2 B2 A2 G2 | E2 F2 !fermata!G2 |",
         "alto": "E2 | F2 G2 F2 D2 | E2 D2 D2 |",
         "tenor": "B,2 | D2 D2 D2 G,2 | CB, A,2 B,2 |",
-        "bass": "E,2 | D,2 G,2 D,2 B,,2 | C,2 D,2 G,,2 |"
+        "bass": "E,2 | D,2 G,2 D,2 B,,2 | C,2 D,2 !invertedfermata!G,,2 |"
       },
       "underlay": "Him serve with mirth, His praise forth tell,",
       "additionalUnderlay": [
@@ -64,10 +64,10 @@
     },
     {
       "notes": {
-        "soprano": "d2 | B2 G2 A2 c2 | B2 A2 G2 |]",
+        "soprano": "d2 | B2 G2 A2 c2 | B2 A2 !fermata!G2 |]",
         "alto": "D2 | D2 G2 F2 EF | G2 F2 G2 |]",
         "tenor": "B,2 | G,2 B,2 D2 E2 | D2 DC B,2 |]",
-        "bass": "G,2 | G,2 E,2 D,2 A,,2 | B,,C, D,2 G,,2 |]"
+        "bass": "G,2 | G,2 E,2 D,2 A,,2 | B,,C, D,2 !invertedfermata!G,,2 |]"
       },
       "underlay": "Come ye be- fore Him and re- joice.",
       "additionalUnderlay": [
