@@ -140,12 +140,12 @@ export class PsalterPageComponent {
     effect(() => {
       const notes = this.music().notes;
       const position = this.audio.position();
-      const playing = this.audio.playing();
+      const playbackActive = this.audio.playing() || this.audio.paused();
       this.scoreZoom();
       this.score();
 
       const active = new Set<SVGElement>();
-      if (playing) {
+      if (playbackActive) {
         for (const note of notes) {
           if (position < note.start || position >= note.start + note.duration) continue;
           const element = this.drawnNotes.get(note.startChar);
