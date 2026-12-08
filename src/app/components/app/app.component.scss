@@ -37,7 +37,7 @@
 }
 .install-button:hover, .settings-button:hover { background: var(--surface-hover); }
 .settings-button { width: 44px; min-height: 44px; justify-content: center; padding: 0; }
-.install-button svg, .settings-button svg, .search svg, .selection-arrow, .library-note svg {
+.install-button svg, .settings-button svg, .search svg, .selection-arrow {
   width: 20px;
   height: 20px;
   fill: none;
@@ -73,7 +73,7 @@
   background: linear-gradient(100deg, #34162ff5 4%, #582440db 45%, #4d244136 87%), var(--hero-image) center 55% / cover #4d2341;
   color: #fbf8ec;
 }
-.hero .eyebrow { color: #f2d99d; }
+.hero .eyebrow { color: #f2d99d; text-transform: uppercase; }
 .hero h1 { font: 540 clamp(2.35rem, 5.2vw, 3.65rem)/1.12 var(--heading); margin: 3px 0 8px; }
 .hero-content > p:last-child { color: #f4e6ee; font-size: 1.05rem; }
 
@@ -85,6 +85,22 @@
   margin-top: 22px;
 }
 .library { background: var(--paper); border-radius: 12px; border: 1px solid var(--line); padding: 20px; }
+.selection-library {
+  position: sticky;
+  top: 16px;
+  display: flex;
+  flex-direction: column;
+  max-block-size: max(15rem, calc(100dvh - 20rem));
+}
+.selection-library .search { flex-shrink: 0; }
+.selection-library .selection-list {
+  min-block-size: 0;
+  margin-bottom: 0;
+  padding: 4px;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+}
 .library-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
 .library h2 { font: 650 1.3rem/1.25 var(--heading); }
 .library-favorites {
@@ -140,8 +156,6 @@
 .selection-snippet mark { color: #392800; background: #f5e6b6; border-radius: 2px; }
 .selection-arrow { width: 13px; height: 13px; }
 .no-results { padding: 12px 0; font-size: .9rem; color: var(--muted); }
-.library-note { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); border-top: 1px solid var(--line); padding-top: 15px; font-size: .84rem; line-height: 1.45; }
-.library-note svg { width: 17px; height: 17px; margin-top: 1px; color: var(--muted); }
 
 .update-banner {
   display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px;

@@ -68,16 +68,16 @@
   @if (!compact()) {
     <section class="hero" style="--hero-image: url('valley.webp')" aria-labelledby="page-title">
       <div class="hero-content">
-        <p class="eyebrow">1912 COLLECTION · DEMO</p>
+        <p class="eyebrow">For the Netherlands Reformed Congregations</p>
         <h1 id="page-title">The Psalter</h1>
-        <p>Read, sing, and practice the psalms.</p>
+        <p>Psalter scores, lyrics, and accompaniment.</p>
       </div>
     </section>
   }
 
   <main class="workspace">
     @if (!compact() && index.hasValue()) {
-      <aside class="library" aria-labelledby="library-heading">
+      <aside class="library selection-library" aria-labelledby="library-heading">
         <div class="library-heading">
           <h2 id="library-heading">Selections</h2>
           <button class="library-favorites" type="button" [attr.aria-pressed]="favoritesOnly()"
@@ -91,10 +91,6 @@
           $implicit: results(),
           emptyMessage: favoritesOnly() && !favoriteResults().length ? noFavorites : null
         }"></ng-container>
-        <div class="library-note">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12M9 7h6m-6 4h6"/></svg>
-          <span>From the original <em>Psalter with Responsive Readings</em>.</span>
-        </div>
       </aside>
     }
 
