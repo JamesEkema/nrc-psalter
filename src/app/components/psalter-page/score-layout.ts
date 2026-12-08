@@ -1,4 +1,4 @@
-import { AbcVisualParams, KeySignature, TuneObject, tuneMetrics } from 'abcjs';
+import { AbcVisualParams, KeySignature, TuneObject, VoiceItem, tuneMetrics } from 'abcjs';
 import type { VerseMusic } from '../../services/notation';
 
 export interface ScoreMeasurements {
@@ -102,4 +102,53 @@ export function markScoreBarlines(score: HTMLElement, music: VerseMusic, breaks:
       }
     }
   });
+}
+
+export function hideDuplicateTuplets(score: HTMLElement, tune: TuneObject): void {
+  const systems = score.querySelectorAll('.abcjs-staff-wrapper');
+  const musicLines = tune.lines.filter(line => line.staff);
+  musicLines.forEach((line, index) => {
+    const system = systems[index];
+    if (!system?.querySelector('[data-name="triplet"]')) return;
+
+    let voiceIndex = 0;
+    for (const staff of line.staff ?? []) {
+      const visibleSpans = new Set<string>();
+      for (const voice of staff.voices ?? []) {
+        const markings = system.querySelectorAll(`[data-name="triplet"].abcjs-v${voiceIndex++}`);
+        if (!markings.length) continue;
+        const spans = tupletSpans(voice);
+        if (spans.length !== markings.length) continue;
+
+        // Voices that share a rhythmic span need one marking per staff.
+        spans.forEach((span, position) => {
+          if (visibleSpans.has(span)) markings[position].remove();
+          else visibleSpans.add(span);
+        });
+      }
+    }
+  });
+}
+
+function tupletSpans(voice: readonly VoiceItem[]): string[] {
+  const spans: string[] = [];
+  let time = 0;
+  let start = 0;
+  let multiplier = 1;
+  let number: number | undefined;
+  for (const item of voice) {
+    if (item.el_type !== 'note') continue;
+    if (item.startTriplet !== undefined) {
+      number = item.startTriplet;
+      start = time;
+      multiplier = item.tripletMultiplier ?? 1;
+    }
+    time += item.duration * multiplier;
+    if (item.endTriplet && number !== undefined) {
+      spans.push(`${number}:${Math.round(start * 1e6)}:${Math.round(time * 1e6)}`);
+      multiplier = 1;
+      number = undefined;
+    }
+  }
+  return spans;
 }

@@ -5,7 +5,7 @@ import { filterScoreVoices, readVerse, transpositionOptions } from '../../servic
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { clampScoreZoom, StorageService } from '../../services/storage.service';
-import { markScoreBarlines, measureScore, prepareInlineKeySignatures, wrapScore } from './score-layout';
+import { hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures, wrapScore } from './score-layout';
 import { alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
 
@@ -108,6 +108,7 @@ export class PsalterPageComponent {
         // abcjs expects one array of zero-based bar indices per music section.
         lineBreaks: [breaks.map(end => end - 1)] as unknown as number[],
       });
+      hideDuplicateTuplets(score, engraved);
       alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
       markScoreBarlines(score, music, breaks);
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
