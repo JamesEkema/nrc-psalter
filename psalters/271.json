@@ -1,0 +1,129 @@
+{
+  "identifier": "271",
+  "title": "Godly Resolves",
+  "psalm": 101,
+  "tune": "Sojourner",
+  "composer": "R. DeWitt Mallary",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 93,
+  "printPage": 235,
+  "scanLeaf": 240,
+  "stanzasInScore": 3,
+  "verses": [
+    "Of mercy and of justice\nMy thankful song shall be;\nO Lord, in joyful praises\nMy song shall rise to Thee.\nWithin my house I purpose\nTo walk in wisdom’s ways;\nO Lord, I need Thy presence;\nHow long wilt Thou delay?",
+    "On what is base and evil\nI will not set my heart;\nTransgressors’ ways abhorring,\nWith them I take no part.\nNo froward man or evil\nShall my companion be;\nI will not suffer slander\nOr pride or treachery.",
+    "The faithful and the upright\nShall minister to me;\nThe lying and deceitful\nMy favor shall not see.\nI will in daily judgment\nAll wickedness reward,\nAnd cleanse from evildoers\nThe city of the Lord."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 | D2 E2 F2 E2 | D4 C2 |",
+        "alto": "C2 | C2 C2 C2 C2 | B,4 C2 |",
+        "tenor": "E,2 | F,2 G,2 A,2 G,2 | F,4 E,2 |",
+        "bass": "C,2 | C,2 C,2 C,2 C,2 | G,,4 A,,2 |"
+      },
+      "underlay": "1.~Of mer- cy and of jus- tice",
+      "additionalUnderlay": [
+        "2.~On what is base and e- vil",
+        "3.~The faith- ful and the up- right"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | E2 F2 G2 A2 | G6 |",
+        "alto": "B,2 | C2 C2 C2 F2 | E6 |",
+        "tenor": "G,2 | G,2 G,2 G,2 C2 | C6 |",
+        "bass": "G,,2 | C,2 D,2 E,2 F,2 | C,6 |"
+      },
+      "underlay": "My thank- ful song shall be;",
+      "additionalUnderlay": [
+        "I will not set my heart;",
+        "Shall min- is- ter to me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c2 c2 B2 A2 | G4 E2 |",
+        "alto": "E2 | E2 E2 F2 F2 | E4 C2 |",
+        "tenor": "C2 | G,2 G,2 A,2 B,2 | C4 G,2 |",
+        "bass": "C,2 | C,2 C,2 C,2 C,2 | C,4 C,2 |"
+      },
+      "underlay": "O Lord, in joy- ful prais- es",
+      "additionalUnderlay": [
+        "Trans- gress- ors’ ways ab- hor- ring,",
+        "The ly- ing and de- ceit- ful"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | D2 G2 G2 ^F2 | G6 |",
+        "alto": "_B,2 | B,2 D2 C2 C2 | B,6 |",
+        "tenor": "G,2 | G,2 B,2 A,2 A,2 | G,6 |",
+        "bass": "^C,2 | D,2 D,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "My song shall rise to Thee.",
+      "additionalUnderlay": [
+        "With them I take no part.",
+        "My fa- vor shall not see."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | d2 B2 A2 G2 | e4 c2 |",
+        "alto": "G2 | F2 F2 F2 F2 | E4 E2 |",
+        "tenor": "G,2 | B,2 D2 C2 B,2 | C4 G,2 |",
+        "bass": "G,2 | G,2 G,2 G,2 G,2 | C,4 C,2 |"
+      },
+      "underlay": "With- in my house I pur- pose",
+      "additionalUnderlay": [
+        "No fro- ward man or e- vil",
+        "I will in dai- ly judg- ment"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C2 | D2 E2 F2 G2 | A6 |",
+        "alto": "[_B,E,]2 | [_B,F,]2 [CB,]2 [CB,]2 [CB,]2 | [FCA,]6 |",
+        "tenor": "C,2 | D,2 E,2 F,2 G,2 | A,6 |",
+        "bass": "C,,2- | C,,2- C,,2 D,,2 E,,2 | [C,F,,]6 |"
+      },
+      "underlay": "To walk in wis- dom’s way;",
+      "additionalUnderlay": [
+        "Shall my com- pan- ion be;",
+        "All wick- ed- ness re- ward,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 c2 B2 A2 | G4 G2 |",
+        "alto": "^G2 | E2 E2 ^D2 D2 | E4 D2 |",
+        "tenor": "D2 | C2 A,2 ^F,2 B,2 | B,4 A,2 |",
+        "bass": "[E,E,,]2 | [A,A,,]2 A,,2 B,,2 B,,2 | E,4 F,2 |"
+      },
+      "underlay": "O Lord, I need Thy pres- ence;",
+      "additionalUnderlay": [
+        "I will not suf- fer slan- der",
+        "And cleanse from e- vil- do- ers"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E2 C2 E2 D2 | C6 |]",
+        "alto": "D2 | C2 C2 B,2 B,2 | G,6 |]",
+        "tenor": "A,2 | G,2 G,2 F,2 F,2 | E,6 |]",
+        "bass": "F,2 | G,2 E,2 G,,2 G,,2 | C,6 |]"
+      },
+      "underlay": "How long wilt Thou de- lay?",
+      "additionalUnderlay": [
+        "Or pride or treach- er- y.",
+        "The cit- y of the Lord."
+      ]
+    }
+  ]
+}

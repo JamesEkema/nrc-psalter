@@ -1,0 +1,88 @@
+{
+  "identifier": "264",
+  "title": "Missionary Triumphs",
+  "psalm": 98,
+  "tune": "Gilead",
+  "composer": "Arranged from Mehul",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 151,
+  "printPage": 230,
+  "scanLeaf": 235,
+  "stanzasInScore": 5,
+  "verses": [
+    "Come, let us sing before the Lord\nNew songs of praise with sweet accord,\nFor wonders great by Him are done,\nHis mighty arm has victory won.",
+    "The great salvation of our God\nIs seen through all the earth abroad;\nBefore the nations’ wondering sight\nHe has revealed His truth and right.",
+    "He called to mind the truth and grace\nBestowed upon His chosen race,\nAnd unto earth’s remotest bound\nGlad tidings of salvation sound.",
+    "All lands, to God lift up your voice,\nSing praise to Him, with shouts rejoice;\nWith voice of joy and loud acclaim\nLet all unite and praise His Name.",
+    "Praise ye the Lord with harp and song,\nWith voice of psalms His praise prolong;\nIn swelling chorus gladly sing\nAnd shout before the Lord the King.",
+    "Let earth be glad, let oceans roar,\nAnd praises sound from shore to shore;\nLet floods and hills with glad accord\nShow forth their joy before the Lord.",
+    "For, lo, He comes; at His command\nAll nations shall in judgment stand;\nIn justice robed, and throned in light,\nThe Lord shall judge, dispensing right."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 G2 A2 | B6 B2 | B4 B4 | B8 |",
+        "alto": "F4 G2 A2 | B6 D2 | D4 F4 | D8 |",
+        "tenor": "F,4 G,2 A,2 | B,6 B,2 | B,4 D4 | B,8 |",
+        "bass": "F,4 G,2 A,2 | B,6 B,,2 | B,,4 B,,4 | B,,8 |"
+      },
+      "underlay": "1.~Come, let us sing be- fore the Lord",
+      "additionalUnderlay": [
+        "2.~The great sal- va- tion of our God",
+        "3.~He called to mind the truth and grace",
+        "4.~All lands, to God lift up your voice,",
+        "5.~Praise ye the Lord with harp and song,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 c2 c2 | d6 d2 | B4 e4 | c8 |",
+        "alto": "D4 F2 F2 | F6 F2 | G4 G4 | F8 |",
+        "tenor": "B,4 A,2 A,2 | B,6 B,2 | B,4 C4 | A,8 |",
+        "bass": "G,4 F,2 F,2 | B,6 B,,2 | E,4 C,4 | F,8 |"
+      },
+      "underlay": "New songs of praise with sweet ac- cord,",
+      "additionalUnderlay": [
+        "Is seen through all the earth a- broad;",
+        "Be- stowed up- on His cho- sen race,",
+        "Sing praise to Him, with shouts re- joice;",
+        "With voice of psalms His praise pro- long;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 A2 | B6 B2 | B4 e4 | d8 |",
+        "alto": "F4 G2 A2 | B6 D2 | D4 G4 | F8 |",
+        "tenor": "F,4 G,2 A,2 | B,6 B,2 | B,4 B,4 | B,8 |",
+        "bass": "F,4 G,2 A,2 | B,6 B,,2 | B,,4 B,,4 | B,,8 |"
+      },
+      "underlay": "For won- ders great by Him are done,",
+      "additionalUnderlay": [
+        "Be- fore the na- tions’ won- d’ring sight",
+        "And un- to earth’s re- mot- est bound",
+        "With voice of joy and loud ac- claim",
+        "In swell- ing cho- rus glad- ly sing"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 c2 c2 | d6 d2 | B4 c4 | B8 |]",
+        "alto": "G4 G2 G2 | ^F6 F2 | G4 E4 | D8 |]",
+        "tenor": "G,4 G,2 G,2 | A,6 A,2 | B,4 A,4 | B,8 |]",
+        "bass": "E,4 E,2 E,2 | D,6 D,2 | G,4 F,4 | B,,8 |]"
+      },
+      "underlay": "His might- y arm has vic- t’ry won.",
+      "additionalUnderlay": [
+        "He has re- vealed His truth and right.",
+        "Glad ti- dings of sal- va- tion sound.",
+        "Let all u- nite and praise His Name.",
+        "And shout be- fore the Lord the King."
+      ]
+    }
+  ]
+}

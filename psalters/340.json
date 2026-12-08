@@ -1,0 +1,81 @@
+{
+  "identifier": "340",
+  "title": "Divine Help Invoked",
+  "psalm": 119,
+  "tune": "Eucharist",
+  "composer": "Isaac B. Woodbury",
+  "meter": "2/2",
+  "key": "D",
+  "bpm": 120,
+  "printPage": 292,
+  "scanLeaf": 297,
+  "stanzasInScore": 4,
+  "verses": [
+    "Regard my grief and rescue me,\nFor I do not forget Thy laws;\nAs Thou hast promised, save me, Lord;\nRedeem my soul, and plead my cause.",
+    "Far is salvation from the men\nWho do not seek Thy statutes, Lord;\nGreat are Thy mercies, quicken me\nAccording to Thy holy word.",
+    "I bear the spite of many foes,\nYet from Thy law I do not swerve;\nI saw the faithless and was grieved,\nFor they Thy word do not observe.",
+    "Behold how I Thy precepts love!\nIn kindness, Lord, revive Thou me;\nThe sum of all Thy word is truth,\nThy word abides eternally."
+  ],
+  "printSystemBreaks": [
+    6,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | A6 A2 | (B2 A2) (^G2 A2) | F6 |",
+        "alto": "D4 D2 D2 | F6 F2 | (G2 F2) (^E2 F2) | D6 |",
+        "tenor": "A,4 A,2 A,2 | D6 D2 | D4 D4 | A,6 |",
+        "bass": "D,4 D,2 D,2 | D,6 D,2 | D,4 D,4 | D,6 |"
+      },
+      "underlay": "1.~Re- gard my grief and res- _ cue _ me,",
+      "additionalUnderlay": [
+        "2.~Far is sal- va- tion from _ the _ men",
+        "3.~I bear the spite of man- _ y _ foes,",
+        "4.~Be- hold how I Thy pre- _ cepts _ love!"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | (E3 F) G2 E2 | (F3 G) A2 F2 | (E2 A2) (c2 B2) | A6 z2 |",
+        "alto": "D2 | (C3 D) E2 C2 | (D3 E) F2 D2 | (C2 E2) (E2 D2) | C6 z2 |",
+        "tenor": "A,2 | A,6 A,2 | A,6 A,2 | (A,2 C2) (A,2 ^G,2) | A,6 z2 |",
+        "bass": "D,2 | A,,6 A,,2 | D,6 D,2 | E,4 E,4 | A,,6 z2 |"
+      },
+      "underlay": "For I _ _ do not _ _ for- get _ Thy _ laws;",
+      "additionalUnderlay": [
+        "Who do _ _ not seek _ _ Thy stat- _ utes, _ Lord;",
+        "Yet from _ _ Thy law _ _ I do _ not _ swerve;",
+        "In kind- _ _ ness, Lord, _ _ re- vive _ Thou _ me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | A6 A2 | (B2 A2) (^G2 A2) | F6 |",
+        "alto": "D4 D2 D2 | F6 F2 | (G2 F2) (^E2 F2) | D6 |",
+        "tenor": "A,4 A,2 A,2 | D6 D2 | D4 D4 | A,6 |",
+        "bass": "D,4 D,2 D,2 | D,6 D,2 | D,4 D,4 | D,6 |"
+      },
+      "underlay": "As Thou hast prom- ised, save _ me, _ Lord;",
+      "additionalUnderlay": [
+        "Great are Thy mer- cies, quick- _ en _ me",
+        "I saw the faith- less and _ was _ grieved,",
+        "The sum of all Thy word _ is _ truth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | (d2 c2) B2 A2 | (B2 c2) d2 B2 | (A2 F2) (G2 A2) | F8 |]",
+        "alto": "F2 | (F2 A2) G2 F2 | (G2 A2) B2 G2 | (F2 D2) (E2 F2) | D8 |]",
+        "tenor": "D2 | D6 D2 | D6 D2 | (D2 A,2) A,4 | A,8 |]",
+        "bass": "D,2 | D,6 D,2 | G,6 G,2 | A,4 A,,4 | D,8 |]"
+      },
+      "underlay": "Re- deem _ _ my soul, _ _ and plead _ my _ cause.",
+      "additionalUnderlay": [
+        "Ac- cord- _ _ ing to _ _ Thy ho- _ ly _ word.",
+        "For they _ _ Thy word _ _ do not _ ob- _ serve.",
+        "Thy word _ _ a- bides _ _ e- ter- _ nal- _ ly."
+      ]
+    }
+  ]
+}

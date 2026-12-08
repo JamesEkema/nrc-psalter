@@ -1,0 +1,82 @@
+{
+  "identifier": "276",
+  "title": "The Church and Her Head",
+  "psalm": 102,
+  "tune": "Mercy",
+  "composer": "Arranged from Gottschalk",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 106,
+  "printPage": 239,
+  "scanLeaf": 244,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou, O Lord, art God alone;\nEverlasting is Thy throne;\nThrough the ages men shall sing\nPraise to heaven’s eternal King.",
+    "Thou, enthroned above the skies,\nWilt for Zion’s help arise;\nLet Thy grace to her appear,\nFor the promised time is near.",
+    "If with love compassionate\nWe, Thy servants, mourn her state,\nWilt not Thou, O gracious Lord,\nHelp in Zion’s need afford?",
+    "Lord, Thy glory shall appear,\nKings and nations then shall fear;\nAnd Thy Name shall be adored\nWhen Thy Zion is restored."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 G2 | (F2 B2) d2 | d4 c2 | B6 |",
+        "alto": "D4 ^C2 | (D2 F2) F2 | F4 E2 | D6 |",
+        "tenor": "(B,2 A,2) =E,2 | (F,2 D2) B,2 | B,4 A,2 | B,6 |",
+        "bass": "B,,4 B,,2 | B,,4 B,,2 | F,4 F,2 | B,,6 |"
+      },
+      "underlay": "1.~Thou, O Lord, _ art God a- lone;",
+      "additionalUnderlay": [
+        "2.~Thou, en- throned _ a- bove the skies,",
+        "3.~If with love _ com- pas- sion- ate",
+        "4.~Lord, Thy glo- _ ry shall ap- pear,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 | (B2 A2) B2 | c4 d3/2c1/2 | c6 |",
+        "alto": "D4 =E2 | (F2 E2) D2 | =E4 E2 | F6 |",
+        "tenor": "B,4 C2 | (D2 C2) B,2 | B,4 B,2 | A,6 |",
+        "bass": "G,4 G,2 | F,4 G,2 | G,4 C,2 | F,6 |"
+      },
+      "underlay": "Ev- er- last- _ ing is Thy _ throne;",
+      "additionalUnderlay": [
+        "Wilt for Zi- _ on’s help a- _ rise;",
+        "We, Thy serv- _ ants, mourn her _ state,",
+        "Kings and na- _ tions then shall _ fear;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 | (F2 B2) d2 | d4 e3/2d1/2 | d6 |",
+        "alto": "D4 ^C2 | (D2 F2) F2 | ^F4 F2 | G6 |",
+        "tenor": "(B,2 F,2) =E,2 | (F,2 D2) B,2 | A,4 C2 | B,6 |",
+        "bass": "B,,4 B,,2 | B,,4 B,,2 | D,4 D,2 | G,6 |"
+      },
+      "underlay": "Through the a- _ ges men shall _ sing",
+      "additionalUnderlay": [
+        "Let Thy grace _ to her ap- _ pear,",
+        "Wilt not Thou, _ O gra- cious _ Lord,",
+        "And Thy Name _ shall be a- _ dored"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(B2 A2) G2 | (F2 e2) d2 | d4 c2 | B6 |]",
+        "alto": "^C4 C2 | (D2 F2) F2 | F4 E2 | D6 |]",
+        "tenor": "(G,2 A,2) B,2 | (B,2 C2) B,2 | B,4 A,2 | B,6 |]",
+        "bass": "=E,4 E,2 | (F,2 A,2) B,2 | F,4 F,2 | B,,6 |]"
+      },
+      "underlay": "Praise _ to heaven’s _ e- ter- nal King.",
+      "additionalUnderlay": [
+        "For _ the prom- _ ised time is near.",
+        "Help _ in Zi- _ on’s need af- ford?",
+        "When _ Thy Zi- _ on is re- stored."
+      ]
+    }
+  ]
+}

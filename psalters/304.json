@@ -1,0 +1,87 @@
+{
+  "identifier": "304",
+  "title": "The Marvelous Works of God",
+  "psalm": 111,
+  "tune": "Germany",
+  "composer": "Gardiner’s Sacred Melodies",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 101,
+  "printPage": 266,
+  "scanLeaf": 271,
+  "stanzasInScore": 5,
+  "verses": [
+    "O give the Lord whole-hearted praise,\nTo Him thanksgiving I will bring;\nWith all His people I will raise\nMy voice and of His glory sing.",
+    "His saints delight to search and trace\nHis mighty works and wondrous ways;\nMajestic glory, boundless grace\nAnd righteousness His work diplays.",
+    "The wondrous works that God has wrought\nHis people ever keep in mind,\nHis works with grace and mercy fraught,\nRevealing that the Lord is kind.",
+    "God’s promise shall forever stand,\nHe cares for those who trust His word;\nUpon His saints His mighty hand\nThe wealth of nations has conferred.",
+    "His works are true and just indeed,\nHis precepts are forever sure;\nIn truth and righteousness decreed\nThey shall for evermore endure.",
+    "From Him His saints’ redemption came;\nHis covenant sure no change can know;\nLet all revere His holy Name\nIn heaven above and earth below.",
+    "In reverence and in godly fear\nMan finds the gate to wisdom’s ways;\nThe wise His holy Name revere;\nThrough endless ages sound His praise."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 B2 A2 | B4 c2 | (F2 G2) A2 | B6 |",
+        "alto": "D2 F2 E2 | F4 E2 | (C2 D2) E2 | D6 |",
+        "tenor": "B,2 D2 C2 | B,4 G,2 | (A,2 B,2) C2 | B,6 |",
+        "bass": "B,,2 B,,2 C,2 | D,4 E,2 | F,4 ^F,2 | G,6 |"
+      },
+      "underlay": "1.~O give the Lord whole- heart- _ ed praise,",
+      "additionalUnderlay": [
+        "2.~His saints de- light to search _ and trace",
+        "3.~The won- drous works that God _ has wrought",
+        "4.~God’s prom- ise shall for- ev- _ er stand,",
+        "5.~His works are true and just _ in- deed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 A2 G2 | c4 A2 | (AG F2) =E2 | F4 |",
+        "alto": "=E2 F2 E2 | F4 F2 | (D2 C2) C2 | C4 |",
+        "tenor": "G,2 C2 C2 | C4 F,2 | (B,2 A,2) G,2 | A,4 |",
+        "bass": "C,2 C,2 B,,2 | A,,4 D,2 | (B,,2 C,2) C,2 | F,4 |"
+      },
+      "underlay": "To Him thanks- giv- ing I _ _ will bring;",
+      "additionalUnderlay": [
+        "His might- y works and won- _ _ drous ways;",
+        "His peo- ple ev- er keep _ _ in mind,",
+        "He cares for those who trust _ _ His word;",
+        "His pre- cepts are for- ev- _ _ er sure;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F4 B2 | (B2 A2) G2 | F4 d2 | (d2 c2) |",
+        "alto": "D2 | D4 D2 | E4 E2 | F4 F2 | G4 |",
+        "tenor": "B,2 | B,4 F,2 | F,4 A,2 | B,4 B,2 | (B,2 E2) |",
+        "bass": "B,,2 | B,,4 B,,2 | C,4 C,2 | D,4 D,2 | E,4 |"
+      },
+      "underlay": "With all His peo- _ ple I will raise _",
+      "additionalUnderlay": [
+        "Ma- jes- tic glo- _ ry, bound- less grace _",
+        "His works with grace _ and mer- cy fraught, _",
+        "Up- on His saints _ His might- y hand _",
+        "In truth and right- _ eous- ness de- creed _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A4 e2 | (e2 d2) c2 | (B2 c2) A2 | B6 |]",
+        "alto": "G2 | F4 A2 | B4 G2 | F4 F2 | F6 |]",
+        "tenor": "_D2 | C4 C2 | B,4 E2 | (D2 E2) C2 | D6 |]",
+        "bass": "=E,2 | F,4 ^F,2 | G,4 E,2 | F,4 F,2 | B,,6 |]"
+      },
+      "underlay": "My voice and of _ His glo- _ ry sing.",
+      "additionalUnderlay": [
+        "And right- eous- ness _ His work _ dis- plays.",
+        "Re- veal- ing that _ the Lord _ is kind.",
+        "The wealth of na- _ tions has _ con- ferred.",
+        "They shall for ev- _ er- more _ en- dure."
+      ]
+    }
+  ]
+}

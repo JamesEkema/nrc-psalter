@@ -1,0 +1,81 @@
+{
+  "identifier": "282",
+  "title": "The Blessed and Only Potentate",
+  "psalm": 103,
+  "tune": "Rathbun",
+  "composer": "Ithamar Conkey",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 111,
+  "printPage": 244,
+  "scanLeaf": 249,
+  "stanzasInScore": 4,
+  "verses": [
+    "In the heavens the Lord Almighty\nFixed His everlasting throne;\nOver all is His dominion,\nHe is God, and He alone.",
+    "Bless the Lord, ye mighty angels,\nYe that hearken to His voice,\nAll His gracious word fulfilling;\nEver bless Him and rejoice.",
+    "Bless the Lord, all ye His servants,\nMinisters of God Most High;\nYe His hosts, that do His pleasure,\nGod your Maker glorify.",
+    "Bless the Lord, all things created;\nBe His holy Name adored\nAll throughout His wide dominion;\nO my soul, bless thou the Lord."
+  ],
+  "printSystemBreaks": [
+    5,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 c2 | e4 c2 | (B2 A2) G2 | c4 G2 |",
+        "alto": "E4 E2 | G4 G2 | F4 F2 | E4 E2 |",
+        "tenor": "G,4 G,2 | C4 C2 | (D2 C2) B,2 | G,4 C2 |",
+        "bass": "C,4 C,2 | C,4 E,2 | G,4 G,2 | C,4 C,2 |"
+      },
+      "underlay": "1.~In the heavens the Lord _ Al- might- y",
+      "additionalUnderlay": [
+        "2.~Bless the Lord, ye might- _ y an- gels,",
+        "3.~Bless the Lord, all ye _ His serv- ants,",
+        "4.~Bless the Lord, all things _ cre- a- ted;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 A2 | E4 D2 | E4 ^F2 | G6 |",
+        "alto": "C4 C2 | C4 B,2 | (C2 E2) D2 | D6 |",
+        "tenor": "C4 A,2 | G,4 G,2 | (G,2 C2) C2 | B,6 |",
+        "bass": "E,4 F,2 | G,4 G,,2 | (C,2 A,,2) D,2 | G,,6 |"
+      },
+      "underlay": "Fixed His ev- er- last- ing throne;",
+      "additionalUnderlay": [
+        "Ye that heark- en to His voice,",
+        "Min- is- ters of God Most High;",
+        "Be His ho- ly Name a- dored"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 c2 | e4 c2 | (d2 cB) AG | c4 G2 |",
+        "alto": "E4 E2 | G4 G2 | F4 F2 | E4 E2 |",
+        "tenor": "C4 G,2 | (G,2 C2) C2 | (B,2 D2) B,2 | G,4 C2 |",
+        "bass": "C,4 C,2 | C,4 E,2 | G,4 G,2 | C,4 C,2 |"
+      },
+      "underlay": "O- ver all is His _ _ do- _ min- ion,",
+      "additionalUnderlay": [
+        "All His gra- cious word _ _ ful- _ fill- ing;",
+        "Ye His hosts, that do _ _ His _ pleas- ure,",
+        "All through- out His wide _ _ do- _ min- ion;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 A2 | G4 c2 | E4 D2 | C6 |]",
+        "alto": "C4 C2 | E4 E2 | C4 B,2 | C6 |]",
+        "tenor": "C4 C2 | C4 G,2 | G,4 F,2 | E,6 |]",
+        "bass": "E,4 F,2 | C,4 C,E, | G,4 G,,2 | C,6 |]"
+      },
+      "underlay": "He is God, and He a- lone.",
+      "additionalUnderlay": [
+        "Ev- er bless Him and re- joice.",
+        "God your Mak- er glo- ri- fy.",
+        "O my soul, bless thou the Lord."
+      ]
+    }
+  ]
+}

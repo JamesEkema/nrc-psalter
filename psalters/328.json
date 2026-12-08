@@ -1,0 +1,81 @@
+{
+  "identifier": "328",
+  "title": "God the Portion of the Soul",
+  "psalm": 119,
+  "tune": "Hobart",
+  "composer": "Henry Tucker",
+  "meter": "3/2",
+  "key": "C",
+  "bpm": 130,
+  "printPage": 283,
+  "scanLeaf": 288,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou art my portion, Lord;\nThy words I ever heed;\nWith all my heart Thy grace I seek,\nThy promises I plead.",
+    "I thought upon my ways,\nThy testimonies learned;\nWith earnest haste, and waiting not,\nTo Thy commands I turned.",
+    "While snares beset my path,\nThy law I keep in view;\nAt midnight I will give Thee praise\nFor all Thy judgments true.",
+    "All those who fear Thy Name\nShall my companions be;\nThy mercy fills the earth, O Lord;\nThy statutes teach Thou me."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C4 | E2 G2 A4 G4 | G8 |",
+        "alto": "C4 | C2 E2 F4 (E2 D2) | E8 |",
+        "tenor": "E,4 | G,2 C2 C4 (C2 B,2) | C8 |",
+        "bass": "C,4 | C,2 C,2 C,4 G,4 | C,8 |"
+      },
+      "underlay": "1.~Thou art my por- tion, Lord;",
+      "additionalUnderlay": [
+        "2.~I thought up- on my ways,",
+        "3.~While snares be- set my path,",
+        "4.~All those who fear Thy Name"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 G2 c4 E4 | D8 |",
+        "alto": "E4 | F2 E2 E4 C4 | B,8 |",
+        "tenor": "C4 | C2 C2 G,4 G,4 | G,8 |",
+        "bass": "C,4 | C,2 C,2 C,4 (C,2 E,2) | G,8 |"
+      },
+      "underlay": "Thy words I ev- er heed;",
+      "additionalUnderlay": [
+        "Thy tes- ti- mo- nies learned;",
+        "Thy law I keep in view;",
+        "Shall my com- pan- ions be;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D4 | E2 G2 A4 G4 | c2 d2 e4 |",
+        "alto": "B,4 | C2 E2 F4 E4 | G2 F2 E4 |",
+        "tenor": "B,4 | G,2 C2 C4 C4 | C2 B,2 C4 |",
+        "bass": "G,,4 | C,2 C,2 C,4 C,4 | E,2 G,2 C,4 |"
+      },
+      "underlay": "With all my heart Thy grace I seek,",
+      "additionalUnderlay": [
+        "With ear- nest haste, and wait- ing not,",
+        "At mid- night I will give Thee praise",
+        "Thy mer- cy fills the earth, O Lord;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(e2 d2) | c2 A2 G4 G4 | G8 |]",
+        "alto": "^G4 | A2 F2 (E2 D2) F4 | E8 |]",
+        "tenor": "B,4 | A,2 C2 (C2 B,2) D4 | C8 |]",
+        "bass": "E,4 | F,2 F,2 G,4 G,,4 | C,8 |]"
+      },
+      "underlay": "Thy _ prom- is- es I plead.",
+      "additionalUnderlay": [
+        "To _ Thy com- mands I turned.",
+        "For _ all Thy judg- ments true.",
+        "Thy _ stat- utes teach Thou me."
+      ]
+    }
+  ]
+}

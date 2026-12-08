@@ -1,0 +1,97 @@
+{
+  "identifier": "348",
+  "title": "Attachment to the Church",
+  "psalm": 122,
+  "tune": "Harvey’S Chant",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "G",
+  "bpm": 117,
+  "printPage": 298,
+  "scanLeaf": 303,
+  "stanzasInScore": 4,
+  "verses": [
+    "With joy and gladness in my soul\nI hear the call to prayer;\nLet us go up to God’s own house\nAnd bow before Him there.\nAnd bow before Him there.",
+    "We stand within thy sacred walls,\nO Zion, blest for aye,\nWherein the people of the Lord\nUnited homage pay.\nUnited homage pay.",
+    "They come to learn Jehovah’s will,\nHis mighty deeds to own,\nFor there is judgment’s royal seat,\nMessiah’s kingly throne.\nMessiah’s kingly throne.",
+    "O pray that Zion may be blest\nAnd have abundant peace,\nFor all that love thee in their hearts\nShall prosper and increase.\nShall prosper and increase.",
+    "I pray the Lord that peace may still\nWithin thy walls abound,\nAnd ever in thy palaces\nProsperity be found.\nProsperity be found.",
+    "Yea, for the sake of friends and kin,\nMy heart desires thy peace,\nAnd for the house of God the Lord\nMy care shall never cease.\nMy care shall never cease."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 | G2 G2 G2 G2 F2 G2 | A8 |",
+        "alto": "D4 | D2 D2 D2 D2 D2 D2 | F8 |",
+        "tenor": "B,4 | B,2 B,2 B,2 B,2 C2 B,2 | D8 |",
+        "bass": "G,4 | G,2 G,2 G,2 G,2 A,2 G,2 | D,8 |"
+      },
+      "underlay": "1.~With joy and glad- ness in my soul",
+      "additionalUnderlay": [
+        "2.~We stand with- in thy sa- cred walls,",
+        "3.~They come to learn Je- ho- vah’s will,",
+        "4.~O pray that Zi- on may be blest"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | A2 A2 A4 A4 | B8 |",
+        "alto": "F4 | F2 F2 F4 F4 | G8 |",
+        "tenor": "D4 | D2 D2 D4 D4 | D8 |",
+        "bass": "D,4 | D,2 D,2 D,4 D,4 | G,8 |"
+      },
+      "underlay": "I hear the call to prayer;",
+      "additionalUnderlay": [
+        "O Zi- on, blest for aye,",
+        "His might- y deeds to own,",
+        "And have a- bun- dant peace,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | B2 B2 B2 B2 A2 B2 | c8 |",
+        "alto": "G4 | G2 G2 G2 G2 F2 G2 | G8 |",
+        "tenor": "D4 | D2 D2 D2 D2 D2 D2 | E8 |",
+        "bass": "G,4 | G,2 G,2 G,2 G,2 D,2 G,2 | C,8 |"
+      },
+      "underlay": "Let us go up to God’s own house",
+      "additionalUnderlay": [
+        "Where- in the peo- ple of the Lord",
+        "For there is judg- ment’s roy- al seat,",
+        "For all that love thee in their hearts"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | B2 A2 G4 F4 | G8 |",
+        "alto": "F4 | G2 E2 D4 D4 | D8 |",
+        "tenor": "D4 | D2 C2 B,4 A,4 | B,8 |",
+        "bass": "D,4 | G,2 C,2 D,4 D,4 | G,8 |"
+      },
+      "underlay": "And bow be- fore Him there.",
+      "additionalUnderlay": [
+        "U- nit- ed hom- age pay.",
+        "Mes- si- ah’s king- ly throne.",
+        "Shall pros- per and in- crease."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D4 | E2 G2 D4 D4 | D8 |]",
+        "alto": "D4 | C2 C2 B,4 A,4 | B,8 |]",
+        "tenor": "G,4 | G,2 E,2 G,4 F,4 | G,8 |]",
+        "bass": "B,,4 | C,2 C,2 D,4 D,4 | G,,8 |]"
+      },
+      "underlay": "And bow be- fore Him there.",
+      "additionalUnderlay": [
+        "U- nit- ed hom- age pay.",
+        "Mes- si- ah’s king- ly throne.",
+        "Shall pros- per and in- crease."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "identifier": "324",
+  "title": "Our Only Source of Help",
+  "psalm": 119,
+  "tune": "Northrepps",
+  "composer": "Josiah Booth",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 87,
+  "printPage": 280,
+  "scanLeaf": 285,
+  "stanzasInScore": 4,
+  "verses": [
+    "My grieving soul revive, O Lord,\nAccording to Thy word;\nTo Thee my ways I have declared,\nAnd Thou my prayer hast heard.",
+    "Teach me to know Thy holy way\nAnd think upon Thy deeds;\nIn grief I ask for promised grace\nAccording to my needs.",
+    "Keep me from falsehood, let Thy law\nWith me in grace abide;\nThe way of faithfulness I choose,\nThy precepts are my guide.",
+    "I cleave unto Thy truth, O Lord;\nFrom shame deliver me;\nIn glad obedience I will live\nThrough strength bestowed by Thee."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | F2 G2 A2 d2 | d2 c2 B2 |",
+        "alto": "F2 | F2 F2 F2 F2 | F2 ^F2 G2 |",
+        "tenor": "A,2 | A,2 B,2 C2 B,2 | B,2 D2 D2 |",
+        "bass": "F,2 | F,2 F,2 F,2 B,2 | B,2 A,2 G,2 |"
+      },
+      "underlay": "1.~My griev- ing soul re- vive, O Lord,",
+      "additionalUnderlay": [
+        "2.~Teach me to know Thy ho- ly way",
+        "3.~Keep me from false- hood, let Thy law",
+        "4.~I cleave un- to Thy truth, O Lord;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A3 G F2 G2 | G6 |",
+        "alto": "G2 | E3 E D2 F2 | E6 |",
+        "tenor": "D2 | ^C2 A,2 A,2 =B,2 | C6 |",
+        "bass": "G,,2 | A,,2 ^C,2 D,2 D,2 | C,6 |"
+      },
+      "underlay": "Ac- cord- ing to Thy word;",
+      "additionalUnderlay": [
+        "And think up- on Thy deeds;",
+        "With me in grace a- bide;",
+        "From shame de- liv- er me;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c3 B A2 G2 | D2 E2 F2 |",
+        "alto": "E2 | G3 G F2 D2 | D2 B,2 A,2 |",
+        "tenor": "C2 | C3 C C2 B,2 | B,2 G,2 F,2 |",
+        "bass": "C,2 | E,3 E, F,2 B,,2 | G,,2 ^C,2 D,2 |"
+      },
+      "underlay": "To Thee my ways I have de- clared,",
+      "additionalUnderlay": [
+        "In grief I ask for prom- ised grace",
+        "The way of faith- ful- ness I choose,",
+        "In glad o- be- dience I will live"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | F2 A2 A3 G | F6 |]",
+        "alto": "=B,2 | C2 F2 E2 E2 | F6 |]",
+        "tenor": "^G,2 | A,2 C2 C3 B, | A,6 |]",
+        "bass": "D,2 | C,2 C,2 C,2 C,2 | [F,F,,]6 |]"
+      },
+      "underlay": "And Thou my prayer hast heard.",
+      "additionalUnderlay": [
+        "Ac- cord- ing to my needs.",
+        "Thy pre- cepts are my guide.",
+        "Through strength be- stowed by Thee."
+      ]
+    }
+  ]
+}

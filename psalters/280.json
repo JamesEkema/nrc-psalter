@@ -1,0 +1,139 @@
+{
+  "identifier": "280",
+  "title": "The Tender Mercies of God",
+  "psalm": 103,
+  "tune": "Autumn",
+  "composer": "Louis von Esch",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 69,
+  "printPage": 242,
+  "scanLeaf": 247,
+  "stanzasInScore": 4,
+  "verses": [
+    "O my soul, bless thou Jehovah,\nAll within me bless His Name;\nBless Jehovah and forget not\nAll His mercies to proclaim.\nHe forgives all thy transgressions,\nHeals thy sicknesses and pains;\nHe redeems thee from destruction,\nAnd His love thy life sustains.",
+    "He with tender mercies crowns thee,\nSatisfies thy full request,\nSo that like the tireless eagle\nThou with youth renewed art blessed.\nRighteous is the Lord in judgment\nUnto all that are oppressed;\nTo His people He has ever\nMade His goodness manifest.",
+    "Yea, the Lord is full of mercy\nAnd compassion for distress,\nSlow to anger and abundant\nIn His grace and tenderness.\nHe will not be angry alway,\nNor will He forever chide;\nThough we oft have sinned against Him\nStill His love and grace abide.",
+    "As the heavens are high above us,\nGreat His love to us has proved;\nFar as east from west is distant,\nHe has all our sins removed.\nAs a father loves his children,\nFeeling pity for their woes,\nSo the Lord to those who fear Him\nMercy and compassion shows."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    14,
+    19
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c3 B A3/2 F1/2 | E2 C2 |",
+        "alto": "C3/2 D1/2 | E3 C D3/2 D1/2 | C2 A,2 |",
+        "tenor": "E,3/2 E,1/2 | A,3 E, F,3/2 A,1/2 | A,2 E,2 |",
+        "bass": "A,,3/2 A,,1/2 | A,,3 A,, D,3/2 D,1/2 | A,,2 A,,2 |"
+      },
+      "underlay": "1.~O my soul, bless thou Je- ho- vah,",
+      "additionalUnderlay": [
+        "2.~He with ten- der mer- cies crowns thee,",
+        "3.~Yea, the Lord is full of mer- cy",
+        "4.~As the heavens are high a- bove us,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c3 B c e | B2 z2 |",
+        "alto": "E3/2 E1/2 | E3 E E A | G2 z2 |",
+        "tenor": "A,3/2 G,1/2 | A,3 G, A, C | E2 z2 |",
+        "bass": "C,3/2 E,1/2 | A,3 E, C, A,, | E,2 z2 |"
+      },
+      "underlay": "All with- in me bless His Name;",
+      "additionalUnderlay": [
+        "Sat- is- fies thy full re- quest,",
+        "And com- pas- sion for dis- tress,",
+        "Great His love to us has proved;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c3 B A3/2 F1/2 | E2 C2 |",
+        "alto": "C3/2 D1/2 | E3 E F3/2 D1/2 | C2 C2 |",
+        "tenor": "A,3/2 A,1/2 | A,3 A, A,3/2 A,1/2 | A,2 A,2 |",
+        "bass": "A,,3/2 A,,1/2 | A,,3 C, D,3/2 F,1/2 | A,2 A,,2 |"
+      },
+      "underlay": "Bless Je- ho- vah and for- get not",
+      "additionalUnderlay": [
+        "So that like the tire- less ea- gle",
+        "Slow to an- ger and a- bun- dant",
+        "Far as east from west is dis- tant,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 f1/2 | e3 c B3/2 c1/2 | A4 |",
+        "alto": "D3/2 F1/2 | A3 E D3/2 E1/2 | C4 |",
+        "tenor": "F,3/2 A,1/2 | C3 A, G,3/2 G,1/2 | A,4 |",
+        "bass": "D,3/2 D,1/2 | E,3 E, E,3/2 E,1/2 | A,,4 |"
+      },
+      "underlay": "All His mer- cies to pro- claim.",
+      "additionalUnderlay": [
+        "Thou with youth re- newed art blessed.",
+        "In His grace and ten- der- ness.",
+        "He has all our sins re- moved."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 d1/2 | e3 f e3/2 c1/2 | e2 c2 |",
+        "alto": "E3/2 E1/2 | A3 A A3/2 E1/2 | A2 E2 |",
+        "tenor": "A,3/2 B,1/2 | C3 D C3/2 A,1/2 | C2 A,2 |",
+        "bass": "A,,3/2 A,,1/2 | A,3 A, A,3/2 A,1/2 | A,2 A,,2 |"
+      },
+      "underlay": "He for- gives all thy trans- gres- sions,",
+      "additionalUnderlay": [
+        "Right- eous is the Lord in judg- ment",
+        "He will not be an- gry al- way,",
+        "As a fa- ther loves his chil- dren,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | (c2 d) c B A | (A2 G2) |",
+        "alto": "E3/2 E1/2 | (E2 F) E F F | E2- ED |",
+        "tenor": "A,3/2 G,1/2 | A,3 A, D C | (C2 B,2) |",
+        "bass": "C,3/2 E,1/2 | A,3 A, D, =D, | E,4 |"
+      },
+      "underlay": "Heals thy sick- _ ness- es and pains; _",
+      "additionalUnderlay": [
+        "Un- to all _ that are op- pressed; _",
+        "Nor will He _ for- ev- er chide; _",
+        "Feel- ing pit- _ y for their woes, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 B1/2 | c3 B A3/2 F1/2 | E2 C2 |",
+        "alto": "C3/2 D1/2 | E3 E F3/2 D1/2 | C2 C2 |",
+        "tenor": "A,3/2 A,1/2 | A,3 A, A,3/2 A,1/2 | A,2 E,2 |",
+        "bass": "A,,3/2 A,,1/2 | A,,3 C, D,3/2 F,1/2 | A,2 A,,2 |"
+      },
+      "underlay": "He re- deems thee from de- struc- tion,",
+      "additionalUnderlay": [
+        "To His peo- ple He has ev- er",
+        "Though we oft have sinned a- gainst Him",
+        "So the Lord to those who fear Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 f1/2 | e3 c B3/2 c1/2 | A4 |]",
+        "alto": "D3/2 F1/2 | A3 E D3/2 E1/2 | C4 |]",
+        "tenor": "F,3/2 A,1/2 | C3 A, G,3/2 G,1/2 | A,4 |]",
+        "bass": "D,3/2 D,1/2 | E,3 E, E,3/2 E,1/2 | A,,4 |]"
+      },
+      "underlay": "And His love thy life sus- tains.",
+      "additionalUnderlay": [
+        "Made His good- ness man- i- fest.",
+        "Still His love and grace a- bide.",
+        "Mer- cy and com- pas- sion shows."
+      ]
+    }
+  ]
+}

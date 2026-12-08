@@ -1,0 +1,77 @@
+{
+  "identifier": "287",
+  "title": "A Meditation on Providence",
+  "psalm": 104,
+  "tune": "Aspinwall",
+  "composer": "Charles H. Gabriel",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 103,
+  "printPage": 249,
+  "scanLeaf": 254,
+  "stanzasInScore": 3,
+  "verses": [
+    "Thy Spirit, O Lord, makes life to abound;\nThe earth is renewed and fruitful the ground;\nTo God ascribe glory and wisdom and might,\nLet God in His creatures forever delight.",
+    "Before the Lord’s might earth trembles and quakes,\nThe mountains are rent and smoke from them breaks;\nThe Lord I will worship through all of my days,\nYea, while I have being my God I will praise.",
+    "Rejoicing in God, my thought shall be sweet,\nWhile sinners depart in ruin complete;\nMy soul, bless Jehovah, His Name be adored,\nCome, praise Him, ye people, and worship the Lord."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | c2 c2 c2 | c4 G2 | E2 D2 C2 | G4 |",
+        "alto": "E2 | E2 E2 E2 | E4 G2 | E2 D2 C2 | D4 |",
+        "tenor": "C2 | G,2 G,2 G,2 | G,4 G,2 | E,2 D,2 C,2 | B,4 |",
+        "bass": "C,2 | C,2 C,2 C,2 | C,4 G,2 | E,2 D,2 C,2 | [G,G,,]4 |"
+      },
+      "underlay": "1.~Thy Spir- it, O Lord, makes life to a- bound;",
+      "additionalUnderlay": [
+        "2.~Be- fore the Lord’s might earth trem- bles and quakes,",
+        "3.~Re- joic- ing in God, my thought shall be sweet,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | d2 d2 d2 | (d2 c2) B2 | c2 c2 c2 | c4 |",
+        "alto": "G2 | F2 F2 F2 | (F2 E2) F2 | E2 G2 F2 | E4 |",
+        "tenor": "B,2 | B,2 B,2 B,2 | (B,2 C2) D2 | C2 B,2 A,2 | G,4 |",
+        "bass": "G,2 | G,2 G,2 G,2 | G,4 G,2 | C,2 C,2 C,2 | C,4 |"
+      },
+      "underlay": "The earth is re- newed _ and fruit- ful the ground;",
+      "additionalUnderlay": [
+        "The moun- tains are rent _ and smoke from them breaks;",
+        "While sin- ners de- part _ in ru- in com- plete;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e2 e2 e2 | e2 d2 B2 | c2 c2 c2 | (c2 B2) |",
+        "alto": "E2 | G2 G2 G2 | ^G2 G2 E2 | E2 E2 E2 | F4 |",
+        "tenor": "C2 | C2 C2 C2 | B,2 B,2 D2 | C2 C2 _B,2 | (A,2 B,2) |",
+        "bass": "C,2 | C,2 C,2 C,2 | E,2 E,2 ^G,2 | A,2 A,2 G,2 | F,4 |"
+      },
+      "underlay": "To God as- cribe glo- ry and wis- dom and might, _",
+      "additionalUnderlay": [
+        "The Lord I will wor- ship through all of my days, _",
+        "My soul, bless Je- ho- vah, His Name be a- dored, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 A2 B2 | c2 d2 e2 | d2 A2 B2 | c4 |]",
+        "alto": "^D2 | E2 D2 G2 | G2 G2 G2 | ^F2 F2 =F2 | E4 |]",
+        "tenor": "C2 | C2 C2 D2 | C2 B,2 C2 | C2 CD DG, | G,4 |]",
+        "bass": "^F,2 | G,2 ^F,2 =F,2 | E,2 D,2 C,2 | D,2 D,2 G,,2 | C,4 |]"
+      },
+      "underlay": "Let God in His crea- tures for- ev- er de- light.",
+      "additionalUnderlay": [
+        "Yea, while I have be- ing my God I will praise.",
+        "Come, praise Him, ye peo- ple, and wor- ship the Lord."
+      ]
+    }
+  ]
+}

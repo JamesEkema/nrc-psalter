@@ -1,0 +1,129 @@
+{
+  "identifier": "251",
+  "title": "Joyful Worship",
+  "psalm": 92,
+  "tune": "Ellesdie",
+  "composer": "Arranged from Mozart",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 217,
+  "scanLeaf": 222,
+  "stanzasInScore": 3,
+  "verses": [
+    "It is good to sing Thy praises\nAnd to thank Thee, O Most High,\nShowing forth Thy lovingkindness\nWhen the morning lights the sky.\nIt is good when night is falling\nOf Thy faithfulness to tell,\nWhile with sweet, melodious praises\nSongs of adoration swell.",
+    "Thou hast filled my heart with gladness\nThrough the works Thy hands have wrought;\nThou hast made my life victorious,\nGreat Thy works and deep Thy thought.\nThou, O Lord, on high exalted,\nReignest evermore in might;\nAll Thy enemies shall perish,\nSin be banished from Thy sight.",
+    "But the good shall live before Thee,\nPlanted in Thy dwelling-place,\nFruitful trees and ever verdant,\nNourished by Thy boundless grace.\nIn His goodness to the righteous\nGod His righteousness displays;\nGod my rock, my strength and refuge,\nJust and true are all His ways."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A3 A A2 A2 | c3 B BA A2 |",
+        "alto": "C3 C E2 C2 | E3 E E2 E2 |",
+        "tenor": "E,3 E, A,2 A,2 | A,3 D DC C2 |",
+        "bass": "A,,3 A,, C,2 E,2 | A,3 E, E,2 A,,2 |"
+      },
+      "underlay": "1.~It is good to sing Thy prais- _ es",
+      "additionalUnderlay": [
+        "2.~Thou hast filled my heart with glad- _ ness",
+        "3.~But the good shall live be- fore _ Thee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3 B B2 B2 | d3 c B4 |",
+        "alto": "E3 E E2 E2 | E3 E (E2 D2) |",
+        "tenor": "G,3 G, G,2 G,2 | B,3 A, G,4 |",
+        "bass": "E,3 E, E,2 E,2 | G,3 A, E,4 |"
+      },
+      "underlay": "And to thank Thee, O Most High,",
+      "additionalUnderlay": [
+        "Through the works Thy hands have wrought;",
+        "Plant- ed in Thy dwell- ing- place,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3 A A2 A2 | c3 B BA A2 |",
+        "alto": "C3 D C2 C2 | E3 E E2 E2 |",
+        "tenor": "A,3 F, E,2 A,2 | A,3 D DC C2 |",
+        "bass": "A,,3 A,, A,,2 A,,2 | E,3 E, A,,2 A,,2 |"
+      },
+      "underlay": "Show- ing forth Thy lov- ing- kind- _ ness",
+      "additionalUnderlay": [
+        "Thou hast made my life vic- to- _ rious,",
+        "Fruit- ful trees and ev- er ver- _ dant,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 Bd cB | A2 G2 A4 |",
+        "alto": "E2 =D2 E2 EF | E2 D2 C4 |",
+        "tenor": "G,2 A,2 G,B, A,D | C2 B,2 A,4 |",
+        "bass": "E,2 F,2 G,2 A,D, | E,2 E,2 A,,4 |"
+      },
+      "underlay": "When the morn- _ ing _ lights the sky.",
+      "additionalUnderlay": [
+        "Great Thy works _ and _ deep Thy thought.",
+        "Nour- ished by _ Thy _ bound- less grace."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3 B B2 B2 | B3 A AG G2 |",
+        "alto": "E3 E D2 D2 | C3 C D2 D2 |",
+        "tenor": "G,3 G, G,2 G,2 | A,3 A, B,2 B,2 |",
+        "bass": "E,3 E, E,2 E,2 | E,3 E, E,2 E,2 |"
+      },
+      "underlay": "It is good when night is fall- _ ing",
+      "additionalUnderlay": [
+        "Thou, O Lord, on high ex- alt- _ ed,",
+        "In His good- ness to the right- _ eous"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3 c c2 c2 | d3 c B4 |",
+        "alto": "C3 E E2 E2 | E3 E (E2 D2) |",
+        "tenor": "A,3 A, A,2 A,2 | B,3 A, G,4 |",
+        "bass": "A,3 A, A,2 A,2 | G,3 A, E,4 |"
+      },
+      "underlay": "Of Thy faith- ful- ness to tell,",
+      "additionalUnderlay": [
+        "Reign- est ev- er- more in might;",
+        "God His right- eous- ness dis- plays;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3 A A2 A2 | c3 B BA A2 |",
+        "alto": "C3 D C2 C2 | E3 E E2 E2 |",
+        "tenor": "A,3 F, E,2 A,2 | A,3 D DC C2 |",
+        "bass": "A,,3 A,, A,,2 A,,2 | E,3 E, A,,2 A,,2 |"
+      },
+      "underlay": "While with sweet, me- lo- dious prais- _ es",
+      "additionalUnderlay": [
+        "All Thy en- e- mies shall per- _ ish,",
+        "God my rock, my strength and ref- _ uge,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 Bd cB | A2 G2 A4 |]",
+        "alto": "E2 =D2 E2 EF | E2 D2 C4 |]",
+        "tenor": "G,2 A,2 G,B, A,D | C2 B,2 A,4 |]",
+        "bass": "E,2 F,2 G,2 A,D, | E,2 E,2 A,,4 |]"
+      },
+      "underlay": "Songs of ad- _ o- _ ra- tion swell.",
+      "additionalUnderlay": [
+        "Sin be ban- _ ished _ from Thy sight.",
+        "Just and true _ are _ all His ways."
+      ]
+    }
+  ]
+}

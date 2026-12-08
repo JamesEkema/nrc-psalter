@@ -1,0 +1,117 @@
+{
+  "identifier": "292",
+  "title": "Redeeming Love",
+  "psalm": 107,
+  "tune": "Halle",
+  "composer": "Arranged from Haydn",
+  "meter": "6/4",
+  "key": "G",
+  "bpm": 118,
+  "printPage": 254,
+  "scanLeaf": 259,
+  "stanzasInScore": 5,
+  "verses": [
+    "Praise the Lord, for He is good,\nFor His mercies ever sure\nFrom eternity have stood,\nTo eternity endure;\nLet His ransomed people raise\nSongs to their Redeemer’s praise.",
+    "From captivity released,\nFrom the south and from the north,\nFrom the west and from the east,\nIn His love He brought them forth,\nRansomed out of every land\nFrom the adversary’s hand.",
+    "Wandering in the wilderness,\nFar they roamed the desert way,\nFound no settled dwellingplace\nWhere in peace secure to stay,\nTill with thirst and hunger pressed\nCourage sank within their breast.",
+    "To Jehovah then they cried\nIn their trouble, and He saved,\nHe Himself became their guide,\nLed them to the rest they craved\nBy a pathway straight and sure,\nTo a city strong, secure.",
+    "Sons of men, awake to praise\nGod the Lord Who reigns above,\nGracious in His works and ways,\nWondrous in redeeming love;\nLonging souls He satisfies,\nHungry hearts with good supplies."
+  ],
+  "printSystemBreaks": [
+    3,
+    6,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 B2 d4 B2 | (A2 G2) A2 G6 |",
+        "alto": "D4 D2 D4 D2 | D4 D2 D6 |",
+        "tenor": "B,4 B,2 B,4 D2 | (C2 B,2) C2 B,6 |",
+        "bass": "G,4 G,2 G,4 G,2 | D,4 D,2 G,6 |"
+      },
+      "underlay": "1.~Praise the Lord, for He _ is good,",
+      "additionalUnderlay": [
+        "2.~From cap- tiv- i- ty _ re- leased,",
+        "3.~Wan- d’ring in the wil- _ der- ness,",
+        "4.~To Je- ho- vah then _ they cried",
+        "5.~Sons of men, a- wake _ to praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 (B2 c2) d2 | (d2 c2) B2 A4 z2 |",
+        "alto": "G4 G2 (G2 A2) B2 | A4 G2 F4 z2 |",
+        "tenor": "D4 D2 D4 D2 | D4 D2 D4 z2 |",
+        "bass": "G,4 G,2 G,4 G,2 | F,4 G,2 D,4 z2 |"
+      },
+      "underlay": "For His mer- _ cies ev- _ er sure",
+      "additionalUnderlay": [
+        "From the south _ and from _ the north,",
+        "Far they roamed _ the des- _ ert way,",
+        "In their troub- _ le, and _ He saved,",
+        "God the Lord _ Who reigns _ a- bove,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 B2 d4 B2 | (A2 G2) A2 G6 |",
+        "alto": "D4 D2 D4 D2 | D4 D2 D6 |",
+        "tenor": "B,4 B,2 B,4 D2 | (C2 B,2) C2 B,6 |",
+        "bass": "G,4 G,2 G,4 G,2 | D,4 D,2 G,6 |"
+      },
+      "underlay": "From e- ter- ni- ty _ have stood,",
+      "additionalUnderlay": [
+        "From the west and from _ the east,",
+        "Found no set- tled dwell- _ ing- place",
+        "He Him- self be- came _ their guide,",
+        "Gra- cious in His works _ and ways,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 (B2 c2) d2 | (d2 c2) B2 A4 z2 |",
+        "alto": "G4 G2 (G2 A2) B2 | A4 G2 F4 z2 |",
+        "tenor": "D4 D2 D4 D2 | D4 D2 D4 z2 |",
+        "bass": "G,4 G,2 G,4 G,2 | F,4 G,2 D,4 z2 |"
+      },
+      "underlay": "To e- ter- _ ni- ty _ en- dure;",
+      "additionalUnderlay": [
+        "In His love _ He brought _ them forth,",
+        "Where in peace _ se- cure _ to stay,",
+        "Led them to _ the rest _ they craved",
+        "Won- drous in _ re- deem- _ ing love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 B2 c2 (c2 B2) A2 | B4 c2 d6 |",
+        "alto": "F2 G2 A2 (A2 G2) F2 | G4 G2 G6 |",
+        "tenor": "D4 D2 D4 D2 | D4 A,2 B,6 |",
+        "bass": "D,4 D,2 D,4 D,2 | G,4 G,2 G,6 |"
+      },
+      "underlay": "Let _ His ran- _ somed peo- ple raise",
+      "additionalUnderlay": [
+        "Ran- _ somed out _ of ev- ’ry land",
+        "Till _ with thirst _ and hun- ger pressed",
+        "By _ a path- _ way straight and sure,",
+        "Long- _ ing souls _ He sat- is- fies,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 e2 (d2 c2) B2 | (c2 B2) A2 G6 |]",
+        "alto": "G4 G2 D4 D2 | D4 C2 B,6 |]",
+        "tenor": "C4 C2 (B,2 A,2) G,2 | (A,2 G,2) F,2 G,6 |]",
+        "bass": "C,4 E,2 G,4 G,2 | D,4 D,2 G,,6 |]"
+      },
+      "underlay": "Songs to their _ Re- deem- _ er’s praise.",
+      "additionalUnderlay": [
+        "From the ad- _ ver- sa- _ ry’s hand.",
+        "Cour- age sank _ with- in _ their breast.",
+        "To a cit- _ y strong, _ se- cure.",
+        "Hun- gry hearts _ with good _ sup- plies."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "identifier": "290",
+  "title": "Praise and Confession",
+  "psalm": 106,
+  "tune": "Barre",
+  "composer": "Edward Clark",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 65,
+  "printPage": 252,
+  "scanLeaf": 257,
+  "stanzasInScore": 5,
+  "verses": [
+    "Praise ye the Lord, for He is good;\nGive thanks and bless His Name;\nHis lovingkindness changes not,\nFrom age to age the same.",
+    "What tongue can tell His mighty deeds,\nHis wondrous works and ways?\nO who can show His glory forth,\nOr utter all His praise?",
+    "The Lord will bless and prosper those,\nYea, blest indeed are they,\nWhose ways are just, who constantly\nHis righteous law obey.",
+    "O Lord, remember me in grace,\nLet me salvation see;\nThe grace Thou showest to Thy saints,\nThat grace reveal to me.",
+    "Let me behold Thy people’s good\nAnd in their joy rejoice;\nWith Thy triumphant heritage\nLet me lift up my voice.",
+    "In evil we have gone astray,\nAnd sinful is our race;\nRebelliously our fathers walked,\nForgetful of Thy grace.",
+    "Though they rebelled, yet for their help\nIn saving strength He came\nTo make His power almighty known\nAnd glorify His Name.",
+    "He brought them safely through the sea\nAnd overwhelmed their foes;\nTheir faith was stirred, and for the time\nTheir songs of praise arose.",
+    "Forgetful soon, they tempted God,\nNor for His counsel cared;\nHe sent them leanness in their souls,\nWhilst they earth’s bounties shared.",
+    "With envy they regarded those\nWhom God to them had sent;\nThe opening earth, the kindling flame,\nBrought awful punishment.",
+    "A golden image they adorned,\nAnd worshiped at its shrine;\nThus they despised the living God\nAnd scorned His love divine."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | E F G2 c2 | B A A2 |",
+        "alto": "C2 | C D E2 G2 | G F F2 |",
+        "tenor": "G,2 | G, G, G,C C2 | C C C2 |",
+        "bass": "C,2 | C, C, C,2 E,2 | F, F, F,2 |"
+      },
+      "underlay": "1.~Praise ye the Lord, for He is good;",
+      "additionalUnderlay": [
+        "2.~What tongue can tell His might- y deeds,",
+        "3.~The Lord will bless and pros- per those,",
+        "4.~O Lord, re- mem- ber me in grace,",
+        "5.~Let me be- hold Thy peo- ple’s good"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G c B2 A2 | G4 |",
+        "alto": "F2 | G G G2 ^F2 | G4 |",
+        "tenor": "C2 | C E D2 DC | B,4 |",
+        "bass": "F,2 | E, C, D,2 D,2 | G,,4 |"
+      },
+      "underlay": "Give thanks and bless His Name;",
+      "additionalUnderlay": [
+        "His won- drous works and ways?",
+        "Yea, blest in- deed are they,",
+        "Let me sal- va- tion see;",
+        "And in their joy re- joice;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E F G2 c2 | B A A2 |",
+        "alto": "B,2 | C D E2 G2 | G F F2 |",
+        "tenor": "G,2 | G, G, G,C C2 | C C C2 |",
+        "bass": "G,,2 | C, C, C,2 E,2 | F, F, F,2 |"
+      },
+      "underlay": "His lov- ing- kind- ness chang- es not,",
+      "additionalUnderlay": [
+        "O who can show His glo- ry forth,",
+        "Whose ways are just, who con- stant- ly",
+        "The grace Thou show- est to Thy saints,",
+        "With Thy tri- um- phant her- it- age"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G E G2 F2 | E4 |]",
+        "alto": "F2 | E C B,2 D2 | C4 |]",
+        "tenor": "C2 | C G, G,2 G,2 | G,4 |]",
+        "bass": "F,2 | G, G, G,,2 G,,2 | C,4 |]"
+      },
+      "underlay": "From age to age the same.",
+      "additionalUnderlay": [
+        "Or ut- ter all His praise?",
+        "His right- eous law o- bey.",
+        "That grace re- veal to me.",
+        "Let me lift up my voice."
+      ]
+    }
+  ]
+}

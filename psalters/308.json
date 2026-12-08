@@ -1,0 +1,117 @@
+{
+  "identifier": "308",
+  "title": "The Living and True God",
+  "psalm": 115,
+  "tune": "Gairney Bridge",
+  "composer": "Ernest R. Kroeger",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 61,
+  "printPage": 268,
+  "scanLeaf": 273,
+  "stanzasInScore": 5,
+  "verses": [
+    "Not unto us, O Lord of heaven,\nBut unto Thee be glory given;\nIn love and truth Thou dost fulfill\nThe counsels of Thy sovereign will;\nThough nations fail Thy power to own,\nYet Thou dost reign, and Thou alone.",
+    "The idol gods of heathen lands\nAre but the work of human hands;\nThey cannot see, they cannot speak,\nTheir ears are deaf, their hands are weak;\nLike them shall be all those who hold\nTo gods of silver and of gold.",
+    "Let Israel trust in God alone,\nThe Lord Whose grace and power are known;\nTo Him your full allegiance yield,\nAnd He will be your help and shield;\nAll those who fear Him God will bless,\nHis saints have proved His faithfulness.",
+    "All ye that fear Him and adore,\nThe Lord increase you more and more;\nBoth great and small who Him confess,\nYou and your children He will bless;\nYea, blest are ye of Him Who made\nThe heavens, and earth’s foundations laid.",
+    "The heavens are God’s since time began,\nBut He hath given the earth to man;\nThe dead praise not the living God,\nBut we will sound His praise abroad,\nYea, we will ever bless His Name;\nPraise ye the Lord, His praise proclaim."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G F E | A3 A G F | B3 |",
+        "alto": "E D E | E3 E D D | E3 |",
+        "tenor": "B, B, B, | C3 C B, B, | B,3 |",
+        "bass": "E, A, G, | F,3 F, B, A, | G,3 |"
+      },
+      "underlay": "1.~Not un- to- us, O Lord of heaven,",
+      "additionalUnderlay": [
+        "2.~The i- dol gods of hea- then lands",
+        "3.~Let Is- rael trust in God a- lone,",
+        "4.~All ye that fear Him and a- dore,",
+        "5.~The heavens are God’s since time be- gan,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B c d | e2 B2 A G | F2 z |",
+        "alto": "E A A | G2 E2 D E | D2 z |",
+        "tenor": "B, B, B, | B,2 B,2 B, B, | B,2 z |",
+        "bass": "G, F, F, | E,2 G,2 F, E, | B,,2 z |"
+      },
+      "underlay": "But un- to Thee be glo- ry giv’n;",
+      "additionalUnderlay": [
+        "Are but the work of hu- man hands;",
+        "The Lord Whose grace and power are known;",
+        "The Lord in- crease you more and more;",
+        "But He hath giv’n the earth to man;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G F E | A3 A G F | B3 |",
+        "alto": "E D E | E3 E D D | E3 |",
+        "tenor": "B, B, B, | C3 C B, B, | B,3 |",
+        "bass": "E, A, G, | F,3 F, B, A, | G,3 |"
+      },
+      "underlay": "In love and truth Thou dost ful- fill",
+      "additionalUnderlay": [
+        "They can- not see, they can- not speak,",
+        "To Him your full al- le- giance yield,",
+        "Both great and small who Him con- fess,",
+        "The dead praise not the liv- ing God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B B c | d d e2 =A2 | B2 z |",
+        "alto": "E E =E | F F G2 E2 | D2 z |",
+        "tenor": "B, B, B, | B, B, B,2 C2 | B,2 z |",
+        "bass": "G, _G, G, | F, F, F,2 F,2 | B,2 z |"
+      },
+      "underlay": "The coun- sels of Thy sov- ’reign will;",
+      "additionalUnderlay": [
+        "Their ears are deaf, their hands are weak;",
+        "And He will be your help and shield;",
+        "You and your chil- dren He will bless;",
+        "But we will sound His praise a- broad,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B c d | e3 G A B | c3 |",
+        "alto": "F F F | E3 E F G | E3 |",
+        "tenor": "D C _C | B,3 E D _D | C3 |",
+        "bass": "B, =A, _A, | G,3 E, E, E, | A,3 |"
+      },
+      "underlay": "Though na- tions fail Thy power to own,",
+      "additionalUnderlay": [
+        "Like them shall be all those who hold",
+        "All those who fear Him God will bless,",
+        "Yea, blest are ye of Him Who made",
+        "Yea, we will ev- er bless His Name;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F F F | G G A2 D2 | E3 |]",
+        "alto": "E E E | E E D2 B,2 | B,3 |]",
+        "tenor": "_C C C | B, B, F,2 A,2 | G,3 |]",
+        "bass": "A, A, A, | B, B,, B,,2 B,,2 | E,3 |]"
+      },
+      "underlay": "Yet Thou dost reign, and Thou a- lone.",
+      "additionalUnderlay": [
+        "To gods of sil- ver and of gold.",
+        "His saints have proved His faith- ful- ness.",
+        "The heavens, and earth’s foun- da- tions laid.",
+        "Praise ye the Lord, His praise pro- claim."
+      ]
+    }
+  ]
+}

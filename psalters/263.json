@@ -1,0 +1,129 @@
+{
+  "identifier": "263",
+  "title": "The Glad Tidings",
+  "psalm": 98,
+  "tune": "St. Mary Magdalene",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 103,
+  "printPage": 229,
+  "scanLeaf": 234,
+  "stanzasInScore": 3,
+  "verses": [
+    "Unto God our Saviour\nSing a joyful song;\nWondrous are His doings,\nFor His arm is strong.\nHe has wrought salvation,\nHe has made it known,\nAnd before the nations\nIs His justice shown.",
+    "He remembers mercy,\nFaithful to His own,\nAnd our God’s salvation\nAll the earth has known.\nJoyful, all ye people,\nSing before the Lord;\nShout and sing His praises\nNow in glad accord.",
+    "Waves of mighty ocean,\nEarth with fulness stored,\nFloods and fields and mountains,\nSing before the Lord;\nFor He comes with justice,\nEvil to redress,\nAnd to judge the nations\nIn His righteousness."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 A2 | B4 A4 |",
+        "alto": "C2 F2 F2 F2 | F4 F4 |",
+        "tenor": "A,2 A,2 B,2 C2 | D4 C4 |",
+        "bass": "F,2 F,2 F,2 F,2 | F,4 F,4 |"
+      },
+      "underlay": "1.~Un- to God our Sav- iour",
+      "additionalUnderlay": [
+        "2.~He re- mem- bers mer- cy,",
+        "3.~Waves of might- y o- cean,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 G2 F2 | E8 |",
+        "alto": "F2 E2 D2 C2 | C8 |",
+        "tenor": "C2 C2 B,2 A,2 | G,8 |",
+        "bass": "A,,2 A,,2 B,,2 F,2 | C,8 |"
+      },
+      "underlay": "Sing a joy- ful song;",
+      "additionalUnderlay": [
+        "Faith- ful to His own,",
+        "Earth with full- ness stored"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 A2 | B4 A4 |",
+        "alto": "C2 F2 F2 F2 | (F2 D2) F4 |",
+        "tenor": "A,2 A,2 B,2 C2 | (D2 B,2) C4 |",
+        "bass": "F,2 F,2 F,2 F,2 | F,4 F,4 |"
+      },
+      "underlay": "Won- drous are His do- ings,",
+      "additionalUnderlay": [
+        "And our God’s sal- va- tion",
+        "Floods and fields and moun- tains,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 ^G2 G2 | A8 |",
+        "alto": "F2 F2 E2 E2 | E8 |",
+        "tenor": "=B,2 B,2 B,2 D2 | C8 |",
+        "bass": "D,2 D,2 E,2 E,2 | A,8 |"
+      },
+      "underlay": "For His arm is strong.",
+      "additionalUnderlay": [
+        "All the earth has known.",
+        "Sing be- fore the Lord;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 A2 | B4 G4 |",
+        "alto": "A2 G2 ^F2 F2 | (G2 F2) E4 |",
+        "tenor": "E2 E2 D2 D2 | D4 (C2 B,2) |",
+        "bass": "A,2 A,2 D,2 D,2 | G,4 C,4 |"
+      },
+      "underlay": "He has brought sal- va- tion,",
+      "additionalUnderlay": [
+        "Joy- ful, all ye peo- ple,",
+        "For He comes with jus- tice,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 G2 F2 | E8 |",
+        "alto": "F2 E2 D2 D2 | C8 |",
+        "tenor": "A,2 C2 B,2 A,2 | G,8 |",
+        "bass": "F,2 F,2 B,,2 B,,2 | C,8 |"
+      },
+      "underlay": "He has made it known,",
+      "additionalUnderlay": [
+        "Sing be- fore the Lord;",
+        "E- vil to re- dress,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 A2 | B4 A4 |",
+        "alto": "C2 C2 C2 F2 | F4 F4 |",
+        "tenor": "A,2 A,2 B,2 C2 | D4 C4 |",
+        "bass": "F,2 F,2 E,2 _E,2 | (D,2 B,,2) F,4 |"
+      },
+      "underlay": "And be- fore the na- tions",
+      "additionalUnderlay": [
+        "Shout and sing His prais- es",
+        "And to judge the na- tions"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 F2 G3 F | F8 |]",
+        "alto": "F2 F2 F2 E2 | F8 |]",
+        "tenor": "C2 A,2 G,2 B,2 | A,8 |]",
+        "bass": "C,2 C,2 C,2 C,2 | F,8 |]"
+      },
+      "underlay": "Is His jus- tice shown.",
+      "additionalUnderlay": [
+        "Now in glad ac- cord.",
+        "In His right- eous- ness."
+      ]
+    }
+  ]
+}

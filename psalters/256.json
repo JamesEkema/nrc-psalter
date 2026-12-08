@@ -1,0 +1,102 @@
+{
+  "identifier": "256",
+  "title": "Worship and Its Motives",
+  "psalm": 95,
+  "tune": "Chopin",
+  "composer": "Isaac B. Woodbury",
+  "meter": "3/2",
+  "key": "Ab",
+  "bpm": 126,
+  "printPage": 222,
+  "scanLeaf": 227,
+  "stanzasInScore": 5,
+  "verses": [
+    "O come and to Jehovah sing,\nTo Him our voices raise;\nLet us in our most joyful songs\nThe Lord our Saviour praise.\nThe Lord our Saviour praise.",
+    "Before His presence let us come\nWith praise and thankful voice;\nLet us sing psalms to Him with grace,\nWith grateful hearts rejoice.\nWith grateful hearts rejoice.",
+    "Jehovah is a mighty King,\nAbove all gods His throne;\nThe depths of earth are in His hand,\nThe mountains are His own.\nThe mountains are His own.",
+    "To Him the spacious sea belongs,\nHe made its waves and tides;\nAnd by His hand the rising land\nWas formed, and still abides.\nWas formed, and still abides.",
+    "O come, and bowing down to Him\nOur worship let us bring;\nYea, let us kneel before the Lord,\nOur Maker and our King.\nOur Maker and our King."
+  ],
+  "printSystemBreaks": [
+    3,
+    7,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 E2 | A6 E2 c2 B2 | A6 |",
+        "alto": "C2 C2 C2 | E6 E2 A2 G2 | A6 |",
+        "tenor": "A,2 A,2 A,2 | C6 C2 A,2 D2 | C6 |",
+        "bass": "A,,2 A,,2 A,,2 | A,,6 A,,2 A,2 E,2 | A,,6 |"
+      },
+      "underlay": "1.~O come and to Je- ho- vah sing,",
+      "additionalUnderlay": [
+        "2.~Be- fore His pres- ence let us come",
+        "3.~Je- ho- vah is a might- y King,",
+        "4.~To Him the spa- cious sea be- longs,",
+        "5.~O come, and bow- ing down to Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 A2 c2 | (e4 c4) (A2 c2) | B6 |",
+        "alto": "E2 E2 E2 | A8 A4 | G6 |",
+        "tenor": "A,2 C2 A,2 | (C4 E4) (C2 A,2) | E6 |",
+        "bass": "A,2 A,2 A,2 | A,8 A,4 | E,6 |"
+      },
+      "underlay": "To Him our voi- _ ces _ raise;",
+      "additionalUnderlay": [
+        "With praise and thank- _ ful _ voice;",
+        "A- bove all gods _ His _ throne;",
+        "He made its waves _ and _ tides;",
+        "Our wor- ship let _ us _ bring;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | e6 B2 c2 f2 | e6 |",
+        "alto": "G2 G2 G2 | G6 G2 A2 A2 | A6 |",
+        "tenor": "E2 E2 E2 | B,6 E2 A,2 D2 | C6 |",
+        "bass": "E,2 E,2 E,2 | E,6 E,2 A,2 A,2 | A,6 |"
+      },
+      "underlay": "Let us in our most joy- ful songs",
+      "additionalUnderlay": [
+        "Let us sing psalms to Him with grace,",
+        "The depths of earth are in His hand,",
+        "And by His hand the ris- ing land",
+        "Yea, let us kneel be- fore the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | (c4 A4) B4 | c6 |",
+        "alto": "A2 A2 A2 | (A4 E4) E4 | E6 |",
+        "tenor": "C2 C2 C2 | (E4 C4) G,4 | A,6 |",
+        "bass": "F,2 F,2 F,2 | E,8 E,4 | A,6 |"
+      },
+      "underlay": "The Lord our Sav- _ iour praise,",
+      "additionalUnderlay": [
+        "With grate- ful hearts _ re- joice.",
+        "The moun- tains are _ His own.",
+        "Was formed, and still _ a- bides.",
+        "Our Mak- er and _ our King."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 A2 c2 | (f4 e2) c2 B4 | A6 |]",
+        "alto": "E2 E2 E2 | A8 G4 | A6 |]",
+        "tenor": "C2 C2 A,2 | (D4 E4) (E2 D2) | C6 |]",
+        "bass": "A,2 A,2 A,2 | (D,4 C,2) A,,2 E,4 | A,,6 |]"
+      },
+      "underlay": "The Lord our Sav- _ _ iour praise.",
+      "additionalUnderlay": [
+        "With grate- ful hearts _ _ re- joice.",
+        "The moun- tains are _ _ His own.",
+        "Was formed, and still _ _ a- bides.",
+        "Our Mak- er and _ _ our King."
+      ]
+    }
+  ]
+}

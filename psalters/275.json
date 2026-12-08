@@ -1,0 +1,138 @@
+{
+  "identifier": "275",
+  "title": "The Covenant God and His Church",
+  "psalm": 102,
+  "tune": "Blumenthal",
+  "composer": "Arranged from Blumenthal",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 97,
+  "printPage": 238,
+  "scanLeaf": 243,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou, O Lord, art God alone;\nEverlasting is Thy throne;\nThrough the ages men shall sing\nPraise to heaven’s eternal King.\nThou, enthroned above the skies,\nWilt for Zion’s help arise;\nLet Thy grace to her appear,\nFor the promised time is near.",
+    "If with love compassionate\nWe, Thy servants, mourn her state,\nWilt not Thou, O gracious Lord,\nHelp in Zion’s need afford?\nLord, Thy glory shall appear,\nKings and nations then shall fear;\nAnd Thy Name shall be adored\nWhen Thy Zion is restored.",
+    "This all ages shall record\nFor the glory of the Lord;\nThou dost hear the humble prayer,\nFor the helpless Thou dost care.\nThou eternal art, and great,\nHeaven and earth Thou didst create,\nHeaven and earth shall pass away,\nChangeless Thou shalt live for aye.",
+    "As one lays a garment by,\nThou wilt change the starry sky\nLike a vesture worn and old,\nBut Thy years shall ne’er be told.\nThou wilt make Thy servants’ race\nEver live before Thy face,\nAnd forever at Thy side\nChildren’s children shall abide."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 A2 | c2 B2 A4 |",
+        "alto": "F2 F2 F2 F2 | F2 F2 F4 |",
+        "tenor": "C2 C2 C2 C2 | D2 D2 C4 |",
+        "bass": "F,2 F,2 F,2 F,2 | F,2 F,2 F,4 |"
+      },
+      "underlay": "1.~Thou, O Lord, art God a- lone;",
+      "additionalUnderlay": [
+        "2.~If with love com- pas- sion- ate",
+        "3.~This all a- ges shall re- cord",
+        "4.~As one lays a gar- ment by,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 G2 | B2 A2 G4 |",
+        "alto": "F2 F2 F2 E2 | G2 F2 E4 |",
+        "tenor": "A,2 A,2 C2 C2 | C2 C2 C4 |",
+        "bass": "C,2 C,2 C,2 C,2 | E,2 F,A, C4 |"
+      },
+      "underlay": "Ev- er- last- ing is Thy throne;",
+      "additionalUnderlay": [
+        "We, Thy serv- ants, mourn her state,",
+        "For the glo- ry of the Lord;",
+        "Thou wilt change the star- ry sky"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 A2 | c2 B2 A4 |",
+        "alto": "F2 F2 F2 F2 | F2 F2 F4 |",
+        "tenor": "C2 C2 D2 _E2 | D2 D2 C4 |",
+        "bass": "F,2 F,2 F,2 F,2 | F,2 F,2 F,4 |"
+      },
+      "underlay": "Through the a- ges men shall sing",
+      "additionalUnderlay": [
+        "Wilt not Thou, O gra- cious Lord,",
+        "Thou dost hear the hum- ble prayer,",
+        "Like a ves- ture worn and old,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 A2 G3/2A1/2 | G3 F F4 |",
+        "alto": "F2 F2 F2 E2 | E3 F F4 |",
+        "tenor": "A,2 A,2 C2 B,2 | B,3 A, A,4 |",
+        "bass": "C,2 C,2 C,2 C,2 | C,3 F, F,4 |"
+      },
+      "underlay": "Praise to heaven’s e- _ ter- nal King.",
+      "additionalUnderlay": [
+        "Help in Zi- on’s _ need af- ford?",
+        "For the help- less _ Thou dost care.",
+        "But Thy years shall _ ne’er be told."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 G2 | B2 A2 G4 |",
+        "alto": "E2 E2 F2 E2 | G2 F2 E4 |",
+        "tenor": "C2 C2 D2 C2 | C2 C2 C4 |",
+        "bass": "C,2 C,2 =B,,2 C,2 | E,2 F,2 C,4 |"
+      },
+      "underlay": "Thou, en- throned a- bove the skies,",
+      "additionalUnderlay": [
+        "Lord, Thy glo- ry shall ap- pear,",
+        "Thou e- ter- nal art, and great,",
+        "Thou wilt make Thy serv- ants’ race"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 c3/2e1/2 e2 d3/2e1/2 | d3 c c4 |",
+        "alto": "E2 E2 G2 F3/2G1/2 | F3 E E4 |",
+        "tenor": "C2 C2 C2 =B,2 | =B,3 C C4 |",
+        "bass": "G,2 G,2 G,2 G,2 | G,3 C, C,4 |"
+      },
+      "underlay": "Wilt for _ Zi- on’s _ help a- rise;",
+      "additionalUnderlay": [
+        "Kings and _ na- tions _ then shall fear;",
+        "Heav’n and _ earth Thou _ didst cre- ate,",
+        "Ev- er _ live be- _ fore Thy face,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 A2 | c2 B2 (A2 G2) |",
+        "alto": "F2 F2 G2 F2 | G2 G2 (F2 D2) |",
+        "tenor": "C2 C2 ^C2 D2 | D2 D2 (C2 B,2) |",
+        "bass": "F,2 F,2 E,2 D,2 | G,2 G,,2 (A,,2 B,,2) |"
+      },
+      "underlay": "Let Thy grace to her ap- pear, _",
+      "additionalUnderlay": [
+        "And Thy Name shall be a- dored _",
+        "Heav’n and earth shall pass a- way, _",
+        "And for- ev- er at Thy side _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 A2 G3/2A1/2 | G3 F F4 |]",
+        "alto": "C2 C2 F2 E2 | E3 F F4 |]",
+        "tenor": "A,2 A,2 C2 B,2 | B,3 A, A,4 |]",
+        "bass": "C,2 C,2 C,2 C,2 | C,3 F, F,4 |]"
+      },
+      "underlay": "For the prom- ised _ time is near.",
+      "additionalUnderlay": [
+        "When Thy Zi- on _ is re- stored.",
+        "Change- less Thou shalt _ live for aye.",
+        "Chil- dren’s chil- dren _ shall a- bide."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "identifier": "335",
+  "title": "Devotion to the Divine Law",
+  "psalm": 119,
+  "tune": "Handy",
+  "composer": "Joseph P. Holbrook",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 61,
+  "printPage": 288,
+  "scanLeaf": 293,
+  "stanzasInScore": 3,
+  "verses": [
+    "Deceit and falsehood I abhor,\nBut love Thy law, Thy truth revealed;\nMy steadfast hope is in Thy word;\nThou art my refuge and my shield;\nThe paths of sin I have not trod,\nBut kept the precepts of my God.",
+    "According to Thy gracious word\nUphold me, Lord, deliver me;\nO do not let me be ashamed\nOf patient hope and trust in Thee;\nO hold Thou me, and I shall stand\nAnd ever follow Thy command.",
+    "The froward Thou hast set at nought\nWho vainly wander from the right;\nThe wicked Thou dost count as dross;\nThy just decrees are my delight;\nFor fear of Thee I stand in awe\nAnd reverence Thy most holy law."
+  ],
+  "printSystemBreaks": [
+    5,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3/2 A1/2 B3 e | c3/2 B1/2 G3 |",
+        "alto": "E2 | E3/2 F1/2 G3 G | A3/2 G1/2 E3 |",
+        "tenor": "B,2 | B,3/2 B,1/2 B,3 B, | C3/2 E1/2 B,3 |",
+        "bass": "E,2 | E,3/2 E,1/2 E,3 E, | E,3/2 E,1/2 E,3 |"
+      },
+      "underlay": "1.~De- ceit and false- hood I ab- hor,",
+      "additionalUnderlay": [
+        "2.~Ac- cord- ing to Thy gra- cious word",
+        "3.~The fro- ward Thou hast set at nought"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | B3/2 G1/2 F3 G | F3/2 G1/2 (A2 c) |",
+        "alto": "E | G3/2 E1/2 D3 E | D3/2 E1/2 (F2 D) |",
+        "tenor": "B, | E3/2 B,1/2 B,3 B, | B,3/2 B,1/2 (B,2 A,) |",
+        "bass": "E, | B,,3/2 B,,1/2 B,,3 B,, | B,,3/2 B,,1/2 B,,2- B,, |"
+      },
+      "underlay": "But love Thy law, Thy truth re- vealed; _",
+      "additionalUnderlay": [
+        "Up- hold me, Lord, de- liv- er me; _",
+        "Who vain- ly wan- der from the right; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | G3/2 A1/2 B3 e | c3/2 B1/2 G3 |",
+        "alto": "E | E3/2 F1/2 G3 E | E3/2 E1/2 E3 |",
+        "tenor": "G, | B,3/2 B,1/2 B,3 G, | A,3/2 G,1/2 B,3 |",
+        "bass": "E, | E,3/2 E,1/2 E,3 E, | E,3/2 E,1/2 E,3 |"
+      },
+      "underlay": "My stead- fast hope is in Thy word;",
+      "additionalUnderlay": [
+        "O do not let me be a- shamed",
+        "The wick- ed Thou dost count as dross;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | B3/2 c1/2 d3 e | c3/2 c1/2 B3 |",
+        "alto": "G | G3/2 _G1/2 F3 F | E3/2 E1/2 D3 |",
+        "tenor": "B, | E3/2 C1/2 B,3 C | =A,3/2 A,1/2 B,3 |",
+        "bass": "E, | E,3/2 E,1/2 F,3 F, | F,3/2 F,1/2 B,,3 |"
+      },
+      "underlay": "Thou art my ref- uge and my shield;",
+      "additionalUnderlay": [
+        "Of pa- tient hope and trust in Thee;",
+        "Thy just de- crees are my de- light;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | c3/2 B1/2 F3 A | G3/2 A1/2 B3 |",
+        "alto": "D | D3/2 D1/2 D3 F | E3/2 F1/2 G3 |",
+        "tenor": "B, | F,3/2 F,1/2 B,3 B, | B,3/2 B,1/2 B,3 |",
+        "bass": "B,, | B,,3/2 B,,1/2 B,,3 B,, | E,3/2 E,1/2 E,3 |"
+      },
+      "underlay": "The paths of sin I have not trod,",
+      "additionalUnderlay": [
+        "O hold Thou me, and I shall stand",
+        "For fear of Thee I stand in awe"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | G3/2 F1/2 E3 E | E4 F2 | G4 |]",
+        "alto": "E | E3/2 B,1/2 B,3 B, | C4 _C2 | B,4 |]",
+        "tenor": "B, | B,3/2 A,1/2 G,3 G, | A,4 A,2 | G,4 |]",
+        "bass": "E, | E,3/2 E,1/2 E,3 E, | A,,4 A,,2 | E,4 |]"
+      },
+      "underlay": "But kept the pre- cepts of my God.",
+      "additionalUnderlay": [
+        "And ev- er fol- low Thy com- mand.",
+        "And rev- ’rence Thy most ho- ly law."
+      ]
+    }
+  ]
+}

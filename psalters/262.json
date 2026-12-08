@@ -1,0 +1,129 @@
+{
+  "identifier": "262",
+  "title": "A Salvation for the World",
+  "psalm": 98,
+  "tune": "Repose",
+  "composer": "Anonymous",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 110,
+  "printPage": 228,
+  "scanLeaf": 233,
+  "stanzasInScore": 3,
+  "verses": [
+    "Unto God our Saviour\nSing a joyful song;\nWondrous are His doings,\nFor His arm is strong.\nHe has wrought salvation,\nHe has made it known,\nAnd before the nations\nIs His justice shown.",
+    "Joyful, all ye people,\nSing before the Lord;\nShout and sing His praises\nNow in glad accord;\nWith the harp and trumpet\nJoyful praises bring;\nCome, rejoice before Him,\nGod, the Lord, your King.",
+    "Waves of mighty ocean,\nEarth with fulness stored,\nFloods and fields and mountains,\nSing before the Lord;\nFor He comes with justice,\nEvil to redress,\nAnd to judge the nations\nIn His righteousness."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 A2 | A4 G4 |",
+        "alto": "C2 C2 C2 C2 | D4 D4 |",
+        "tenor": "E,2 E,2 E,2 E,2 | E,4 E,4 |",
+        "bass": "A,,2 A,,2 A,,2 A,,2 | B,,4 B,,4 |"
+      },
+      "underlay": "1.~Un- to God our Sav- iour",
+      "additionalUnderlay": [
+        "2.~Joy- ful, all ye peo- ple,",
+        "3.~Waves of might- y o- cean,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 F2 E2 | E8 |",
+        "alto": "D2 D2 D2 D2 | C8 |",
+        "tenor": "B,2 B,2 G,2 G,2 | A,8 |",
+        "bass": "G,2 G,2 E,2 E,2 | A,8 |"
+      },
+      "underlay": "Sing a joy- ful song;",
+      "additionalUnderlay": [
+        "Sing be- fore the Lord;",
+        "Earth with full- ness stored,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 c2 | c4 B4 |",
+        "alto": "C2 C2 C2 C2 | E4 E4 |",
+        "tenor": "A,2 G,2 F,2 F,2 | G,4 G,4 |",
+        "bass": "A,,2 A,,2 A,,2 A,,2 | B,,4 B,,4 |"
+      },
+      "underlay": "Won- drous are His do- ings,",
+      "additionalUnderlay": [
+        "Shout and sing His prais- es",
+        "Floods and fields and moun- tains,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 F2 G2 F2 | E8 |",
+        "alto": "=D2 D2 D2 D2 | E8 |",
+        "tenor": "F,2 A,2 B,2 A,2 | G,8 |",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | E,8 |"
+      },
+      "underlay": "For His arm is strong.",
+      "additionalUnderlay": [
+        "Now in glad ac- cord;",
+        "Sing be- fore the Lord;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 c2 B2 A2 | A4 G4 |",
+        "alto": "C2 C2 C2 C2 | D4 D4 |",
+        "tenor": "A,2 E,2 E,2 E,2 | E,4 E,4 |",
+        "bass": "A,,2 A,,2 A,,2 A,,2 | B,,4 B,,4 |"
+      },
+      "underlay": "He has wrought sal- va- tion,",
+      "additionalUnderlay": [
+        "With the harp and trump- et",
+        "For He comes with jus- tice,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 d2 c2 B2 | e8 |",
+        "alto": "E2 E2 E2 E2 | E8 |",
+        "tenor": "G,2 G,2 G,2 G,2 | A,8 |",
+        "bass": "B,,2 B,,2 D,2 D,2 | C,8 |"
+      },
+      "underlay": "He has made it known,",
+      "additionalUnderlay": [
+        "Joy- ful prais- es bring;",
+        "E- vil to re- dress,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 e2 d2 c2 | B4 F4 |",
+        "alto": "E2 E2 _G2 G2 | F4 D4 |",
+        "tenor": "A,2 A,2 =A,2 A,2 | B,4 B,4 |",
+        "bass": "C,2 C,2 C,2 C,2 | D,4 B,,4 |"
+      },
+      "underlay": "And be- fore the na- tions",
+      "additionalUnderlay": [
+        "Come, re- joice be- fore Him,",
+        "And to judge the na- tions"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 F2 E2 B2 | A8 |]",
+        "alto": "D2 D2 D2 D2 | C8 |]",
+        "tenor": "B,2 A,2 G,2 G,2 | A,8 |]",
+        "bass": "E,2 E,2 E,2 E,2 | A,,8 |]"
+      },
+      "underlay": "Is His jus- tice shown.",
+      "additionalUnderlay": [
+        "God, the Lord, your King.",
+        "In His right- eous- ness."
+      ]
+    }
+  ]
+}

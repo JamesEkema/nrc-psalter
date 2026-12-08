@@ -1,0 +1,94 @@
+{
+  "identifier": "300",
+  "title": "Divine Retribution for Evil",
+  "psalm": 109,
+  "tune": "Meroe",
+  "composer": "William B. Bradbury",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 121,
+  "printPage": 262,
+  "scanLeaf": 267,
+  "stanzasInScore": 5,
+  "verses": [
+    "O God, Whom I delight to praise,\nTo Thee my cry for help I raise;\nBe Thou my friend and advocate\nWhen foes assail with bitter hate.",
+    "Against me slanderous words are flung\nFrom many a false and lying tongue;\nWithout a cause men hurl at me\nThe shafts of deadly enmity.",
+    "My good with evil they repay,\nMy love turns not their hate away;\nThe part of vengeance, Lord, is Thine,\nTo pray, and only pray, is mine.",
+    "Since love appeals to him in vain,\nThe slave of sin let him remain;\nAgainst him let his foe be turned,\nHis sin be judged, his prayer be spurned.",
+    "Let sudden death upon him break,\nHis office let another take,\nHis children and his widowed wife\nPursue the homeless beggar’s life.",
+    "Let creditors consume his toil\nAnd strangers make his wealth their spoil;\nLet none in pity heed his claim,\nCut off his race, blot out his name.",
+    "His parents’ sins be not forgot\nTill Thou from earth his memory blot\nSince he remembered not to show\nCompassion to the sons of woe.",
+    "He cursing loved and blessing loathed;\nUnblest, with cursing he is clothed;\nFor thus the justice of the Lord\nMy adversaries will reward.",
+    "O God, the Lord, for Thy Name’s sake\nLet me of Thy good grace partake;\nMy need is great, and great Thou art\nTo heal my wounded, stricken heart.",
+    "With failing strength I fast and pine,\nLike shadows swift my days decline,\nAnd when my foes my weakness see\nThey shake the head in scorn at me.",
+    "O Lord my God, Thy help I crave,\nIn Thy great loving-kindness save;\nBefore my foes Thy mercy show\nThat Thou dost help me make them know.",
+    "What though they curse, if Thou wilt bless?\nThen joy shall banish my distress,\nAnd shame shall overwhelm the foes\nWho would thy servant’s way oppose.",
+    "Thanksgiving to the Lord I raise,\nThe multitudes shall hear my praise,\nFor by the needy God will stand\nTo save them from oppression’s hand."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | F4 G4 | A4 (G2 F2) | G8 |",
+        "alto": "D4 D2 D2 | D4 D4 | E4 D4 | D8 |",
+        "tenor": "B,4 B,2 B,2 | A,4 (B,2 D2) | C4 (B,2 A,2) | B,8 |",
+        "bass": "G,4 G,2 G,2 | (D,2 C,2) B,,4 | C,4 D,4 | G,8 |"
+      },
+      "underlay": "1.~O God, Whom I de- light to _ praise,",
+      "additionalUnderlay": [
+        "2.~A- gainst me slan- d’rous words are _ flung",
+        "3.~My good with e- vil they re- _ pay,",
+        "4.~Since love ap- peals to him in _ vain,",
+        "5.~Let sud- den death up- on him _ break,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(G3 A) B2 B2 | B6 A2 | G4 F4 | G8 |",
+        "alto": "(E3 F) G2 G2 | G6 F2 | E4 ^D4 | E8 |",
+        "tenor": "B,4 B,2 E2 | B,6 C2 | B,4 B,4 | B,8 |",
+        "bass": "E,4 E,2 E,2 | (E,3 F, G,2) A,2 | B,4 B,,4 | E,8 |"
+      },
+      "underlay": "To _ Thee my cry for help I raise;",
+      "additionalUnderlay": [
+        "From _ many a false and ly- ing tongue;",
+        "My _ love turns not their hate a- way;",
+        "The _ slave of sin let him re- main;",
+        "His _ of- fice let an- oth- er take,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | B4 B4 | c4 B4 | A8 |",
+        "alto": "F4 F2 F2 | G4 G4 | F4 G4 | F8 |",
+        "tenor": "D4 D2 D2 | D4 D4 | D4 D4 | D8 |",
+        "bass": "D,4 D,2 D,2 | G,4 G,4 | A,4 G,4 | D,8 |"
+      },
+      "underlay": "Be Thou my friend and ad- vo- cate",
+      "additionalUnderlay": [
+        "With- out a cause men hurl at me",
+        "The part of venge- ance, Lord, is Thine,",
+        "A- gainst him let his foe be turned,",
+        "His chil- dren and his wid- owed wife"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | F4 G4 | A4 (G2 F2) | G8 |]",
+        "alto": "D4 D2 D2 | D4 D4 | E4 D4 | D8 |]",
+        "tenor": "B,4 B,2 B,2 | A,4 (B,2 D2) | C4 (B,2 A,2) | B,8 |]",
+        "bass": "G,4 G,2 G,2 | (D,2 C,2) B,,4 | C,4 D,4 | G,8 |]"
+      },
+      "underlay": "When foes as- sail with bit- ter _ hate.",
+      "additionalUnderlay": [
+        "The shafts of dead- ly en- mi- _ ty.",
+        "To pray, and on- ly pray, is _ mine.",
+        "His sin be judged, his prayer be _ spurned.",
+        "Pur- sue the home- less beg- gar’s _ life."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "identifier": "312",
+  "title": "Granted Prayers",
+  "psalm": 116,
+  "tune": "Azmon",
+  "composer": "Arranged from Carl G. Gläser",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 69,
+  "printPage": 272,
+  "scanLeaf": 277,
+  "stanzasInScore": 6,
+  "verses": [
+    "I love the Lord Who heard my cry\nAnd granted my request;\nIn Him Who hears and answers prayer\nMy trust through life shall rest.",
+    "With deadly sorrows compassed round,\nMy heart was full of grief;\nThen to the Lord I made my prayer\nThat He would send relief.",
+    "The Lord is just and merciful,\nAnd gracious to the meek;\nHe saved me when I cried to Him,\nThough I was poor and weak.",
+    "Return unto thy rest, my soul,\nNo longer troubled be;\nThe Lord sustains thee, and has dealt\nMost graciously with thee.",
+    "Before my Saviour I will live,\nFrom death He saved my soul,\nMy eyes from tears, my feet from falls,\nAnd He has made me whole.",
+    "In my affliction this I found,\nThat human help deceived,\nBut ever faithful was the Lord\nIn Whom my soul believed."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A A B2 B2 | c B A2 |",
+        "alto": "E2 | E C E2 E2 | E D C2 |",
+        "tenor": "E,2 | E, A, G,2 G,2 | A, G, A,2 |",
+        "bass": "E,2 | C, A,, E,2 E,2 | A, E, F,2 |"
+      },
+      "underlay": "1.~I love the Lord Who heard my cry",
+      "additionalUnderlay": [
+        "2.~With dead- ly sor- rows com- passed round,",
+        "3.~The Lord is just and mer- ci- ful,",
+        "4.~Re- turn un- to thy rest, my soul,",
+        "5.~Be- fore my Sav- iour I will live,",
+        "6.~In my af- flic- tion this I found,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c c d2 c2 | B4 |",
+        "alto": "E2 | E E E2 E2 | E4 |",
+        "tenor": "G,2 | A, A, B,2 A,2 | G,4 |",
+        "bass": "E,2 | A, A, G,2 A,2 | E,4 |"
+      },
+      "underlay": "And grant- ed my re- quest;",
+      "additionalUnderlay": [
+        "My heart was full of grief;",
+        "And gra- cious to the meek;",
+        "No lon- ger troub- led be;",
+        "From death He saved my soul,",
+        "That hu- man help de- ceived,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e c c2 A2 | A F F2 |",
+        "alto": "G2 | A E E2 E2 | F D D2 |",
+        "tenor": "B,2 | C A, A,2 A,2 | A, A, A,2 |",
+        "bass": "E,2 | A, A, A,2 C,2 | D, D, D,2 |"
+      },
+      "underlay": "In Him Who hears and an- swers prayer",
+      "additionalUnderlay": [
+        "Then to the Lord I made my prayer",
+        "He saved me when I cried to Him,",
+        "The Lord sus- tains thee, and has dealt",
+        "My eyes from tears, my feet from falls,",
+        "But ev- er faith- ful was the Lord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "AF | E A A2 B2 | A4 |]",
+        "alto": "F D | C C C2 D2 | C4 |]",
+        "tenor": "A,2 | A, A, A,2 G,2 | A,4 |]",
+        "bass": "D,2 | E, E, E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "My _ trust thro’ life shall rest.",
+      "additionalUnderlay": [
+        "That _ He would send re- lief.",
+        "Though _ I was poor and weak.",
+        "Most _ gra- cious- ly with thee.",
+        "And _ He has made me whole.",
+        "In _ Whom my soul be- lieved."
+      ]
+    }
+  ]
+}

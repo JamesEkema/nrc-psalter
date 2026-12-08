@@ -1,0 +1,91 @@
+{
+  "identifier": "310",
+  "title": "Redemption and Grateful Love",
+  "psalm": 116,
+  "tune": "Canonbury",
+  "composer": "Arranged from Schumann",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 89,
+  "printPage": 270,
+  "scanLeaf": 275,
+  "stanzasInScore": 6,
+  "verses": [
+    "I love the Lord, for my request\nAnd humble plea He makes His care;\nIn Him through life my faith shall rest,\nFor He both hears and answers prayer.",
+    "Brought nigh to death and full of grief,\nThe Lord’s salvation I besought;\nHe heard my cry, He sent relief,\nMy soul from depths of woe He brought.",
+    "Most kind and righteous is the Lord,\nOur God is merciful indeed,\nDelighting ever to afford\nHis help to me in time of need.",
+    "Return unto thy rest, my soul,\nThe Lord has richly dealt with thee,\nDelivered thee from death’s control,\nFrom sin and sorrow set thee free.",
+    "Since He has freed my eyes from tears\nAnd kept my feet from evil ways,\nRedeemed from life’s distressing fears,\nWith Him I walk, and Him I praise.",
+    "In my affliction and my pain,\nWhen fears alarmed and hopes deceived,\nI found all human helpers vain,\nBut in the Lord my soul believed."
+  ],
+  "printSystemBreaks": [
+    5,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | c2 c2 c2 d2 | B2 AB c2 |",
+        "alto": "E2 | E2 =E2 F2 F2 | D2 D2 C2 |",
+        "tenor": "E,2 | A,2 B,2 A,2 B,A, | G,2 F,G, A,2 |",
+        "bass": "E,2 | A,2 G,2 F,2 B,,2 | E,2 E,2 A,,2 |"
+      },
+      "underlay": "1.~I love the Lord, for my re- _ quest",
+      "additionalUnderlay": [
+        "2.~Brought nigh to death and full of _ grief,",
+        "3.~Most kind and right- eous is the _ Lord,",
+        "4.~Re- turn un- to thy rest, my _ soul,",
+        "5.~Since He has freed my eyes from _ tears",
+        "6.~In my af- flic- tion and my _ pain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 G2 A2 B2 | G2 F2 E2 |",
+        "alto": "E2 | D2 D2 E2 F2 | E2 =D2 E2 |",
+        "tenor": "A,2 | A,2 B,2 A,2 F,2 | B,2 A,2 G,2 |",
+        "bass": "C,2 | D,2 B,,2 C,2 =D,2 | E,2 B,,2 E,2 |"
+      },
+      "underlay": "And hum- ble plea He makes His care;",
+      "additionalUnderlay": [
+        "The Lord’s sal- va- tion I be- sought;",
+        "Our God is mer- ci- ful in- deed,",
+        "The Lord has rich- ly dealt with thee,",
+        "And kept my feet from e- vil ways,",
+        "When fears a- larmed and hopes de- ceived,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c2 c2 c2 dc | B2 AB c2 |",
+        "alto": "E2 | E2 =E2 F2 F2 | D2 D2 C2 |",
+        "tenor": "E,2 | A,2 G,2 =A,2 B,_A, | G,2 F,G, A,2 |",
+        "bass": "E,2 | A,,2 C,2 F,2 B,,2 | E,2 E,2 A,,2 |"
+      },
+      "underlay": "In Him through life my _ faith shall _ rest,",
+      "additionalUnderlay": [
+        "He heard my cry, He _ sent re- _ lief,",
+        "De- light- ing ev- er _ to af- _ ford",
+        "De- liv- ered thee from _ death’s con- _ trol,",
+        "Re- deemed from life’s dis- _ tress- ing _ fears,",
+        "I found all hu- man _ help- ers _ vain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 G2 A2 cB | A2 G2 A2 |]",
+        "alto": "E2 | D2 D2 E2 F2 | E2 E2 E2 |]",
+        "tenor": "A,2 | A,2 B,2 A,2 =A,B, | C2 B,2 C2 |]",
+        "bass": "C,2 | D,2 B,,2 C,2 D,2 | E,2 E,2 A,,2 |]"
+      },
+      "underlay": "For He both hears and _ an- swers prayer.",
+      "additionalUnderlay": [
+        "My soul from depths of _ woe He brought.",
+        "His help to me in _ time of need.",
+        "From sin and sor- row _ set thee free.",
+        "With Him I walk, and _ Him I praise.",
+        "But in the Lord my _ soul be- lieved."
+      ]
+    }
+  ]
+}

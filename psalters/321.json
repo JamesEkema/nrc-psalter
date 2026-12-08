@@ -1,0 +1,81 @@
+{
+  "identifier": "321",
+  "title": "The Blessedness of Obedience",
+  "psalm": 119,
+  "tune": "Humility",
+  "composer": "Samuel P. Tuckerman",
+  "meter": "2/2",
+  "key": "F",
+  "bpm": 150,
+  "printPage": 278,
+  "scanLeaf": 283,
+  "stanzasInScore": 4,
+  "verses": [
+    "How blest the perfect in the way\nWho from God’s law do not depart,\nWho, holding fast the word of truth,\nSeek Him with undivided heart.",
+    "Yea, they are kept from paths of sin\nWho walk in God’s appointed way;\nThy precepts Thou hast given us\nThat we should faithfully obey.",
+    "My wavering heart is now resolved\nThy holy statutes to fulfill;\nNo more shall I be brought to shame\nWhen I regard Thy holy will.",
+    "To Thee my praise sincere shall rise\nWhen I Thy righteous judgments learn;\nForsake me not, but be my guide,\nAnd from Thy truth I will not turn."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 G2 A2 | (c2 B2) A4 | F4 G4 | A8 |",
+        "alto": "F4 E2 F2 | F4 F4 | F4 E4 | F8 |",
+        "tenor": "A,4 B,2 C2 | D4 C4 | C4 C4 | C8 |",
+        "bass": "F,4 F,2 F,2 | F,4 F,4 | A,,4 C,4 | F,8 |"
+      },
+      "underlay": "1.~How blest the per- _ fect in the way",
+      "additionalUnderlay": [
+        "2.~Yea, they are kept _ from paths of sin",
+        "3.~My wav- ’ring heart _ is now re- solved",
+        "4.~To Thee my praise _ sin- cere shall rise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 =B2 c2 | (d2 c2) A4 | G4 d4 | c8 |",
+        "alto": "F4 F2 F2 | F4 F4 | E4 F4 | E8 |",
+        "tenor": "A,4 ^G,2 A,2 | (B,2 A,2) C4 | C4 =B,4 | C8 |",
+        "bass": "F,4 F,2 F,2 | F,4 F,4 | G,4 G,4 | C,8 |"
+      },
+      "underlay": "Who from God’s law _ do not de- part,",
+      "additionalUnderlay": [
+        "Who walk in God’s _ ap- point- ed way;",
+        "Thy ho- ly stat- _ utes to ful- fill;",
+        "When I Thy right- _ eous judg- ments learn;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 G2 F2 | (c2 B2) A4 | G4 F4 | B8 |",
+        "alto": "F4 C2 C2 | F4 F4 | D4 F4 | E8 |",
+        "tenor": "C4 B,2 A,2 | D4 C4 | D4 C4 | C8 |",
+        "bass": "F,4 F,2 F,2 | F,4 F,4 | B,4 A,4 | G,8 |"
+      },
+      "underlay": "Who, hold- ing fast _ the word of truth,",
+      "additionalUnderlay": [
+        "Thy pre- cepts Thou _ hast giv- en us",
+        "No more shall I _ be brought to shame",
+        "For- sake me not, _ but be my guide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 ^G2 A2 | c4 (F2 G2) | A4 G4 | F8 |]",
+        "alto": "F4 F2 F2 | E4 F4 | F4 E4 | F8 |]",
+        "tenor": "C4 =B,2 C2 | (C2 B,2) (A,2 D2) | C4 B,4 | A,8 |]",
+        "bass": "F,4 F,2 F,2 | C,4 (D,2 B,,2) | C,4 C,4 | F,8 |]"
+      },
+      "underlay": "Seek Him with un- di- _ vid- ed heart.",
+      "additionalUnderlay": [
+        "That we should faith- ful- _ ly o- bey.",
+        "When I re- gard Thy _ ho- ly will.",
+        "And from Thy truth I _ will not turn."
+      ]
+    }
+  ]
+}

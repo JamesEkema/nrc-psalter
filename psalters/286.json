@@ -1,0 +1,92 @@
+{
+  "identifier": "286",
+  "title": "A Faithful Creator",
+  "psalm": 104,
+  "tune": "Stanley",
+  "composer": "John Stanley",
+  "meter": "3/4",
+  "key": "D",
+  "bpm": 97,
+  "printPage": 248,
+  "scanLeaf": 253,
+  "stanzasInScore": 6,
+  "verses": [
+    "He waters the hills with rain from the skies,\nAnd plentiful grass and herbs He supplies,\nSupplying the cattle, and blessing man’s toil\nWith bread in abundance, with wine and with oil.",
+    "The trees which the Lord has planted are fed,\nAnd over the earth their branches are spread;\nThey keep in their shelter the birds of the air,\nThe life of each creature the Lord makes His care.",
+    "The seasons are fixed by wisdom divine,\nThe slow changing moon shows forth God’s design;\nThe sun in his circuit his Maker obeys,\nAnd running his journey hastes not nor delays.",
+    "The Lord makes the night, when, leaving their lair,\nThe lions creep forth, God’s bounty to share;\nThe Lord makes the morning, when beasts steal away\nAnd men are beginning the work of the day.",
+    "How many and wise Thy works are, O Lord!\nThe earth with the wealth of wisdom is stored,\nThe sea bears in safety the ships to and fro,\nAnd creatures unnumbered it shelters below.",
+    "Thy creatures all look to Thee for their food;\nThy hand opens wide, they gather the good;\nThy face Thou concealest, in anguish they yearn;\nTheir breath Thou withholdest, to dust they return."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | d2 A2 B2 | (B2 A2) G2 | F2 E2 D2 | A4 |",
+        "alto": "D2 | F2 D2 D2 | D4 C2 | D2 A,2 B,2 | C4 |",
+        "tenor": "F,2 | A,2 A,2 G,2 | (G,2 A,2) A,2 | A,2 A,2 ^G,2 | A,4 |",
+        "bass": "D,2 | D,2 F,2 G,2 | (G,2 F,2) E,2 | D,2 C,2 B,,2 | A,,4 |"
+      },
+      "underlay": "1.~He wa- ters the hills _ with rain from the skies,",
+      "additionalUnderlay": [
+        "2.~The trees which the Lord _ has plant- ed are fed,",
+        "3.~The sea- sons are fixed _ by wis- dom di- vine,",
+        "4.~The Lord makes the night, _ when, leav- ing their lair,",
+        "5.~How man- y and wise _ Thy works are, O Lord!",
+        "6.~Thy crea- tures all look _ to Thee for their food;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 E2 D2 | (A2 c2) e2 | d2 c2 B2 | A4 |",
+        "alto": "C2 | D2 E2 B,2 | (C2 E2) E2 | F2 E2 ^G2 | A4 |",
+        "tenor": "A,2 | A,2 A,2 ^G,2 | A,4 A,2 | A,2 A,2 D2 | C4 |",
+        "bass": "A,,2 | D,2 C,2 B,,2 | A,,4 C,2 | D,2 E,2 E,2 | A,4 |"
+      },
+      "underlay": "And plen- ti- ful grass _ and herbs He sup- plies,",
+      "additionalUnderlay": [
+        "And o- ver the earth _ their branch- es are spread;",
+        "The slow chang- ing moon _ shows forth God’s de- sign;",
+        "The li- ons creep forth, _ God’s boun- ty to share;",
+        "The earth with the wealth _ of wis- dom is stored,",
+        "Thy hand o- pens wide, _ they gath- er the good;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 G2 A2 | d2 d2 A2 | B2 c2 d2 | (d2 c2) |",
+        "alto": "E2 | D2 D2 E2 | F2 E2 D2 | D2 E2 F2 | (F2 E2) |",
+        "tenor": "A,2 | A,2 B,2 A,2 | A,2 G,2 F,2 | B,2 G,2 A,2 | A,4 |",
+        "bass": "C,2 | D,2 B,,2 C,2 | D,2 D,2 D,2 | G,2 E,2 D,2 | A,,4 |"
+      },
+      "underlay": "Sup- ply- ing the cat- tle, and bless- ing man’s toil _",
+      "additionalUnderlay": [
+        "They keep in their shel- ter the birds of the air, _",
+        "The sun in his cir- cuit his Mak- er o- beys, _",
+        "The Lord makes the morn- ing, when beasts steal a- way _",
+        "The sea bears in safe- ty the ships to and fro, _",
+        "Thy face Thou con- ceal- est, in an- guish they yearn; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d2 A2 B2 | A2 G2 F2 | G2 F2 E2 | D4 |]",
+        "alto": "E2 | D2 F2 G2 | E2 E2 D2 | D2 D2 C2 | D4 |]",
+        "tenor": "A,2 | A,2 D2 D2 | C2 A,2 A,2 | B,2 A,2 A,G, | A,4 |]",
+        "bass": "A,G, | F,2 D,2 G,,2 | A,,2 C,2 D,2 | G,,2 A,,2 A,,2 | F,4 |]"
+      },
+      "underlay": "With bread in a- bun- dance, with wine and with oil.",
+      "additionalUnderlay": [
+        "The life of each crea- ture the Lord makes His care.",
+        "And run- ning his jour- ney hastes not nor de- lays.",
+        "And men are be- gin- ning the work of the day.",
+        "And crea- tures un- num- bered it shel- ters be- low.",
+        "Their breath Thou with- hold- est, to dust they re- turn."
+      ]
+    }
+  ]
+}

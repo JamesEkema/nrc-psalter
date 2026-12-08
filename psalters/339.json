@@ -1,0 +1,95 @@
+{
+  "identifier": "339",
+  "title": "Importunate Prayer",
+  "psalm": 119,
+  "tune": "Anton",
+  "composer": "Anton Gersbach",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 101,
+  "printPage": 291,
+  "scanLeaf": 296,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Lord, my earnest cry\nThy listening ear has heard;\nWith Thy salvation answer me,\nAnd I will keep Thy word.\nAnd I will keep Thy word.",
+    "At early dawn I prayed,\nThy promises my trust;\nAt night I thought upon Thy word,\nMost holy and most just.\nMost holy and most just.",
+    "O hear me in Thy grace,\nIn mercy quicken me;\nThe wicked plan to do me harm,\nBut they are far from thee.\nBut they are far from thee.",
+    "Thou, Lord, art near to me,\nAnd true are Thy commands;\nOf old Thy testimonies show\nThy truth eternal stands.\nThy truth eternal stands."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 E2 F2 G2 | A6 |",
+        "alto": "E2 | E2 C2 D2 E2 | F6 |",
+        "tenor": "C2 | C2 C2 C2 C2 | C6 |",
+        "bass": "C,2 | C,2 C,2 C,2 C,2 | F,6 |"
+      },
+      "underlay": "1.~O Lord, my ear- nest cry",
+      "additionalUnderlay": [
+        "2.~At ear- ly dawn I prayed,",
+        "3.~O hear me in Thy grace,",
+        "4.~Thou, Lord, art near to me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 c2 e2 d2 | c6 |",
+        "alto": "F2 | E2 E2 G2 F2 | E6 |",
+        "tenor": "C2 | C2 C2 C2 B,2 | C6 |",
+        "bass": "F,2 | G,2 G,2 G,2 G,2 | C,6 |"
+      },
+      "underlay": "Thy lis- t’ning ear has heard;",
+      "additionalUnderlay": [
+        "Thy prom- is- es my trust;",
+        "In mer- cy quick- en me;",
+        "And true are Thy com- mands;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 B2 c2 | d2 c2 B2 |",
+        "alto": "E2 | G2 G2 G2 G2 | G2 G2 G2 |",
+        "tenor": "C2 | D2 C2 D2 E2 | F2 E2 D2 |",
+        "bass": "C,2 | G,2 G,2 G,2 G,2 | G,2 G,2 G,2 |"
+      },
+      "underlay": "With Thy sal- va- tion an- swer me,",
+      "additionalUnderlay": [
+        "At night I thought up- on Thy word,",
+        "The wick- ed plan to do me harm,",
+        "Of old Thy tes- ti- mo- nies show"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 E2 F2 G2 | A6 |",
+        "alto": "G2 | G2 C2 C2 C2 | F6 |",
+        "tenor": "D2 | C2 C2 C2 C2 | C6 |",
+        "bass": "F,2 | E,2 C,2 D,2 E,2 | F,6 |"
+      },
+      "underlay": "And I will keep Thy word.",
+      "additionalUnderlay": [
+        "Most ho- ly and most just.",
+        "But they are far from thee.",
+        "Thy truth e- ter- nal stands."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 c2 e2 d2 | c6 |]",
+        "alto": "F2 | E2 E2 G2 F2 | E6 |]",
+        "tenor": "C2 | C2 C2 C2 B,2 | C6 |]",
+        "bass": "F,2 | G,2 G,2 G,2 G,2 | C,6 |]"
+      },
+      "underlay": "And I will keep Thy word.",
+      "additionalUnderlay": [
+        "Most ho- ly and most just.",
+        "But they are far from thee.",
+        "Thy truth e- ter- nal stands."
+      ]
+    }
+  ]
+}

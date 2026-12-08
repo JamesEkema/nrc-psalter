@@ -1,0 +1,110 @@
+{
+  "identifier": "347",
+  "title": "The Watchful Care of God",
+  "psalm": 121,
+  "tune": "Lux Beata",
+  "composer": "Albert L. Peace",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 110,
+  "printPage": 297,
+  "scanLeaf": 302,
+  "stanzasInScore": 4,
+  "verses": [
+    "Unto the hills around do I lift up\nMy longing eyes;\nO whence for me shall my salvation come,\nFrom whence arise?\nFrom God the Lord doth come my certain aid,\nFrom God the Lord Who heaven and earth hath made.",
+    "He will not suffer that thy foot be moved,\nSafe shalt thou be;\nNo careless slumber shall His eyelids close\nWho keepeth thee;\nBehold He sleepeth not, He slumbereth ne’er,\nWho keepeth Israel in His holy care.",
+    "Jehovah is Himself thy keeper true;\nThy changeless shade\nJehovah, evermore on thy right hand,\nHimself hath made;\nAnd thee no sun by day shall ever smite,\nNo moon shall harm thee in the silent night.",
+    "From every evil shall He keep thy soul,\nFrom every sin;\nJehovah shall preserve thy going out,\nThy coming in;\nAbove thee watching, He Whom we adore\nShall keep thee henceforth, yea, for evermore."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 F2 E2 | E6 E2 | E2 E2 F2 G2 | A8 |",
+        "alto": "C4 C2 C2 | D6 D2 | C2 E2 E2 E2 | E8 |",
+        "tenor": "A,4 A,2 A,2 | B,6 B,2 | C2 C2 C2 B,2 | A,8 |",
+        "bass": "A,4 A,2 A,2 | G,6 G,2 | A,2 A,2 A,2 G,2 | F,8 |"
+      },
+      "underlay": "1.~Un- to the hills a- round do I lift up",
+      "additionalUnderlay": [
+        "2.~He will not suf- fer that thy foot be moved,",
+        "3.~Je- ho- vah is Him- self thy keep- er true;",
+        "4.~From ev- ’ry e- vil shall He keep thy soul,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 F2 G2 | E8 |",
+        "alto": "=D4 D2 D2 | E8 |",
+        "tenor": "B,4 A,2 B,2 | G,8 |",
+        "bass": "B,,4 B,,2 B,,2 | E,8 |"
+      },
+      "underlay": "My long- ing eyes;",
+      "additionalUnderlay": [
+        "Safe shalt thou be;",
+        "Thy change- less shade",
+        "From ev- ’ry sin;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 F2 E2 | E6 E2 | E2 E2 F2 E2 | A8 |",
+        "alto": "C4 C2 C2 | D6 D2 | C2 C2 C2 C2 | D8 |",
+        "tenor": "A,4 A,2 A,2 | B,6 B,2 | A,2 A,2 A,2 A,2 | A,8 |",
+        "bass": "A,4 A,2 A,2 | G,6 G,2 | _G,2 G,2 G,2 G,2 | F,8 |"
+      },
+      "underlay": "O whence for me shall my sal- va- tion come,",
+      "additionalUnderlay": [
+        "No care- less slum- ber shall His eye- lids close",
+        "Je- ho- vah, ev- er- more on thy right hand,",
+        "Je- ho- vah shall pre- serve thy go- ing out,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 A2 B2 | c8 |",
+        "alto": "F4 F2 F2 | =E8 |",
+        "tenor": "F,4 F,2 F,2 | G,8 |",
+        "bass": "D,4 D,2 D,2 | C,8 |"
+      },
+      "underlay": "From whence a- rise?",
+      "additionalUnderlay": [
+        "Who keep- eth thee;",
+        "Him- self hath made;",
+        "Thy com- ing in;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 d2 c2 | B4 F4 | A2 G2 F2 E2 | e8 |",
+        "alto": "E4 E2 E2 | D4 D4 | D2 D2 B,2 B,2 | E8 |",
+        "tenor": "=A,4 A,2 A,2 | B,4 B,4 | B,2 B,2 G,2 G,2 | A,8 |",
+        "bass": "F,4 F,2 F,2 | B,,4 B,,4 | E,2 E,2 D,2 D,2 | C,8 |"
+      },
+      "underlay": "From God the Lord doth come my cer- tain aid,",
+      "additionalUnderlay": [
+        "Be- hold He sleep- eth not, He slumb’- reth ne’er,",
+        "And thee no sun by day shall ev- er smite,",
+        "A- bove thee watch- ing, He Whom we a- dore"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 d2 c2 | B2 A2 G2 F2 | E4 B4 | A8 |]",
+        "alto": "[_GE]4 [GE]2 [GE]2 | F2 B,2 =B,2 B,2 | C4 D4 | C8 |]",
+        "tenor": "=A,4 A,2 A,2 | B,2 F,2 G,2 A,2 | A,4 G,4 | A,8 |]",
+        "bass": "C,4 C,2 C,2 | D,2 D,2 =D,2 D,2 | E,4 E,4 | A,,8 |]"
+      },
+      "underlay": "From God the Lord Who heaven and earth hath made.",
+      "additionalUnderlay": [
+        "Who keep- eth Is- rael in His ho- ly care.",
+        "No moon shall harm thee in the si- lent night.",
+        "Shall keep thee hence- forth, yea, for ev- er- more."
+      ]
+    }
+  ]
+}

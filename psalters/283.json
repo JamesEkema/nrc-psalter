@@ -1,0 +1,106 @@
+{
+  "identifier": "283",
+  "title": "Motives to Gratitude",
+  "psalm": 103,
+  "tune": "Tunbridge",
+  "composer": "James Walch",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 112,
+  "printPage": 244,
+  "scanLeaf": 249,
+  "stanzasInScore": 5,
+  "verses": [
+    "O come, my soul, bless thou the Lord thy Maker,\nAnd all within me bless His holy Name;\nBless thou the Lord, forget not all His mercies,\nHis pardoning grace and saving love proclaim.\n\nBless Him, ye angels, wondrous in might,\nBless Him, His servants that in His will delight.",
+    "Good is the Lord, and full of kind compassion,\nMost slow to anger, plenteous in love;\nRich is His grace to all that humbly seek Him,\nBoundless and endless as the heavens above.\n\nBless Him, ye angels, wondrous in might,\nBless Him, His servants that in His will delight.",
+    "His love is like a father’s to his children,\nTender and kind to all who fear His Name,\nFor well He knows our weakness and our frailty,\nHe knows that we are dust, He knows our frame.\n\nBless Him, ye angels, wondrous in might,\nBless Him, His servants that in His will delight.",
+    "We fade and die like flowers that grow in beauty,\nLike tender grass that soon will disappear;\nBut evermore the love of God is changeless,\nStill shown to those who look to Him in fear.\n\nBless Him, ye angels, wondrous in might,\nBless Him, His servants that in His will delight.",
+    "High in the heavens His throne is fixed forever,\nHis kingdom rules o’er all from pole to pole;\nBless ye the Lord through all His wide dominion,\nBless His most holy Name, O thou my soul.\n\nBless Him, ye angels, wondrous in might,\nBless Him, His servants that in His will delight."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    14,
+    19
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 D2 E2 | F6 F2 | F2 B2 d2 c2 | c4 B4 |",
+        "alto": "D4 B,2 B,2 | B,6 E2 | D2 F2 F2 E2 | E4 D4 |",
+        "tenor": "F,4 F,2 F,2 | F,6 A,2 | B,2 B,2 B,2 A,2 | A,4 B,4 |",
+        "bass": "B,,4 B,,2 C,2 | D,6 C,2 | B,,2 D,2 F,2 F,2 | F,4 G,4 |"
+      },
+      "underlay": "1.~O come, my soul, bless thou the Lord thy Mak- er,",
+      "additionalUnderlay": [
+        "2.~Good is the Lord, and full of kind com- pas- sion,",
+        "3.~His love is like a fa- ther’s to his chil- dren,",
+        "4.~We fade and die like flow’rs that grow in beau- ty,",
+        "5.~High in the heavens His throne is fixed for- ev- er,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 A2 G2 | F6 F2 | A2 G2 F2 E2 | D8 |",
+        "alto": "G4 F2 E2 | D6 F2 | E3 D C2 C2 | B,8 |",
+        "tenor": "B,4 B,2 B,2 | B,6 B,2 | C2 B,2 A,2 A,2 | F,8 |",
+        "bass": "E,4 E,2 E,2 | B,,6 D,2 | F,2 F,2 F,,2 F,,2 | B,,8 |"
+      },
+      "underlay": "And all with- in me bless His ho- ly Name;",
+      "additionalUnderlay": [
+        "Most slow to an- ger, plen- te- ous in love;",
+        "Ten- der and kind to all who fear His Name,",
+        "Like ten- der grass that soon will dis- ap- pear;",
+        "His king- dom rules o’er all from pole to pole;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D4 E3 E | F6 F2 | ^F2 G2 B2 A2 | A4 G4 |",
+        "alto": "B,4 C3 C | D6 D2 | D2 D2 ^F2 F2 | ^F4 G4 |",
+        "tenor": "B,4 A,3 G, | F,6 B,2 | A,2 B,2 D2 C2 | C4 B,4 |",
+        "bass": "B,,4 B,,3 B,, | B,,6 B,,2 | D,2 D,2 D,2 D,2 | D,4 G,,4 |"
+      },
+      "underlay": "Bless thou the Lord, for- get not all His mer- cies,",
+      "additionalUnderlay": [
+        "Rich is His grace to all that hum- bly seek Him,",
+        "For well He knows our weak- ness and our frail- ty,",
+        "But ev- er- more the love of God is change- less,",
+        "Bless ye the Lord through all His wide do- min- ion,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 A2 B2 | c4 F4 | A2 G2 F2 =E2 | F8 |",
+        "alto": "=E4 F2 E2 | F4 F4 | D2 D2 C2 C2 | C8 |",
+        "tenor": "B,4 C2 C2 | C4 A,4 | C2 B,2 A,2 G,2 | A,8 |",
+        "bass": "C,4 C,2 B,,2 | A,,4 D,4 | B,,2 B,,2 C,2 C,2 | F,,8 |"
+      },
+      "underlay": "His par- d’ning grace and sav- ing love pro- claim.",
+      "additionalUnderlay": [
+        "Bound- less and end- less as the heavens a- bove.",
+        "He knows that we are dust, He knows our frame.",
+        "Still shown to those who look to Him in fear.",
+        "Bless His most ho- ly Name, O thou my soul."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Chorus\" A4 G2 F2 | B4 F4 | A4 G2 F2 | d8 |",
+        "alto": "E4 E2 E2 | D4 F4 | E4 E2 E2 | D8 |",
+        "tenor": "C4 B,2 A,2 | B,4 B,4 | C4 B,2 A,2 | B,8 |",
+        "bass": "F,4 F,2 F,2 | B,,4 D,4 | F,4 F,2 F,2 | (B,,4 _A,4) |"
+      },
+      "underlay": "Bless Him, ye an- gels, won- drous in might,"
+    },
+    {
+      "notes": {
+        "soprano": "d4 e2 d2 | (d2 c2) B2 G2 | F2 B2 c3 B | B8 |]",
+        "alto": "F4 F2 F2 | E4 G2 E2 | D2 F2 E3 D | D8 |]",
+        "tenor": "=B,4 B,2 B,2 | C4 G,2 B,2 | B,2 D2 A,3 B, | B,8 |]",
+        "bass": "G,4 G,2 G,2 | C,4 E,2 E,2 | F,2 F,2 F,,3 B,, | B,,8 |]"
+      },
+      "underlay": "Bless Him, His serv- _ ants that in His will de- light."
+    }
+  ]
+}

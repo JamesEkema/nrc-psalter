@@ -1,0 +1,81 @@
+{
+  "identifier": "342",
+  "title": "Longing and Confession",
+  "psalm": 119,
+  "tune": "Ernan",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 138,
+  "printPage": 293,
+  "scanLeaf": 298,
+  "stanzasInScore": 4,
+  "verses": [
+    "O let my supplicating cry\nBy Thee, my gracious Lord, be heard;\nGive wisdom and deliver me\nAccording to Thy faithful word.",
+    "Instructed in Thy holy law,\nTo praise Thy word I lift my voice;\nO Lord, be Thou my present help,\nFor Thy commandments are my choice.",
+    "For Thy salvation I have longed,\nAnd in Thy law is my delight;\nEnrich my soul with life divine,\nAnd help me by Thy judgments right.",
+    "Thy servant like a wandering sheep\nHas lost the path and gone astray;\nRestore my soul and lead me home,\nFor Thy commands I would obey."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 D2 E2 | F4 B4 | (B2 A2) (G2 A2) | B8 |",
+        "alto": "D4 B,2 C2 | D4 F4 | E4 E4 | D8 |",
+        "tenor": "B,4 B,2 B,2 | B,4 D4 | C4 C4 | B,8 |",
+        "bass": "B,,4 B,,2 B,,2 | B,,4 B,,4 | F,4 F,4 | B,,8 |"
+      },
+      "underlay": "1.~O let my sup- pli- cat- _ ing _ cry",
+      "additionalUnderlay": [
+        "2.~In- struct- ed in Thy ho- _ ly _ law,",
+        "3.~For Thy sal- va- tion I _ have _ longed,",
+        "4.~Thy serv- ant like a wan- _ d’ring _ sheep"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | F4 (F2 A2) | (c2 B2) (A2 G2) | F8 |",
+        "alto": "E4 E2 E2 | D4 (C2 F2) | F4 (F2 =E2) | F8 |",
+        "tenor": "B,4 B,2 B,2 | B,4 (A,2 C2) | (C2 D2) (C2 B,2) | A,8 |",
+        "bass": "E,4 E,2 E,2 | B,,4 F,4 | (A,,2 B,,2) C,4 | F,8 |"
+      },
+      "underlay": "By Thee, my gra- cious _ Lord, _ be _ heard;",
+      "additionalUnderlay": [
+        "To praise Thy word I _ lift _ my _ voice;",
+        "And in Thy law is _ my _ de- _ light;",
+        "Has lost the path and _ gone _ a- _ stray;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 D2 E2 | F4 B4 | (B2 A2) (G2 A2) | B8 |",
+        "alto": "D4 B,2 C2 | D4 F4 | E4 E4 | D8 |",
+        "tenor": "B,4 B,2 B,2 | B,4 D4 | C4 C4 | B,8 |",
+        "bass": "B,,4 B,,2 B,,2 | B,,4 B,,4 | F,4 F,4 | B,,8 |"
+      },
+      "underlay": "Give wis- dom and de- liv- _ er _ me",
+      "additionalUnderlay": [
+        "O Lord, be Thou my pres- _ ent _ help,",
+        "En- rich my soul with life _ di- _ vine,",
+        "Re- store my soul and lead _ me _ home,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | F4 (B2 d2) | (d2 c2) (B2 A2) | B8 |]",
+        "alto": "E4 E2 E2 | F4 (D2 F2) | (F2 E2) (D2 C2) | D8 |]",
+        "tenor": "B,4 B,2 B,2 | B,4 F,4 | F,4 F,4 | F,8 |]",
+        "bass": "E,4 E,2 E,2 | D,4 B,,4 | F,4 F,4 | B,,8 |]"
+      },
+      "underlay": "Ac- cord- ing to Thy _ faith- _ ful _ word.",
+      "additionalUnderlay": [
+        "For Thy com- mand- ments _ are _ my _ choice.",
+        "And help me by Thy _ judg- _ ments _ right.",
+        "For Thy com- mands I _ would _ o- _ bey."
+      ]
+    }
+  ]
+}

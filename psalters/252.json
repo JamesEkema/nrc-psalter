@@ -1,0 +1,80 @@
+{
+  "identifier": "252",
+  "title": "The Divine Rule and Power",
+  "psalm": 93,
+  "tune": "Rialto",
+  "composer": "George F. Root",
+  "meter": "3/2",
+  "key": "C",
+  "bpm": 144,
+  "printPage": 218,
+  "scanLeaf": 223,
+  "stanzasInScore": 4,
+  "verses": [
+    "Jehovah sits enthroned\nIn majesty most bright,\nAppareled in omnipotence,\nAnd girded round with might.",
+    "The world established stands\nOn its foundations broad;\nHis throne is fixed, He reigns supreme,\nThe everlasting God.",
+    "The floods have lifted up\nTheir voice in majesty,\nBut mighty is the Lord our God\nAbove the raging sea.",
+    "Thy testimonies, Lord,\nIn faithfulness excel,\nAnd holy must Thy servants be\nWho in Thy temple dwell."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 E2 F2 | G8 G4 | G6 |",
+        "alto": "C2 E2 F2 | G8 D4 | E6 |",
+        "tenor": "C,2 E,2 F,2 | G,8 B,4 | C6 |",
+        "bass": "C,2 E,2 F,2 | G,8 G,,4 | C,6 |"
+      },
+      "underlay": "1.~Je- ho- vah sits en- throned",
+      "additionalUnderlay": [
+        "2.~The world es- tab- lished stands",
+        "3.~The floods have lift- ed up",
+        "4.~Thy tes- ti- mo- nies, Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 B2 | c8 c4 | c6 |",
+        "alto": "G2 A2 B2 | c8 F4 | E6 |",
+        "tenor": "G,2 A,2 B,2 | C8 A,4 | G,6 |",
+        "bass": "G,2 A,2 B,2 | C8 F,4 | C,6 |"
+      },
+      "underlay": "In maj- es- ty most bright,",
+      "additionalUnderlay": [
+        "On its foun- da- tions broad;",
+        "Their voice in maj- es- ty,",
+        "In faith- ful- ness ex- cel,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 d2 | e6 A2 A2 B2 | c6 |",
+        "alto": "E2 E2 G2 | G6 F2 F2 F2 | G6 |",
+        "tenor": "A,2 A,2 B,2 | C6 C2 C2 D2 | C6 |",
+        "bass": "A,2 A,2 G,2 | C,6 F,2 F,2 D,2 | E,6 |"
+      },
+      "underlay": "Ap- par- eled in om- nip- o- tence,",
+      "additionalUnderlay": [
+        "His throne is fixed, He reigns su- preme,",
+        "But might- y is the Lord our God",
+        "And ho- ly must Thy serv- ants be"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 F2 | G8 G4 | G6 |]",
+        "alto": "C2 C2 C2 | (E4 D4) F4 | E6 |]",
+        "tenor": "C2 C2 C2 | (C4 B,4) D4 | C6 |]",
+        "bass": "A,2 A,2 A,2 | G,8 G,,4 | C,6 |]"
+      },
+      "underlay": "And gird- ed round with might.",
+      "additionalUnderlay": [
+        "The ev- er- last- ing God.",
+        "A- bove the rag- ing sea.",
+        "Who in Thy tem- ple dwell."
+      ]
+    }
+  ]
+}

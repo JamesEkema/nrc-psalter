@@ -1,0 +1,81 @@
+{
+  "identifier": "272",
+  "title": "Affliction and Appeal",
+  "psalm": 102,
+  "tune": "Oriel",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "Ab",
+  "bpm": 110,
+  "printPage": 236,
+  "scanLeaf": 241,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, hear my prayer, and let my cry\nHave ready access unto Thee;\nWhen in distress to Thee I fly,\nO hide not Thou Thy face from me.",
+    "Attend, O Lord, to my desire,\nO haste to answer when I pray,\nFor grief consumes my strength like fire,\nMy days as smoke pass swift away.",
+    "My heart is withered like the grass,\nAnd I forget my daily bread;\nIn lonely grief my days I pass\nAnd sad my thoughts upon my bed.",
+    "My foes reproach me all the day,\nMy drink is tears, my bread is grief,\nFor in Thy wrath I pine away,\nMy days are like a fading leaf."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 | E6 A2 G2 A2 | B6 |",
+        "alto": "E2 D2 C2 | C6 E2 D2 C2 | E6 |",
+        "tenor": "E,2 E,2 E,2 | E,6 E,2 E,2 A,2 | G,6 |",
+        "bass": "A,,2 A,,2 A,,2 | A,,6 C,2 B,,2 A,,2 | E,6 |"
+      },
+      "underlay": "1.~Lord, hear my prayer, and let my cry",
+      "additionalUnderlay": [
+        "2.~At- tend, O Lord, to my de- sire,",
+        "3.~My heart is with- ered like the grass,",
+        "4.~My foes re- proach me all the day,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 | F2 A2 A4 G4 | A6 |",
+        "alto": "E2 D2 C2 | D2 F2 E4 D4 | C6 |",
+        "tenor": "A,2 G,2 A,2 | A,2 D2 C4 B,4 | A,6 |",
+        "bass": "A,2 E,2 F,2 | D,2 D,2 E,4 E,4 | A,,6 |"
+      },
+      "underlay": "Have read- y ac- cess un- to Thee;",
+      "additionalUnderlay": [
+        "O haste to an- swer when I pray,",
+        "And I for- get my dai- ly bread;",
+        "My drink is tears, my bread is grief,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 e2 d2 | c6 B2 A2 F2 | E6 |",
+        "alto": "c2 c2 B2 | A6 E2 C2 D2 | C6 |",
+        "tenor": "z6 | z12 | z6 |",
+        "bass": "z6 | z12 | z6 |"
+      },
+      "underlay": "When in dis- tress to Thee I fly,",
+      "additionalUnderlay": [
+        "For grief con- sumes my strength like fire,",
+        "In lone- ly grief my days I pass",
+        "For in Thy wrath I pine a- way,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 E2 | F6 A2 A2 G2 | A6 |]",
+        "alto": "C2 D2 E2 | D6 F2 E2 D2 | C6 |]",
+        "tenor": "A,2 G,2 A,2 | A,6 D2 C2 B,2 | A,6 |]",
+        "bass": "A,,2 B,,2 C,2 | D,6 D,2 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "O hide not Thou Thy face from me.",
+      "additionalUnderlay": [
+        "My days as smoke pass swift a- way.",
+        "And sad my thoughts up- on my bed.",
+        "My days are like a fad- ing leaf."
+      ]
+    }
+  ]
+}

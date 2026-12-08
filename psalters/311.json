@@ -1,0 +1,86 @@
+{
+  "identifier": "311",
+  "title": "The Living Sacrifice",
+  "psalm": 116,
+  "tune": "Wallace",
+  "composer": "Benjamin F. Baker",
+  "meter": "2/2",
+  "key": "C",
+  "bpm": 137,
+  "printPage": 271,
+  "scanLeaf": 276,
+  "stanzasInScore": 5,
+  "verses": [
+    "What shall I render to the Lord\nFor all His benefits to me?\nHow shall my soul by grace restored\nGive worthy thanks, O Lord, to Thee?",
+    "Salvation’s cup of blessing now\nI take, and call upon God’s Name;\nBefore His saints I pay my vow\nAnd here my gratitude proclaim.",
+    "His saints the Lord delights to save,\nTheir death is precious in His sight;\nHe has redeemed me from the grave,\nAnd in His service I delight.",
+    "With thankful heart I offer now\nMy gift, and call upon God’s Name;\nBefore His saints I pay my vow\nAnd here my gratitude proclaim.",
+    "Within His house, the house of prayer,\nI dedicate myself to God;\nLet all His saints His grace declare\nAnd join to sound His praise abroad."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 E2 E2 | G4 E4 | (D2 E2) (F2 G2) | E8 |",
+        "alto": "C4 C2 C2 | E4 C4 | (B,2 C2) (D2 E2) | C8 |",
+        "tenor": "G,4 G,2 G,2 | C4 G,4 | G,4 G,4 | G,8 |",
+        "bass": "C,4 C,2 C,2 | C,4 C,4 | G,,4 G,,4 | C,8 |"
+      },
+      "underlay": "1.~What shall I ren- der to _ the _ Lord",
+      "additionalUnderlay": [
+        "2.~Sal- va- tion’s cup of bless- _ ing _ now",
+        "3.~His saints the Lord de- lights _ to _ save,",
+        "4.~With thank- ful heart I of- _ fer _ now",
+        "5.~With- in His house, the house _ of _ prayer,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 ^F2 | G4 c4 | (B2 A2) (G2 ^F2) | G8 |",
+        "alto": "E4 D2 C2 | (B,2 E2) (G2 A2) | (G2 ^F2) (G2 D2) | D8 |",
+        "tenor": "C4 B,2 A,2 | (G,2 B,2) E4 | (D2 C2) (B,2 A,2) | B,8 |",
+        "bass": "C,4 D,2 D,2 | E,4 C,4 | D,4 D,4 | G,,8 |"
+      },
+      "underlay": "For all His ben- e- fits _ to _ me?",
+      "additionalUnderlay": [
+        "I take, and call up- on _ God’s _ Name;",
+        "Their death is pre- cious in _ His _ sight;",
+        "My gift, and call up- on _ God’s _ Name;",
+        "I ded- i- cate my- self _ to _ God;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 E2 E2 | G4 E4 | (D2 E2) (F2 G2) | E8 |",
+        "alto": "C4 C2 C2 | E4 C4 | (B,2 C2) (D2 E2) | C8 |",
+        "tenor": "G,4 G,2 G,2 | C4 G,4 | G,4 G,4 | G,8 |",
+        "bass": "C,4 C,2 C,2 | C,4 C,4 | G,,4 G,,4 | C,8 |"
+      },
+      "underlay": "How shall my soul by grace _ re- _ stored",
+      "additionalUnderlay": [
+        "Be- fore His saints I pay _ my _ vow",
+        "He has re- deemed me from _ the _ grave,",
+        "Be- fore His saints I pay _ my _ vow",
+        "Let all His saints His grace _ de- _ clare"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 B2 c2 | (B2 A2) (G2 F2) | E4 D4 | E8 |]",
+        "alto": "E4 F2 G2 | (G2 F2) (E2 D2) | C4 B,4 | C8 |]",
+        "tenor": "G,4 G,2 C2 | C4 (C2 A,2) | G,4 G,4 | G,8 |]",
+        "bass": "C,4 D,2 E,2 | F,4 F,4 | G,4 G,,4 | C,8 |]"
+      },
+      "underlay": "Give wor- thy thanks, _ O _ Lord, to Thee?",
+      "additionalUnderlay": [
+        "And here my grat- _ i- _ tude pro- claim.",
+        "And in His serv- _ ice _ I de- light.",
+        "And here my grat- _ i- _ tude pro- claim.",
+        "And join to sound _ His _ praise a- broad."
+      ]
+    }
+  ]
+}

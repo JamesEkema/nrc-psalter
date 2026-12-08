@@ -1,0 +1,80 @@
+{
+  "identifier": "270",
+  "title": "Gladness in Worship",
+  "psalm": 100,
+  "tune": "Aspurg",
+  "composer": "Johann G. Frech",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 90,
+  "printPage": 234,
+  "scanLeaf": 239,
+  "stanzasInScore": 4,
+  "verses": [
+    "O make a joyful noise, ye lands,\nAnd serve the Lord with fear;\nWith gladness wait His high commands,\nAnd with a song draw near.",
+    "Know that the Lord is God alone;\nHe made us and will keep,\nFor His we are, and not our own,\nHis people and His sheep.",
+    "With glad thanksgiving throng His gates,\nHis goodness to proclaim;\nWithin His courts, where mercy waits,\nGive thanks and bless His Name.",
+    "For He is good, and time shall prove\nHis mercies ever sure,\nAnd while the ages onward move\nHis truth shall still endure."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | d2 A2 F2 B2 | A3 G F2 |",
+        "alto": "D2 | F2 E2 D2 D2 | D2 C2 D2 |",
+        "tenor": "F,2 | A,2 A,2 A,2 G,F, | E,2 A,2 A,2 |",
+        "bass": "D,2 | D,2 C,2 D,2 G,,2 | A,,2 A,,2 D,2 |"
+      },
+      "underlay": "1.~O make a joy- ful noise, ye lands,",
+      "additionalUnderlay": [
+        "2.~Know that the Lord is God a- lone;",
+        "3.~With glad thanks- giv- ing throng His gates,",
+        "4.~For He is good, and time shall prove"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | D2 F^G A2 B2 | A6 |",
+        "alto": "C2 | D2 D2 C2 ED | C6 |",
+        "tenor": "A,G, | F,2 B,2 A,2 ^G,2 | A,6 |",
+        "bass": "A,,2 | B,,2 B,,2 F,2 E,2 | A,,6 |"
+      },
+      "underlay": "And serve the _ Lord with fear;",
+      "additionalUnderlay": [
+        "He made us _ and will keep,",
+        "His good- ness _ to pro- claim;",
+        "His mer- cies _ ev- er sure,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c2 A2 d2 F2 | G2 F2 E2 |",
+        "alto": "C2 | E2 C2 D2 D2 | E2 D2 C2 |",
+        "tenor": "A,2 | A,2 A,2 A,2 A,2 | A,2 A,2 A,2 |",
+        "bass": "A,,2 | A,2 A,G, F,2 D,2 | C,2 D,2 A,,2 |"
+      },
+      "underlay": "With glad- ness wait His high com- mands,",
+      "additionalUnderlay": [
+        "For His we are, and not our own,",
+        "With- in His courts, where mer- cy waits,",
+        "And while the a- ges on- ward move"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FG | A2 d2 d2 c2 | d6 |]",
+        "alto": "D2 | D2 DE F2 E2 | F6 |]",
+        "tenor": "A,G, | F,2 F,G, A,2 A,2 | A,6 |]",
+        "bass": "D, E, | F,2 B,,2 A,,2 A,,2 | D,6 |]"
+      },
+      "underlay": "And _ with a song draw near.",
+      "additionalUnderlay": [
+        "His _ peo- ple and His sheep.",
+        "Give _ thanks and bless His Name.",
+        "His _ truth shall still en- dure."
+      ]
+    }
+  ]
+}

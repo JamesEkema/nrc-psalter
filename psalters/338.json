@@ -1,0 +1,80 @@
+{
+  "identifier": "338",
+  "title": "True Love for the Word",
+  "psalm": 119,
+  "tune": "Church",
+  "composer": "Joseph P. Holbrook",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 102,
+  "printPage": 290,
+  "scanLeaf": 295,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Lord, Thy perfect righteousness\nIs in Thy judgment shown;\nIn Thy unchanging faithfulness\nThy truth Thou hast made known.",
+    "Because Thy foes forget Thy law\nMy soul is greatly stirred;\nThy servant loves the purity\nOf Thy most holy word.",
+    "Though I am humble and despised\nI strive Thy will to do;\nEternal is Thy righteousness,\nAnd all Thy law is true.",
+    "Delight amid distress and pain\nDo Thy commandments give;\nThy word is righteous evermore,\nTeach me that I may live."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | (E2 c2) A2 | B4 E2 | (B2 c2) B2 | A4 |",
+        "alto": "C2 | (C2 E2) C2 | D4 D2 | (D2 E2) D2 | C4 |",
+        "tenor": "A,2 | A,4 A,2 | G,4 G,2 | (B,2 A,2) G,2 | A,4 |",
+        "bass": "A,,2 | A,,4 A,,2 | E,4 E,2 | E,4 E,2 | A,,4 |"
+      },
+      "underlay": "1.~O Lord, _ Thy per- fect right- _ eous- ness",
+      "additionalUnderlay": [
+        "2.~Be- cause _ Thy foes for- get _ Thy law",
+        "3.~Though I _ am hum- ble and _ de- spised",
+        "4.~De- light _ a- mid dis- tress _ and pain"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (e2 c2) d2 | (B2 A2) B2 | c4 |",
+        "alto": "E2 | (E2 F2) F2 | (E2 C2) D2 | E4 |",
+        "tenor": "A,2 | (A,2 =A,2) B,2 | (G,2 A,2) G,2 | A,4 |",
+        "bass": "A,,2 | (C,2 F,2) B,,2 | E,4 E,2 | A,,4 |"
+      },
+      "underlay": "Is in _ Thy judg- _ ments shown;",
+      "additionalUnderlay": [
+        "My soul _ is great- _ ly stirred;",
+        "I strive _ Thy will _ to do;",
+        "Do Thy _ com- mand- _ ments give;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (F2 d2) F2 | (E2 c2) A2 | (G2 A2) B2 | c4 |",
+        "alto": "C2 | (D2 F2) D2 | (C2 E2) C2 | (D2 C2) D2 | E4 |",
+        "tenor": "A,2 | A,4 A,2 | A,4 A,2 | (B,2 A,2) G,2 | A,4 |",
+        "bass": "A,,2 | D,4 D,2 | A,,4 A,,2 | E,4 E,2 | A,,4 |"
+      },
+      "underlay": "In Thy _ un- chang- _ ing faith- _ ful- ness",
+      "additionalUnderlay": [
+        "Thy serv- _ ant loves _ the pu- _ ri- ty",
+        "E- ter- _ nal is _ Thy right- _ eous- ness,",
+        "Thy word _ is right- _ eous ev- _ er- more,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | (e2 d2) B2 | (AE c2) B2 | A4 |]",
+        "alto": "_G2 | F4 F2 | E4 D2 | C4 |]",
+        "tenor": "A,2 | A,4 D2 | (C2 A,2) G,2 | A,4 |]",
+        "bass": "C,2 | D,4 D,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "Thy truth _ Thou hast _ _ made known.",
+      "additionalUnderlay": [
+        "Of Thy _ most ho- _ _ ly word.",
+        "And all _ Thy law _ _ is true.",
+        "Teach me _ that I _ _ may live."
+      ]
+    }
+  ]
+}

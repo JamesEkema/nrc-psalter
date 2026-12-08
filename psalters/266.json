@@ -1,0 +1,77 @@
+{
+  "identifier": "266",
+  "title": "The Holiness of God",
+  "psalm": 99,
+  "tune": "Nicæa",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 98,
+  "printPage": 232,
+  "scanLeaf": 237,
+  "stanzasInScore": 3,
+  "verses": [
+    "God is King forever: let the nations tremble;\nThroned above the cherubim, by all the earth adored;\nHe is great in Zion, high above all peoples;\nPraise Him with fear, for holy is the Lord.",
+    "Merciful as mighty, He delights in justice,\nFor He reigns in righteousness and rules in equity;\nWorship and exalt Him, bowing down before Him,\nPerfect in power and holiness is He.",
+    "Holy men of old in Him alone confided;\nHe forgave their sins, although they felt His chastening rod;\nIn His holy temple worship and adore Him,\nFaithful and holy is the Lord our God."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 G2 G2 | B4 B4 | c2 c2 c2 c2 | B4 G4 |",
+        "alto": "B,2 B,2 E2 E2 | (D2 F2) (E2 D2) | C2 D2 E2 F2 | G4 E4 |",
+        "tenor": "G,2 G,2 E,2 E,2 | (F,2 A,2) (G,2 B,2) | A,2 A,2 C2 D2 | (E2 B,2) B,4 |",
+        "bass": "E,2 E,2 C,2 C,2 | B,,4 E,4 | A,,2 A,,2 A,2 A,2 | E,4 E,4 |"
+      },
+      "underlay": "1.~God is King for- ev- er: let the na- tions trem- ble;",
+      "additionalUnderlay": [
+        "2.~Mer- ci- ful as might- y, He de- lights in jus- tice,",
+        "3.~Ho- ly men of old in Him a- lone con- fid- ed;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3 B B2 B2 | e2 e2 d2 B2 | F2 B2 c3 B | B8 |",
+        "alto": "F2 F2 G2 F2 | E2 F2 F2 G2 | F2 D2 E3 D | D8 |",
+        "tenor": "B,2 B,2 B,2 B,2 | G,2 =A,2 B,2 B,2 | D2 B,2 =A,3 B, | (B,4 A,4) |",
+        "bass": "D,2 D,2 E,2 D,2 | C,2 C,2 D,2 E,2 | F,2 F,2 F,3 B,, | B,,8 |"
+      },
+      "underlay": "Throned a- bove the cher- u- bim, by all the earth a- dored;",
+      "additionalUnderlay": [
+        "For He reigns in right- eous- ness and rules in eq- ui- ty;",
+        "He for- gave their sins, al- though they felt His chas- t’ning rod;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 G2 G2 | B4 B4 | c3 c c2 c2 | B4 B4 |",
+        "alto": "B,2 B,2 E2 E2 | (D2 F2) (E2 D2) | C2 D2 E2 F2 | G4 E4 |",
+        "tenor": "G,2 G,2 E,2 E,2 | (F,2 A,2) (G,2 B,2) | A,2 B,2 C2 D2 | (E2 B,2) G,4 |",
+        "bass": "E,2 E,2 C,2 C,2 | B,,4 E,4 | A,,3 A,, A,2 A,2 | E,4 E,4 |"
+      },
+      "underlay": "He is great in Zi- on, high a- bove all peo- ples;",
+      "additionalUnderlay": [
+        "Wor- ship and ex- alt Him, bow- ing down be- fore Him,",
+        "In His ho- ly tem- ple wor- ship and a- dore Him,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 B2 B2 | c4 G4 | A2 F2 F3 E | E8 |]",
+        "alto": "E4 E2 E2 | E4 (E2 _D2) | C2 C2 D3 E | E8 |]",
+        "tenor": "(G,2 A,2) B,2 _D2 | C4 B,4 | A,2 A,2 A,3 G, | G,8 |]",
+        "bass": "C,4 G,,2 G,,2 | A,,4 E,4 | A,,2 A,,2 B,,3 E, | E,8 |]"
+      },
+      "underlay": "Praise Him with fear, for ho- ly is the Lord.",
+      "additionalUnderlay": [
+        "Per- fect in power and ho- li- ness is He.",
+        "Faith- ful and ho- ly is the Lord our God."
+      ]
+    }
+  ]
+}

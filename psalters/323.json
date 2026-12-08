@@ -1,0 +1,81 @@
+{
+  "identifier": "323",
+  "title": "Our Pilgrimage Guide",
+  "psalm": 119,
+  "tune": "St. Martin’S",
+  "composer": "William Tans’ur",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 97,
+  "printPage": 280,
+  "scanLeaf": 285,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thy servant, blest by Thee, shall live\nAnd keep Thy word with awe;\nLord, open Thou my eyes to see\nThe wonders of Thy law.",
+    "A pilgrim in the earth am I,\nThy will to me reveal;\nTo know Thy truth my spirit yearns,\nConsumed with ardent zeal.",
+    "Thou dost rebuke the proud, O Lord,\nWho hate Thy holy Name;\nBut since I keep Thy righteous law,\nDeliver me from shame.",
+    "I on Thy statutes meditate,\nThough evil men deride;\nThy faithful word is my delight,\nMy counselor and guide."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3/2A1/2 G2 D2 | (G3/2A1/2 B2) B3/2c1/2 | (d3/2c1/2 B2) G2 | A4 |",
+        "alto": "D2 | E4 D2 | D4 D2 | D4 G2 | F4 |",
+        "tenor": "B,2 | C4 C2 | (B,3/2C1/2 D2) G,3/2A,1/2 | (B,3/2A,1/2 G,2) B,2 | D4 |",
+        "bass": "G,2 | C,4 D,2 | G,,4 G,2 | G,4 G,,2 | D,4 |"
+      },
+      "underlay": "1.~Thy serv- _ _ ant, blest _ _ by _ Thee, _ _ shall live",
+      "additionalUnderlay": [
+        "2.~A pil- _ _ grim in _ _ the _ earth _ _ am I,",
+        "3.~Thou dost _ _ re- buke _ _ the _ proud, _ _ O Lord,",
+        "4.~I on _ _ Thy stat- _ _ utes _ med- _ _ i- tate,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (d3/2c1/2 B2) G2 | (A2 G2) F2 | G4 |",
+        "alto": "D2 | D4 D2 | (E2 D2) D2 | D4 |",
+        "tenor": "G,2 | (A,2 G,2) D2 | (C2 B,2) A,2 | B,4 |",
+        "bass": "G,2 | (F,2 G,2) B,,2 | (C,2 D,2) D,2 | G,,4 |"
+      },
+      "underlay": "And keep _ _ Thy word _ with awe;",
+      "additionalUnderlay": [
+        "Thy will _ _ to me _ re- veal;",
+        "Who hate _ _ Thy ho- _ ly Name;",
+        "Though e- _ _ vil men _ de- ride;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B3/2c1/2 | d4 e2 | (d3/2c1/2 B2) Bc | (d2 c2) B2 | A4 |",
+        "alto": "G2 | G4 G2 | G4 D2 | (D2 E)F G2 | F4 |",
+        "tenor": "G,3/2A,1/2 | B,4 C2 | (B,3/2A,1/2 G,2) D2 | (D2 A,2) B,C | D4 |",
+        "bass": "G,2 | G,4 G,2 | G,4 G,A, | (B,2 A,2) G,2 | D,4 |"
+      },
+      "underlay": "Lord, _ o- pen Thou _ _ my _ eyes _ to see",
+      "additionalUnderlay": [
+        "To _ know Thy truth _ _ my _ spir- _ it yearns,",
+        "But _ since I keep _ _ Thy _ right- _ eous law,",
+        "Thy _ faith- ful word _ _ is _ my _ de- light,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | (e3/2d1/2 c2) B2 | (A2 G2) F2 | G4 |]",
+        "alto": "G2 | (G2 F2) G2 | (E2 D2) D2 | D4 |]",
+        "tenor": "G,2 | (G,2 A,2) B,D | (C2 B,2) A,2 | B,4 |]",
+        "bass": "B,,2 | (C,3/2B,,1/2 A,,2) G,,2 | (C,2 D,2) D,2 | G,,4 |]"
+      },
+      "underlay": "The won- _ _ ders of _ Thy law.",
+      "additionalUnderlay": [
+        "Con- sumed _ _ with ar- _ dent zeal.",
+        "De- liv- _ _ er me _ from shame.",
+        "My coun- _ _ sel- or _ and guide."
+      ]
+    }
+  ]
+}

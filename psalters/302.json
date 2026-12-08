@@ -1,0 +1,116 @@
+{
+  "identifier": "302",
+  "title": "Our Lord Jesus",
+  "psalm": 110,
+  "tune": "Birdstown",
+  "composer": "Charles H. Gabriel",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 101,
+  "printPage": 264,
+  "scanLeaf": 269,
+  "stanzasInScore": 3,
+  "verses": [
+    "The Lord unto His Christ hath said,\nIn glory I enthrone Thee\nTill all Thy foes, in triumph led,\nTheir sovereign King shall own Thee;\nFrom Zion shall Jehovah send\nThy scepter, till before Thee bend\nThe knees of proud rebellion.",
+    "Thy people will be gladly Thine\nWhen Thou shalt come victorious,\nIn holy beauty Thou shalt shine\nLike morning fair and glorious;\nThe word of God shall not depart:\nThe King of Righteousness Thou art,\nA Royal Priest forever.",
+    "The Lord at Thy right hand shall smite\nEarth’s kings in indignation,\nAnd He shall judge with sovereign right\nThroughout His wide creation;\nWhile living streams His strength sustain,\nThe Christ the victory shall gain,\nHead over all exalted."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A3 A A2 B2 | c2 A2 F2 |",
+        "alto": "E2 | C3 C E2 E2 | E2 E2 D2 |",
+        "tenor": "E,2 | E,3 E, A,2 G,2 | A,2 A,2 A,2 |",
+        "bass": "E,2 | A,,3 A,, C,2 E,2 | A,2 C,2 D,2 |"
+      },
+      "underlay": "1.~The Lord un- to His Christ hath said,",
+      "additionalUnderlay": [
+        "2.~Thy peo- ple will be glad- ly Thine",
+        "3.~The Lord at Thy right hand shall smite"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A3 A G2 G2 | A4 A2 |",
+        "alto": "F2 | E3 E D2 D2 | C4 C2 |",
+        "tenor": "D2 | C3 C B,2 B,2 | A,4 A,2 |",
+        "bass": "D,2 | E,3 E, E,2 E,2 | A,,4 A,,2 |"
+      },
+      "underlay": "In glo- ry I en- throne Thee",
+      "additionalUnderlay": [
+        "When Thou shalt come vic- to- rious,",
+        "Earth’s kings in in- dig- na- tion,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | B3 B B2 c2 | d2 B2 G2 |",
+        "alto": "E2 | E3 E E2 E2 | E2 E2 E2 |",
+        "tenor": "A,2 | G,3 G, G,2 A,2 | B,2 G,2 B,2 |",
+        "bass": "C,2 | E,3 E, E,2 E,2 | E,2 E,2 E,2 |"
+      },
+      "underlay": "Till all Thy foes, in tri- umph led,",
+      "additionalUnderlay": [
+        "In ho- ly beau- ty Thou shalt shine",
+        "And He shall judge with sov- ’reign right"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A3 B c2 =d2 | e4 e2 |",
+        "alto": "E2 | E3 E E2 A2 | G4 G2 |",
+        "tenor": "G,2 | A,3 G, A,2 B,2 | B,4 B,2 |",
+        "bass": "D,2 | C,3 E, A,2 F,2 | E,4 E,2 |"
+      },
+      "underlay": "Their sov- ’reign King shall own Thee;",
+      "additionalUnderlay": [
+        "Like morn- ing fair and glo- rious;",
+        "Thro’- out His wide cre- a- tion;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F3 F F2 F2 | G2 G2 G2 |",
+        "alto": "E2 | B,3 B, B,2 B,2 | E2 E2 E2 |",
+        "tenor": "G,2 | A,3 A, A,2 A,2 | B,2 B,2 B,2 |",
+        "bass": "E,2 | =D,3 D, D,2 D,2 | D,2 D,2 D,2 |"
+      },
+      "underlay": "From Zi- on shall Je- ho- vah send",
+      "additionalUnderlay": [
+        "The word of God shall not de- part:",
+        "While liv- ing streams His strength sus- tain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A3 A A2 A2 | B2 B2 B2 |",
+        "alto": "E2 | E3 E E2 E2 | E2 E2 E2 |",
+        "tenor": "B,2 | A,3 A, A,2 A,2 | G,2 G,2 G,2 |",
+        "bass": "D,2 | C,3 C, C,2 C,2 | [E,B,,]2 [E,B,,]2 [E,B,,]2 |"
+      },
+      "underlay": "Thy scep- ter, till be- fore Thee bend",
+      "additionalUnderlay": [
+        "The King of Right- eous- ness Thou art,",
+        "The Christ the vic- to- ry shall gain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c4 d4 | e4 d4 | B8 | A6 |]",
+        "alto": "E2 | E4 E4 | E4 F4 | (A2 G2 F2 E2) | E6 |]",
+        "tenor": "G,2 | A,4 G,4 | A,4 A,4 | D8 | C6 |]",
+        "bass": "[E,B,,]2 | A,,4 B,,4 | C,4 D,4 | E,8 | A,,6 |]"
+      },
+      "underlay": "The knees of proud re- bel- lion.",
+      "additionalUnderlay": [
+        "A Roy- al Priest for- ev- er.",
+        "Head o- ver all ex- alt- ed."
+      ]
+    }
+  ]
+}

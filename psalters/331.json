@@ -1,0 +1,80 @@
+{
+  "identifier": "331",
+  "title": "Patient Endurance and Submission",
+  "psalm": 119,
+  "tune": "Manoah",
+  "composer": "From Greatorex’s Church Music",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 111,
+  "printPage": 285,
+  "scanLeaf": 290,
+  "stanzasInScore": 4,
+  "verses": [
+    "My soul for Thy salvation faints,\nBut still I hope in Thee;\nI long to see Thy promised help,\nWhen Thou shalt comfort me.",
+    "Thy statutes I do not forget,\nThough wasting grief I know;\nThy servant’s days are few, O Lord;\nWhen wilt Thou judge my foe?",
+    "The proud, disdainful of Thy law,\nEntrap me wrongfully;\nO Thou, Whose law is just and true,\nHelp and deliver me.",
+    "Almost consumed, yet from Thy law\nI have not turned away;\nIn lovingkindness give me strength,\nThat I may still obey."
+  ],
+  "printSystemBreaks": [
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "AB | c4 B2 | A4 G2 | G4 F2 | F4 |",
+        "alto": "E2 | E4 E2 | E4 E2 | D4 D2 | D4 |",
+        "tenor": "CD | E4 D2 | C4 A,2 | A,4 A,2 | A,4 |",
+        "bass": "A,,2 | A,,4 A,,2 | A,,4 A,,2 | D,4 D,2 | D,4 |"
+      },
+      "underlay": "1.~My _ soul for Thy sal- va- tion faints,",
+      "additionalUnderlay": [
+        "2.~Thy _ stat- utes I do not for- get,",
+        "3.~The _ proud, dis- dain- ful of Thy law,",
+        "4.~Al- _ most con- sumed, yet from Thy law"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Bc | d4 c2 | B4 A2 | (A6 |",
+        "alto": "D E | F4 F2 | F4 F2 | E6- |",
+        "tenor": "B,=A, | B,4 =A,2 | B,4 =B,2 | (C6 |",
+        "bass": "D, C, | B,,4 C,2 | D,4 =D,2 | E,6- |"
+      },
+      "underlay": "But _ still I hope in Thee;",
+      "additionalUnderlay": [
+        "Though _ wast- ing grief I know;",
+        "En- _ trap me wrong- ful- ly;",
+        "I _ have not turned a- way;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4) | E2 | c4 B2 | d4 c2 | f4 c2 | (e2 d2) |",
+        "alto": "E4 | E2 | E4 D2 | F4 E2 | (D2 F2) F2 | F4 |",
+        "tenor": "B,4) | G,2 | A,4 A,2 | A,4 A,2 | A,4 =A,2 | B,4 |",
+        "bass": "E,4 | E,2 | A,,4 A,,2 | A,,4 A,,2 | D,4 F,2 | B,,4 |"
+      },
+      "underlay": "_ I long to see Thy prom- ised help, _",
+      "additionalUnderlay": [
+        "_ Thy serv- ant’s days are few, O Lord; _",
+        "_ O Thou, Whose law is just and true, _",
+        "_ In lov- ing- kind- ness give me strength, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A4 E2 | c4 B2 | A6- | A4 |]",
+        "alto": "F2 | E4 E2 | A4 E2 | E6- | E4 |]",
+        "tenor": "B,2 | C4 C2 | E4 D2 | C6- | C4 |]",
+        "bass": "D,2 | E,4 E,2 | E,4 E,2 | A,,6- | A,,4 |]"
+      },
+      "underlay": "When Thou shalt com- fort me. _",
+      "additionalUnderlay": [
+        "When wilt Thou judge my foe? _",
+        "Help and de- liv- er me. _",
+        "That I may still o- bey. _"
+      ]
+    }
+  ]
+}

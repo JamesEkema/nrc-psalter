@@ -1,0 +1,81 @@
+{
+  "identifier": "274",
+  "title": "Mortality and Immortality",
+  "psalm": 102,
+  "tune": "Louvan",
+  "composer": "Virgil C. Taylor",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 101,
+  "printPage": 237,
+  "scanLeaf": 242,
+  "stanzasInScore": 4,
+  "verses": [
+    "Before my journey is complete\nMy vigor fails, my years decline;\nMy God, O spare me, I entreat;\nThe days of life are wholly Thine.",
+    "O cut not short my life’s brief day,\nO Thou Whose years eternal run,\nThou Who didst earth’s foundations lay,\nCreator of the stars and sun.",
+    "The earth and heavens shall pass away,\nLike vesture worn and laid aside,\nBut changeless Thou shalt live for aye,\nThy years forever shall abide.",
+    "Thy servants’ children shall remain\nFor evermore before Thy face;\nEnduring honor they shall gain,\nEstablished ever in Thy grace."
+  ],
+  "printSystemBreaks": [
+    7,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | (E2 A2) B2 | c4 A2 | (B2 A2) B2 | c4 |",
+        "alto": "C2 | (C2 E2) G2 | A4 E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | (A,2 C2) E2 | E4 A,2 | (G,2 F,2) G,2 | A,4 |",
+        "bass": "A,,2 | A,,4 E,2 | A,4 C,2 | E,4 E,2 | A,4 |"
+      },
+      "underlay": "1.~Be- fore _ my jour- ney is _ com- plete",
+      "additionalUnderlay": [
+        "2.~O cut _ not short my life’s _ brief day,",
+        "3.~The earth _ and heavens shall pass _ a- way,",
+        "4.~Thy serv- _ ants’ chil- dren shall _ re- main"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (d3 c) B2 | (c2 A2) c2 | (e3 d) c2 | d4 |",
+        "alto": "E2 | E4 E2 | (E2 C2) E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | (B,3 A,) G,2 | (A,2 E,2) A,2 | (C3 B,) A,2 | G,4 |",
+        "bass": "A,,2 | E,4 E,2 | A,,4 A,,2 | A,4 A,,2 | E,4 |"
+      },
+      "underlay": "My vig- _ or fails, _ my years _ de- cline;",
+      "additionalUnderlay": [
+        "O Thou _ Whose years _ e- ter- _ nal run,",
+        "Like ves- _ ture worn _ and laid _ a- side,",
+        "For ev- _ er- more _ be- fore _ Thy face;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (E2 A2) B2 | c4 A2 | (B2 E2) B2 | c4 |",
+        "alto": "C2 | (C2 E2) G2 | A4 E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | (A,2 C2) E2 | E4 A,2 | G,4 G,2 | A,4 |",
+        "bass": "A,,2 | A,,4 E,2 | A,4 C,2 | E,4 E,2 | A,4 |"
+      },
+      "underlay": "My God, _ O spare me, I _ en- treat;",
+      "additionalUnderlay": [
+        "Thou Who _ didst earth’s foun- da- _ tions lay,",
+        "But change- _ less Thou shalt live _ for aye,",
+        "En- dur- _ ing hon- or they _ shall gain,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (c2 B2) d2 | c4 B2 | A4 G2 | A4 |]",
+        "alto": "A2 | (A2 F2) B2 | A4 F2 | E4 E2 | E4 |]",
+        "tenor": "E2 | (E2 D2) F2 | E4 D2 | C4 B,2 | C4 |]",
+        "bass": "A,2 | (A,2 D,2) B,,2 | C,4 D,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "The days _ of life are whol- ly Thine.",
+      "additionalUnderlay": [
+        "Cre- a- _ tor of the stars and sun.",
+        "Thy years _ for- ev- er shall a- bide.",
+        "Es- tab- _ lished ev- er in Thy grace."
+      ]
+    }
+  ]
+}

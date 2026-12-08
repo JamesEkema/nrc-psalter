@@ -1,0 +1,103 @@
+{
+  "identifier": "294",
+  "title": "Praise for Gracious Deliverances",
+  "psalm": 107,
+  "tune": "Sacred Morn",
+  "composer": "William H. Squires",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 93,
+  "printPage": 256,
+  "scanLeaf": 261,
+  "stanzasInScore": 3,
+  "verses": [
+    "Men who walk in folly’s way,\nAnd to evil turn aside,\nFind that sorrow will repay\nThose who wisdom’s laws defied;\nDown to death’s dark portals led,\nThey abhor their daily bread.",
+    "To Jehovah then they cry\nIn their trouble, and He saves,\nSends compassionate reply,\nGives the health their spirit craves,\nRescues them with gracious aid\nFrom the snares their folly laid.",
+    "Sons of men, awake to praise\nGod the Lord Who reigns above,\nGracious in His works and ways,\nWondrous in redeeming love;\nLet them all thank offerings bring,\nCelebrate His deeds and sing."
+  ],
+  "printSystemBreaks": [
+    3,
+    6,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 B2 E2 F2 | G2 A2 B4 |",
+        "alto": "E2 E2 E2 D2 | E2 D2 E4 |",
+        "tenor": "B,2 G,2 G,2 B,2 | B,2 B,2 B,4 |",
+        "bass": "E,2 E,2 C,2 B,,2 | E,2 F,2 G,4 |"
+      },
+      "underlay": "1.~Men who walk in fol- ly’s way,",
+      "additionalUnderlay": [
+        "2.~To Je- ho- vah then they cry",
+        "3.~Sons of men, a- wake to praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 G2 | F2 c2 B4 |",
+        "alto": "E2 E2 D2 E2 | D2 E2 D4 |",
+        "tenor": "A,2 B,2 B,2 B,2 | B,2 =A,2 (B,2 _A,2) |",
+        "bass": "A,2 G,2 F,2 E,2 | F,2 F,,2 B,,4 |"
+      },
+      "underlay": "And to e- vil turn a- side,",
+      "additionalUnderlay": [
+        "In their troub- le, and He saves,",
+        "God the Lord Who reigns a- bove,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 c2 B2 | c2 d2 e4 |",
+        "alto": "E2 E2 E2 E2 | E2 A2 G4 |",
+        "tenor": "G,2 G,2 A,2 G,2 | A,2 B,2 B,4 |",
+        "bass": "E,2 E,2 E,2 E,2 | A,2 F,2 E,4 |"
+      },
+      "underlay": "Find that sor- row will re- pay",
+      "additionalUnderlay": [
+        "Sends com- pas- sion- ate re- ply,",
+        "Gra- cious in His works and ways,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 B2 G2 B2 | B2 c2 B4 |",
+        "alto": "F2 F2 E2 E2 | D2 E2 D4 |",
+        "tenor": "B,2 B,2 B,2 B,2 | B,2 =A,2 B,4 |",
+        "bass": "B,,2 D,2 E,2 G,2 | F,2 F,,2 B,,4 |"
+      },
+      "underlay": "Those who wis- dom’s laws de- fied;",
+      "additionalUnderlay": [
+        "Gives the health their spir- it craves,",
+        "Won- drous in re- deem- ing love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 e2 d2 c2 | B2 A3/2G1/2 (G2 F2) |",
+        "alto": "E2 G2 A2 F2 | B,2 E2 (E2 D2) |",
+        "tenor": "G,2 B,2 B,2 D2 | E2 C3/2B,1/2 B,4 |",
+        "bass": "E,2 E,2 F,2 A,2 | G,2 E,2 B,,4 |"
+      },
+      "underlay": "Down to death’s dark por- tals _ led, _",
+      "additionalUnderlay": [
+        "Res- cues them with gra- cious _ aid _",
+        "Let them all thank- of- f’rings _ bring, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 B2 E2 | E2 [FD]2 E4 |]",
+        "alto": "E2 E2 _D2 C2 | B,4 B,4 |]",
+        "tenor": "B,2 A,2 E,2 E,F, | G,2 A,2 G,4 |]",
+        "bass": "E,2 C,2 G,,2 A,,2 | B,,2 B,,2 E,4 |]"
+      },
+      "underlay": "They ab- hor their dai- ly bread.",
+      "additionalUnderlay": [
+        "From the snares their fol- ly laid.",
+        "Cel- e- brate His deeds and sing."
+      ]
+    }
+  ]
+}

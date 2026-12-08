@@ -1,0 +1,80 @@
+{
+  "identifier": "341",
+  "title": "Praise and Perfect Peace",
+  "psalm": 119,
+  "tune": "St. James",
+  "composer": "Raphael Courteville",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 87,
+  "printPage": 292,
+  "scanLeaf": 297,
+  "stanzasInScore": 4,
+  "verses": [
+    "Though mighty foes assail me, Lord,\nI fear not them, but Thee;\nAs boundless wealth and priceless spoil,\nThy word rejoices me.",
+    "Deceit and falsehood I abhor,\nBut in Thy law delight;\nThroughout the day I praise Thy Name,\nFor all Thy ways are right.",
+    "Great peace has he who loves Thy law,\nUnmoved, he safely stands;\nFor Thy salvation I have hoped\nAnd followed Thy commands.",
+    "Thy testimonies I have kept,\nThey are my chief delight;\nObservant of Thy law and truth,\nI walk before Thy sight."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A2 B2 c2 A2 | B2 d2 c2 |",
+        "alto": "C2 | E2 E2 E2 E2 | F2 E2 E2 |",
+        "tenor": "A,2 | A,2 G,2 A,2 A,2 | A,2 G,2 A,2 |",
+        "bass": "A,,2 | C,2 E,2 A,2 C,2 | D,2 E,2 A,,2 |"
+      },
+      "underlay": "1.~Though might- y foes as- sail me, Lord,",
+      "additionalUnderlay": [
+        "2.~De- ceit and false- hood I ab- hor,",
+        "3.~Great peace has he who loves Thy law,",
+        "4.~Thy tes- ti- mo- nies I have kept,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | F2 G2 A2 F2 | E6 |",
+        "alto": "E2 | =D2 E2 E2 D2 | E6 |",
+        "tenor": "C2 | B,2 B,2 A,2 B,2 | G,6 |",
+        "bass": "A,2 | B,A, G,2 F,2 B,,2 | E,6 |"
+      },
+      "underlay": "I fear not them, but Thee;",
+      "additionalUnderlay": [
+        "But in Thy law de- light;",
+        "Un- moved, he safe- ly stands;",
+        "They are my chief de- light;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 A2 d2 c2 | F2 B2 G2 |",
+        "alto": "E2 | E2 E2 D2 E2 | D2 F2 E2 |",
+        "tenor": "G,2 | A,2 A,2 F,G, A,2 | A,2 D2 B,2 |",
+        "bass": "E,2 | A,,2 C,2 B,,2 A,,2 | D,2 B,,2 E,2 |"
+      },
+      "underlay": "As bound- less wealth and price- less spoil,",
+      "additionalUnderlay": [
+        "Through- out the day I praise Thy Name,",
+        "For Thy sal- va- tion I have hoped",
+        "Ob- serv- ant of Thy law and truth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | A2 c2 d2 B2 | A6 |]",
+        "alto": "E2 | E2 A2 A2 G2 | A6 |]",
+        "tenor": "G,2 | A,2 E2 D2 D2 | C6 |]",
+        "bass": "E,D, | C,2 A,,2 B,,2 E,2 | A,,6 |]"
+      },
+      "underlay": "Thy word re- joic- es me.",
+      "additionalUnderlay": [
+        "For all Thy ways are right.",
+        "And fol- lowed Thy com- mands.",
+        "I walk be- fore Thy sight."
+      ]
+    }
+  ]
+}

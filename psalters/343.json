@@ -1,0 +1,81 @@
+{
+  "identifier": "343",
+  "title": "The False Tongue",
+  "psalm": 120,
+  "tune": "Retreat",
+  "composer": "Thomas Hastings",
+  "meter": "6/8",
+  "key": "C",
+  "bpm": 58,
+  "printPage": 294,
+  "scanLeaf": 299,
+  "stanzasInScore": 4,
+  "verses": [
+    "I cried to God in my distress,\nAnd by the Lord my prayer was heard;\nO save me, Lord, from lying lips\nAnd from the false, deceitful word.",
+    "What woe for falsehood can atone,\nOr punish the deceitful tongue,\nThe tongue whose speech consumes like fire,\nWhose words like deadly shafts are flung?",
+    "Alas for me, whose lot is cast\nWith those who find their joy in strife!\nWith those who hate the paths of peace\nI long have dwelt and spent my life.",
+    "In thought and act I am for peace,\nPeace I pursue and ever seek;\nBut those about me are for strife,\nThough I in love and kindness speak."
+  ],
+  "printSystemBreaks": [
+    5,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E1/2F1/2 | G2 G GF E | A2 A G2 |",
+        "alto": "C1/2 D1/2 | E2 E E D C | C2 F E2 |",
+        "tenor": "C | C2 C G,2 C | C2 C C2 |",
+        "bass": "C, | C,2 C, C,2 C, | F,2 F, C,2 |"
+      },
+      "underlay": "1.~I _ cried to God _ in my dis- tress,",
+      "additionalUnderlay": [
+        "2.~What _ woe for false- _ hood can a- tone,",
+        "3.~A- _ las for me, _ whose lot is cast",
+        "4.~In _ thought and act _ I am for peace,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B1/2c1/2 | d2 d dc B | c2 e d2 |",
+        "alto": "D1/2 E1/2 | F2 F F E D | E2 G G2 |",
+        "tenor": "G, | G,2 G, G,2 G, | C2 C B,2 |",
+        "bass": "G, | G,2 G, G,2 G, | C,2 C, G,2 |"
+      },
+      "underlay": "And _ by the Lord _ my prayer was heard;",
+      "additionalUnderlay": [
+        "Or _ pun- ish the _ de- ceit- ful tongue,",
+        "With _ those who find _ their joy in strife!",
+        "Peace _ I pur- sue _ and ev- er seek;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | e2 d c2 A | G2 E D2 |",
+        "alto": "G | G2 F E2 F | E2 C B,2 |",
+        "tenor": "B, | C2 G, G,2 C | C2 G, G,2 |",
+        "bass": "G, | C,2 C, C,2 C, | C,2 E, G,2 |"
+      },
+      "underlay": "O save me, Lord, from ly- ing lips",
+      "additionalUnderlay": [
+        "The tongue whose speech con- sumes like fire,",
+        "With those who hate the paths of peace",
+        "But those a- bout me are for strife,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E1/2F1/2 | G2 G GF E | A3 B3 | c3- c2 |]",
+        "alto": "C1/2 D1/2 | E2 E E D C | C3 F3 | E3- E2 |]",
+        "tenor": "C | C2 C G,2 C | C3 G,3 | G,3- G,2 |]",
+        "bass": "C, | C,2 C, C,2 C, | F,3 G,3 | C,3- C,2 |]"
+      },
+      "underlay": "And _ from the false, _ de- ceit- ful word. _",
+      "additionalUnderlay": [
+        "Whose _ words like dead- _ ly shafts are flung? _",
+        "I _ long have dwelt _ and spent my life. _",
+        "Though _ I in love _ and kind- ness speak. _"
+      ]
+    }
+  ]
+}

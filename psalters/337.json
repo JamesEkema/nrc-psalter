@@ -1,0 +1,81 @@
+{
+  "identifier": "337",
+  "title": "The Wondrous Testimonies of God",
+  "psalm": 119,
+  "tune": "Brookfield",
+  "composer": "Thomas B. Southgate",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 105,
+  "printPage": 290,
+  "scanLeaf": 295,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thy wondrous testimonies, Lord,\nMy soul will keep and greatly praise;\nThy word, by faithful lips proclaimed,\nTo simplest minds the truth conveys.",
+    "I thirst for Thy commandments, Lord,\nAnd for Thy mercy press my claim;\nO look on me, and show the grace\nDisplayed to all who love Thy Name.",
+    "Direct my footsteps in Thy word,\nFrom sin’s dominion save my soul,\nFrom man’s oppression set me free,\nThat I may yield to Thy control.",
+    "O make Thy face to shine on me,\nAnd teach me all Thy laws to keep;\nBecause Thy statutes are despised,\nWith overwhelming grief I weep."
+  ],
+  "printSystemBreaks": [
+    7,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | B4 B2 | (B2 A2) E2 | (F2 G2) A2 | G4 |",
+        "alto": "D2 | D4 ^D2 | E4 E2 | C4 C2 | B,4 |",
+        "tenor": "B,2 | B,4 B,2 | C4 A,2 | (A,2 G,2) F,2 | G,4 |",
+        "bass": "G,2 | G,4 G,2 | C,4 C,2 | D,4 D,2 | G,,4 |"
+      },
+      "underlay": "1.~Thy won- drous tes- _ ti- mo- _ nies, Lord,",
+      "additionalUnderlay": [
+        "2.~I thirst for Thy _ com- mand- _ ments, Lord,",
+        "3.~Di- rect my foot- _ steps in _ Thy word,",
+        "4.~O make Thy face _ to shine _ on me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c4 B2 | A4 G2 | F4 G2 | A4 |",
+        "alto": "G2 | G4 G2 | E4 E2 | D4 ^C2 | D4 |",
+        "tenor": "B,2 | E4 D2 | C4 A,2 | A,4 A,2 | A,4 |",
+        "bass": "G,2 | G,4 G,2 | C,4 ^C,2 | D,4 E,2 | F,4 |"
+      },
+      "underlay": "My soul will keep and great- ly praise;",
+      "additionalUnderlay": [
+        "And for Thy mer- cy press my claim;",
+        "From sin’s do- min- ion save my soul,",
+        "And teach me all Thy laws to keep;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | B4 G2 | E4 E2 | A4 G2 | F4 |",
+        "alto": "C2 | B,4 B,2 | C4 D2 | C4 ^C2 | D4 |",
+        "tenor": "F,2 | G,4 G,2 | G,4 ^G,2 | A,4 A,2 | A,4 |",
+        "bass": "D,2 | G,,4 G,,2 | C,4 B,,2 | A,,4 A,,2 | D,4 |"
+      },
+      "underlay": "Thy word, by faith- ful lips pro- claimed,",
+      "additionalUnderlay": [
+        "O look on me, and show the grace",
+        "From man’s op- pres- sion set me free,",
+        "Be- cause Thy stat- utes are de- spised,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | (d2 B2) G2 | (F2 E2) G2 | (D2 E2) F2 | G4 |]",
+        "alto": "D2 | D4 D2 | (D2 C2) E2 | (D2 ^C2) =C2 | B,4 |]",
+        "tenor": "F,2 | G,4 G,2 | G,4 _B,2 | (B,2 _B,2) A,2 | G,4 |]",
+        "bass": "C,2 | B,,4 B,,2 | C,4 ^C,2 | D,4 D,2 | G,,4 |]"
+      },
+      "underlay": "To sim- _ plest minds _ the truth _ con- veys.",
+      "additionalUnderlay": [
+        "Dis- played _ to all _ who love _ Thy Name.",
+        "That I _ may yield _ to Thy _ con- trol.",
+        "With o- _ ver- whelm- _ ing grief _ I weep."
+      ]
+    }
+  ]
+}

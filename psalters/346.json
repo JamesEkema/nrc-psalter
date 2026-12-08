@@ -1,0 +1,120 @@
+{
+  "identifier": "346",
+  "title": "Unwavering Trust in God",
+  "psalm": 121,
+  "tune": "Pilot",
+  "composer": "John E. Gould",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 67,
+  "printPage": 296,
+  "scanLeaf": 301,
+  "stanzasInScore": 2,
+  "verses": [
+    "To the hills I lift my eyes;\nWhence shall help for me arise?\nFrom the Lord shall come my aid,\nWho the heaven and earth has made.\nHe will guide through dangers all,\nWill not suffer thee to fall;\nHe Who safe His people keeps\nSlumbers not and never sleeps.",
+    "Thy protector is the Lord,\nShade for thee He will afford;\nNeither sun nor moon shall smite,\nGod shall guard by day and night.\nHe will ever keep thy soul,\nWhat would harm He will control;\nIn the home and by the way\nHe will keep thee day by day."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "d3/2 c1/2 | B3 A (3:2:3cB G | F4 |",
+        "alto": "D3/2 D1/2 | D3 D (3:2:2E2 E | D4 |",
+        "tenor": "F,3/2 F,1/2 | F,3 ^F, (3:2:2G,2 B, | B,4 |",
+        "bass": "B,,3/2 B,,1/2 | B,,3 B,, (3:2:2B,,2 B,, | B,,4 |"
+      },
+      "underlay": "1.~To the hills I lift _ my eyes;",
+      "additionalUnderlay": [
+        "2.~Thy pro- tect- or is _ the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e3/2 d1/2 | d3 c B A | B4 |",
+        "alto": "F3/2 F1/2 | G3 G F E | D4 |",
+        "tenor": "A,3/2 B,1/2 | B,3 E D C | B,4 |",
+        "bass": "C,3/2 D,1/2 | E,3 E, F, F, | B,,4 |"
+      },
+      "underlay": "Whence shall help for me a- rise?",
+      "additionalUnderlay": [
+        "Shade for thee He will af- ford;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3/2 c1/2 | B3 A (3:2:3cB G | F4 |",
+        "alto": "D3/2 D1/2 | D3 D (3:2:2E2 E | D4 |",
+        "tenor": "F,3/2 F,1/2 | F,3 ^F, (3:2:2G,2 B, | B,4 |",
+        "bass": "B,,3/2 B,,1/2 | B,,3 B,, (3:2:2B,,2 B,, | B,,4 |"
+      },
+      "underlay": "From the Lord shall come _ my aid,",
+      "additionalUnderlay": [
+        "Nei- ther sun nor moon _ shall smite,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e3/2 d1/2 | d3 c B A | B4 |",
+        "alto": "F3/2 F1/2 | G3 G F E | D4 |",
+        "tenor": "A,3/2 B,1/2 | B,3 E D C | B,4 |",
+        "bass": "C,3/2 D,1/2 | E,3 E, F, F, | B,,4 |"
+      },
+      "underlay": "Who the heaven and earth has made.",
+      "additionalUnderlay": [
+        "God shall guard by day and night."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 c1/2 | c3 F G F | B4 |",
+        "alto": "E3/2 E1/2 | E3 E E E | (DG F2) |",
+        "tenor": "A,3/2 A,1/2 | A,3 A, B, A, | (B,E D2) |",
+        "bass": "F,3/2 F,1/2 | F,3 F, F, F, | B,,4 |"
+      },
+      "underlay": "He will guide thro’ dan- gers all,",
+      "additionalUnderlay": [
+        "He will ev- er keep thy soul,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 c1/2 | c3 F G F | B4 |",
+        "alto": "E3/2 E1/2 | E3 E E E | (DE D2) |",
+        "tenor": "A,3/2 A,1/2 | A,3 A, B, A, | (B,G, F,2) |",
+        "bass": "F,3/2 F,1/2 | F,3 F, F, F, | B,,4 |"
+      },
+      "underlay": "Will not suf- fer thee to fall;",
+      "additionalUnderlay": [
+        "What would harm He will con- trol;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d3/2 c1/2 | B3 A (3:2:3cB G | F4 |",
+        "alto": "D3/2 D1/2 | D3 D (3:2:2E2 E | D4 |",
+        "tenor": "F,3/2 F,1/2 | F,3 ^F, (3:2:2G,2 B, | B,4 |",
+        "bass": "B,,3/2 B,,1/2 | B,,3 B,, (3:2:2B,,2 B,, | B,,4 |"
+      },
+      "underlay": "He Who safe His peo- _ ple keeps",
+      "additionalUnderlay": [
+        "In the home and by _ the way"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e3/2 d1/2 | d3 c B A | B4 |]",
+        "alto": "F3/2 F1/2 | G3 G F E | D4 |]",
+        "tenor": "A,3/2 B,1/2 | B,3 E D C | B,4 |]",
+        "bass": "C,3/2 D,1/2 | E,3 E, F, F, | B,,4 |]"
+      },
+      "underlay": "Slum- bers not and nev- er sleeps.",
+      "additionalUnderlay": [
+        "He will keep thee day by day."
+      ]
+    }
+  ]
+}

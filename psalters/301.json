@@ -1,0 +1,81 @@
+{
+  "identifier": "301",
+  "title": "Supplication and Trust",
+  "psalm": 109,
+  "tune": "Fingal",
+  "composer": "James S. Anderson",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 88,
+  "printPage": 263,
+  "scanLeaf": 268,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Lord, my God, for Thy Name’s sake\nIn mercy deal with me;\nBecause Thy kindness is so great,\nFrom trouble set me free.",
+    "O Thou Who art my Lord and God,\nThy gracious help extend,\nAnd for Thy lovingkindness’ sake\nO save me and defend.",
+    "My voice shall greatly bless the Lord\nAnd sing His worthy praise,\nAnd I amid the multitude\nMy thankful song shall raise.",
+    "The Lord be praised, for ever near\nThe helpless poor He stands,\nProtecting them with wondrous power\nFrom their oppressors’ hands."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | A2 G2 F2 E2 | E2 D2 E2 |",
+        "alto": "E2 | E2 E2 D2 E2 | B,2 B,2 B,2 |",
+        "tenor": "B,2 | C2 B,2 A,2 G,2 | G,2 F,2 G,2 |",
+        "bass": "E,2 | E,2 E,2 B,,2 C,2 | B,,2 B,,2 E,2 |"
+      },
+      "underlay": "1.~O Lord, my God, for Thy Name’s sake",
+      "additionalUnderlay": [
+        "2.~O Thou Who art my Lord and God,",
+        "3.~My voice shall great- ly bless the Lord",
+        "4.~The Lord be praised, for ev- er near"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | E2 E2 A2 A2 | G6 |",
+        "alto": "E2 | E2 E2 F2 F2 | D6 |",
+        "tenor": "_D2 | C2 C2 C2 C2 | =B,6 |",
+        "bass": "G,2 | A,2 A,2 F,2 F,2 | G,6 |"
+      },
+      "underlay": "In mer- cy deal with me;",
+      "additionalUnderlay": [
+        "Thy gra- cious help ex- tend,",
+        "And sing His wor- thy praise,",
+        "The help- less poor He stands,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e2 d2 c2 G2 | c2 B2 A2 |",
+        "alto": "F2 | E2 F2 G2 G2 | G2 =E2 F2 |",
+        "tenor": "=B,2 | C2 =B,2 C2 C2 | G,2 C2 C2 |",
+        "bass": "G,2 | C,2 D,2 E,2 E,2 | =E,2 C,2 F,2 |"
+      },
+      "underlay": "Be- cause Thy kind- ness is so great,",
+      "additionalUnderlay": [
+        "And for Thy lov- ing- kind- ness’ sake",
+        "And I a- mid the mul- ti- tude",
+        "Pro- tect- ing them with won- drous power"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 E2 E2 D2 | E6 |]",
+        "alto": "D2 | E2 B,2 B,2 B,2 | B,6 |]",
+        "tenor": "B,2 | B,2 G,2 F,2 F,2 | G,6 |]",
+        "bass": "A,2 | G,2 G,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "From troub- le set me free.",
+      "additionalUnderlay": [
+        "O save me and de- fend.",
+        "My thank- ful song will raise.",
+        "From their op- press- ors’ hands."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "identifier": "336",
+  "title": "Watching and Eager Longing",
+  "psalm": 119,
+  "tune": "Robinson",
+  "composer": "Thomas Hastings",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 114,
+  "printPage": 289,
+  "scanLeaf": 294,
+  "stanzasInScore": 2,
+  "verses": [
+    "I have followed truth and justice;\nLeave me not in deep distress;\nBe my help and my protection,\nLet the proud no more oppress.\nFor Thy word and Thy salvation,\nLord, my eyes with longing fail;\nTeach Thy statutes to Thy servants,\nLet Thy mercy now prevail.",
+    "I am Thine, O give me wisdom,\nMake me know Thy truth, I pray;\nSinners have despised Thy statutes;\nNow, O Lord, Thy power display.\nLord, I love Thy good commandments\nAnd esteem them more than gold;\nAll Thy precepts are most righteous;\nHating sin, to these I hold."
+  ],
+  "printSystemBreaks": [
+    8,
+    16,
+    24
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 B2 | B4 c2 | B4 G2 | G2 F2 z2 |",
+        "alto": "E4 D2 | E4 E2 | E4 E2 | E2 D2 z2 |",
+        "tenor": "G,4 F,2 | G,4 A,2 | B,4 B,2 | B,2 B,2 z2 |",
+        "bass": "E,4 B,,2 | E,4 A,2 | G,4 E,2 | B,,2 B,,2 z2 |"
+      },
+      "underlay": "1.~I have fol- lowed truth and jus- tice;",
+      "additionalUnderlay": [
+        "2.~I am Thine, O give me wis- dom,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 | (A2 G2) F2 | E4 D2 | E4 z2 |",
+        "alto": "F4 F2 | E4 C2 | B,4 B,2 | B,4 z2 |",
+        "tenor": "D4 D2 | E4 A,2 | G,4 F,2 | G,4 z2 |",
+        "bass": "B,,4 B,,=B,, | C,4 A,,2 | B,,4 B,,2 | E,4 z2 |"
+      },
+      "underlay": "Leave me not _ in deep dis- tress;",
+      "additionalUnderlay": [
+        "Make me know _ Thy truth, I pray;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 | B4 c2 | B4 G2 | G2 F2 z2 |",
+        "alto": "E4 D2 | E4 E2 | E4 E2 | E2 D2 z2 |",
+        "tenor": "G,4 F,2 | G,4 A,2 | B,4 B,2 | B,2 B,2 z2 |",
+        "bass": "E,4 B,,2 | E,4 A,2 | G,4 E,2 | B,,2 B,,2 z2 |"
+      },
+      "underlay": "Be my help and my pro- tec- tion,",
+      "additionalUnderlay": [
+        "Sin- ners have de- spised Thy stat- utes;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 | (A2 G2) F2 | E4 D2 | E4 z2 |",
+        "alto": "F4 F2 | E4 C2 | B,4 B,2 | B,4 z2 |",
+        "tenor": "D4 D2 | E4 A,2 | G,4 F,2 | G,4 z2 |",
+        "bass": "B,,4 B,,=B,, | C,4 A,,2 | B,,4 B,,2 | E,4 z2 |"
+      },
+      "underlay": "Let the proud _ no more op- press.",
+      "additionalUnderlay": [
+        "Now, O Lord, _ Thy power dis- play."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 e2 | (d3 c) B2 | (c2 B2) =A2 | (B3 c) d2 |",
+        "alto": "E4 G2 | F4 F2 | (G2 F2) E2 | (D3 E) F2 |",
+        "tenor": "B,4 B,2 | B,4 B,2 | (E2 D2) C2 | B,4 B,2 |",
+        "bass": "G,4 E,2 | B,4 D,2 | (E,2 F,2) F,2 | B,4 A,2 |"
+      },
+      "underlay": "For Thy word _ and Thy _ sal- va- _ tion,",
+      "additionalUnderlay": [
+        "Lord, I love _ Thy good _ com- mand- _ ments"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 e2 | (d3 c) B2 | (c2 B2) =A2 | B4 z2 |",
+        "alto": "E4 G2 | F4 F2 | (G2 F2) E2 | D4 z2 |",
+        "tenor": "B,4 B,2 | B,4 B,2 | (E2 D2) C2 | B,4 z2 |",
+        "bass": "G,4 E,2 | B,4 D,2 | (E,2 F,2) F,2 | B,,4 z2 |"
+      },
+      "underlay": "Lord, my eyes _ with long- _ ing fail;",
+      "additionalUnderlay": [
+        "And es- teem _ them more _ than gold;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 | B4 c2 | B4 G2 | G2 F2 z2 |",
+        "alto": "E4 D2 | E4 E2 | E4 E2 | E2 D2 z2 |",
+        "tenor": "G,4 F,2 | G,4 A,2 | B,4 B,2 | B,2 B,2 z2 |",
+        "bass": "E,4 B,,2 | E,4 A,2 | G,4 E,2 | B,,2 B,,2 z2 |"
+      },
+      "underlay": "Teach Thy stat- utes to Thy serv- ants,",
+      "additionalUnderlay": [
+        "All Thy pre- cepts are most right- eous;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 | (A2 G2) F2 | E4 D2 | E4 z2 |]",
+        "alto": "F4 F2 | E4 C2 | B,4 B,2 | B,4 z2 |]",
+        "tenor": "D4 D2 | E4 A,2 | G,4 F,2 | G,4 z2 |]",
+        "bass": "B,,4 B,,=B,, | C,4 A,,2 | B,,4 B,,2 | E,4 z2 |]"
+      },
+      "underlay": "Let Thy mer- _ cy now pre- vail.",
+      "additionalUnderlay": [
+        "Hat- ing sin, _ to these I hold."
+      ]
+    }
+  ]
+}
