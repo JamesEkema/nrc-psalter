@@ -94,9 +94,9 @@
     },
     {
       "notes": {
-        "soprano": "d3/2 B1/2 | A3 F E3/2 F1/2 | G4 |",
+        "soprano": "d3/2 B1/2 | A3 F E3/2 F1/2 | !fermata!G4 |",
         "alto": "F3/2 G1/2 | F3 D C3/2 D1/2 | E4 |",
-        "tenor": "A,3/2 B,1/2 | D3 A, A,3/2 D1/2 | C4 |",
+        "tenor": "A,3/2 B,1/2 | D3 A, A,3/2 D1/2 | !invertedfermata!C4 |",
         "bass": "D,3/2 D,1/2 | D,3 D, A,,3/2 A,,1/2 | A,,4 |"
       },
       "underlay": "Cleanse, O cleanse me from my sin.",

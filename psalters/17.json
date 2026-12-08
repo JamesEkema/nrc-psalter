@@ -36,9 +36,9 @@
     },
     {
       "notes": {
-        "soprano": "F F A | c3 A B G | A3 |",
+        "soprano": "F F A | c3 A B G | !fermata!A3 |",
         "alto": "C C F | A3 F G E | F3 |",
-        "tenor": "A, A, C | F3 C D C | C3 |",
+        "tenor": "A, A, C | F3 C D C | !invertedfermata!C3 |",
         "bass": "F, F, F, | F,3 F, B,, C, | F,3 |"
       },
       "underlay": "Thy won- drous works I will pro- claim;",
@@ -81,9 +81,9 @@
     },
     {
       "notes": {
-        "soprano": "c f A | c B G2 Gc | (c2 A) |]",
+        "soprano": "c f A | c B G2 Gc | (c2 !fermata!A) |]",
         "alto": "F F F | E E E2 E2 | F2- F |]",
-        "tenor": "A, C C | C G, C2 CG, | (A,2 C) |]",
+        "tenor": "A, C C | C G, C2 CG, | (A,2 !invertedfermata!C) |]",
         "bass": "F, A, F, | C, C, C,2 C,2 | F,2- F, |]"
       },
       "underlay": "And sing the prais- es of Thy _ Name. _",

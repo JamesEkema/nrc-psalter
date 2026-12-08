@@ -79,9 +79,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 | c2 c2 B3 G | F2 A2 G2 |]",
+        "soprano": "B2 | c2 c2 B3 G | F2 A2 !fermata!G2 |]",
         "alto": "G2 | G2 G2 G3 D | D2 F2 G2 |]",
-        "tenor": "D2 | E2 E2 D3 B, | A,2 C2 B,2 |]",
+        "tenor": "D2 | E2 E2 D3 B, | A,2 C2 !invertedfermata!B,2 |]",
         "bass": "G,2 | C,2 C,2 G,3 G, | D,2 D,2 G,2 |]"
       },
       "underlay": "From this time forth for ev- er- more.",

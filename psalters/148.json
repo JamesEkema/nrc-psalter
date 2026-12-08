@@ -43,9 +43,9 @@
     },
     {
       "notes": {
-        "soprano": "A2 | (G2 A2) B2 | c4 B2 | A4 |",
+        "soprano": "A2 | (G2 A2) B2 | c4 B2 | !fermata!A4 |",
         "alto": "F2 | (G2 F2) G2 | G4 G2 | F4 |",
-        "tenor": "D2 | D4 D2 | E4 D2 | D4 |",
+        "tenor": "D2 | D4 D2 | E4 D2 | !invertedfermata!D4 |",
         "bass": "D,2 | (B,,2 D,2) G,2 | C,4 G,,2 | D,4 |"
       },
       "underlay": "Nor hide _ Thee from my cry;",
@@ -75,9 +75,9 @@
     },
     {
       "notes": {
-        "soprano": "BA | (G2 B2) d2 | (d2 A2) B2 | G4 |]",
+        "soprano": "BA | (G2 B2) d2 | (d2 A2) B2 | !fermata!G4 |]",
         "alto": "G2 | G4 G2 | F4 F2 | G4 |]",
-        "tenor": "DC | (B,2 D2) D2 | D4 C2 | B,4 |]",
+        "tenor": "DC | (B,2 D2) D2 | D4 C2 | !invertedfermata!B,4 |]",
         "bass": "D,2 | G,4 B,,2 | D,4 D,2 | G,,4 |]"
       },
       "underlay": "My _ rest- _ less moan _ and sigh.",

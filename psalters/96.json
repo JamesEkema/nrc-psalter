@@ -62,9 +62,9 @@
     },
     {
       "notes": {
-        "soprano": "c2 | c2 c2 d2 d2 | d2 =c2 B2 |",
+        "soprano": "c2 | c2 c2 d2 d2 | d2 =c2 !fermata!B2 |",
         "alto": "E2 | E2 E2 D2 F2 | G2 A2 G2 |",
-        "tenor": "A,2 | A,2 A,2 A,2 D2 | D2 D2 D2 |",
+        "tenor": "A,2 | A,2 A,2 A,2 D2 | D2 D2 !invertedfermata!D2 |",
         "bass": "A,2 | A,2 G,2 F,2 D,2 | E,2 F,2 G,2 |"
       },
       "underlay": "Fret not though sin- ners’ gains in- crease;",
@@ -76,10 +76,10 @@
     },
     {
       "notes": {
-        "soprano": "B2 | B2 B2 e2 d2 | c2 d2 c2 |",
+        "soprano": "B2 | B2 B2 e2 d2 | c2 d2 !fermata!c2 |",
         "alto": "G2 | G2 G2 G2 F2 | E2 F2 E2 |",
         "tenor": "E2 | B,2 E2 A,2 A,2 | A,2 A,2 A,2 |",
-        "bass": "E,2 | E,2 E,D, C,2 D,2 | A,2 D,2 A,2 |"
+        "bass": "E,2 | E,2 E,D, C,2 D,2 | A,2 D,2 !invertedfermata!A,2 |"
       },
       "underlay": "For- sake thy wrath, from an- ger cease;",
       "additionalUnderlay": [

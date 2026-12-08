@@ -91,10 +91,10 @@
     },
     {
       "notes": {
-        "soprano": "GA | B2 B2 B2 B2 | (c2 d2) e2 |",
+        "soprano": "GA | B2 B2 B2 B2 | (c2 d2) !fermata!e2 |",
         "alto": "E2 | E2 E2 E2 E2 | E4 E2 |",
         "tenor": "B,A, | G,2 G,2 G,2 G,2 | (A,2 B,2) C2 |",
-        "bass": "E,2 | E,2 E,2 E,2 E,2 | A,,4 A,,2 |"
+        "bass": "E,2 | E,2 E,2 E,2 E,2 | A,,4 !fermata!A,,2 |"
       },
       "underlay": "Thou, _ Lord, from death didst ran- _ som",
       "additionalUnderlay": [

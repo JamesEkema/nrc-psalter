@@ -36,10 +36,10 @@
     },
     {
       "notes": {
-        "soprano": "d2 | c4 c2 (c2 B2) A2 | (B6 e4) |",
+        "soprano": "d2 | c4 c2 (c2 B2) A2 | (B6 !fermata!e4) |",
         "alto": "F2 | E4 E2 =D4 D2 | E6- E4 |",
         "tenor": "A,2 | A,4 A,2 A,4 A,2 | G,6- G,4 |",
-        "bass": "D,2 | A,,4 A,2 F,4 F,2 | E,6- E,4 |"
+        "bass": "D,2 | A,,4 A,2 F,4 F,2 | E,6- !invertedfermata!E,4 |"
       },
       "underlay": "The Lord has set _ His throne, _",
       "additionalUnderlay": [

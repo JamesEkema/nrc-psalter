@@ -38,9 +38,9 @@
     },
     {
       "notes": {
-        "soprano": "AG | F4 A2 | (B2 A2) F2 | E4 |",
+        "soprano": "AG | F4 A2 | (B2 A2) F2 | !fermata!E4 |",
         "alto": "E2 | D4 D2 | D4 D2 | C4 |",
-        "tenor": "A,2 | A,4 F,2 | F,4 A,2 | A,4 |",
+        "tenor": "A,2 | A,4 F,2 | F,4 A,2 | !invertedfermata!A,4 |",
         "bass": "C,2 | D,4 D,2 | D,4 D,2 | A,,4 |"
       },
       "underlay": "Tran- _ scend the loft- _ y sky;",
@@ -70,9 +70,9 @@
     },
     {
       "notes": {
-        "soprano": "cB | A4 AB | (c2 A2) B2 | A4 |]",
+        "soprano": "cB | A4 AB | (c2 A2) B2 | !fermata!A4 |]",
         "alto": "E D | C4 C D | (E2 C2) D2 | C4 |]",
-        "tenor": "G,2 | A,4 A,2 | (A,2 E,2) E,2 | E,4 |]",
+        "tenor": "G,2 | A,4 A,2 | (A,2 E,2) E,2 | !invertedfermata!E,4 |]",
         "bass": "E,2 | F,4 F,2 | E,4 E,2 | A,,4 |]"
       },
       "underlay": "And _ as the _ moun- _ tains high.",

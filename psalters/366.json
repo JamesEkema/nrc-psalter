@@ -47,10 +47,10 @@
     },
     {
       "notes": {
-        "soprano": "F4 | G2 F2 B4 A4 | B2 c2 B4 |",
+        "soprano": "F4 | G2 F2 B4 A4 | B2 c2 !fermata!B4 |",
         "alto": "D4 | E2 D2 D4 E4 | D2 E2 D4 |",
         "tenor": "B,4 | B,2 B,2 B,4 C4 | B,2 A,2 B,4 |",
-        "bass": "B,,4 | B,,2 B,,2 B,,4 F,4 | G,2 F,2 B,4 |"
+        "bass": "B,,4 | B,,2 B,,2 B,,4 F,4 | G,2 F,2 !invertedfermata!B,4 |"
       },
       "underlay": "I do not seek to know the things",
       "additionalUnderlay": [

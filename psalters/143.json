@@ -24,7 +24,7 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "D2 | D2 G2 G2 A2 | B3 B A2 |",
+        "soprano": "D2 | D2 G2 G2 A2 | B3 B !fermata!A2 |",
         "alto": "D2 | [DB,]6 [FC]2 | [FD]4 [FC]2 |",
         "tenor": "D,2 | D,2 G,2 G,2 A,2 | B,3 B, A,2 |",
         "bass": "D,2 | [G,,G,]6 [F,,F,]2 | [B,,F,]4 [F,,F,]2 |"

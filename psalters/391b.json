@@ -22,9 +22,9 @@
   "phrases": [
     {
       "notes": {
-        "soprano": "F2 | c2 c2 A2 A2 | F2 A2 G2 |",
+        "soprano": "F2 | c2 c2 A2 A2 | F2 A2 !fermata!G2 |",
         "alto": "C2 | F2 E2 F2 F2 | D2 F2 E2 |",
-        "tenor": "A,2 | A,2 C2 C2 D2 | A,2 C2 C2 |",
+        "tenor": "A,2 | A,2 C2 C2 D2 | A,2 C2 !invertedfermata!C2 |",
         "bass": "F,2 | F,2 C,2 F,2 D,2 | D,2 A,,2 C,2 |"
       },
       "underlay": "1.~When morn- ing lights the east- ern skies,",
@@ -50,9 +50,9 @@
     },
     {
       "notes": {
-        "soprano": "c2 | d2 c2 c2 F2 | B2 A2 G2 |",
+        "soprano": "c2 | d2 c2 c2 F2 | B2 A2 !fermata!G2 |",
         "alto": "E2 | F2 E2 F2 F2 | F2 F2 E2 |",
-        "tenor": "G,2 | B,2 G,2 A,2 A,2 | D2 C2 C2 |",
+        "tenor": "G,2 | B,2 G,2 A,2 A,2 | D2 C2 !invertedfermata!C2 |",
         "bass": "C,2 | B,,2 C,2 F,2 D,2 | B,,2 F,2 C,2 |"
       },
       "underlay": "On Thee a- lone my hope re- lies,",

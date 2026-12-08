@@ -36,9 +36,9 @@
     },
     {
       "notes": {
-        "soprano": "A4 A2 | (c2 B2) F2 | B6 |",
+        "soprano": "A4 A2 | (c2 B2) F2 | !fermata!B6 |",
         "alto": "E4 E2 | =D4 D2 | E6 |",
-        "tenor": "C4 C2 | A,4 A,2 | G,6 |",
+        "tenor": "C4 C2 | A,4 A,2 | !invertedfermata!G,6 |",
         "bass": "A,4 A,2 | F,4 F,2 | E,6 |"
       },
       "underlay": "Un- to God _ on high;",
@@ -64,9 +64,9 @@
     },
     {
       "notes": {
-        "soprano": "G6- | (G2 F2) G2 | A6 |]",
+        "soprano": "G6- | (G2 F2) G2 | !fermata!A6 |]",
         "alto": "D6- | D4 D2 | C6 |]",
-        "tenor": "B,6- | (B,2 A,2) B,2 | A,6 |]",
+        "tenor": "B,6- | (B,2 A,2) B,2 | !invertedfermata!A,6 |]",
         "bass": "E,6- | E,4 E,2 | A,,6 |]"
       },
       "underlay": "And _ _ my cry.",

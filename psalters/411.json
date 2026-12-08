@@ -33,9 +33,9 @@
     },
     {
       "notes": {
-        "soprano": "(F2 G2) | A4 (G2 F2) | E4 E4 | E4 |",
+        "soprano": "(F2 G2) | A4 (G2 F2) | E4 E4 | !fermata!E4 |",
         "alto": "(D2 E2) | F4 (E2 D2) | C4 D4 | C4 |",
-        "tenor": "A,4 | D4 A,4 | A,4 (^G,2 B,2) | A,4 |",
+        "tenor": "A,4 | D4 A,4 | A,4 (^G,2 B,2) | !invertedfermata!A,4 |",
         "bass": "D,4 | D,4 (C,2 D,2) | E,4 E,4 | A,,4 |"
       },
       "underlay": "In _ yon- der _ heaven- ly height,",
@@ -57,9 +57,9 @@
     },
     {
       "notes": {
-        "soprano": "B4 | A4 (D2 E2) | F4 E4 | D4 |]",
+        "soprano": "B4 | A4 (D2 E2) | F4 E4 | !fermata!D4 |]",
         "alto": "D4 | D4 D4 | D4 C4 | D4 |]",
-        "tenor": "G,4 | A,4 (B,2 _B,2) | A,4 G,4 | F,4 |]",
+        "tenor": "G,4 | A,4 (B,2 _B,2) | A,4 G,4 | !invertedfermata!F,4 |]",
         "bass": "G,4 | F,4 G,4 | A,4 A,,4 | D,4 |]"
       },
       "underlay": "Who in His _ praise de- light.",

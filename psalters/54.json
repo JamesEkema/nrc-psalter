@@ -66,9 +66,9 @@
     },
     {
       "notes": {
-        "soprano": "G2 A2 E2 | F8 F4 | E8 |]",
+        "soprano": "G2 A2 E2 | F8 F4 | !fermata!E8 |]",
         "alto": "E2 E2 C2 | D8 D4 | C8 |]",
-        "tenor": "B,2 A,2 A,2 | A,8 A,4 | A,8 |]",
+        "tenor": "B,2 A,2 A,2 | A,8 A,4 | !invertedfermata!A,8 |]",
         "bass": "D,2 C,2 A,,2 | D,8 D,4 | A,,8 |]"
       },
       "underlay": "By qui- et wa- ters leads.",

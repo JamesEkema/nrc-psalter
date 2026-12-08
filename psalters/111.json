@@ -94,9 +94,9 @@
     },
     {
       "notes": {
-        "soprano": "F2 G2 A2 | c4 B2 | A6 |]",
+        "soprano": "F2 G2 A2 | !fermata!c4 B2 | A6 |]",
         "alto": "D6 | [EC]4 D2 | C6 |]",
-        "tenor": "F,2 G,2 A,2 | C4 G,2 | A,6 |]",
+        "tenor": "F,2 G,2 A,2 | !invertedfermata!C4 G,2 | A,6 |]",
         "bass": "B,,6 | [G,E,]4 E,2 | [E,A,,]6 |]"
       },
       "underlay": "And stead- fast made my way.",

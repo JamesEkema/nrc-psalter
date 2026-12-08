@@ -164,9 +164,9 @@
     },
     {
       "notes": {
-        "soprano": "B2 A2 G3 F | F8 |]",
+        "soprano": "B2 A2 G3 F | !fermata!F8 |]",
         "alto": "F2 F2 E3 F | F8 |]",
-        "tenor": "D2 C2 B,3 A, | A,8 |]",
+        "tenor": "D2 C2 B,3 A, | !invertedfermata!A,8 |]",
         "bass": "B,,2 B,,2 C,3 C, | F,,8 |]"
       },
       "underlay": "Shall His em- pire be."
