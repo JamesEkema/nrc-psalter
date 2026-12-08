@@ -1,0 +1,82 @@
+{
+  "identifier": "354b",
+  "title": "Our Sure Defense",
+  "psalm": 125,
+  "tune": "Albano",
+  "composer": "Vincent Novello",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 94,
+  "printPage": 303,
+  "scanLeaf": 308,
+  "stanzasInScore": 4,
+  "verses": [
+    "Like Zion’s steadfast mount are they\nWho in the Lord confide;\nSecure, immovable they stand,\nForever to abide.",
+    "As round about Jerusalem\nThe mountains give defense,\nJehovah is His people’s guard,\nTheir lasting confidence.",
+    "No tyrant’s scepter o’er the good\nShall undisturbed abide,\nLest righteous men, oppressed by wrong,\nTo evil turn aside.",
+    "O Thou Jehovah, to the good\nThy goodness now impart,\nThy lovingkindness show to them\nThat upright are in heart.",
+    "All those that turn from righteousness\nWith wayward, wandering feet,\nWith sinners God will lead them forth,\nThe sinner’s doom to meet.",
+    "O Thou Who are Thy people’s shield,\nTheir helper and their guide,\nUpon them let Thy grace and peace\nForevermore abide."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | c2 B2 A2 G2 | F2 G2 E2 |",
+        "alto": "F2 | F2 G2 F2 E2 | D2 D2 C2 |",
+        "tenor": "C2 | C2 C2 C2 B,2 | A,2 B,2 G,2 |",
+        "bass": "F,2 | A,2 E,2 F,2 C,2 | D,2 B,,2 C,2 |"
+      },
+      "underlay": "1.~Like Zi- on’s stead- fast mount are they",
+      "additionalUnderlay": [
+        "2.~As round a- bout Je- ru- sa- lem",
+        "3.~No ty- rant’s scep- ter o’er the good",
+        "4.~O Thou Je- ho- vah, to the good"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 F2 G2 G2 | A6 |",
+        "alto": "C2 | C2 F2 F2 E2 | F6 |",
+        "tenor": "G,2 | F,2 A,2 D2 C2 | C6 |",
+        "bass": "B,,2 | A,,2 D,2 B,,2 C,2 | F,,6 |"
+      },
+      "underlay": "Who in the Lord con- fide;",
+      "additionalUnderlay": [
+        "The moun- tains give de- fense,",
+        "Shall un- dis- turbed a- bide,",
+        "Thy good- ness now im- part,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | d2 c2 B2 A2 | G2 F2 E2 |",
+        "alto": "_E2 | D2 F2 G2 F2 | D2 A,B, C2 |",
+        "tenor": "C2 | B,2 C2 C2 C2 | B,2 F,2 G,2 |",
+        "bass": "F,2 | B,2 A,2 E,2 F,2 | B,,2 D,2 C,2 |"
+      },
+      "underlay": "Se- cure, im- mov- a- ble they stand,",
+      "additionalUnderlay": [
+        "Je- ho- vah is His peo- ple’s guard,",
+        "Lest right- eous men, op- pressed by wrong,",
+        "Thy lov- ing- kind- ness show to them"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c2 F2 F2 E2 | F6 |]",
+        "alto": "C2 | C2 D2 D2 C2 | C6 |]",
+        "tenor": "E,2 | F,2 A,2 G,2 B,2 | A,6 |]",
+        "bass": "B,,2 | A,,2 D,2 B,,2 C,2 | F,,6 |]"
+      },
+      "underlay": "For- ev- er to a- bide.",
+      "additionalUnderlay": [
+        "Their last- ing con- fi- dence.",
+        "To e- vil turn a- side.",
+        "That up- right are in heart."
+      ]
+    }
+  ]
+}

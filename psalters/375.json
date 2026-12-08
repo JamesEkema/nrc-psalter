@@ -1,0 +1,87 @@
+{
+  "identifier": "375",
+  "title": "Invitations to Praise",
+  "psalm": 135,
+  "tune": "Creation",
+  "composer": "Arranged from Haydn",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 119,
+  "printPage": 320,
+  "scanLeaf": 325,
+  "stanzasInScore": 5,
+  "verses": [
+    "Exalt the Lord, His praise proclaim;\nAll ye His servants, praise His Name,\nWho in the Lord’s house ever stand\nAnd humbly serve at His command.",
+    "The Lord is good, His praise proclaim;\nSince it is pleasant, praise His Name;\nHis people for His own He takes\nAnd His peculiar treasure makes.",
+    "I know the Lord is high in state,\nAbove all gods our Lord is great;\nThe Lord performs what He decrees,\nIn heaven and earth, in depths and seas.",
+    "He makes the vapors to ascend\nIn clouds from earth’s remotest end;\nThe lightnings flash at His command,\nHe holds the tempest in His hand.",
+    "Forever praise and bless His Name,\nAnd in the Church His praise proclaim;\nIn Zion is His dwellingplace;\nPraise ye the Lord, show forth His grace."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A6 A2 | B6 B2 | (c2 A2) (F2 B2) | (A4 G2) |",
+        "alto": "E2 | C6 E2 | E6 E2 | E4 F4 | E6 |",
+        "tenor": "E,2 | E,6 A,2 | G,6 G,2 | A,4 (A,2 D2) | (C4 B,2) |",
+        "bass": "E,2 | A,,6 C,2 | E,6 E,2 | (A,,2 C,2) (D,2 B,,2) | E,6 |"
+      },
+      "underlay": "1.~Ex- alt the Lord, His praise _ pro- _ claim; _",
+      "additionalUnderlay": [
+        "2.~The Lord is good, His praise _ pro- _ claim; _",
+        "3.~I know the Lord is high _ in _ state, _",
+        "4.~He makes the va- pors to _ as- _ cend _",
+        "5.~For- ev- er praise and bless _ His _ Name, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "EF | (G2 A2) (B2 c2) | d6 c2 | (c2 B2) (A2 G2) | A6 |",
+        "alto": "E2 | E4 E4 | E4 E4 | F4 (E2 D2) | C6 |",
+        "tenor": "G,A, | (B,2 A,2) (G,2 A,2) | B,4 A,4 | (A,2 B,2) (C2 B,2) | A,6 |",
+        "bass": "E,2 | (D,2 C,2) (B,,2 A,,2) | G,,4 A,,4 | D,4 E,4 | A,,6 |"
+      },
+      "underlay": "All _ ye _ His _ serv- ants, praise _ His _ Name,",
+      "additionalUnderlay": [
+        "Since _ it _ is _ pleas- ant, praise _ His _ Name;",
+        "A- _ bove _ all _ gods our Lord _ is _ great;",
+        "In _ clouds _ from _ earth’s re- mot- _ est _ end;",
+        "And _ in _ the _ Church His praise _ pro- _ claim;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E6 E2 | A6 A2 | B6 B2 | c6 |",
+        "alto": "E2 | E6 E2 | (E2 D2 E2) C2 | E6 E2 | E6 |",
+        "tenor": "G,2 | G,6 G,2 | A,6 A,2 | (G,2 A,2) B,2 G,2 | A,6 |",
+        "bass": "E,2 | (E,2 F,2) E,2 D,2 | (C,2 B,,2) C,2 A,,2 | (E,2 F,2) G,2 E,2 | A,6 |"
+      },
+      "underlay": "Who in the Lord’s house ev- er stand",
+      "additionalUnderlay": [
+        "His peo- ple for His own He takes",
+        "The Lord per- forms what He de- crees,",
+        "The light- nings flash at His com- mand,",
+        "In Zi- on is His dwell- ing- place;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (c2 d2) e2 c2 | (B2 c2) d2 B2 | A4 G4 | A6 |]",
+        "alto": "E2 | E6 E2 | (F2 E2) D2 F2 | E4 D4 | C6 |]",
+        "tenor": "G,2 | A,6 A,2 | (F,2 =A,2) B,2 B,2 | C4 B,4 | A,6 |]",
+        "bass": "E,2 | (A,,2 B,,2) C,2 A,,2 | (D,2 C,2) B,,2 D,2 | E,4 E,4 | A,,6 |]"
+      },
+      "underlay": "And hum- _ _ bly serve _ _ at His com- mand.",
+      "additionalUnderlay": [
+        "And His _ _ pe- cul- _ _ iar treas- ure makes.",
+        "In heaven _ _ and earth, _ _ in depths and seas.",
+        "He holds _ _ the tem- _ _ pest in His hand.",
+        "Praise ye _ _ the Lord, _ _ show forth His grace."
+      ]
+    }
+  ]
+}

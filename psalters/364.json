@@ -1,0 +1,80 @@
+{
+  "identifier": "364",
+  "title": "Penitence and Hope",
+  "psalm": 130,
+  "tune": "Hanford",
+  "composer": "Arthur S. Sullivan",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 70,
+  "printPage": 310,
+  "scanLeaf": 315,
+  "stanzasInScore": 4,
+  "verses": [
+    "From out the depths I cry to Thee;\nO let Thy ear attentive be,\nHear Thou my supplicating plea,\nHave mercy, Lord.",
+    "If marked by Thee our sin appeared,\nWho, Lord, could stand in judgment cleared?\nForgiveness, that Thou mayst be feared,\nThere is with Thee.",
+    "I wait for Thee, my soul doth wait,\nThy word my hope in every strait;\nNone watch, O Lord, at morning’s gate\nAs I for Thee.",
+    "O Israel, hope thou in the Lord,\nHis mercy will thy faith reward,\nHe full redemption will accord\nFrom all thy sin."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A A A3 A | G2 F2 E4 |",
+        "alto": "F2 F F F3 F | E2 D2 C4 |",
+        "tenor": "A,2 A, A, A,3 A, | A,2 A,2 A,4 |",
+        "bass": "D,2 D, D, D,3 D, | E,2 F,2 G,4 |"
+      },
+      "underlay": "1.~From out the depths I cry to Thee;",
+      "additionalUnderlay": [
+        "2.~If marked by Thee our sin ap- peared,",
+        "3.~I wait for Thee, my soul doth wait,",
+        "4.~O Is- rael, hope thou in the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B B B3 B | A2 G2 F4 |",
+        "alto": "G2 G G G3 G | F2 E2 D4 |",
+        "tenor": "C2 C C C3 C | D2 A,2 A,4 |",
+        "bass": "A,,2 A,, A,, A,,3 A,, | B,,2 C,2 D,4 |"
+      },
+      "underlay": "O let Thy ear at- ten- tive be,",
+      "additionalUnderlay": [
+        "Who, Lord, could stand in judg- ment cleared?",
+        "Thy word my hope in ev- ’ry strait;",
+        "His mer- cy will thy faith re- ward,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d d d2 c2 | B2 A2 G4 |",
+        "alto": "D2 D D E2 E2 | D2 F2 E4 |",
+        "tenor": "A,2 A, A, ^A,2 A,2 | B,2 B,2 B,4 |",
+        "bass": "F,2 F, F, F,2 F,2 | G,2 ^D,2 E,4 |"
+      },
+      "underlay": "Hear Thou my sup- pli- cat- ing plea,",
+      "additionalUnderlay": [
+        "For- give- ness, that Thou mayst be feared,",
+        "None watch, O Lord, at morn- ing’s gate",
+        "He full re- demp- tion will ac- cord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 G2 E2 | D8 |]",
+        "alto": "D4 C2 C2 | D8 |]",
+        "tenor": "A,4 E,2 G,2 | F,8 |]",
+        "bass": "A,,4 A,,2 A,,2 | D,8 |]"
+      },
+      "underlay": "Have mer- cy, Lord.",
+      "additionalUnderlay": [
+        "There is with Thee.",
+        "As I for Thee.",
+        "From all thy sin."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "identifier": "368",
+  "title": "The House of God",
+  "psalm": 132,
+  "tune": "Federal Street",
+  "composer": "Henry K. Oliver",
+  "meter": "2/2",
+  "key": "F",
+  "bpm": 134,
+  "printPage": 314,
+  "scanLeaf": 319,
+  "stanzasInScore": 5,
+  "verses": [
+    "Arise, O Lord, our God, arise\nAnd enter now into Thy rest;\nO let this house be Thy abode,\nForever with Thy presence blest.",
+    "Thy gracious covenant, Lord, fulfill,\nTurn not away from us Thy face;\nEstablish Thou Messiah’s throne\nAnd let Him reign within this place.",
+    "Thy Zion Thou hast chosen, Lord,\nAnd Thou hast said, I love her well,\nThis is my constant resting place,\nAnd here will I delight to dwell.",
+    "I will abundantly provide\nFor Zion’s good, the Lord hath said;\nI will supply her daily need\nAnd satisfy her poor with bread.",
+    "Salvation shall adorn her priests,\nHer saints shall shout with joy divine,\nMessiah’s power shall be revealed,\nHis glory in His Church shall shine."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | B4 (A2 c2) | c4 B4 | A8 |",
+        "alto": "F4 F2 F2 | F4 F4 | G4 E4 | F8 |",
+        "tenor": "C4 C2 C2 | D4 (C2 A,2) | G,4 C4 | C8 |",
+        "bass": "F,4 F,2 F,2 | F,4 F,4 | E,4 C,4 | F,8 |"
+      },
+      "underlay": "1.~A- rise, O Lord, our _ God, a- rise",
+      "additionalUnderlay": [
+        "2.~Thy gra- cious cov- ’nant, _ Lord, ful- fill,",
+        "3.~Thy Zi- on Thou hast _ cho- sen, Lord,",
+        "4.~I will a- bun- dant- _ ly pro- vide",
+        "5.~Sal- va- tion shall a- _ dorn her priests,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 B2 | A6 A2 | =B4 B4 | c8 |",
+        "alto": "E4 G2 G2 | F6 F2 | F4 F4 | E8 |",
+        "tenor": "C4 C2 C2 | C6 C2 | D4 D4 | C8 |",
+        "bass": "C,4 E,2 C,2 | F,6 F,2 | D,4 G,4 | C,8 |"
+      },
+      "underlay": "And en- ter now in- to Thy rest;",
+      "additionalUnderlay": [
+        "Turn not a- way from us Thy face;",
+        "And Thou hast said, I love her well,",
+        "For Zi- on’s good, the Lord hath said;",
+        "Her saints shall shout with joy di- vine,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 c2 B2 | A4 F4 | (E2 F2) (G2 A2) | B8 |",
+        "alto": "F4 G2 E2 | F4 C4 | C4 (E2 F2) | G8 |",
+        "tenor": "A,4 G,2 C2 | C4 C4 | C4 C4 | C8 |",
+        "bass": "F,4 E,2 C,2 | F,4 A,4 | (B,2 A,2) (G,2 F,2) | E,8 |"
+      },
+      "underlay": "O let this house be Thy _ a- _ bode,",
+      "additionalUnderlay": [
+        "Es- tab- lish Thou Mes- si- _ ah’s _ throne",
+        "This is my con- stant rest- _ ing- _ place,",
+        "I will sup- ply her dai- _ ly _ need",
+        "Mes- si- ah’s power shall be _ re- _ vealed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 d2 d2 | c4 A4 | F4 G4 | F8 |]",
+        "alto": "F4 F2 F2 | F4 F4 | F4 E4 | F8 |]",
+        "tenor": "C4 B,2 B,2 | A,4 C4 | A,4 B,4 | A,8 |]",
+        "bass": "F,4 B,,2 D,2 | F,4 F,,4 | C,4 C,4 | [F,F,,]8 |]"
+      },
+      "underlay": "For- ev- er with Thy pres- ence blest.",
+      "additionalUnderlay": [
+        "And let Him reign with- in this place.",
+        "And here will I de- light to dwell.",
+        "And sat- is- fy her poor with bread.",
+        "His glo- ry in His Church shall shine."
+      ]
+    }
+  ]
+}

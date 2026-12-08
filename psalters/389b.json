@@ -1,0 +1,98 @@
+{
+  "identifier": "389b",
+  "title": "Contrite Trust",
+  "psalm": 143,
+  "tune": "Bradbury",
+  "composer": "Anonymous",
+  "meter": "6/8",
+  "key": "Eb",
+  "bpm": 78,
+  "printPage": 333,
+  "scanLeaf": 338,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, hear me in distress,\nRegard my suppliant cry,\nAnd in Thy faithfulness\nAnd righteousness reply.\nIn judgment do not cause\nThy servant to be tried;\nBefore Thy holy laws\nNo man is justified.",
+    "The enemy has sought\nMy soul in dust to tread;\nTo darkness I am brought,\nForgotten as the dead.\nMy spirit, crushed with grief,\nIs sad and overborne;\nMy heart finds no relief,\nBut desolate I mourn.",
+    "Recalling former days\nAnd all Thy wondrous deeds,\nThe memory of Thy ways\nTo hope and comfort leads.\nTo Thee I stretch my hands,\nLet me not plead in vain;\nI wait as weary lands\nWait for refreshing rain.",
+    "My failing spirit see,\nO Lord, to me make haste;\nHide not Thy face from me,\nLest bitter death I taste.\nO let the morn return,\nLet mercy light my day;\nFor Thee in faith I yearn,\nO guide me in the way.",
+    "Lord, save me from my foe,\nTo Thee for help I flee;\nTeach me Thy way to know,\nI have no God but Thee.\nBy Thy good Spirit led\nFrom trouble and distress,\nMy erring feet shall tread\nThe path of uprightness.",
+    "O Lord, for Thy Name’s sake\nRevive my fainting heart;\nMy soul from trouble take,\nFor just and true Thou art.\nRemove my enemy,\nMy cruel foe reward;\nIn mercy rescue me\nWho am Thy servant, Lord."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G | G2 G B2 B | G3- G2 |",
+        "alto": "E | E2 E G2 G | E3- E2 |",
+        "tenor": "B, | B,2 B, E2 E | B,3- B,2 |",
+        "bass": "E, | E,2 E, E,2 E, | E,3- E,2 |"
+      },
+      "underlay": "1.~Lord, hear me in dis- tress, _",
+      "additionalUnderlay": [
+        "In judg- ment do not cause _",
+        "2.~The en- e- my has sought _",
+        "My spir- it, crushed with grief, _",
+        "3.~Re- call- ing for- mer days _",
+        "To Thee I stretch my hands, _",
+        "4.~My fail- ing spir- it see, _",
+        "O let the morn re- turn, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | F2 G A2 B | G3- G2 |",
+        "alto": "E | D2 E F2 G | E3- E2 |",
+        "tenor": "B, | B,2 B, B,2 B, | B,3- B,2 |",
+        "bass": "E, | B,,2 B,, B,,2 B,, | E,3- E,2 |"
+      },
+      "underlay": "Re- gard my sup- pliant cry, _",
+      "additionalUnderlay": [
+        "Thy serv- ant to be tried; _",
+        "My soul in dust to tread; _",
+        "Is sad and o- ver- borne; _",
+        "And all Thy won- drous deeds, _",
+        "Let me not plead in vain; _",
+        "O Lord, to me make haste; _",
+        "Let mer- cy light my day; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | G2 G B2 B | c3- c2 |",
+        "alto": "E | E2 E G2 G | A3- A2 |",
+        "tenor": "B, | B,2 B, E2 E | E3- E2 |",
+        "bass": "E, | E,2 E, E,2 E, | A,3- A,2 |"
+      },
+      "underlay": "And in Thy faith- ful- ness _",
+      "additionalUnderlay": [
+        "Be- fore Thy ho- ly laws _",
+        "To dark- ness I am brought, _",
+        "My heart finds no re- lief, _",
+        "The mem- ’ry of Thy ways _",
+        "I wait as wea- ry lands _",
+        "Hide not Thy face from me, _",
+        "For Thee in faith I yearn, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c | B2 G F2 A | G3- G2 :|",
+        "alto": "A | G2 E D2 F | E3- E2 :|",
+        "tenor": "E | E2 B, B,2 B, | B,3- B,2 :|",
+        "bass": "A, | B,2 B, B,,2 B,, | E,3- E,2 :|"
+      },
+      "underlay": "And right- eous- ness re- ply. _",
+      "additionalUnderlay": [
+        "No man is jus- ti- fied. _",
+        "For- got- ten as the dead. _",
+        "But des- o- late I mourn. _",
+        "To hope and com- fort leads. _",
+        "Wait for re- fresh- ing rain. _",
+        "Lest bit- ter death I taste. _",
+        "O guide me in the way. _"
+      ]
+    }
+  ]
+}

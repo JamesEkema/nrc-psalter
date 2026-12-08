@@ -1,0 +1,129 @@
+{
+  "identifier": "398",
+  "title": "Divine Grace and Compassion",
+  "psalm": 145,
+  "tune": "Nazareth",
+  "composer": "Theodore E. Perkins",
+  "meter": "6/8",
+  "key": "G",
+  "bpm": 61,
+  "printPage": 341,
+  "scanLeaf": 346,
+  "stanzasInScore": 3,
+  "verses": [
+    "The Lord upholds the faltering feet\nAnd makes the weak securely stand;\nThe burdened ones, bowed down with grief,\nAre helped by His most gracious hand.\nThe eyes of all upon Thee wait;\nBy Thee their wants are all supplied;\nThy open hand is bountiful,\nAnd every soul is satisfied.",
+    "The Lord is just in all His ways,\nIn all His works the Lord is kind,\nAnd all that call on Him in truth\nIn Him a present helper find.\nHe will fulfill thy heart’s desire\nOf those that fear Him and obey;\nTheir cry the Lord will surely hear,\nAnd He will save them when they pray.",
+    "His great salvation they shall know\nWho love the Lord’s most holy Name;\nThe wicked He will overthrow\nAnd put His enemies to shame.\nMy mouth shall speak the glorious praise\nOf Him Whom heaven and earth adore;\nLet all exult His holy Name\nForever and for evermore."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D | D2 G G2 A | B2 c d2 |",
+        "alto": "D | D2 D D2 F | G2 G G2 |",
+        "tenor": "B, | B,2 B, B,2 D | D2 A, B,2 |",
+        "bass": "G, | G,2 G, G,2 D, | G,2 G, G,2 |"
+      },
+      "underlay": "1.~The Lord up- holds the fal- t’ring feet",
+      "additionalUnderlay": [
+        "2.~The Lord is just in all His ways,",
+        "3.~His great sal- va- tion they shall know"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e | d2 B G3/2F1/2 G | A2 B A2 |",
+        "alto": "G | G2 G D2 D | F2 G F2 |",
+        "tenor": "C | B,2 D D3/2C1/2 B, | D2 D D2 |",
+        "bass": "G, | G,2 G, B,3/2 A,1/2 G, | D,2 D, D,2 |"
+      },
+      "underlay": "And makes the weak _ se- cure- ly stand;",
+      "additionalUnderlay": [
+        "In all His works _ the Lord is kind,",
+        "Who love the Lord’s _ most ho- ly Name;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D | D2 G G2 A | B2 c d2 |",
+        "alto": "D | D2 D D2 F | G2 G G2 |",
+        "tenor": "C | B,2 B, B,2 D | D2 A, B,2 |",
+        "bass": "D, | G,2 G, G,2 D, | G,2 G, G,2 |"
+      },
+      "underlay": "The bur- dened ones, bowed down with grief,",
+      "additionalUnderlay": [
+        "And all that call on Him in truth",
+        "The wick- ed He will o- ver- throw"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e | d2 B G3/2F1/2 G | B2 A G2 |",
+        "alto": "G | G2 G D2 D | G2 F G2 |",
+        "tenor": "C | B,2 D D3/2C1/2 B, | D2 C B,2 |",
+        "bass": "G, | G,2 G, B,3/2 A,1/2 G, | D,2 D, G,,2 |"
+      },
+      "underlay": "Are helped by His _ most gra- cious hand.",
+      "additionalUnderlay": [
+        "In Him a pres- _ ent help- er find.",
+        "And put His en- _ e- mies to shame."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B | A2 B c2 A | B2 c d2 |",
+        "alto": "G | F2 G A2 F | G2 G G2 |",
+        "tenor": "D | D2 D D2 D | D2 A, B,2 |",
+        "bass": "G, | D,2 D, D,2 D, | G,2 G, G,2 |"
+      },
+      "underlay": "The eyes of all up- on Thee wait;",
+      "additionalUnderlay": [
+        "He will ful- fill the heart’s de- sire",
+        "My mouth shall speak the glo- rious praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G | G2 G G3/2F1/2 G | A2 B A2 |",
+        "alto": "D | D2 D D2 D | F2 G F2 |",
+        "tenor": "B, | B,2 B, D3/2C1/2 B, | D2 D D2 |",
+        "bass": "G, | G,2 G, B,3/2 A,1/2 G, | D,2 D, D,2 |"
+      },
+      "underlay": "By Thee their wants _ are all sup- plied;",
+      "additionalUnderlay": [
+        "Of those that fear _ Him and o- bey;",
+        "Of Him Whom heaven _ and earth a- dore;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D | D2 G G2 A | B2 c d2 |",
+        "alto": "D | D2 D D2 F | G2 G G2 |",
+        "tenor": "C | B,2 B, B,2 D | D2 A, B,2 |",
+        "bass": "F, | G,2 G, G,2 D, | G,2 G, G,2 |"
+      },
+      "underlay": "Thy o- pen hand is boun- ti- ful,",
+      "additionalUnderlay": [
+        "Their cry the Lord will sure- ly hear,",
+        "Let all ex- alt His ho- ly Name"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d | d3/2e1/2 d dB G | B2 A G2 |]",
+        "alto": "G | G2 G G2 G | G2 F G2 |]",
+        "tenor": "B, | B,3/2C1/2 B, B,D B, | D2 C B,2 |]",
+        "bass": "G, | G,2 G, G,2 G, | D,2 D, G,,2 |]"
+      },
+      "underlay": "And ev- _ ’ry soul _ is sat- is- fied.",
+      "additionalUnderlay": [
+        "And He _ will save _ them when they pray.",
+        "For- ev- _ er and _ for ev- er- more."
+      ]
+    }
+  ]
+}

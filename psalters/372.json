@@ -1,0 +1,96 @@
+{
+  "identifier": "372",
+  "title": "Doxology and Benediction",
+  "psalm": 134,
+  "tune": "Wyoming",
+  "composer": "Theodore E. Perkins",
+  "meter": "3/2",
+  "key": "Ab",
+  "bpm": 133,
+  "printPage": 317,
+  "scanLeaf": 322,
+  "stanzasInScore": 2,
+  "verses": [
+    "Come, all ye servants of the Lord,\nLift up your voice with one accord\nJehovah’s Name to bless;\nYe that are standing night by night\nWithin the house of His delight,\nHis glorious Name confess.",
+    "Yea, in His place of holiness\nLift up your hands the Lord to bless;\nAnd unto you be given,\nThe joys that Zion doth afford,\nThe richest blessings of the Lord\nWho made the earth and heaven."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 A2 A2 | (G3 A B4) G4 | A8 |",
+        "alto": "E4 E2 E2 E2 E2 | E8 E4 | E8 |",
+        "tenor": "C4 C2 C2 C2 C2 | (B,3 C D4) B,4 | C8 |",
+        "bass": "A,,4 A,,2 A,,2 A,,2 A,,2 | E,8 E,4 | A,,8 |"
+      },
+      "underlay": "1.~Come, all ye serv- ants of _ _ the Lord,",
+      "additionalUnderlay": [
+        "2.~Yea, in His place of ho- _ _ li- ness"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | d3 d d2 c2 B2 A2 | (c4 B4) |",
+        "alto": "E4 | G3 G G2 A2 E2 C2 | E8 |",
+        "tenor": "C4 | B,3 B, B,2 A,2 G,2 A,2 | (A,4 G,4) |",
+        "bass": "A,,4 | E,3 E, E,2 E,2 E,2 E,2 | E,8 |"
+      },
+      "underlay": "Lift up your voice with one ac- cord _",
+      "additionalUnderlay": [
+        "Lift up your hands the Lord to bless; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | B2 A2 G4 F4 | E8 |",
+        "alto": "G4 | G2 F2 E4 =D4 | E8 |",
+        "tenor": "B,4 | B,2 C2 B,4 A,4 | G,8 |",
+        "bass": "E,4 | E,2 A,,2 B,,4 B,,4 | E,8 |"
+      },
+      "underlay": "Je- ho- vah’s Name to bless;",
+      "additionalUnderlay": [
+        "And un- to you be giv’n,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(c3 B) | A6 A2 A2 c2 | (e4 B4) d4 | c8 |",
+        "alto": "(E3 D) | C6 C2 C2 E2 | (G4 E4) E4 | E8 |",
+        "tenor": "z4 | z2 E,2 A,2 A,2 A,2 A,2 | (B,4 G,4) B,4 | A,8 |",
+        "bass": "z4 | z2 A,,2 A,,2 A,,2 A,,2 A,,2 | E,8 E,4 | A,,8 |"
+      },
+      "underlay": "Ye _ that are stand- ing night _ by night",
+      "additionalUnderlay": [
+        "The _ joys that Zi- on doth _ af- ford,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(c3 B) | A6 A2 A2 c2 | (e4 B4) d4 | c8 |",
+        "alto": "(E3 D) | C6 C2 C2 E2 | (G4 E4) E4 | E8 |",
+        "tenor": "z4 | z2 E,2 A,2 A,2 A,2 A,2 | (B,4 G,4) B,4 | A,8 |",
+        "bass": "z4 | z2 A,,2 A,,2 A,,2 A,,2 A,,2 | E,8 E,4 | A,,8 |"
+      },
+      "underlay": "With- _ in the house of His _ de- light,",
+      "additionalUnderlay": [
+        "The _ rich- est bless- ing of _ the Lord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 | e2 d2 c4 B4 | A8 |]",
+        "alto": "E4 | F2 F2 E4 E4 | E8 |]",
+        "tenor": "A,4 | A,2 A,2 A,4 D4 | C8 |]",
+        "bass": "C,4 | D,2 D,2 E,4 E,4 | A,,8 |]"
+      },
+      "underlay": "His glo- rious Name con- fess.",
+      "additionalUnderlay": [
+        "Who made the earth and heaven."
+      ]
+    }
+  ]
+}

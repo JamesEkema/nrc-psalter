@@ -1,0 +1,75 @@
+{
+  "identifier": "369",
+  "title": "Brotherly Love",
+  "psalm": 133,
+  "tune": "Invitation",
+  "composer": "Arranged from Wallace",
+  "meter": "2/2",
+  "key": "Eb",
+  "bpm": 139,
+  "printPage": 314,
+  "scanLeaf": 319,
+  "stanzasInScore": 3,
+  "verses": [
+    "How pleasant and how good it is\nWhen brethren in the Lord\nIn one another’s joy delight\nAnd dwell in sweet accord.",
+    "Such love is like anointing oil\nIn consecration poured;\nSuch love is like the morning dew,\nWith sweet refreshment stored.",
+    "To those who dwell in brotherhood\nThe Lord His blessing sends,\nHe crowns them with the crown of life,\nOf life that never ends."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G4 G4 | A6 G2 | G4 F4 | F6 |",
+        "alto": "E2 | E4 E4 | E6 E2 | E4 E4 | D6 |",
+        "tenor": "B,2 | B,4 (B,2 =B,2) | C6 B,2 | =A,4 A,4 | B,6 |",
+        "bass": "E,2 | E,4 E,4 | E,6 E,2 | C,4 C,4 | B,,6 |"
+      },
+      "underlay": "1.~How pleas- ant and how good it is",
+      "additionalUnderlay": [
+        "2.~Such love is like a- noint- ing oil",
+        "3.~To those who dwell in broth- er- hood"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B4 F4 | G4 A4 | G6 |",
+        "alto": "D2 | E4 D4 | E4 D4 | E6 |",
+        "tenor": "B,2 | B,4 B,4 | B,4 B,4 | B,6 |",
+        "bass": "A,2 | G,4 A,4 | G,4 F,4 | E,6 |"
+      },
+      "underlay": "When breth- ren in the Lord",
+      "additionalUnderlay": [
+        "In con- se- cra- tion poured;",
+        "The Lord His bless- ing sends,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B4 B4 | e6 d2 | d4 c4 | c6 |",
+        "alto": "D2 | E4 E4 | E6 F2 | E4 E4 | E6 |",
+        "tenor": "B,2 | B,4 B,4 | B,6 =B,2 | C4 A,4 | A,6 |",
+        "bass": "F,2 | G,4 G,4 | G,6 G,2 | A,4 A,,4 | A,,6 |"
+      },
+      "underlay": "In one an- oth- er’s joy de- light",
+      "additionalUnderlay": [
+        "Such love is like the morn- ing dew,",
+        "He crowns them with the crown of life,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B6 G2 | G4 F4 | E6 |]",
+        "alto": "E2 | E6 E2 | D4 D4 | E6 |]",
+        "tenor": "_G,2 | G,6 B,2 | B,4 A,4 | G,6 |]",
+        "bass": "=A,,2 | B,,6 B,,2 | B,,4 B,,4 | E,6 |]"
+      },
+      "underlay": "And dwell in sweet ac- cord.",
+      "additionalUnderlay": [
+        "With sweet re- fresh- ment stored.",
+        "Of life that nev- er ends."
+      ]
+    }
+  ]
+}

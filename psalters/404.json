@@ -1,0 +1,117 @@
+{
+  "identifier": "404",
+  "title": "Universal Adoration",
+  "psalm": 148,
+  "tune": "Amelia",
+  "composer": "William B. Bradbury",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 113,
+  "printPage": 347,
+  "scanLeaf": 352,
+  "stanzasInScore": 5,
+  "verses": [
+    "Praise ye, praise ye the Lord\nIn yonder heavenly height;\nYe angels, all His hosts,\nIn joyful praise unite;\nO sun and moon, declare His might,\nShow forth His praise, ye stars of night.",
+    "Praise Him, ye highest heavens,\nPraise Him, ye clouds that roll,\nCreated by his power\nAnd under His control,\nYe heavens that stand eternally,\nEstablished by His firm decree.",
+    "Ye creatures in the sea\nAnd creatures on the earth,\nYour mighty Maker praise\nAnd tell His matchless worth;\nPraise Him, ye stormy winds that blow,\nYe fire and hail, ye rain and snow.",
+    "Ye hills and mountains, praise,\nEach tree and beast and bird;\nYe kings and realms of earth,\nNow let your praise be heard;\nBy high and low, by young and old,\nBe all His praise and glory told.",
+    "By all let God be praised,\nFor He alone is great;\nAbove the earth and heaven\nHe reigns in glorious state;\nPraise Him, ye saints, who know His grace\nAnd ever dwell before His face."
+  ],
+  "printSystemBreaks": [
+    5,
+    11,
+    17
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | B2 B2 d2 d2 | f6 |",
+        "alto": "D2 | D2 D2 F2 F2 | F6 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | D6 |",
+        "bass": "B,2 | B,2 B,2 B,2 B,2 | B,6 |"
+      },
+      "underlay": "1.~Praise ye, praise ye the Lord",
+      "additionalUnderlay": [
+        "2.~Praise Him, ye high- est heavens,",
+        "3.~Ye crea- tures in the sea",
+        "4.~Ye hills and moun- tains, praise,",
+        "5.~By all let God be praised,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c2 B2 d2 c2 | B6 |",
+        "alto": "F2 | E2 D2 F2 E2 | D6 |",
+        "tenor": "B,2 | A,2 B,2 B,2 A,2 | B,6 |",
+        "bass": "B,2 | F,2 F,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "In yon- der heaven- ly height;",
+      "additionalUnderlay": [
+        "Praise Him, ye clouds that roll,",
+        "And crea- tures on the earth,",
+        "Each tree and beast and bird;",
+        "For He a- lone is great;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 B2 d2 d2 | f6 |",
+        "alto": "D2 | D2 D2 F2 F2 | F6 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | D6 |",
+        "bass": "B,2 | B,2 B,2 B,2 B,2 | B,6 |"
+      },
+      "underlay": "Ye an- gels, all His hosts,",
+      "additionalUnderlay": [
+        "Cre- a- ted by his power",
+        "Your might- y Mak- er praise",
+        "Ye kings and realms of earth,",
+        "A- bove the earth and heaven"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c2 B2 d2 c2 | B6 |",
+        "alto": "F2 | E2 D2 F2 E2 | D6 |",
+        "tenor": "B,2 | A,2 B,2 B,2 A,2 | B,6 |",
+        "bass": "B,2 | F,2 F,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "In joy- ful praise u- nite;",
+      "additionalUnderlay": [
+        "And un- der His con- trol,",
+        "And tell His match- less worth;",
+        "Now let your praise be heard;",
+        "He reigns in glo- rious state;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B4 G4 | F6 F2 | B4 (A2 B2) | c6 |",
+        "alto": "D2 | G4 E4 | D6 D2 | D4 D4 | F6 |",
+        "tenor": "B,2 | B,4 B,4 | B,6 B,2 | B,4 B,4 | A,6 |",
+        "bass": "B,,2 | E,4 (E,2 G,2) | B,6 B,2 | G,4 G,4 | F,6 |"
+      },
+      "underlay": "O sun and moon, de- clare His _ might,",
+      "additionalUnderlay": [
+        "Ye heavens that stand e- ter- nal- _ ly,",
+        "Praise Him, ye storm- y winds that _ blow,",
+        "By high and low, by young and _ old,",
+        "Praise Him, ye saints, who know His _ grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d4 c4 | (B4 c)B AG | (F2 B2) A4 | B6 |]",
+        "alto": "F2 | ^F4 F4 | G6 E2 | D4 (C2 E2) | D6 |]",
+        "tenor": "A,2 | A,4 A,4 | G,6 B,2 | B,4 F,4 | F,6 |]",
+        "bass": "E,2 | D,4 D,4 | E,6 E,2 | F,4 F,4 | B,,6 |]"
+      },
+      "underlay": "Show forth His praise, _ _ ye _ stars _ of light.",
+      "additionalUnderlay": [
+        "Es- tab- lished by _ _ His _ firm _ de- cree.",
+        "Ye fire and hail, _ _ ye _ rain _ and snow.",
+        "Be all His praise _ _ and _ glo- _ ry told.",
+        "And ev- er dwell _ _ be- _ fore _ His face."
+      ]
+    }
+  ]
+}

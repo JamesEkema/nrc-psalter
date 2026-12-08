@@ -1,0 +1,114 @@
+{
+  "identifier": "351",
+  "title": "Attentive Waiting",
+  "psalm": 123,
+  "tune": "Paxtang",
+  "composer": "Robert Lowry",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 81,
+  "printPage": 300,
+  "scanLeaf": 305,
+  "stanzasInScore": 2,
+  "verses": [
+    "To Thee, O Lord, I lift my eyes,\nO Thou enthroned above the skies;\nAs servants watch their master’s hand,\nOr maidens by their mistress stand,\nSo to the Lord our eyes we raise,\nUntil His mercy He displays.\n\nTo Thee, O Lord, I lift my eyes,\nO Thou enthroned above the skies.",
+    "O Lord, our God, Thy mercy show,\nFor man’s contempt and scorn we know;\nReproach and shame Thy saints endure\nFrom wicked men who dwell secure;\nMan’s proud contempt and scorn we know;\nO Lord, our God, Thy mercy show.\n\nTo Thee, O Lord, I lift my eyes,\nO Thou enthroned above the skies."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 A3/2 A1/2 c2 c2 | c2 dc A4 |",
+        "alto": "C2 F3/2 F1/2 F2 F2 | F2 F2 F4 |",
+        "tenor": "A,2 C3/2 C1/2 A,2 A,2 | A,2 B,A, C4 |",
+        "bass": "F,2 F,3/2 F,1/2 F,2 F,2 | F,2 F,2 F,4 |"
+      },
+      "underlay": "1.~To Thee, O Lord, I lift my _ eyes,",
+      "additionalUnderlay": [
+        "2.~O Lord, our God, Thy mer- cy _ show,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F3/2 F1/2 A2 A2 | G2 A2 F4 |",
+        "alto": "C2 C3/2 C1/2 F2 F2 | E2 E2 F4 |",
+        "tenor": "A,2 A,3/2 A,1/2 C2 C2 | B,2 C2 A,4 |",
+        "bass": "F,2 F,3/2 F,1/2 F,2 F,2 | C,2 C,2 F,4 |"
+      },
+      "underlay": "O Thou en- throned a- bove the skies;",
+      "additionalUnderlay": [
+        "For man’s con- tempt and scorn we know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 A3/2 A1/2 c2 c2 | d2 cA c4 |",
+        "alto": "C2 F3/2 F1/2 F2 F2 | F2 F2 E4 |",
+        "tenor": "A,2 C3/2 C1/2 A,2 A,2 | B,2 A,C C4 |",
+        "bass": "F,2 F,3/2 F,1/2 F,2 F,2 | F,2 F,2 C,4 |"
+      },
+      "underlay": "As serv- ants watch their mas- ter’s _ hand,",
+      "additionalUnderlay": [
+        "Re- proach and shame Thy saints en- _ dure"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 G3/2 c1/2 e2 c2 | c2 =B2 c4 |",
+        "alto": "E2 E3/2 E1/2 G2 G2 | G2 F2 E4 |",
+        "tenor": "G,2 C3/2 C1/2 C2 C2 | E2 D2 C4 |",
+        "bass": "C,2 C,3/2 C,1/2 C,2 E,2 | G,2 G,2 C,4 |"
+      },
+      "underlay": "Or maid- ens by their mis- tress stand,",
+      "additionalUnderlay": [
+        "From wick- ed men who dwell se- cure;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B3/2 A1/2 G2 A2 | B2 c2 A4 |",
+        "alto": "G2 G3/2 F1/2 E2 F2 | G2 E2 F4 |",
+        "tenor": "C2 C3/2 C1/2 C2 C2 | C2 C2 C4 |",
+        "bass": "C,2 C,3/2 C,1/2 C,2 C,2 | C,2 C,2 F,4 |"
+      },
+      "underlay": "So to the Lord our eyes we raise,",
+      "additionalUnderlay": [
+        "Man’s proud con- tempt and scorn we know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B3/2 A1/2 G2 A2 | B2 c2 A4 |",
+        "alto": "G2 G3/2 F1/2 E2 F2 | G2 E2 F4 |",
+        "tenor": "C2 C3/2 C1/2 C2 C2 | C2 C2 C4 |",
+        "bass": "C,2 C,3/2 C,1/2 C,2 C,2 | C,2 C,2 F,4 |"
+      },
+      "underlay": "Un- til His mer- cy He dis- plays.",
+      "additionalUnderlay": [
+        "O Lord, our God, Thy mer- cy show."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "\"^Refrain\" c2 c3/2 B1/2 A4 | B2 B3/2 A1/2 G4 |",
+        "alto": "A2 A3/2 G1/2 F4 | G2 G3/2 F1/2 E4 |",
+        "tenor": "F2 F3/2 C1/2 C4 | C2 C3/2 C1/2 C4 |",
+        "bass": "F,2 F,3/2 F,1/2 F,4 | C,2 C,3/2 C,1/2 C,4 |"
+      },
+      "underlay": "To Thee, O Lord, I lift my eyes,"
+    },
+    {
+      "notes": {
+        "soprano": "A2 A3/2 A1/2 B2 G2 | F2 G2 F4 |]",
+        "alto": "F2 F3/2 F1/2 F2 D2 | C2 E2 F4 |]",
+        "tenor": "C2 _E3/2 E1/2 D2 B,2 | A,2 B,2 A,4 |]",
+        "bass": "F,2 F,3/2 F,1/2 B,,2 B,,2 | C,2 C,2 F,4 |]"
+      },
+      "underlay": "O Thou en- throned a- bove the skies."
+    }
+  ]
+}

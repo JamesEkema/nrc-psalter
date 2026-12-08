@@ -1,0 +1,85 @@
+{
+  "identifier": "363",
+  "title": "Waiting Upon God",
+  "psalm": 130,
+  "tune": "Evening Prayer",
+  "composer": "George C. Stebbins",
+  "meter": "2/4",
+  "key": "Bb",
+  "bpm": 79,
+  "printPage": 310,
+  "scanLeaf": 315,
+  "stanzasInScore": 5,
+  "verses": [
+    "From the depths do I invoke Thee,\nLord, to me incline Thy ear;\nTo my voice be Thou attentive,\nAnd my supplication hear.",
+    "Lord, if Thou shouldst mark transgressions,\nIn Thy presence who shall stand?\nBut with Thee there is forgiveness,\nThat Thy Name may fear command.",
+    "For Jehovah I am waiting,\nAnd my hope is in His word,\nIn His word of promise given;\nYea, my soul waits for the Lord.",
+    "For the Lord my soul is waiting\nMore than watchers in the night,\nMore than they for morning watching,\nWatching for the morning light.",
+    "Hope in God, ye waiting people;\nMercies great with Him abound;\nWith the Lord a full redemption\nFrom the guilt of sin is found."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 G2 | G3 F | F2 B2 | B2 A z |",
+        "alto": "D2 D2 | E3 E | F2 F2 | E2 E z |",
+        "tenor": "F,2 B,2 | A,3 A, | B,2 D2 | C2 C z |",
+        "bass": "B,,2 B,,2 | C,3 C, | D,2 B,,2 | F,2 F, z |"
+      },
+      "underlay": "1.~From the depths do I in- voke Thee,",
+      "additionalUnderlay": [
+        "2.~Lord, if Thou shouldst mark trans- gres- sions,",
+        "3.~For Je- ho- vah I am wait- ing,",
+        "4.~For the Lord my soul is wait- ing",
+        "5.~Hope in God, ye wait- ing peo- ple;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 G2 | F2 FG | A2 Gc | (c2 F2) |",
+        "alto": "D2 E2 | F2 F2 | F2 =E2 | E4 |",
+        "tenor": "B,2 B,2 | B,2 =B,2 | C2 B,2 | A,4 |",
+        "bass": "G,2 E,2 | D,2 D,2 | C,2 C,2 | F,4 |"
+      },
+      "underlay": "Lord, to me in- _ cline Thy _ ear; _",
+      "additionalUnderlay": [
+        "In Thy pres- ence _ who shall _ stand? _",
+        "And my hope is _ in His _ word, _",
+        "More than watch- ers _ in the _ night, _",
+        "Mer- cies great with _ Him a- _ bound; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 | G3 F | F2 d2 | d2 c z |",
+        "alto": "D2 D2 | E3 E | F2 F2 | F2 F z |",
+        "tenor": "F,2 B,2 | A,3 A, | B,2 B,2 | B,2 A, z |",
+        "bass": "B,,2 B,,2 | C,3 C, | D,2 B,,2 | F,2 F, z |"
+      },
+      "underlay": "To my voice be Thou at- ten- tive,",
+      "additionalUnderlay": [
+        "But with Thee there is for- give- ness,",
+        "In His word of prom- ise giv- en;",
+        "More than they for morn- ing watch- ing,",
+        "With the Lord a full re- demp- tion"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 | B3 G | F3 F | F4 |]",
+        "alto": "D2 _A2 | G3 E | (C2 D) E | D4 |]",
+        "tenor": "B,2 D2 | (E2 B,) C | (A,2 B,) C | B,4 |]",
+        "bass": "G,2 F,2 | E,3 E, | F,2 F,,2 | B,,4 |]"
+      },
+      "underlay": "And my sup- pli- ca- tion hear.",
+      "additionalUnderlay": [
+        "That Thy Name may fear com- mand.",
+        "Yea, my soul waits for the Lord.",
+        "Watch- ing for the morn- ing light.",
+        "From the guilt of sin is found."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "identifier": "410",
+  "title": "A Universal Doxology",
+  "psalm": 150,
+  "tune": "Soto",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 68,
+  "printPage": 351,
+  "scanLeaf": 356,
+  "stanzasInScore": 2,
+  "verses": [
+    "Praise ye the Lord, ye saints below,\nAnd in His courts His goodness show;\nPraise ye the Lord, ye hosts above,\nIn heaven adore His boundless love.\nIn heaven adore His boundless love.",
+    "Praise ye the Lord; all creatures, sing\nThe praises of your God and King;\nLet all that breathe, His praise proclaim\nAnd glorify His holy Name.\nAnd glorify His holy Name."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | G3/2 G1/2 G D G A | B3 |",
+        "alto": "D2 | G3/2 G1/2 G D D D | D3 |",
+        "tenor": "D,2 | G,3/2 G,1/2 G, D, D F, | G,3 |",
+        "bass": "D,2 | G,3/2 G,1/2 G, D, B,, D, | G,3 |"
+      },
+      "underlay": "1.~Praise ye the Lord, ye saints be- low,",
+      "additionalUnderlay": [
+        "2.~Praise ye the Lord; all crea- tures, sing"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B d B | A F E2 A2 | D4 |",
+        "alto": "D G D | D D D2 ^C2 | D4 |",
+        "tenor": "G, B, G, | C C B,2 E,2 | F,4 |",
+        "bass": "G, G, G, | F, D, G,2 A,,2 | D,4 |"
+      },
+      "underlay": "And in His courts His good- ness show;",
+      "additionalUnderlay": [
+        "The prais- es of your God and King;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | E3/2 F1/2 G A B c | d3 |",
+        "alto": "B,2 | C3/2 D1/2 E F G A | B3 |",
+        "tenor": "D,2 | E,3/2 F,1/2 G, A, B, C | D3 |",
+        "bass": "B,,2 | C,3/2 D,1/2 E, F, G, A, | B,3 |"
+      },
+      "underlay": "Praise ye the Lord, ye hosts a- bove,",
+      "additionalUnderlay": [
+        "Let all that breathe, His praise pro- claim"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d e d | d3 B c B | A3 |",
+        "alto": "G G G | G3 G G G | F3 |",
+        "tenor": "B, C B, | B,3 D E D | D3 |",
+        "bass": "G, G, G, | G,3 G, G, G, | D,3 |"
+      },
+      "underlay": "In heaven a- dore His bound- less love.",
+      "additionalUnderlay": [
+        "And glo- ri- fy His ho- ly Name."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A B d | d B G2 A2 | G4 |]",
+        "alto": "A G F | G D B,2 C2 | B,4 |]",
+        "tenor": "F, G, A, | B, D D2 F,2 | G,4 |]",
+        "bass": "D, G, D, | G, G,, D,2 D,2 | G,,4 |]"
+      },
+      "underlay": "In heaven a- dore His bound- less love.",
+      "additionalUnderlay": [
+        "And glo- ri- fy His ho- ly Name."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "identifier": "399",
+  "title": "The Excellency of God",
+  "psalm": 145,
+  "tune": "St. Louis",
+  "composer": "Lewis H. Redner",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 85,
+  "printPage": 342,
+  "scanLeaf": 347,
+  "stanzasInScore": 4,
+  "verses": [
+    "My God, I will extol Thee\nAnd ever bless Thy Name;\nEach day will I give thanks to Thee\nAnd all Thy praise proclaim.\nGreat is the Lord and mighty,\nAnd highly to be praised;\nHis greatness is unsearchable,\nAbove our knowledge raised.",
+    "To every generation\nThy glory shall be told,\nThy honor and Thy majesty\nIn memory I will hold;\nThy mighty power and greatness\nShall all mankind confess,\nAnd tell the story of Thy love,\nAnd sing Thy righteousness.",
+    "The Lord is very gracious\nAnd most compassionate;\nHis anger is most slow to rise,\nHis mercy is most great;\nOn all His helpless creatures\nHis tender mercies rest;\nBy all His works He shall be praised,\nBy all His saints be blest.",
+    "The glory of His kingdom\nProclaimed abroad shall be,\nThat all may know His mighty deeds\nAnd glorious majesty;\nHis kingdom is eternal,\nHis throne shall stand secure,\nAnd His dominion without end\nThrough ages shall endure."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 ^A2 B2 | (d2 c2) E2 |",
+        "alto": "D2 | D2 D2 ^C2 D2 | (=F2 E2) C2 |",
+        "tenor": "G,2 | G,2 G,2 G,2 G,2 | (^G,2 A,2) A,2 |",
+        "bass": "G,2 | G,2 G,2 G,2 G,2 | C,4 C,2 |"
+      },
+      "underlay": "1.~My God, I will ex- tol _ Thee",
+      "additionalUnderlay": [
+        "2.~To ev- ’ry gen- er- a- _ tion",
+        "3.~The Lord is ver- y gra- _ cious",
+        "4.~The glo- ry of His king- _ dom"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 FG A2 D2 | B6 |",
+        "alto": "E2 | D2 D2 D2 D2 | D6 |",
+        "tenor": "C2 | B,2 A,B, C2 C2 | B,6 |",
+        "bass": "C,2 | D,2 D,2 D,2 D,2 | G,,6 |"
+      },
+      "underlay": "And ev- er _ bless Thy Name;",
+      "additionalUnderlay": [
+        "Thy glo- ry _ shall be told,",
+        "And most com- _ pas- sion- ate;",
+        "Pro- claimed a- _ broad shall be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 e2 d2 | d2 c2 E2 |",
+        "alto": "D2 | D2 G2 ^G2 G2 | A2 E2 C2 |",
+        "tenor": "G,2 | G,2 B,2 B,2 E2 | E2 E2 E2 |",
+        "bass": "G,2 | G,2 =F,2 E,2 E,2 | A,2 A,2 A,,2 |"
+      },
+      "underlay": "Each day will I give thanks to Thee",
+      "additionalUnderlay": [
+        "Thy hon- or and Thy maj- es- ty",
+        "His an- ger is most slow to rise,",
+        "That all may know His might- y deeds"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 FG B2 A2 | G6 |",
+        "alto": "E2 | D2 D2 F2 F2 | G6 |",
+        "tenor": "C2 | B,2 ^A,B, D2 C2 | B,6 |",
+        "bass": "C,2 | D,3 D, D,2 D,2 | G,6 |"
+      },
+      "underlay": "And all Thy _ praise pro- claim.",
+      "additionalUnderlay": [
+        "In mem- ’ry _ I will hold;",
+        "His mer- cy _ is most great;",
+        "And glo- rious _ maj- es- ty;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 A2 G2 | F4 F2 |",
+        "alto": "G2 | G2 G2 F2 E2 | ^D4 D2 |",
+        "tenor": "D2 | D2 B,2 C2 ^C2 | ^D4 D2 |",
+        "bass": "G,2 | G,2 G,2 A,2 ^A,2 | B,4 B,2 |"
+      },
+      "underlay": "Great is the Lord and might- y,",
+      "additionalUnderlay": [
+        "Thy might- y power and great- ness",
+        "On all His help- less crea- tures",
+        "His king- dom is e- ter- nal,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E2 F2 G2 A2 | B6 |",
+        "alto": "D2 | E2 F2 G2 E2 | F6 |",
+        "tenor": "B,2 | E,2 F,2 G,2 E2 | ^D6 |",
+        "bass": "B,,2 | E,2 F,2 G,2 C2 | B,6 |"
+      },
+      "underlay": "And high- ly to be praised;",
+      "additionalUnderlay": [
+        "Shall all man- kind con- fess,",
+        "His ten- der mer- cies rest;",
+        "His throne shall stand se- cure,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 ^A2 B2 | d2 c2 E2 |",
+        "alto": "G2 | D2 D2 ^C2 D2 | E2 E2 C2 |",
+        "tenor": "D2 | D2 B,2 G,2 G,2 | ^G,2 A,2 A,2 |",
+        "bass": "G,2 | G,2 G,2 G,2 G,2 | C,2 C,2 C,2 |"
+      },
+      "underlay": "His great- ness is un- search- a- ble,",
+      "additionalUnderlay": [
+        "And tell the sto- ry of Thy love,",
+        "By all His works He shall be praised,",
+        "And His do- min- ion with- out end"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | d2 G2 B3 A | G6 |]",
+        "alto": "EF | G2 ^C2 D3 =C | B,6 |]",
+        "tenor": "C2 | B,2 A,G, G,3 F, | G,6 |]",
+        "bass": "C,2 | D,2 E,2 D,3 D, | [D,G,,]6 |]"
+      },
+      "underlay": "A- bove our knowl- edge raised.",
+      "additionalUnderlay": [
+        "And sing Thy right- eous- ness.",
+        "By all His saints be blest.",
+        "Through a- ges shall en- dure."
+      ]
+    }
+  ]
+}

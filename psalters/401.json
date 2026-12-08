@@ -1,0 +1,82 @@
+{
+  "identifier": "401",
+  "title": "The One True Helper",
+  "psalm": 146,
+  "tune": "Migdol",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 344,
+  "scanLeaf": 349,
+  "stanzasInScore": 4,
+  "verses": [
+    "Praise ye the Lord, His praise proclaim,\nAnd, O my soul, bless thou His Name;\nYea, I will sound His praise abroad\nAnd ever bless the Lord, my God.",
+    "Trust not in man who soon must die,\nBut on the living God rely;\nMost blest the man whose help is He\nThat made the heaven and earth and sea.",
+    "His truth unchanged shall ever stand,\nHe saves from strong oppression’s hand,\nIn Him the sad a helper find,\nHe feeds the poor and heals the blind.",
+    "Thy God shall reign for evermore,\nPraise Him, O Zion, and adore;\nThe Lord is heaven’s eternal King,\nTo Him all praise and honor bring."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 A2 | F4 B2 | A4 G2 | A4 |",
+        "alto": "C2 C2 C2 | D4 F2 | E4 E2 | E4 |",
+        "tenor": "A,2 A,2 A,2 | A,4 D2 | C4 B,2 | C4 |",
+        "bass": "A,,2 A,,2 A,,2 | D,4 B,,2 | E,4 E,2 | A,,4 |"
+      },
+      "underlay": "1.~Praise ye the Lord, His praise pro- claim,",
+      "additionalUnderlay": [
+        "2.~Trust not in man who soon must die,",
+        "3.~His truth un- changed shall ev- er stand,",
+        "4.~Thy God shall reign for ev- er- more,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (B3 c) BA | (G2 A2) B2 | (A2 G2) F2 | E3 |",
+        "alto": "A2 | (G3 A) GF | E4 E2 | (F2 E2) =D2 | E3 |",
+        "tenor": "E2 | E4 B,2 | (B,2 C2) B,2 | (C2 B,2) B,A, | G,3 |",
+        "bass": "A,,2 | E,4 E,2 | (E,2 C,2) G,,2 | (A,,2 B,,2) B,,2 | E,3 |"
+      },
+      "underlay": "And, O _ my _ soul, _ bless thou _ His Name;",
+      "additionalUnderlay": [
+        "But on _ the _ liv- _ ing God _ re- ly;",
+        "He saves _ from _ strong _ op- pres- _ sion’s hand,",
+        "Praise Him, _ O _ Zi- _ on, and _ a- dore;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B c B | c3 B A B | (A2 G2) |",
+        "alto": "G A G | A3 G F F | E4 |",
+        "tenor": "E E E | E3 D C D | (C2 B,2) |",
+        "bass": "E, A, E, | A,3 E, F, D, | E,4 |"
+      },
+      "underlay": "Yea, I will sound His praise a- broad _",
+      "additionalUnderlay": [
+        "Most blest the man whose help is He _",
+        "In Him the sad a help- er find, _",
+        "The Lord is heaven’s e- ter- nal King, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | A4 F2 | (E2 A2) c2 | (B3 A) cB | A6 |]",
+        "alto": "E2 | F4 D2 | (C2 E2) A2 | E4 E2 | E6 |]",
+        "tenor": "A,2 | A,4 A,2 | (A,2 C2) E2 | (D3 C) ED | C6 |]",
+        "bass": "C,2 | D,4 D,2 | A,,4 A,,2 | E,4 E,2 | A,,6 |]"
+      },
+      "underlay": "And ev- er bless _ the Lord, _ my _ God.",
+      "additionalUnderlay": [
+        "That made the heaven _ and earth _ and _ sea.",
+        "He feeds the poor _ and heals _ the _ blind.",
+        "To Him all praise _ and hon- _ or _ bring."
+      ]
+    }
+  ]
+}

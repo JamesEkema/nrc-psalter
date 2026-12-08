@@ -1,0 +1,95 @@
+{
+  "identifier": "373",
+  "title": "Incentives to Praise",
+  "psalm": 135,
+  "tune": "Harvest-Tide",
+  "composer": "A. Croil Falconer",
+  "meter": "6/4",
+  "key": "G",
+  "bpm": 109,
+  "printPage": 318,
+  "scanLeaf": 323,
+  "stanzasInScore": 6,
+  "verses": [
+    "O praise ye the Name of Jehovah,\nProclaim ye His glory abroad;\nO praise Him, ye servants appointed\nTo stand in the house of our God.",
+    "O praise ye the Lord for His goodness;\n’Tis pleasant His praises to sing;\nHis people, His chosen and precious,\nYour praises with gratitude bring.",
+    "I know that the Lord is almighty,\nSupreme in dominion is He,\nPerforming His will and good pleasure\nIn heaven and in earth and the sea.",
+    "His hand guides the clouds in their courses,\nThe lightning flames forth at His will,\nThe wind and the rain He releases\nHis sovereign designs to fulfill.",
+    "To ransom His people from bondage\nGreat wonders and signs He displayed;\nHe smote all the firstborn of Egypt,\nTill Pharaoh made haste and obeyed.",
+    "Great nations and kings that opposed Him\nWere smitten by God’s mighty hand;\nTheir riches He gave to His people,\nAnd made them inherit the land.",
+    "Thy Name shall abide, O Jehovah,\nThrough all generations renowned;\nThe Lord is the judge of His people,\nHis mercies forever abound.",
+    "Men’s idols of gold and of silver\nCan speak not, nor hearken, nor see;\nLike them shall their makers be helpless,\nUnblest shall their worshipers be.",
+    "Ye people who worship Jehovah,\nHis praises with gladness proclaim;\nHis servants, and all ye that fear Him,\nSing praise to His glorious Name.",
+    "O Church of Our God, sing His praises,\nFor with you and in you He dwells;\nO sing Hallelujahs before Him,\nWhose glory all praises excels."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | D2 E2 D2 G2 A2 B2 | B6 A4 |",
+        "alto": "D2 | B,2 C2 B,2 D2 D2 D2 | D6 D4 |",
+        "tenor": "D,2 | G,2 G,2 G,2 B,2 A,2 G,2 | G,6 F,4 |",
+        "bass": "D,2 | G,,2 G,,2 G,,2 G,2 F,2 G,2 | D,6 D,4 |"
+      },
+      "underlay": "1.~O praise ye the Name of Je- ho- vah,",
+      "additionalUnderlay": [
+        "2.~O praise ye the Lord for His good- ness;",
+        "3.~I know that the Lord is al- might- y,",
+        "4.~His hand guides the clouds in their cours- es,",
+        "5.~To ran- som His peo- ple from bond- age",
+        "6.~Great na- tions and kings that op- posed Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 G2 A2 D2 E2 ^C2 | D6- D4 |",
+        "alto": "B,2 | D2 D2 D2 A,2 A,2 A,2 | A,6- A,4 |",
+        "tenor": "G,2 | A,2 G,2 F,2 F,2 G,2 E,2 | F,6- F,4 |",
+        "bass": "E,2 | A,,2 A,,2 A,,2 A,,2 A,,2 A,,2 | D,6- D,4 |"
+      },
+      "underlay": "Pro- claim ye His glo- ry a- broad; _",
+      "additionalUnderlay": [
+        "’Tis pleas- ant His prais- es to sing; _",
+        "Su- preme in do- min- ion is He, _",
+        "The light- ning flames forth at His will, _",
+        "Great won- ders and signs He dis- played; _",
+        "Were smit- ten by God’s might- y hand; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 E2 F2 G2 A2 B2 | d6 c4 |",
+        "alto": "A,2 | A,2 A,2 D2 D2 D2 D2 | =F6 E4 |",
+        "tenor": "F,2 | F,2 G,2 A,2 G,2 F,2 G,2 | ^G,6 A,4 |",
+        "bass": "D,2 | D,2 ^C,2 =C,2 B,,2 A,,2 G,,2 | C,6 C,4 |"
+      },
+      "underlay": "O praise Him, ye serv- ants ap- point- ed",
+      "additionalUnderlay": [
+        "His peo- ple, His cho- sen and pre- cious,",
+        "Per- form- ing His will and good pleas- ure",
+        "The wind and the rain He re- leas- es",
+        "He smote all the first- born of E- gypt,",
+        "Their rich- es He gave to His peo- ple,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 B2 c2 G2 A2 F2 | G6- G4 |]",
+        "alto": "E2 | A,2 D2 D2 D2 D2 D2 | D6- D4 |]",
+        "tenor": "G,2 | F,2 G,2 A,2 B,2 C2 A,2 | B,6- B,4 |]",
+        "bass": "^C,2 | D,2 D,2 D,2 D,2 D,2 D,2 | G,,6- G,,4 |]"
+      },
+      "underlay": "To stand in the house of our God. _",
+      "additionalUnderlay": [
+        "Your prais- es with grat- i- tude bring. _",
+        "In heaven and in earth and the sea. _",
+        "His sov- ’reign de- signs to ful- fill. _",
+        "Till Pha- raoh made haste and o- beyed. _",
+        "And made them in- her- it the land. _"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "identifier": "381",
+  "title": "Exultation in God",
+  "psalm": 138,
+  "tune": "The Solid Rock",
+  "composer": "William B. Bradbury",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 61,
+  "printPage": 326,
+  "scanLeaf": 331,
+  "stanzasInScore": 4,
+  "verses": [
+    "With grateful heart my thanks I bring,\nBefore the great Thy praise I sing;\nI worship in Thy holy place\nAnd praise Thee for Thy truth and grace;\nFor truth and grace together shine\nIn Thy most holy word divine.\nIn Thy most holy word divine.",
+    "I cried to Thee and Thou didst save,\nThy word of grace new courage gave;\nThe kings of earth shall thank Thee, Lord,\nFor they have heard Thy wondrous word;\nYea, they shall come with songs of praise,\nFor great and glorious are Thy ways.\nFor great and glorious are Thy ways.",
+    "O Lord, enthroned in glory bright,\nThou reignest in the heavenly height;\nThe proud in vain Thy favor seek,\nBut Thou hast mercy for the meek;\nThrough trouble though my pathway be,\nThou wilt revive and strengthen me.\nThou wilt revive and strengthen me.",
+    "Thou wilt stretch forth Thy mighty arm\nTo save me when my foes alarm;\nThe work Thou hast for me begun\nShall by Thy grace be fully done;\nForever mercy dwells with Thee;\nO Lord, my Maker, think on me.\nO Lord, my Maker, think on me."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | G B d2 B2 | B A A2 |",
+        "alto": "D2 | D D G2 G2 | G F F2 |",
+        "tenor": "D,2 | B, B, B,2 D2 | D D D2 |",
+        "bass": "D,2 | G, G, G,2 G,2 | D, D, D,2 |"
+      },
+      "underlay": "1.~With grate- ful heart my thanks I bring,",
+      "additionalUnderlay": [
+        "2.~I cried to Thee and Thou didst save,",
+        "3.~O Lord, en- throned in glo- ry bright,",
+        "4.~Thou wilt stretch forth Thy might- y arm"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c c c2 A2 | G F G2 |",
+        "alto": "G2 | G G G2 E2 | D D D2 |",
+        "tenor": "D2 | E E E2 C2 | B, A, B,2 |",
+        "bass": "G,2 | C, C, C,2 C,2 | D, D, G,2 |"
+      },
+      "underlay": "Be- fore the great Thy praise I sing;",
+      "additionalUnderlay": [
+        "Thy word of grace new cour- age gave;",
+        "Thou reign- est in the heaven- ly height;",
+        "To save me when my foes a- larm;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G B d2 B2 | B A A2 |",
+        "alto": "D2 | D D G2 G2 | G F F2 |",
+        "tenor": "D,2 | B, B, B,2 D2 | D D D2 |",
+        "bass": "D,2 | G, G, G,2 G,2 | D, D, D,2 |"
+      },
+      "underlay": "I wor- ship in Thy ho- ly place",
+      "additionalUnderlay": [
+        "The kings of earth shall thank Thee, Lord,",
+        "The proud in vain Thy fa- vor seek,",
+        "The work Thou hast for me be- gun"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c c c2 A2 | G F G2 |",
+        "alto": "G2 | G G G2 E2 | D D D2 |",
+        "tenor": "D2 | E E E2 C2 | B, A, B,2 |",
+        "bass": "G,2 | C, C, C,2 C,2 | D, D, G,2 |"
+      },
+      "underlay": "And praise Thee for Thy truth and grace;",
+      "additionalUnderlay": [
+        "For they have heard Thy won- drous word;",
+        "But Thou hast mer- cy for the meek;",
+        "Shall by Thy grace be ful- ly done;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d d d2 d2 | e e e2 |",
+        "alto": "G2 | G F G2 G2 | G G G2 |",
+        "tenor": "B,2 | B, C D2 B,2 | C C C2 |",
+        "bass": "G,2 | G, A, B,2 G,2 | C, C, C,2 |"
+      },
+      "underlay": "For truth and grace to- geth- er shine",
+      "additionalUnderlay": [
+        "Yea, they shall come with songs of praise,",
+        "Through troub- le though my path- way be,",
+        "For- ev- er mer- cy dwells with Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | d B B2 G2 | B B A2 |",
+        "alto": "G2 | G D D2 D2 | D D D2 |",
+        "tenor": "C2 | B, G, G,2 B,2 | G, G, F,2 |",
+        "bass": "C,2 | G, G, G,2 G,2 | G,, B,, D,2 |"
+      },
+      "underlay": "In Thy most ho- ly word di- vine.",
+      "additionalUnderlay": [
+        "For great and glo- rious are Thy ways.",
+        "Thou wilt re- vive and strength- en me.",
+        "O Lord, my Mak- er, think on me."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | G G G2 B2 | A A G2 |]",
+        "alto": "D2 | D B, E2 D2 | D C B,2 |]",
+        "tenor": "F,2 | G, G, G,2 G,2 | G, F, G,2 |]",
+        "bass": "D,2 | B,, G,, C,2 G,,2 | D, D, G,,2 |]"
+      },
+      "underlay": "In Thy most ho- ly word di- vine.",
+      "additionalUnderlay": [
+        "For great and glo- rious are Thy ways.",
+        "Thou wilt re- vive and strength- en me.",
+        "O Lord, my Mak- er, think on me."
+      ]
+    }
+  ]
+}

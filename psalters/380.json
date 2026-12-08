@@ -1,0 +1,82 @@
+{
+  "identifier": "380",
+  "title": "Remembrance of Church Privileges",
+  "psalm": 137,
+  "tune": "Benediction",
+  "composer": "Edward J. Hopkins",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 109,
+  "printPage": 325,
+  "scanLeaf": 330,
+  "stanzasInScore": 4,
+  "verses": [
+    "By Babel’s riverside we sat in tears,\nRemembering Zion’s pride in former years,\nWhile on the weeping willows there were hung\nThe harps our grief had silenced and unstrung.",
+    "For they who led us there a captive throng\nRequired that we prepare for them a song;\nYea, there our captors asked for mirth and praise,\nRequired a song of Zion’s happy days.",
+    "O how shall we thus sing at their command\nSongs of the Lord, our King, in this strange land?\nO Zion, if I e’er forget thy woe,\nLet my right hand its skill no longer know.",
+    "Yea, let my tongue, I pray, all silent be,\nIf I do not alway remember thee;\nIf I prefer not thee, though in thy grief,\nAbove all other joys my very chief."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 E2 F2 | E4 A4 | A2 G2 A2 B2 | c8 |",
+        "alto": "C4 C2 C2 | E4 E4 | D2 D2 D2 D2 | C8 |",
+        "tenor": "A,4 A,2 A,2 | A,4 A,4 | E,2 E,2 F,2 G,2 | A,8 |",
+        "bass": "A,,4 A,,2 A,,2 | C,4 C,4 | B,,2 B,,2 B,,2 B,,2 | A,,8 |"
+      },
+      "underlay": "1.~By Ba- bel’s riv- er- side we sat in tears,",
+      "additionalUnderlay": [
+        "2.~For they who led us there a cap- tive throng",
+        "3.~O how shall we thus sing at their com- mand",
+        "4.~Yea, let my tongue, I pray, all si- lent be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 B2 | A4 c4 | c2 B2 c2 =d2 | e8 |",
+        "alto": "E4 E2 E2 | F4 A4 | A2 A2 A2 A2 | G8 |",
+        "tenor": "C4 C2 C2 | C4 C4 | =D2 D2 C2 B,2 | B,8 |",
+        "bass": "A,4 A,2 A,2 | F,4 F,4 | B,,2 B,,2 B,,2 B,,2 | E,8 |"
+      },
+      "underlay": "Re- mem- b’ring Zi- on’s pride in for- mer years,",
+      "additionalUnderlay": [
+        "Re- quired that we pre- pare for them a song;",
+        "Songs of the Lord, our King, in this strange land?",
+        "If I do not al- way re- mem- ber thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 A2 A2 | d4 d4 | d2 B2 c2 d2 | c8 |",
+        "alto": "E4 E2 E2 | F4 F4 | E2 E2 E2 E2 | E8 |",
+        "tenor": "A,4 C2 C2 | D4 B,4 | B,2 B,2 G,2 G,2 | A,8 |",
+        "bass": "C,4 C2 C2 | B,4 A,4 | G,2 G,2 E,2 E,2 | A,,8 |"
+      },
+      "underlay": "While on the weep- ing wil- lows there were hung",
+      "additionalUnderlay": [
+        "Yea, there our cap- tors asked for mirth and praise,",
+        "O Zi- on, if I e’er for- get thy woe,",
+        "If I pre- fer not thee, though in thy grief,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 B2 A2 | A4 F4 | E2 E2 F2 E2 | E8 |]",
+        "alto": "C4 C2 C2 | B,4 B,4 | B,2 B,2 D2 D2 | C8 |]",
+        "tenor": "A,4 A,2 A,2 | F,4 A,4 | G,2 G,2 G,2 G,2 | A,8 |]",
+        "bass": "F,4 F,2 F,2 | D,4 D,4 | E,2 E,2 E,2 E,2 | A,,8 |]"
+      },
+      "underlay": "The harps our grief had si- lenced and un- strung.",
+      "additionalUnderlay": [
+        "Re- quired a song of Zi- on’s hap- py days.",
+        "Let my right hand its skill no lon- ger know.",
+        "A- bove all oth- er joys my ver- y chief."
+      ]
+    }
+  ]
+}

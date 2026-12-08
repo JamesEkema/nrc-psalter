@@ -1,0 +1,80 @@
+{
+  "identifier": "352",
+  "title": "Escape from Enemies",
+  "psalm": 124,
+  "tune": "Boynton",
+  "composer": "H. A. César Malan",
+  "meter": "2/2",
+  "key": "Ab",
+  "bpm": 159,
+  "printPage": 301,
+  "scanLeaf": 306,
+  "stanzasInScore": 4,
+  "verses": [
+    "Had not the Lord been Israel’s help\nWhen angry foes assailed,\nHad not the Lord been on our side,\nOur righteous cause had failed.",
+    "Without His help the waters proud\nHad overwhelmed our soul,\nBut, praised be God, the waves of wrath\nAre under His control.",
+    "We are escaped, as from the snare\nA bird in safety flies;\nThe snare is broken and our souls\nIn liberty arise.",
+    "Our help is in the glorious Name,\nThe Name of matchless worth,\nOf Him to Whom all pow’r belongs,\nThe Lord of heav’n and earth."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | A4 (B2 A2) | G4 E4 | B4 (c2 B2) | A4 |",
+        "alto": "C4 | C4 (D2 C2) | B,4 B,4 | D4 D4 | C4 |",
+        "tenor": "A,4 | E,4 E,4 | G,4 G,4 | G,4 G,4 | A,4 |",
+        "bass": "A,,4 | A,,4 A,,4 | E,4 E,4 | E,4 E,4 | A,,4 |"
+      },
+      "underlay": "1.~Had not the _ Lord been Is- rael’s _ help",
+      "additionalUnderlay": [
+        "2.~With- out His _ help the wa- ters _ proud",
+        "3.~We are es- _ caped, as from the _ snare",
+        "4.~Our help is _ in the glo- rious _ Name,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | d6 F2 | (F2 A2) (G2 F2) | E4 z2 |",
+        "alto": "E4 | F6 D2 | (D2 F2) (E2 D2) | C4 z2 |",
+        "tenor": "A,4 | A,6 A,2 | A,4 A,4 | A,4 z2 |",
+        "bass": "A,4 | D,6 D,2 | D,4 D,4 | A,,4 z2 |"
+      },
+      "underlay": "When an- gry foes _ as- _ sailed,",
+      "additionalUnderlay": [
+        "Had o- ver- whelmed _ our _ soul,",
+        "A bird in safe- _ ty _ flies;",
+        "The Name of match- _ less _ worth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d4 (c2 B2) | A4 B4 | c4 e4 | e6 |",
+        "alto": "E2 | E4 E4 | E4 E4 | E4 E4 | E6 |",
+        "tenor": "A,2 | B,4 (A,2 G,2) | A,4 G,4 | A,4 C4 | C6 |",
+        "bass": "A,,2 | E,4 (E,2 D,2) | C,4 E,4 | A,4 A,4 | A,6 |"
+      },
+      "underlay": "Had not the _ Lord been on our side,",
+      "additionalUnderlay": [
+        "But, praised be _ God, the waves of wrath",
+        "The snare is _ bro- ken and our souls",
+        "Of Him to _ Whom all pow’r be- longs,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | (d2 f2) (d2 B2) | A4 G4 | A4 |]",
+        "alto": "E2 | F4 F4 | E4 D4 | C4 |]",
+        "tenor": "A,2 | A,4 D4 | C4 B,4 | A,4 |]",
+        "bass": "A,2 | D,4 D,4 | E,4 E,4 | A,,4 |]"
+      },
+      "underlay": "Our right- _ eous _ cause had failed.",
+      "additionalUnderlay": [
+        "Are un- _ der _ His con- trol.",
+        "In lib- _ er- _ ty a- rise.",
+        "The Lord _ of _ heaven and earth."
+      ]
+    }
+  ]
+}

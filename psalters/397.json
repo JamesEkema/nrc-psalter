@@ -1,0 +1,93 @@
+{
+  "identifier": "397",
+  "title": "The Greatness and Grace of God",
+  "psalm": 145,
+  "tune": "Duke Street",
+  "composer": "John Hatton",
+  "meter": "2/2",
+  "key": "Eb",
+  "bpm": 121,
+  "printPage": 340,
+  "scanLeaf": 345,
+  "stanzasInScore": 6,
+  "verses": [
+    "O Lord, Thou art my God and King,\nAnd I will ever bless Thy Name;\nI will extol Thee every day,\nAnd evermore Thy praise proclaim.",
+    "The Lord is greatly to be praised,\nHis greatness is beyond our thought;\nFrom age to age the sons of men\nShall tell the wonders God has wrought.",
+    "Upon Thy glorious majesty\nAnd wondrous works my mind shall dwell;\nThy deeds shall fill the world with awe,\nAnd of Thy greatness I will tell.",
+    "Thy matchless goodness and Thy grace\nThy people shall commemorate,\nAnd all Thy truth and righteousness\nMy joyful song shall celebrate.",
+    "The Lord our God is rich in grace,\nMost tender and compassionate;\nHis anger is most slow to rise,\nHis lovingkindness is most great.",
+    "The Lord is good in all His ways,\nHis creatures know His constant care;\nTo all His works His love extends,\nAll men His tender mercies share.",
+    "Thy works shall give Thee thanks, O Lord,\nThy saints Thy mighty acts shall show,\nTill o’er the earth the sons of men\nThy kingdom, power, and glory know.",
+    "Eternal is Thy kingdom, Lord,\nForever strong and ever sure;\nWhile generations rise and die\nShall Thy dominion still endure."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 G2 A2 | B4 (c2 d2) | e4 (d2 c2) | B8 |",
+        "alto": "E4 E2 D2 | E4 (E2 F2) | G4 (F2 E2) | D8 |",
+        "tenor": "G,4 B,2 B,2 | B,4 A,4 | (G,2 B,2) (B,2 =A,2) | B,8 |",
+        "bass": "E,4 E,2 F,2 | G,4 (A,2 F,2) | E,4 F,4 | B,,8 |"
+      },
+      "underlay": "1.~O Lord, Thou art my _ God and _ King,",
+      "additionalUnderlay": [
+        "2.~The Lord is great- ly _ to be _ praised,",
+        "3.~Up- on Thy glo- rious _ maj- es- _ ty",
+        "4.~Thy match- less good- ness _ and Thy _ grace",
+        "5.~The Lord our God is _ rich in _ grace,",
+        "6.~The Lord is good in _ all His _ ways,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 B2 | c4 B4 | A4 G4 | F8 |",
+        "alto": "E4 E2 E2 | E4 (E2 B,2) | (C2 D2) E4 | D8 |",
+        "tenor": "G,4 G,2 B,2 | A,4 B,4 | (A,2 B,2) B,4 | B,8 |",
+        "bass": "E,4 E,2 G,2 | A,4 G,4 | F,4 E,4 | B,,8 |"
+      },
+      "underlay": "And I will ev- er bless Thy Name;",
+      "additionalUnderlay": [
+        "His great- ness is be- yond our thought;",
+        "And won- drous works my mind shall dwell;",
+        "Thy peo- ple shall com- mem- o- rate,",
+        "Most ten- der and com- pas- sion- ate;",
+        "His crea- tures know His con- stant care;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 F2 | E4 (B2 e2) | (c2 B2) (A2 G2) | F8 |",
+        "alto": "E4 E2 D2 | (E2 G2) E4 | E4 (D2 E2) | D8 |",
+        "tenor": "B,4 B,2 A,2 | (G,2 B,2) (E2 B,2) | (C2 E2) B,4 | B,8 |",
+        "bass": "E,4 E,2 B,,2 | E,4 G,4 | (A,2 G,2) (F,2 E,2) | B,,8 |"
+      },
+      "underlay": "I will ex- tol Thee _ ev- _ ’ry _ day,",
+      "additionalUnderlay": [
+        "From age to age the _ sons _ of _ men",
+        "Thy deeds shall fill the _ world _ with _ awe,",
+        "And all Thy truth and _ right- _ eous- _ ness",
+        "His an- ger is most _ slow _ to _ rise,",
+        "To all His works His _ love _ ex- _ tends,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 c2 d2 | e6 A2 | G4 F4 | E8 |]",
+        "alto": "E4 E2 F2 | (G3 F) E2 E2 | E4 D4 | E8 |]",
+        "tenor": "B,4 A,2 A,2 | (G,3 A,) B,2 C2 | B,6 A,2 | G,8 |]",
+        "bass": "G,4 A,2 F,2 | (E,3 F,) G,2 A,2 | B,4 B,,4 | E,8 |]"
+      },
+      "underlay": "And ev- er- more Thy praise pro- claim.",
+      "additionalUnderlay": [
+        "Shall tell the won- ders God has wrought.",
+        "And of Thy great- ness I will tell.",
+        "My joy- ful song shall cel- e- brate.",
+        "His lov- ing- kind- ness is most great.",
+        "All men His ten- der mer- cies share."
+      ]
+    }
+  ]
+}

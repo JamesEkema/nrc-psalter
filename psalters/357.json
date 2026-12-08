@@ -1,0 +1,80 @@
+{
+  "identifier": "357",
+  "title": "Rescue from Spiritual Bondage",
+  "psalm": 126,
+  "tune": "Melmore",
+  "composer": "W. Martin",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 84,
+  "printPage": 306,
+  "scanLeaf": 311,
+  "stanzasInScore": 4,
+  "verses": [
+    "When Zion in her low estate\nWas brought from bondage by the Lord,\nIn ecstasy we sang for joy,\nBy grace and wondrous love restored.",
+    "The Lord in greatly blessing us\nBefore the world His power displays;\nYea, great things God has done for us,\nAnd filled our hearts with joy and praise.",
+    "O Lord, refresh us by Thy grace,\nRevive and quicken all our powers,\nAs failing streams are made to flow,\nReplenished by abundant showers.",
+    "The sower bearing precious seed\nMay weep as in his toil he grieves,\nBut he shall come again with joy\nIn harvest time with golden sheaves."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | A3 A ^G A B A | F6 |",
+        "alto": "F2 | F3 F ^E F G F | D6 |",
+        "tenor": "D2 | D3 D D D D D | A,6 |",
+        "bass": "D,2 | D,3 D, D, D, D, D, | D,6 |"
+      },
+      "underlay": "1.~When Zi- on in her low es- tate",
+      "additionalUnderlay": [
+        "2.~The Lord in great- ly bless- ing us",
+        "3.~O Lord, re- fresh us by Thy grace,",
+        "4.~The sow- er bear- ing pre- cious seed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G3 F E F G A | F6 |",
+        "alto": "D2 | E3 D C D E C | D6 |",
+        "tenor": "A,2 | A,3 A, A, A, A, A, | A,6 |",
+        "bass": "D,2 | A,,3 A,, A,, A,, A,, A,, | D,6 |"
+      },
+      "underlay": "Was bro’t from bond- age by the Lord,",
+      "additionalUnderlay": [
+        "Be- fore the world His power dis- plays;",
+        "Re- vive and quick- en all our powers,",
+        "May weep as in his toil he grieves,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | B3 B B d c B | A6 |",
+        "alto": "D2 | G3 G G B A G | F6 |",
+        "tenor": "D2 | D3 D D D D D | D6 |",
+        "bass": "D,2 | G,3 G, G, G, G, G, | D,6 |"
+      },
+      "underlay": "In ec- sta- sy we sang for joy,",
+      "additionalUnderlay": [
+        "Yea, great things God has done for us,",
+        "As fail- ing streams are made to flow,",
+        "But he shall come a- gain with joy"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | F3 B A G E C | D6 |]",
+        "alto": "F2 | D3 G F E C C | D6 |]",
+        "tenor": "A,2 | A,3 D D A, A, G, | F,6 |]",
+        "bass": "D,2 | D,3 G,, A,, A,, A,, A,, | D,6 |]"
+      },
+      "underlay": "By grace and won- drous love re- stored.",
+      "additionalUnderlay": [
+        "And filled our hearts with joy and praise.",
+        "Re- plen- ished by a- bun- dant show’rs.",
+        "In har- vest time with gold- en sheaves."
+      ]
+    }
+  ]
+}

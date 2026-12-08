@@ -1,0 +1,80 @@
+{
+  "identifier": "365b",
+  "title": "Pardoning Mercy",
+  "psalm": 130,
+  "tune": "Stephanos",
+  "composer": "Henry W. Baker",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 94,
+  "printPage": 311,
+  "scanLeaf": 316,
+  "stanzasInScore": 4,
+  "verses": [
+    "From the depths my prayer ascendeth\nUnto God on high;\nHear, O Lord, my supplication\nAnd my cry.",
+    "None can stand unscathed and blameless\nIn Thy judgement just,\nBut the contrite in Thy mercy\nHumbly trust.",
+    "Lord, my hope is in Thy promise,\nAnd I wait for Thee\nMore than they who watch for morning,\nLight to see.",
+    "With the Lord is tender mercy,\nAnd redeeming love;\nIsrael, look for full salvation\nFrom above."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 A2 | B2 d2 d2 c2 |",
+        "alto": "D2 D2 D2 D2 | D2 D2 G2 D2 |",
+        "tenor": "G,2 G,2 G,2 F,2 | G,2 A,2 B,2 A,2 |",
+        "bass": "G,,2 B,,2 D,2 D,2 | G,2 F,2 E,2 F,2 |"
+      },
+      "underlay": "1.~From the depths my prayer as- cend- eth",
+      "additionalUnderlay": [
+        "2.~None can stand un- scathed and blame- less",
+        "3.~Lord, my hope is in Thy prom- ise,",
+        "4.~With the Lord is ten- der mer- cy,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 A2 G2 | A6 z2 |",
+        "alto": "D2 D2 D2 D2 | D6 z2 |",
+        "tenor": "G,2 B,2 C2 B,2 | F,6 z2 |",
+        "bass": "G,2 G,2 F,2 G,2 | D,6 z2 |"
+      },
+      "underlay": "Un- to God on high;",
+      "additionalUnderlay": [
+        "In Thy judg- ment just,",
+        "And I wait for Thee",
+        "And re- deem- ing love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 EF G2 F2 | G2 AB c2 B2 |",
+        "alto": "D2 D2 D2 D2 | D2 D2 C2 D2 |",
+        "tenor": "D2 C2 B,2 A,2 | B,2 A,2 G,2 G,2 |",
+        "bass": "B,2 A,2 G,2 D,2 | G,2 F,2 E,2 D,2 |"
+      },
+      "underlay": "Hear, O _ Lord, my sup- pli- _ ca- tion",
+      "additionalUnderlay": [
+        "But the _ con- trite in Thy _ mer- cy",
+        "More than _ they who watch for _ morn- ing,",
+        "Is- rael, _ look for full sal- _ va- tion"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A4 | G8 |]",
+        "alto": "E4 D4 | B,8 |]",
+        "tenor": "G,4 F,4 | G,8 |]",
+        "bass": "C,4 D,4 | G,,8 |]"
+      },
+      "underlay": "And my cry.",
+      "additionalUnderlay": [
+        "Hum- bly trust.",
+        "Light to see.",
+        "From a- bove."
+      ]
+    }
+  ]
+}

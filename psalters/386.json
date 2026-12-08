@@ -1,0 +1,93 @@
+{
+  "identifier": "386",
+  "title": "Prayerful Desire",
+  "psalm": 141,
+  "tune": "Hesperus",
+  "composer": "Henry Baker",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 99,
+  "printPage": 330,
+  "scanLeaf": 335,
+  "stanzasInScore": 6,
+  "verses": [
+    "O Lord, make haste to hear my cry,\nTo Thee I call, on Thee rely;\nIncline to me a gracious ear,\nAnd, when I call, in mercy hear.",
+    "When in the morning unto Thee\nI lift my voice and bring my plea,\nThen let my prayer as incense rise\nTo God enthroned above the skies.",
+    "When unto Thee I look and pray\nWith lifted hands at close of day,\nThen as the evening sacrifice\nLet my request accepted rise.",
+    "Guard Thou my thoughts, I Thee implore,\nAnd of my lips keep Thou the door;\nNor leave my sinful heart to stray\nWhere evil footsteps lead the way.",
+    "O righteous God, Thy chastisement,\nThough sent through foes, in love is sent;\nThough grievous, it will profit me,\nA healing ointment it shall be.",
+    "While wickedness my foes devise,\nTo Thee my constant prayer shall rise;\nWhen their injustice is o’erthrown\nMy gentleness shall still be shown.",
+    "Brought nigh to death and sore distressed,\nO Lord, my God, in Thee I rest;\nForsake me not, I look to Thee,\nLet me Thy great salvation see.",
+    "Themselves entangled in their snare,\nTheir own defeat my foes prepare;\nO keep me, Lord, nor let me fall,\nProtect and lead me safe through all."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | c4 F2 | G4 G2 | A6 |",
+        "alto": "F2 F2 F2 | F4 F2 | F4 E2 | F6 |",
+        "tenor": "C2 C2 C2 | C4 A,2 | D4 C2 | C6 |",
+        "bass": "F,2 F,2 F,2 | A,,4 D,2 | B,,4 C,2 | F,6 |"
+      },
+      "underlay": "1.~O Lord, make haste to hear my cry,",
+      "additionalUnderlay": [
+        "2.~When in the morn- ing un- to Thee",
+        "3.~When un- to Thee I look and pray",
+        "4.~Guard Thou my thoughts, I Thee im- plore,",
+        "5.~O right- eous God, Thy chas- tise- ment,",
+        "6.~While wick- ed- ness my foes de- vise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | B4 G2 | A4 B2 | G6 |",
+        "alto": "F2 F2 F2 | F4 E2 | F4 G2 | E6 |",
+        "tenor": "C2 C2 C2 | D4 C2 | C4 D2 | C6 |",
+        "bass": "A,2 A,2 A,2 | G,4 C,2 | F,4 B,,2 | C,6 |"
+      },
+      "underlay": "To Thee I call, on Thee re- ly;",
+      "additionalUnderlay": [
+        "I lift my voice and bring my plea,",
+        "With lift- ed hands at close of day,",
+        "And of my lips keep Thou the door;",
+        "Though sent thro’ foes, in love is sent;",
+        "To Thee my con- stant prayer shall rise;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | G4 G2 | =B4 B2 | c6 |",
+        "alto": "E2 E2 E2 | F4 F2 | F4 F2 | E6 |",
+        "tenor": "C2 G,2 C2 | D4 G,2 | G,4 D2 | C6 |",
+        "bass": "C,2 C,2 C,2 | =B,,4 B,,2 | G,,4 G,2 | C,6 |"
+      },
+      "underlay": "In- cline to me a gra- cious ear,",
+      "additionalUnderlay": [
+        "Then let my prayer as in- cense rise",
+        "Then as the eve- ning sac- ri- fice",
+        "Nor leave my sin- ful heart to stray",
+        "Though griev- ous, it will pro- fit me,",
+        "When their in- jus- tice is o’er- thrown"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | (A2 G2) F2 | F4 E2 | F6 |]",
+        "alto": "F2 F2 _E2 | D4 D2 | C4 C2 | C6 |]",
+        "tenor": "C2 C2 C2 | B,4 A,2 | (G,2 A,2) B,2 | A,6 |]",
+        "bass": "F,2 F,2 F,2 | B,,4 B,,2 | C,4 C,2 | F,6 |]"
+      },
+      "underlay": "And, when I call, _ in mer- cy hear.",
+      "additionalUnderlay": [
+        "To God en- throned _ a- bove the skies.",
+        "Let my re- quest _ ac- cept- ed rise.",
+        "Where e- vil foot- _ steps lead the way.",
+        "A heal- ing oint- _ ment it shall be.",
+        "My gen- tle- ness _ shall still be shown."
+      ]
+    }
+  ]
+}

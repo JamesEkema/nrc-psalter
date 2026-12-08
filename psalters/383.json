@@ -1,0 +1,85 @@
+{
+  "identifier": "383",
+  "title": "The Lord Our Maker",
+  "psalm": 139,
+  "tune": "St. Crispin",
+  "composer": "George J. Elvey",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 100,
+  "printPage": 327,
+  "scanLeaf": 332,
+  "stanzasInScore": 5,
+  "verses": [
+    "All that I am I owe to Thee,\nThy wisdom, Lord, hath fashioned me;\nI give my Maker thankful praise,\nWhose wondrous works my soul amaze.",
+    "Ere into being I was brought,\nThy eye did see, and in Thy thought\nMy life in all its perfect plan\nWas ordered ere my days began.",
+    "Thy thoughts, O God, how manifold,\nMore precious unto me than gold!\nI muse on their infinity,\nAwaking I am still with Thee.",
+    "The wicked Thou wilt surely slay,\nFrom me let sinners turn away;\nThey speak against the Name divine,\nI count God’s enemies as mine.",
+    "Search me, O God, my heart discern,\nTry me, my inmost thought to learn;\nAnd lead me, if in sin I stray,\nTo choose the everlasting way."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | B4 E2 | F4 F2 | G6 |",
+        "alto": "E2 E2 E2 | E4 E2 | E4 D2 | E6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 G,2 | C4 B,2 | B,6 |",
+        "bass": "E,2 E,2 E,2 | G,,4 C,2 | A,,4 B,,2 | E,6 |"
+      },
+      "underlay": "1.~All that I am I owe to Thee,",
+      "additionalUnderlay": [
+        "2.~Ere in- to be- ing I was bro’t,",
+        "3.~Thy thoughts, O God, how man- i- fold,",
+        "4.~The wick- ed Thou wilt sure- ly slay,",
+        "5.~Search me, O God, my heart dis- cern,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | e4 d2 | c4 c2 | B6 |",
+        "alto": "F2 G2 F2 | E4 F2 | (G2 C2) E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | =A,4 B,2 | B,4 =A,2 | B,6 |",
+        "bass": "D,2 E,2 D,2 | C,4 B,,2 | (E,2 F,2) F,2 | B,,6 |"
+      },
+      "underlay": "Thy wis- dom, Lord, hath fash- ioned me;",
+      "additionalUnderlay": [
+        "Thy eye did see, and in Thy tho’t",
+        "More pre- cious un- to me than gold!",
+        "From me let sin- ners turn a- way;",
+        "Try me, my in- most tho’t to learn;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | B4 G2 | A4 A2 | A6 |",
+        "alto": "D2 D2 D2 | =E4 E2 | F4 E2 | D6 |",
+        "tenor": "G,2 G,2 G,2 | G,4 C2 | C4 C2 | B,6 |",
+        "bass": "G,2 G,2 G,2 | C,4 C,2 | F,4 F,2 | B,,6 |"
+      },
+      "underlay": "I give my Mak- er thank- ful praise,",
+      "additionalUnderlay": [
+        "My life in all its per- fect plan",
+        "I muse on their in- fin- i- ty,",
+        "They speak a- gainst the Name di- vine,",
+        "And lead me, if in sin I stray,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | G4 B2 | F4 F2 | E6 |]",
+        "alto": "E2 E2 F2 | E4 E2 | E4 D2 | E6 |]",
+        "tenor": "B,2 B,2 =B,2 | C4 B,2 | B,4 A,2 | G,6 |]",
+        "bass": "E,2 E,2 D,2 | C,4 G,,2 | B,,4 B,,2 | E,6 |]"
+      },
+      "underlay": "Whose won- drous works my soul a- maze.",
+      "additionalUnderlay": [
+        "Was or- dered ere my days be- gan.",
+        "A- wak- ing I am still with Thee.",
+        "I count God’s en- e- mies as mine.",
+        "To choose the ev- er- last- ing way."
+      ]
+    }
+  ]
+}

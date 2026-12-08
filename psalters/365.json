@@ -1,0 +1,80 @@
+{
+  "identifier": "365",
+  "title": "Pardoning Mercy",
+  "psalm": 130,
+  "tune": "Bullinger",
+  "composer": "Ethelbert W. Bullinger",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 106,
+  "printPage": 311,
+  "scanLeaf": 316,
+  "stanzasInScore": 4,
+  "verses": [
+    "From the depths my prayer ascendeth\nUnto God on high;\nHear, O Lord, my supplication\nAnd my cry.",
+    "None can stand unscathed and blameless\nIn Thy judgement just,\nBut the contrite in Thy mercy\nHumbly trust.",
+    "Lord, my hope is in Thy promise,\nAnd I wait for Thee\nMore than they who watch for morning,\nLight to see.",
+    "With the Lord is tender mercy,\nAnd redeeming love;\nIsrael, look for full salvation\nFrom above."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "(E2 F2) E2 | A4 c2 | (B2 F2) G2 | F4 E2 |",
+        "alto": "(C2 D2) C2 | C4 E2 | D4 D2 | C4 C2 |",
+        "tenor": "A,4 A,2 | E,4 A,2 | (G,2 A,2) B,2 | A,4 A,2 |",
+        "bass": "A,,4 A,,2 | A,,4 A,,2 | E,4 E,2 | A,,4 A,,2 |"
+      },
+      "underlay": "1.~From _ the depths my prayer _ as- cend- eth",
+      "additionalUnderlay": [
+        "2.~None _ can stand un- scathed _ and blame- less",
+        "3.~Lord, _ my hope is in _ Thy prom- ise,",
+        "4.~With _ the Lord is ten- _ der mer- cy,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 | (c2 B2) F2 | B6 |",
+        "alto": "E4 E2 | =D4 D2 | E6 |",
+        "tenor": "C4 C2 | A,4 A,2 | G,6 |",
+        "bass": "A,4 A,2 | F,4 F,2 | E,6 |"
+      },
+      "underlay": "Un- to God _ on high;",
+      "additionalUnderlay": [
+        "In Thy judg- _ ment just,",
+        "And I wait _ for Thee",
+        "And re- deem- _ ing love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(E2 F2) E2 | c4 c2 | (c2 d2) c2 | (c2 B2) F2 |",
+        "alto": "D4 D2 | C4 E2 | E4 E2 | D4 D2 |",
+        "tenor": "G,4 G,2 | A,4 A,2 | =A,4 A,2 | F,4 B,2 |",
+        "bass": "E,4 E,2 | A,4 A,2 | F,4 F,2 | B,,4 B,,2 |"
+      },
+      "underlay": "Hear, _ O Lord, my sup- _ pli- ca- _ tion",
+      "additionalUnderlay": [
+        "But _ the con- trite in _ Thy mer- _ cy",
+        "More _ than they who watch _ for morn- _ ing,",
+        "Is- _ rael, look for full _ sal- va- _ tion"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G6- | (G2 F2) G2 | A6 |]",
+        "alto": "D6- | D4 D2 | C6 |]",
+        "tenor": "B,6- | (B,2 A,2) B,2 | A,6 |]",
+        "bass": "E,6- | E,4 E,2 | A,,6 |]"
+      },
+      "underlay": "And _ _ my cry.",
+      "additionalUnderlay": [
+        "Hum- _ _ bly trust.",
+        "Light _ _ to see.",
+        "From _ _ a- bove."
+      ]
+    }
+  ]
+}
