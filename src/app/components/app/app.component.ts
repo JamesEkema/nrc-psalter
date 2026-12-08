@@ -39,6 +39,7 @@ export class AppComponent {
   private installPrompt?: InstallPrompt;
   private lastUpdateCheck = 0;
   private checkingUpdate = false;
+  private readonly compactLayout = matchMedia('(max-width: 1200px)');
 
   readonly installed = signal(matchMedia('(display-mode: standalone)').matches ||
     (navigator as Navigator & { standalone?: boolean }).standalone === true);
@@ -48,7 +49,7 @@ export class AppComponent {
   readonly buildId = signal('');
   readonly updateReady = signal(false);
   readonly showInstallHelp = signal(false);
-  readonly compact = signal(matchMedia('(max-width: 760px)').matches);
+  readonly compact = signal(this.compactLayout.matches);
   readonly readerView = signal<'score' | 'lyrics'>('score');
   readonly findModes = findModes;
   readonly findMode = signal<FindMode>('number');
@@ -235,7 +236,7 @@ export class AppComponent {
 
   @HostListener('window:resize')
   updateLayout(): void {
-    this.compact.set(matchMedia('(max-width: 760px)').matches);
+    this.compact.set(this.compactLayout.matches);
   }
 
   @HostListener('window:online')

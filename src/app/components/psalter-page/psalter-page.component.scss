@@ -171,7 +171,7 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .sheet-controls .range-control input { height: 40px; }
 .sheet-play { display: flex; justify-content: flex-end; margin-top: 11px; }
 .sheet-play .play { min-height: 44px; }
-@media (max-width: 760px) {
+@media (max-width: 1200px) {
   :host { display: block; }
   article { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
   article.playback-active { padding-bottom: 25px; }

@@ -224,7 +224,7 @@
 .psalm-results-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
 .psalm-results-header h3 { margin: 0; font: 650 1rem/1.35 var(--heading); }
 
-@media (max-width: 760px) {
+@media (max-width: 1200px) {
   .container { width: calc(100% - 28px); }
   .content-shell { width: 100%; padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
   .topbar { padding-top: env(safe-area-inset-top); }
