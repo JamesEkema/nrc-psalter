@@ -32,10 +32,11 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   background-color: #fcf9f0;
 }
 .score-caption { display: flex; gap: 10px; justify-content: space-between; align-items: center; color: var(--muted); font-size: .86rem; }
+.score-key { flex: none; color: var(--accent); font-weight: 700; }
 .score-option {
-  position: relative; display: inline-flex; flex: none; align-items: center; gap: 5px; overflow: hidden;
+  position: relative; display: inline-flex; align-items: center; gap: 5px; overflow: hidden;
   min-height: 44px; padding-inline: 8px; border: 1px solid var(--control-line); border-radius: 7px;
-  color: var(--accent); font-weight: 700; background: var(--paper);
+  background: var(--paper);
 }
 .score-option:hover { background: var(--surface-hover); }
 .score-option:focus-within { outline: 2px solid var(--accent-mid); outline-offset: 2px; }

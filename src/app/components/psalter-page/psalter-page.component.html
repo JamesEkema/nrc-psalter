@@ -63,11 +63,15 @@
       <section class="score-panel" aria-label="Score">
         <div class="score-caption">
           <span>{{ scoreStanzaLabel() }}@if (enabledVoices().size) { · {{ scoreVoiceLabel() }} }</span>
-          <label class="score-option score-key">
-            <span aria-hidden="true">{{ scoreKeyLabel() }}</span>
-            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
-            <ng-container *ngTemplateOutlet="keyPicker; context: { label: 'Change score key' }"></ng-container>
-          </label>
+          @if (compact()) {
+            <label class="score-option score-key">
+              <span aria-hidden="true">{{ scoreKeyLabel() }}</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+              <ng-container *ngTemplateOutlet="keyPicker; context: { label: 'Change score key' }"></ng-container>
+            </label>
+          } @else {
+            <span class="score-key">{{ scoreKeyLabel() }}</span>
+          }
         </div>
         @if (enabledVoices().size) {
           <div class="notation-viewport" #scoreViewport tabindex="0" role="group"
