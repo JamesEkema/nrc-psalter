@@ -39,8 +39,9 @@ export class SystemMedia {
   start(selection: MediaSelection): void {
     if (this.session) {
       this.session.metadata = new MediaMetadata({
-        title: `Psalter ${selection.identifier} · ${selection.title}`,
-        artist: 'NRC Psalter',
+        title: `Psalter ${selection.identifier}`,
+        artist: selection.title,
+        album: 'NRC Psalter',
         artwork: [192, 512].map(size => ({
           src: new URL(`icons/psalter-plum-${size}.png`, document.baseURI).href,
           sizes: `${size}x${size}`,
