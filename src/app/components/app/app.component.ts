@@ -193,6 +193,22 @@ export class AppComponent {
     this.findDialog()?.nativeElement.querySelector('input')?.focus();
   }
 
+  openPsalm(psalm: number): void {
+    this.selectedPsalm.set(psalm);
+    this.changeDetector.detectChanges();
+    const dialog = this.findDialog()?.nativeElement;
+    if (!dialog) return;
+    dialog.scrollTop = 0;
+    dialog.querySelector<HTMLElement>('#psalm-results-title')?.focus({ preventScroll: true });
+  }
+
+  backToPsalmIndex(): void {
+    const psalm = this.selectedPsalm();
+    this.selectedPsalm.set(null);
+    this.changeDetector.detectChanges();
+    this.findDialog()?.nativeElement.querySelector<HTMLButtonElement>(`[data-psalm="${psalm}"]`)?.focus();
+  }
+
   openNumber(): void {
     const number = this.numberInput.value.trim();
     const identifier = number.toLowerCase().replace(/^0+(?=\d)/, '');

@@ -167,7 +167,7 @@
   border-radius: 9px;
   background: var(--surface-hover);
 }
-.find-modes button, .psalm-grid button {
+.find-modes button, .psalm-grid button, .psalm-results-header button {
   min-height: 44px;
   padding: 6px 8px;
   border: 1px solid transparent;
@@ -178,7 +178,7 @@
   font-weight: 650;
 }
 .find-modes button { padding-inline: 3px; }
-.find-modes button[aria-pressed='true'], .psalm-grid button[aria-pressed='true'] {
+.find-modes button[aria-pressed='true'] {
   background: var(--paper);
   border-color: var(--control-line);
 }
@@ -206,8 +206,9 @@
 .find-sheet .selection-list { margin-bottom: 0; }
 .find-sheet .search input { font-size: 1rem; }
 .psalm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 6px; }
-.psalm-grid button { border-color: var(--line); }
-.psalm-grid button[aria-pressed='true'] { color: #fff; background: var(--accent); }
+.psalm-grid button, .psalm-results-header button { border-color: var(--line); }
+.psalm-results-header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.psalm-results-header h3 { margin: 0; font: 650 1rem/1.35 var(--heading); }
 
 @media (max-width: 760px) {
   .container { width: calc(100% - 28px); }

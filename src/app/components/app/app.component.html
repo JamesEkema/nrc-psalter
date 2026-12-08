@@ -171,14 +171,21 @@
           }
         }
         @case ('psalm') {
-          <div class="psalm-grid" role="group" aria-label="Psalms">
-            @for (psalm of psalmNumbers(); track psalm) {
-              <button type="button" [attr.aria-label]="'Psalm ' + psalm"
-                [attr.aria-pressed]="selectedPsalm() === psalm" (click)="selectedPsalm.set(psalm)">{{ psalm }}</button>
-            }
-          </div>
-          @if (selectedPsalm() !== null) {
-            <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: psalmResults(), inSheet: true }"></ng-container>
+          @if (selectedPsalm(); as psalm) {
+            <section aria-labelledby="psalm-results-title">
+              <div class="psalm-results-header">
+                <button type="button" (click)="backToPsalmIndex()">← All Psalms</button>
+                <h3 id="psalm-results-title" tabindex="-1">Psalm {{ psalm }}</h3>
+              </div>
+              <ng-container *ngTemplateOutlet="selectionRows; context: { $implicit: psalmResults(), inSheet: true }"></ng-container>
+            </section>
+          } @else {
+            <div class="psalm-grid" role="group" aria-label="Psalms">
+              @for (psalm of psalmNumbers(); track psalm) {
+                <button type="button" [attr.aria-label]="'Psalm ' + psalm" [attr.data-psalm]="psalm"
+                  (click)="openPsalm(psalm)">{{ psalm }}</button>
+              }
+            </div>
           }
         }
         @case ('favorites') {
