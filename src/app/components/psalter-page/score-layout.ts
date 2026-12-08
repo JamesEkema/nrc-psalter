@@ -138,13 +138,13 @@ function tupletSpans(voice: readonly VoiceItem[]): string[] {
   let number: number | undefined;
   for (const item of voice) {
     if (item.el_type !== 'note') continue;
-    if (item.startTriplet !== undefined) {
-      number = item.startTriplet;
+    if (item['startTriplet'] !== undefined) {
+      number = item['startTriplet'];
       start = time;
-      multiplier = item.tripletMultiplier ?? 1;
+      multiplier = item['tripletMultiplier'] ?? 1;
     }
     time += item.duration * multiplier;
-    if (item.endTriplet && number !== undefined) {
+    if (item['endTriplet'] && number !== undefined) {
       spans.push(`${number}:${Math.round(start * 1e6)}:${Math.round(time * 1e6)}`);
       multiplier = 1;
       number = undefined;
