@@ -147,17 +147,24 @@
 </ng-template>
 
 <ng-template #play>
-  <button class="play" type="button"
-    [disabled]="!enabledVoices().size || (!audio.playing() && audio.instrumentStatus() === 'loading')"
-    (click)="togglePlayback()">
-    @if (audio.playing()) {
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
-      Stop
-    } @else {
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
-      {{ audio.paused() ? 'Resume' : 'Play' }}
+  <div class="play-controls">
+    <button #playButton class="play" type="button"
+      [disabled]="!enabledVoices().size || (!audio.playing() && audio.instrumentStatus() === 'loading')"
+      (click)="togglePlayback()">
+      @if (audio.playing()) {
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+        Pause
+      } @else {
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.8v14.4L20 12z"/></svg>
+        {{ audio.paused() ? 'Resume' : 'Play' }}
+      }
+    </button>
+    @if (audio.playing() || audio.paused()) {
+      <button class="stop" type="button" aria-label="Stop" title="Stop" (click)="audio.stop(); playButton.focus()">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/></svg>
+      </button>
     }
-  </button>
+  </div>
 </ng-template>
 
 <ng-template #parts>

@@ -57,14 +57,22 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .lyrics li { white-space: pre-line; break-inside: avoid; margin-bottom: 14px; padding-left: 4px; }
 .lyrics li::marker { color: var(--accent); font-size: .82em; font-weight: 700; }
 .player { background: var(--surface-hover); border-bottom: 1px solid var(--line); padding: 14px 22px 11px; }
-.player-row { display: grid; grid-template-columns: 124px minmax(140px, 1fr) 112px; gap: 20px; align-items: end; }
+.player-row { display: grid; grid-template-columns: minmax(124px, max-content) minmax(140px, 1fr) 112px; gap: 20px; align-items: end; }
+.play-controls { display: flex; gap: 6px; }
 .play {
+  flex: 1;
   display: inline-flex; justify-content: center; align-items: center; gap: 7px;
   min-height: 43px; padding: 6px 10px; border: 0; border-radius: 7px;
   color: #fff; background: var(--accent); font-weight: 680; white-space: nowrap; font-size: .9rem;
 }
 .play:hover { background: var(--accent-hover); }
-.play svg { height: 17px; width: 17px; fill: currentColor; }
+.play svg, .stop svg { height: 17px; width: 17px; fill: currentColor; }
+.stop {
+  display: grid; place-items: center; flex: none; width: 44px; min-height: 44px; padding: 0;
+  border: 1px solid var(--control-line); border-radius: 8px;
+  background: var(--paper); color: var(--accent);
+}
+.stop:hover { background: var(--accent-soft); }
 .range-control { display: grid; gap: 0; }
 .control-title { display: flex; justify-content: space-between; gap: 8px; font-size: .875rem; font-weight: 650; }
 .control-title strong { color: var(--accent); white-space: nowrap; }
@@ -107,7 +115,7 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .audio-error { color: var(--error); font-size: .88rem; margin-top: 8px; }
 
 @media (max-width: 880px) {
-  .player-row { gap: 12px; grid-template-columns: 114px minmax(100px, 1fr) 95px; }
+  .player-row { gap: 12px; grid-template-columns: minmax(114px, max-content) minmax(100px, 1fr) 95px; }
   .sound-row { gap: 12px; }
 }
 .reader-toolbar {

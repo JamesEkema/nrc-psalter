@@ -232,7 +232,7 @@ export class AudioService {
     this.error.set('');
   }
 
-  private pause(): void {
+  pause(): void {
     if (!this.playback) {
       this.stop();
       return;

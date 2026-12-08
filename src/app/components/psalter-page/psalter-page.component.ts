@@ -261,7 +261,7 @@ export class PsalterPageComponent {
   }
 
   togglePlayback(): void {
-    if (this.audio.playing()) this.audio.stop();
+    if (this.audio.playing()) this.audio.pause();
     else if (this.enabledVoices().size) void this.audio.play(this.psalter(), this.music(), this.bpm(), this.verseCount());
   }
 
