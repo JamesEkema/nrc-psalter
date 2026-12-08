@@ -1,0 +1,90 @@
+{
+  "identifier": "387",
+  "title": "Our Only Saviour",
+  "psalm": 142,
+  "tune": "Hamburg",
+  "composer": "Arranged by Lowell Mason",
+  "meter": "2/2",
+  "key": "F",
+  "bpm": 116,
+  "printPage": 330,
+  "scanLeaf": 335,
+  "stanzasInScore": 6,
+  "verses": [
+    "To God my earnest voice I raise,\nTo God my voice imploring prays;\nBefore His face my grief I show\nAnd tell my trouble and my woe.",
+    "When gloom and sorrow compass me,\nThe path I take is known to Thee,\nAnd all the toils that foes do lay\nTo snare Thy servant in his way.",
+    "All unprotected, lo, I stand,\nNo friendly guardian at my hand,\nNo place of flight or refuge near,\nAnd none to whom my soul is dear.",
+    "O Lord, my Saviour, now to Thee,\nWithout a hope besides, I flee,\nTo Thee, my shelter from the strife,\nMy portion in the land of life.",
+    "Be Thou my help when troubles throng,\nFor I am weak and foes are strong;\nMy captive soul from prison bring,\nAnd thankful praises I will sing.",
+    "The righteous then shall gather round\nTo share the blessing I have found,\nTheir hearts made glad because they see\nHow richly God has dealt with me."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 F2 G2 | A4 (G2 A2) | B4 (A2 G2) | A8 |",
+        "alto": "C4 C2 E2 | F4 (G2 ^F2) | G4 (F2 E2) | F8 |",
+        "tenor": "A,4 A,2 C2 | C4 D4 | D4 C4 | C8 |",
+        "bass": "F,4 F,2 C,2 | F,4 (B,2 A,2) | G,4 C,4 | F,8 |"
+      },
+      "underlay": "1.~To God my ear- nest _ voice I _ raise,",
+      "additionalUnderlay": [
+        "2.~When gloom and sor- row _ com- pass _ me,",
+        "3.~All un- pro- tect- ed, _ lo, I _ stand,",
+        "4.~O Lord, my Sav- iour, _ now to _ Thee,",
+        "5.~Be Thou my help when _ troub- les _ throng,",
+        "6.~The right- eous then shall _ gath- er _ round"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | B4 (A2 G2) | F4 (E2 F2) | G8 |",
+        "alto": "F4 F2 F2 | F4 (F2 E2) | F4 C4 | E8 |",
+        "tenor": "C4 C2 C2 | D4 C4 | C4 (B,2 A,2) | C8 |",
+        "bass": "F,4 F,2 F,2 | F,4 (F,2 B,2) | A,4 (G,2 F,2) | C,8 |"
+      },
+      "underlay": "To God my voice im- _ plor- ing _ prays;",
+      "additionalUnderlay": [
+        "The path I take is _ known to _ Thee,",
+        "No friend- ly guard- ian _ at my _ hand,",
+        "With- out a hope be- _ sides, I _ flee,",
+        "For I am weak and _ foes are _ strong;",
+        "To share the bless- ing _ I have _ found,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 G2 | A4 (G2 A2) | B4 (A2 G2) | A8 |",
+        "alto": "C4 C2 E2 | F4 (G2 ^F2) | G4 (F2 E2) | F8 |",
+        "tenor": "A,4 A,2 C2 | C4 (D2 C2) | D4 C4 | C8 |",
+        "bass": "F,4 F,2 C,2 | F,4 (B,2 A,2) | G,4 C,4 | F,8 |"
+      },
+      "underlay": "Be- fore His face my _ grief I _ show",
+      "additionalUnderlay": [
+        "And all the toils that _ foes do _ lay",
+        "No place of flight or _ ref- uge _ near,",
+        "To Thee, my shel- ter _ from the _ strife,",
+        "My cap- tive soul from _ pris- on _ bring,",
+        "Their hearts made glad be- _ cause they _ see"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | G4 F4 | G4 (A2 G2) | F8 |]",
+        "alto": "F4 F2 F2 | E4 F4 | F4 E4 | F8 |]",
+        "tenor": "C4 C2 C2 | (C2 B,2) A,4 | D4 (C2 B,2) | A,8 |]",
+        "bass": "F,4 F,2 F,2 | C,4 D,4 | B,,4 C,4 | F,8 |]"
+      },
+      "underlay": "And tell my troub- le and my _ woe.",
+      "additionalUnderlay": [
+        "To snare Thy serv- ant in his _ way.",
+        "And none to whom my soul is _ dear.",
+        "My por- tion in the land of _ life.",
+        "And thank- ful prais- es I will _ sing.",
+        "How rich- ly God has dealt with _ me."
+      ]
+    }
+  ]
+}

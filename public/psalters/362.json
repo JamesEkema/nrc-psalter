@@ -1,0 +1,103 @@
+{
+  "identifier": "362",
+  "title": "Redemption and Forgiveness",
+  "psalm": 130,
+  "tune": "Sandon",
+  "composer": "Charles H. Purday",
+  "meter": "2/2",
+  "key": "G",
+  "bpm": 118,
+  "printPage": 309,
+  "scanLeaf": 314,
+  "stanzasInScore": 3,
+  "verses": [
+    "From out the depths I cry, O Lord, to Thee;\nLord, hear my call;\nI love Thee, Lord, for Thou dost heed my plea,\nForgiving all;\nIf Thou shouldst mark our sins, who then could stand?\nBut grace and mercy dwell at Thy right hand.",
+    "I wait for God, the Lord, and on His word\nMy hope relies;\nMy soul still waits and looks unto the Lord\nTill light arise;\nI look for Him to drive away my night,\nYea, more than watchmen look for morning light.",
+    "Hope in the Lord, ye waiting saints, and He\nWill well provide,\nFor mercy and redemption full and free\nWith Him abide;\nFrom sin and evil, mighty though they seem,\nHis arm almighty will His saints redeem."
+  ],
+  "printSystemBreaks": [
+    5,
+    11,
+    17
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 B2 B2 | c6 B2 | B2 A2 G2 A2 | B6 |",
+        "alto": "G4 G2 G2 | G6 G2 | F2 F2 G2 F2 | G6 |",
+        "tenor": "D4 D2 D2 | E6 D2 | C2 C2 B,2 A,2 | G,6 |",
+        "bass": "G,4 G,2 G,2 | G,6 G,2 | D,2 D,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "1.~From out the depths I cry, O Lord, to Thee;",
+      "additionalUnderlay": [
+        "2.~I wait for God, the Lord, and on His word",
+        "3.~Hope in the Lord, ye wait- ing saints, and He"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A4 F4 | G8 |",
+        "alto": "B,2 | E4 D4 | D8 |",
+        "tenor": "G,2 | C4 C4 | B,8 |",
+        "bass": "E,2 | C,4 D,4 | G,8 |"
+      },
+      "underlay": "Lord, hear my call;",
+      "additionalUnderlay": [
+        "My hope re- lies;",
+        "Will well pro- vide,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 B2 | c6 B2 | B2 A2 G2 A2 | B6 |",
+        "alto": "G4 G2 G2 | G6 G2 | F2 F2 G2 F2 | G6 |",
+        "tenor": "D4 D2 D2 | E6 D2 | C2 C2 B,2 A,2 | G,6 |",
+        "bass": "G,4 G,2 G,2 | G,6 G,2 | D,2 D,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "I love Thee, Lord, for Thou dost heed my plea,",
+      "additionalUnderlay": [
+        "My soul still waits and looks un- to the Lord",
+        "For mer- cy and re- demp- tion full and free"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A4 F4 | G8 |",
+        "alto": "B,2 | E4 D4 | D8 |",
+        "tenor": "G,2 | C4 C4 | B,8 |",
+        "bass": "E,2 | C,4 D,4 | G,8 |"
+      },
+      "underlay": "For- giv- ing all;",
+      "additionalUnderlay": [
+        "Till light a- rise;",
+        "With Him a- bide;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 B2 | c4 A4 | d2 c2 B2 A2 | B6 |",
+        "alto": "F4 F2 G2 | F4 F4 | G2 F2 G2 F2 | G6 |",
+        "tenor": "D4 C2 B,2 | A,4 D4 | D2 D2 D2 D2 | D6 |",
+        "bass": "D,4 D,2 D,2 | D,4 D,4 | B,2 A,2 G,2 D,2 | G,6 |"
+      },
+      "underlay": "If Thou shouldst mark our sins, who then could stand?",
+      "additionalUnderlay": [
+        "I look for Him to drive a- way my night,",
+        "From sin and e- vil, might- y though they seem,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | e4 d4 | c6 B2 | d2 c2 B2 A2 | G8 |]",
+        "alto": "G2 | G4 G4 | F6 G2 | A2 A2 G2 F2 | G8 |]",
+        "tenor": "D2 | C4 D4 | D6 D2 | E2 E2 D2 C2 | B,8 |]",
+        "bass": "B,2 | C4 B,4 | A,6 G,2 | C,2 C,2 D,2 D,2 | G,8 |]"
+      },
+      "underlay": "But grace and mer- cy dwell at Thy right hand.",
+      "additionalUnderlay": [
+        "Yea, more than watch- men look for morn- ing light.",
+        "His arm al- might- y will His saints re- deem."
+      ]
+    }
+  ]
+}

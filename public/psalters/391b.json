@@ -1,0 +1,80 @@
+{
+  "identifier": "391b",
+  "title": "Reliance and Supplication",
+  "psalm": 143,
+  "tune": "Mear",
+  "composer": "Anonymous",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 94,
+  "printPage": 335,
+  "scanLeaf": 340,
+  "stanzasInScore": 4,
+  "verses": [
+    "When morning lights the eastern skies,\nO Lord, Thy mercy show;\nOn Thee alone my hope relies,\nLet me Thy kindness know.",
+    "Teach me the way that I should go;\nI lift my soul to Thee;\nFor refuge from the cruel foe\nTo Thee, O Lord, I flee.",
+    "Thou art my God, to Thee I pray,\nTeach me Thy will to heed;\nAnd in the right and perfect way\nMay Thy good Spirit lead.",
+    "For Thy Name’s sake, O gracious Lord\nRevive my soul and bless.\nAnd in Thy faithfulness and love\nRedeem me from distress."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | c2 c2 A2 A2 | F2 A2 G2 |",
+        "alto": "C2 | F2 E2 F2 F2 | D2 F2 E2 |",
+        "tenor": "A,2 | A,2 C2 C2 D2 | A,2 C2 C2 |",
+        "bass": "F,2 | F,2 C,2 F,2 D,2 | D,2 A,,2 C,2 |"
+      },
+      "underlay": "1.~When morn- ing lights the east- ern skies,",
+      "additionalUnderlay": [
+        "2.~Teach me the way that I should go;",
+        "3.~Thou art my God, to Thee I pray,",
+        "4.~For Thy Name’s sake, O gra- cious Lord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 F2 c2 =B2 | c6 |",
+        "alto": "E2 | F2 F2 E2 D2 | E6 |",
+        "tenor": "C2 | C2 F,2 G,2 G,2 | G,6 |",
+        "bass": "C,2 | F,2 D,2 C,2 G,,2 | C,6 |"
+      },
+      "underlay": "O Lord, Thy mer- cy show;",
+      "additionalUnderlay": [
+        "I lift my soul to Thee;",
+        "Teach me Thy will to heed;",
+        "Re- vive my soul and bless."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d2 c2 c2 F2 | B2 A2 G2 |",
+        "alto": "E2 | F2 E2 F2 F2 | F2 F2 E2 |",
+        "tenor": "G,2 | B,2 G,2 A,2 A,2 | D2 C2 C2 |",
+        "bass": "C,2 | B,,2 C,2 F,2 D,2 | B,,2 F,2 C,2 |"
+      },
+      "underlay": "On Thee a- lone my hope re- lies,",
+      "additionalUnderlay": [
+        "For ref- uge from my cru- el foe",
+        "And in the right and per- fect way",
+        "And in Thy faith- ful- ness and love"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | c2 A2 B2 G2 | F6 |]",
+        "alto": "D2 | E2 F2 F2 E2 | F6 |]",
+        "tenor": "F,2 | G,2 A,2 D2 CB, | A,6 |]",
+        "bass": "D,2 | C,2 F,2 B,,2 C,2 | F,6 |]"
+      },
+      "underlay": "Let me Thy kind- ness know.",
+      "additionalUnderlay": [
+        "To Thee, O Lord, I flee.",
+        "May Thy good Spir- it lead.",
+        "Re- deem me from dis- tress."
+      ]
+    }
+  ]
+}

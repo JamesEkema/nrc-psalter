@@ -1,0 +1,156 @@
+{
+  "identifier": "402",
+  "title": "Reasons for Praise",
+  "psalm": 147,
+  "tune": "Hartford",
+  "composer": "John B. Dykes",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 98,
+  "printPage": 344,
+  "scanLeaf": 349,
+  "stanzasInScore": 6,
+  "verses": [
+    "O sing ye Hallelujah!\n’Tis good our God to praise;\n’Tis pleasant and becoming\nTo Him our songs to raise;\nHe builds the walls of Zion,\nHe seeks her wandering sons,\nHe binds their wounds and comforts\nThe brokenhearted ones.",
+    "The starry hosts He numbers,\nHe calls them all by name;\nHis greatness and His wisdom\nHis wondrous works proclaim;\nThe meek He lifts to honor,\nHe humbles sinful pride;\nGive thanks to Him and utter\nHis praises far and wide.",
+    "The heavens with clouds He covers,\nHe sends the cheering rain;\nThe slopes of all the mountains\nHe fills with grass and grain;\nTo beast and bird His goodness\nTheir daily food supplies;\nHe cares for all His creatures,\nAttentive to their cries.",
+    "No human power delights Him,\nNo earthly pomp or pride;\nHe loves the meek who fear Him\nAnd in His love confide;\nThen praise Thy God, O Zion,\nHis gracious aid confess;\nHe gives thee peace and plenty,\nHis gifts thy children bless.",
+    "He sends His swift commandment,\nAnd snow and ice enfold\nThe world, and none are able\nTo stand before His cold.\nAgain He gives commandment;\nThe winds of summer blow,\nThe snow and ice are melted,\nAgain the waters flow.",
+    "His statutes and His judgments\nHe makes His people know;\nTo them as to no others\nHis grace He loves to show;\nFor matchless grace and mercy\nYour grateful praises bring;\nTo Him give thanks forever,\nAnd Hallelujah sing."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | F2 G2 A2 c2 | B4 G2 |",
+        "alto": "E2 | D2 E2 D2 D2 | E4 E2 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | B,4 B,2 |",
+        "bass": "E,2 | A,2 G,2 F,2 A,2 | G,4 E,2 |"
+      },
+      "underlay": "1.~O sing ye Hal- le- lu- jah!",
+      "additionalUnderlay": [
+        "2.~The star- ry hosts He num- bers,",
+        "3.~The heavens with clouds He cov- ers,",
+        "4.~No hu- man power de- lights Him,",
+        "5.~He sends His swift com- mand- ment,",
+        "6.~His stat- utes and His judg- ments"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B3 G E2 F2 | G6 |",
+        "alto": "E2 | E3 E E2 D2 | E6 |",
+        "tenor": "C2 | G,3 B, G,2 B,2 | B,6 |",
+        "bass": "C,2 | B,,3 B,, B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "’Tis good our God to praise;",
+      "additionalUnderlay": [
+        "He calls them all by name;",
+        "He sends the cheer- ing rain;",
+        "No earth- ly pomp or pride;",
+        "And snow and ice en- fold",
+        "He makes His peo- ple know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 G2 A2 c2 | B4 G2 |",
+        "alto": "E2 | D2 E2 D2 D2 | E4 E2 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | B,4 B,2 |",
+        "bass": "G,2 | A,2 G,2 F,2 A,2 | G,4 E,2 |"
+      },
+      "underlay": "’Tis pleas- ant and be- com- ing",
+      "additionalUnderlay": [
+        "His great- ness and His wis- dom",
+        "The slopes of all the moun- tains",
+        "He loves the meek who fear Him",
+        "The world, and none are a- ble",
+        "To them as to no oth- ers"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e3 d c2 d2 | B6 |",
+        "alto": "F2 | G3 F E2 E2 | D6 |",
+        "tenor": "B,2 | B,3 B, =A,2 A,2 | B,6 |",
+        "bass": "D,2 | C,3 C, F,2 F,2 | B,,6 |"
+      },
+      "underlay": "To Him our songs to raise;",
+      "additionalUnderlay": [
+        "His won- drous works pro- claim;",
+        "He fills with grass and grain;",
+        "And in His love con- fide;",
+        "To stand be- fore His cold.",
+        "His grace He loves to show;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B3 F F2 G2 | F4 E2 |",
+        "alto": "E2 | D3 D D2 D2 | D4 E2 |",
+        "tenor": "G,2 | A,3 A, A,2 B,2 | A,4 G,2 |",
+        "bass": "B,,2 | B,,3 B,, B,,2 B,,2 | B,,4 E,2 |"
+      },
+      "underlay": "He builds the walls of Zi- on,",
+      "additionalUnderlay": [
+        "The meek He lifts to hon- or,",
+        "To beast and bird His good- ness",
+        "Then praise Thy God, O Zi- on,",
+        "A- gain He gives com- mand- ment;",
+        "For match- less grace and mer- cy"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e3 B B2 c2 | (B4 A2) |",
+        "alto": "A2 | G3 G G2 G2 | (G4 F2) |",
+        "tenor": "C2 | _D3 D D2 D2 | (_D4 C2) |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | (E,4 F,2) |"
+      },
+      "underlay": "He seeks her wan- d’ring sons, _",
+      "additionalUnderlay": [
+        "He hum- bles sin- ful pride; _",
+        "Their dai- ly food sup- plies; _",
+        "His gra- cious aid con- fess; _",
+        "The winds of sum- mer blow, _",
+        "Your grate- ful prais- es bring; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 G2 A2 | (B2 c2) d2 |",
+        "alto": "E2 | E2 E2 D2 D2 | E4 E2 |",
+        "tenor": "B,2 | C2 C2 B,2 B,2 | B,4 =A,2 |",
+        "bass": "G,2 | A,2 A,2 A,2 A,2 | G,4 C,2 |"
+      },
+      "underlay": "He binds their wounds and com- _ forts",
+      "additionalUnderlay": [
+        "Give thanks to Him and ut- _ ter",
+        "He cares for all His crea- _ tures,",
+        "He gives thee peace and plen- _ ty,",
+        "The snow and ice are melt- _ ed,",
+        "To Him give thanks for- ev- _ er,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | G3 A F2 B2 | E6 |]",
+        "alto": "E2 | E3 E E2 D2 | E6 |]",
+        "tenor": "A,2 | B,3 C B,2 A,2 | G,6 |]",
+        "bass": "C,2 | B,,3 B,, B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "The bro- ken- heart- ed ones.",
+      "additionalUnderlay": [
+        "His prais- es far and wide.",
+        "At- ten- tive to their cries.",
+        "His gifts thy chil- dren bless.",
+        "A- gain the wa- ters flow.",
+        "And Hal- le- lu- jah sing."
+      ]
+    }
+  ]
+}

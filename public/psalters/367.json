@@ -1,0 +1,179 @@
+{
+  "identifier": "367",
+  "title": "God and His Church",
+  "psalm": 132,
+  "tune": "Ulster",
+  "composer": "Robert Lowry",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 74,
+  "printPage": 312,
+  "scanLeaf": 317,
+  "stanzasInScore": 5,
+  "verses": [
+    "Gracious Lord, remember David,\nHow he made Thy house his care,\nHow he vowed to seek no pleasure\nTill Thy house he should prepare.\nLord, remember his devotion;\nRestless in his courts he trod\nTill he found a habitation\nFit for Israel’s mighty God.\nTill he found a habitation\nFit for Israel’s mighty God.",
+    "Far away God’s ark was resting;\nIt is with His people now;\nWe will go into His temple,\nAt His footstool we will bow.\nWith the ark Thy might revealing,\nEnter, Lord, into Thy rest;\nLet Thy priests be clothed with justice,\nLet Thy joyful saints be blest.\nLet Thy priests be clothed with justice,\nLet Thy joyful saints be blest.",
+    "Let the king behold Thy favor\nFor Thy servant David’s sake,\nUnto whom a sacred promise,\nSure and faithful, Thou didst make.\nIf his children keep Thy covenant\nAnd Thy testimony own,\nThen, as Thou, O Lord, hast promised,\nThey shall sit upon his throne.\nThen, as Thou, O Lord, hast promised,\nThey shall sit upon his throne.",
+    "Thou, the Lord, hast chosen Zion,\nThou hast ever loved her well;\nThis My resting place forever,\nHere, Thou sayst, I choose to dwell.\nSurely I will bless and help her,\nFeed her poor, her saints make glad,\nAnd her priests shall stand before Me\nIn salvation’s garments clad.\nAnd her priests shall stand before Me\nIn salvation’s garments clad.",
+    "I will cause the might of David\nEver more and more to grow,\nOn the path of My Anointed\nI will make a lamp to glow;\nAll His enemies shall perish,\nI will cover them with shame,\nBut His crown shall ever flourish,\nBlessed be His holy Name.\nBut His crown shall ever flourish,\nBlessed be His holy Name."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    14,
+    19,
+    24
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c3/2 c1/2 | c3 c B A | E2 A2 |",
+        "alto": "E3/2 E1/2 | E3 E D C | C2 C2 |",
+        "tenor": "A,3/2 A,1/2 | A,3 A, A, A, | A,2 E,2 |",
+        "bass": "A,,3/2 A,,1/2 | A,,3 A,, A,, A,, | A,,2 A,,2 |"
+      },
+      "underlay": "1.~Gra- cious Lord, re- mem- ber Da- vid,",
+      "additionalUnderlay": [
+        "2.~Far a- way God’s ark was rest- ing;",
+        "3.~Let the king be- hold Thy fa- vor",
+        "4.~Thou, the Lord, hast cho- sen Zi- on,",
+        "5.~I will cause the might of Da- vid"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A c | B3 G A B | c4 |",
+        "alto": "C E | E3 E E E | E4 |",
+        "tenor": "E, A, | G,3 B, A, G, | A,4 |",
+        "bass": "A,, A,, | E,3 D, C, B,, | A,,4 |"
+      },
+      "underlay": "How he made Thy house his care,",
+      "additionalUnderlay": [
+        "It is with His peo- ple now;",
+        "For Thy serv- ant Da- vid’s sake,",
+        "Thou hast ev- er loved her well;",
+        "Ev- er more and more to grow,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 c1/2 | d3 c B A | c2 B2 |",
+        "alto": "E3/2 E1/2 | F3 E D C | E2 E2 |",
+        "tenor": "A,3/2 A,1/2 | A,3 A, G, A, | A,2 G,2 |",
+        "bass": "A,3/2 A,1/2 | A,3 A, E, F, | E,2 E,2 |"
+      },
+      "underlay": "How he vowed to seek no pleas- ure",
+      "additionalUnderlay": [
+        "We will go in- to His tem- ple,",
+        "Un- to whom a sa- cred prom- ise,",
+        "This My rest- ing- place for- ev- er,",
+        "On the path of My A- noint- ed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B B | B3 F G A | G4 |",
+        "alto": "E E | =D3 D E F | E4 |",
+        "tenor": "G, G, | F,3 B, B, B, | B,4 |",
+        "bass": "E, E, | B,,3 B,, B,, B,, | E,4 |"
+      },
+      "underlay": "Till Thy house he should pre- pare.",
+      "additionalUnderlay": [
+        "At His foot- stool we will bow.",
+        "Sure and faith- ful, Thou didst make.",
+        "Here, Thou sayst, I choose to dwell.",
+        "I will make a lamp to glow;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F E | A3 B A F | E2 A2 |",
+        "alto": "D D | C3 D C D | C2 C2 |",
+        "tenor": "B, G, | A,3 A, A, A, | A,2 A,2 |",
+        "bass": "E, E, | A,,3 A,, A,, A,, | A,,2 A,,2 |"
+      },
+      "underlay": "Lord, re- mem- ber his de- vo- tion;",
+      "additionalUnderlay": [
+        "With the ark Thy might re- veal- ing,",
+        "If his chil- dren keep Thy cov- enant",
+        "Sure- ly I will bless and help her,",
+        "All His en- e- mies shall per- ish,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A B | c3 A d c | B4 |",
+        "alto": "E E | E3 C F E | E4 |",
+        "tenor": "A, G, | A,3 A, A, A, | G,4 |",
+        "bass": "C, E, | A,3 A, A, A, | E,4 |"
+      },
+      "underlay": "Rest- less in his courts he trod",
+      "additionalUnderlay": [
+        "En- ter, Lord, in- to Thy rest;",
+        "And Thy tes- ti- mo- ny own,",
+        "Feed her poor, her saints make glad,",
+        "I will cov- er them with shame,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c d | e3 c B A | B2 A2 |",
+        "alto": "E E | E3 E E E | D2 F2 |",
+        "tenor": "A, B, | C3 A, G, A, | F,2 A,2 |",
+        "bass": "A, A, | A,3 A,, B,, C, | D,2 D,2 |"
+      },
+      "underlay": "Till he found a hab- i- ta- tion",
+      "additionalUnderlay": [
+        "Let Thy priests be clothed with jus- tice,",
+        "Then, as Thou, O Lord, hast prom- ised,",
+        "And her priests shall stand be- fore Me",
+        "But His crown shall ev- er flour- ish,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G F | E A c2 B2 | c4 |",
+        "alto": "E D | C C E2 E2 | E4 |",
+        "tenor": "A, A, | A, A, A,2 G,2 | A,4 |",
+        "bass": "D, D, | E, E, E,2 E,2 | A,4 |"
+      },
+      "underlay": "Fit for Is- rael’s might- y God.",
+      "additionalUnderlay": [
+        "Let Thy joy- ful saints be blest.",
+        "They shall sit up- on his throne.",
+        "In sal- va- tion’s gar- ments clad.",
+        "Bless- ed be His ho- ly Name."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c d | e3 c B A | B2 A2 |",
+        "alto": "E E | E3 A G F | F2 F2 |",
+        "tenor": "A, B, | C3 E D C | D2 D2 |",
+        "bass": "A, A, | A,3 A, E, F, | D,2 D,2 |"
+      },
+      "underlay": "Till he found a hab- i- ta- tion",
+      "additionalUnderlay": [
+        "Let Thy priests be clothed with jus- tice,",
+        "Then, as Thou, O Lord, hast prom- ised,",
+        "And her priests shall stand be- fore Me",
+        "But His crown shall ev- er flour- ish,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G F | E A c2 B2 | A4 |]",
+        "alto": "E D | C E E2 E2 | E4 |]",
+        "tenor": "A, A, | A, C E2 D2 | C4 |]",
+        "bass": "D, D, | E, E, E,2 E,2 | A,,4 |]"
+      },
+      "underlay": "Fit for Is- rael’s might- y God.",
+      "additionalUnderlay": [
+        "Let Thy joy- ful saints be blest.",
+        "They shall sit up- on his throne.",
+        "In sal- va- tion’s gar- ments clad.",
+        "Bless- ed be His ho- ly Name."
+      ]
+    }
+  ]
+}

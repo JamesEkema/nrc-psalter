@@ -1,0 +1,83 @@
+{
+  "identifier": "379",
+  "title": "Memories of Zion",
+  "psalm": 137,
+  "tune": "Olive’S Brow",
+  "composer": "William B. Bradbury",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 102,
+  "printPage": 324,
+  "scanLeaf": 329,
+  "stanzasInScore": 4,
+  "verses": [
+    "By Babel’s streams we sat and wept,\nFor memory still to Zion clung;\nThe winds alone our harpstrings swept,\nThat on the drooping willows hung.",
+    "There our rude captors, flushed with pride,\nA song required to mock our wrongs;\nOur spoilers called for mirth and cried,\nCome, sing us one of Zion’s songs.",
+    "Not songs but sighs to us belong\nWhen Zion’s walls in ruin lie;\nHow shall we sing Jehovah’s song\nWhile in an alien land we die?",
+    "O Zion fair, God’s holy hill,\nWherein our God delights to dwell,\nLet my right hand forget her skill\nIf I forget to love thee well.",
+    "If I do not remember thee,\nThen let my tongue from utterance cease,\nIf any earthly joy to me\nBe dear as Zion’s joy and peace.",
+    "Remember, Lord, the dreadful day\nOf Zion’s cruel overthrow;\nHow happy he who shall repay\nThe bitter hatred of her foe."
+  ],
+  "printSystemBreaks": [
+    6,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | E2 E2 F2 F2 | E4 E4 | E4 |",
+        "alto": "C4 | C2 C2 D2 D2 | C4 B,4 | C4 |",
+        "tenor": "A,4 | A,2 A,2 A,2 A,2 | A,4 G,4 | A,4 |",
+        "bass": "A,,4 | A,,2 A,,2 D,2 D,2 | E,4 E,4 | A,,4 |"
+      },
+      "underlay": "1.~By Ba- bel’s streams we sat and wept,",
+      "additionalUnderlay": [
+        "2.~There our rude cap- tors, flushed with pride,",
+        "3.~Not songs but sighs to us be- long",
+        "4.~O Zi- on fair, God’s ho- ly hill,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | A2 A2 B2 c2 | B4 B4 | A4 |",
+        "alto": "C4 | C2 C2 E2 E2 | F4 (E2 D2) | C4 |",
+        "tenor": "A,4 | A,2 A,2 G,2 A,2 | A,4 G,4 | A,4 |",
+        "bass": "A,,4 | F,2 F,2 E,2 A,,2 | D,4 E,4 | A,,4 |"
+      },
+      "underlay": "For mem- ’ry still to Zi- on clung;",
+      "additionalUnderlay": [
+        "A song re- quired to mock our wrongs;",
+        "When Zi- on’s walls in ru- in lie;",
+        "Where- in our God de- lights to dwell,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | B2 B2 B2 B2 | B4 A4 | G4 |",
+        "alto": "E4 | E2 E2 E2 E2 | =D4 F4 | E4 |",
+        "tenor": "A,4 | G,2 G,2 G,2 G,2 | (F,2 B,2) B,4 | B,4 |",
+        "bass": "A,,4 | E,2 E,2 E,2 E,2 | B,,4 B,,4 | E,4 |"
+      },
+      "underlay": "The winds a- lone our harp- strings swept,",
+      "additionalUnderlay": [
+        "Our spoil- ers called for mirth and cried,",
+        "How shall we sing Je- ho- vah’s song",
+        "Let my right hand for- get her skill"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | A2 A2 A2 F2 | E4 E4 | E4 |]",
+        "alto": "E4 | E2 E2 F2 D2 | (C2 B,2) D4 | C4 |]",
+        "tenor": "B,4 | A,2 A,2 A,2 A,2 | (A,2 G,2) B,4 | A,4 |]",
+        "bass": "D,4 | C,2 C,2 D,2 D,2 | E,4 E,4 | A,,4 |]"
+      },
+      "underlay": "That on the droop- ing wil- lows hung.",
+      "additionalUnderlay": [
+        "Come, sing us one of Zi- on’s songs.",
+        "While in an al- ien land we die?",
+        "If I for- get to love thee well."
+      ]
+    }
+  ]
+}

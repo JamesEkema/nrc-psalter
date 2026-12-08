@@ -1,0 +1,129 @@
+{
+  "identifier": "403",
+  "title": "Thankful Commemoration",
+  "psalm": 147,
+  "tune": "Minerva",
+  "composer": "John H. Stockton",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 95,
+  "printPage": 346,
+  "scanLeaf": 351,
+  "stanzasInScore": 3,
+  "verses": [
+    "Praise ye the Lord, for it is good\nTo sing unto our God;\n’Tis right and pleasant for His saints\nTo tell His praise abroad.\nThe Lord our God builds up His Church,\nHe seeks her wandering sons;\nHe binds their wounds and gently heals\nThe brokenhearted ones.",
+    "Our Lord is great, He calls by name\nAnd counts the stars of night;\nHis wisdom is unsearchable,\nAnd wondrous is His might.\nThe Lord upholds the poor and meek,\nHe brings the wicked low;\nSing praise to Him and give Him thanks\nAnd all His goodness show.",
+    "No human might, no earthly pride,\nDelights the Lord above;\nIn them that fear Him He delights,\nIn them that trust His love.\nO Zion, praise the Lord thy God,\nHis wondrous love confess;\nHe is thy glory and thy strength,\nHe will thy children bless."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | D3 E D2 G2 | B3 B A2 |",
+        "alto": "B,2 | B,3 C B,2 D2 | G3 G D2 |",
+        "tenor": "G,2 | G,3 G, G,2 B,2 | D3 D C2 |",
+        "bass": "G,2 | G,3 G, G,2 G,2 | G,3 G, G,2 |"
+      },
+      "underlay": "1.~Praise ye the Lord, for it is good",
+      "additionalUnderlay": [
+        "2.~Our Lord is great, He calls by name",
+        "3.~No hu- man might, no earth- ly pride,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | d2 d2 B2 G2 | A6 |",
+        "alto": "D2 | G2 G2 G2 G2 | F6 |",
+        "tenor": "B,2 | B,2 B,2 D2 D2 | D6 |",
+        "bass": "G,2 | G,,2 G,,2 G,,2 B,,2 | D,6 |"
+      },
+      "underlay": "To sing un- to our God;",
+      "additionalUnderlay": [
+        "And counts the stars of night;",
+        "De- lights the Lord a- bove;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | d3 d B2 G2 | G3 G E2 |",
+        "alto": "G2 | G3 G G2 D2 | E3 E C2 |",
+        "tenor": "G,2 | B,3 B, D2 D2 | C3 C G,2 |",
+        "bass": "G,2 | G,3 G, G,2 B,,2 | C,3 C, C,2 |"
+      },
+      "underlay": "’Tis right and pleas- ant for His saints",
+      "additionalUnderlay": [
+        "His wis- dom is un- search- a- ble,",
+        "In them that fear Him He de- lights,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D3 G B2 A2 | G6 |",
+        "alto": "B,2 | B,3 D D2 D2 | D6 |",
+        "tenor": "G,2 | G,3 B, D2 C2 | B,6 |",
+        "bass": "G,,2 | D,3 D, D,2 D,2 | G,6 |"
+      },
+      "underlay": "To tell His praise a- broad.",
+      "additionalUnderlay": [
+        "And won- drous is His might.",
+        "In them that trust His love."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d3 B BA G2 | G3 E E2 |",
+        "alto": "G2 | G3 G D2 D2 | E3 C C2 |",
+        "tenor": "B,2 | B,3 D DC B,2 | C3 G, G,2 |",
+        "bass": "G,2 | G,3 G, G,2 G,2 | C,3 C, C,2 |"
+      },
+      "underlay": "The Lord our God _ builds up His Church,",
+      "additionalUnderlay": [
+        "The Lord up- holds _ the poor and meek,",
+        "O Zi- on, praise _ the Lord thy God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 G2 B2 G2 | A6 |",
+        "alto": "B,2 | B,2 D2 G2 G2 | F6 |",
+        "tenor": "G,2 | B,2 B,2 D2 B,2 | D6 |",
+        "bass": "G,,2 | G,2 G,2 G,2 G,2 | D,6 |"
+      },
+      "underlay": "He seeks her wan- d’ring sons;",
+      "additionalUnderlay": [
+        "He brings the wick- ed low;",
+        "His won- drous love con- fess;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d3 B BA G2 | G3 E E2 |",
+        "alto": "F2 | G3 G D2 D2 | E3 C C2 |",
+        "tenor": "C2 | B,3 D DC B,2 | C3 G, G,2 |",
+        "bass": "D,2 | G,,3 G,, G,,2 G,,2 | C,3 C, C,2 |"
+      },
+      "underlay": "He binds their wounds _ and gen- tly heals",
+      "additionalUnderlay": [
+        "Sing praise to Him _ and give Him thanks",
+        "He is thy glo- _ ry and thy strength,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | D2 G2 B2 A2 | G6 |]",
+        "alto": "B,2 | B,2 D2 D2 D2 | D6 |]",
+        "tenor": "G,2 | G,2 B,2 D2 C2 | B,6 |]",
+        "bass": "G,,2 | D,2 D,2 D,2 D,2 | G,6 |]"
+      },
+      "underlay": "The bro- ken- heart- ed ones.",
+      "additionalUnderlay": [
+        "And all His good- ness show.",
+        "He will thy chil- dren bless."
+      ]
+    }
+  ]
+}

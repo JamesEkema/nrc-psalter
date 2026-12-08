@@ -1,0 +1,85 @@
+{
+  "identifier": "384b",
+  "title": "The Searcher of Hearts",
+  "psalm": 139,
+  "tune": "Horsley",
+  "composer": "William Horsley",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 84,
+  "printPage": 328,
+  "scanLeaf": 333,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord, my inmost heart and thought\nThy searching eye doth see;\nWhere’er I rest, where’er I go,\nMy ways are known to Thee.",
+    "Each spoken word, each silent thought,\nThou, Lord, dost understand;\nBefore me and behind art Thou,\nRestraining by Thy hand.",
+    "If I the wings of morning take\nTo some remotest land,\nStill I shall be upheld by Thee\nAnd guided by Thy hand.",
+    "From Thee, O Lord, I cannot hide,\nThough darkness cover me;\nThe darkness and the light of day\nAre both alike to Thee.",
+    "Search me, O God, and know my heart,\nTry me, my thoughts to know;\nO lead me, if in sin I stray,\nIn paths of life to go."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | F2 G2 A2 G2 | B2 AG F2 |",
+        "alto": "E2 | D2 E2 E2 E2 | E2 E2 D2 |",
+        "tenor": "G,2 | B,2 B,2 A,2 B,2 | B,2 C2 F,2 |",
+        "bass": "E,2 | B,,2 E,2 C,2 E,2 | G,,2 A,,2 B,,2 |"
+      },
+      "underlay": "1.~O Lord, my in- most heart and _ tho’t",
+      "additionalUnderlay": [
+        "2.~Each spo- ken word, each si- lent _ tho’t,",
+        "3.~If I the wings of morn- ing _ take",
+        "4.~From Thee, O Lord, I can- not _ hide,",
+        "5.~Search me, O God, and know my _ heart,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | G2 e2 d2 c2 | B6 |",
+        "alto": "B,2 | E2 E2 F2 F2 | D6 |",
+        "tenor": "F,2 | B,2 C2 B,2 =A,2 | B,6 |",
+        "bass": "D,2 | E,2 C,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "Thy search- ing eye doth see;",
+      "additionalUnderlay": [
+        "Thou, Lord, dost un- der- stand;",
+        "To some re- mot- est land,",
+        "Though dark- ness cov- er me;",
+        "Try me, my thoughts to know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FG | A2 A2 A2 G2 | c2 c2 =B2 |",
+        "alto": "D2 | E2 E2 F2 G2 | G2 F2 G2 |",
+        "tenor": "B,2 | A,2 C2 B,2 B,2 | C2 C2 D2 |",
+        "bass": "B,,2 | C,2 C,2 D,2 E,2 | A,2 A,2 G,2 |"
+      },
+      "underlay": "Wher- _ e’er I rest, wher- e’er I go,",
+      "additionalUnderlay": [
+        "Be- _ fore me and be- hind art Thou,",
+        "Still _ I shall be up- held by Thee",
+        "The _ dark- ness and the light of day",
+        "O _ lead me, if in sin I stray,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "=B2 | c2 A2 G2 F2 | E6 |]",
+        "alto": "G2 | E2 F2 E2 D2 | E6 |]",
+        "tenor": "D2 | C2 C2 B,3 A, | G,6 |]",
+        "bass": "G,2 | A,2 A,,2 B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "My ways are known to Thee.",
+      "additionalUnderlay": [
+        "Re- strain- ing by Thy hand.",
+        "And guid- ed by Thy hand.",
+        "Are both a- like to Thee.",
+        "In paths of life to go."
+      ]
+    }
+  ]
+}

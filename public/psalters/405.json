@@ -1,0 +1,87 @@
+{
+  "identifier": "405",
+  "title": "Praise-Voices",
+  "psalm": 148,
+  "tune": "Lydia",
+  "composer": "George C. Stebbins",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 105,
+  "printPage": 348,
+  "scanLeaf": 353,
+  "stanzasInScore": 5,
+  "verses": [
+    "Praise the Lord in heavenly places,\nYe His hosts and angels bright;\nSun and moon declare His glory,\nPraise Him, all ye stars of light.",
+    "Let the sky and clouds forever\nPraise His glorious majesty;\nAt His word they were created,\nOrdered by His firm decree.",
+    "In the earth let all things praise Him,\nSeas and all that they contain,\nStormy winds that do His pleasure,\nHail and lightning, snow and rain.",
+    "Hills and mountains, praise your Maker,\nPraise Him, all ye flocks and herds,\nWoods and fields and fruitful vineyards,\nCreeping things and flying birds.",
+    "Kings and princes, bow before Him,\nEarthly judges, give Him praise,\nAll ye people, tell His glory,\nOld and young, your voices raise.",
+    "Praise His Name with praise unending,\nFor His Name alone is great;\nOver heaven and earth exalted,\nReigns the Lord in kingly state.",
+    "He has greatly blessed His people,\nTherefore, all ye saints, give praise;\nChosen of the Lord and precious,\nThankful hallelujahs raise."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 A2 | G4 c2 | (d2 A2) B2 | A4 G2 |",
+        "alto": "E4 ^D2 | E4 G2 | F4 F2 | F4 E2 |",
+        "tenor": "(C2 G,2) ^F,2 | (G,2 C2) C2 | (B,2 C2) D2 | C4 C2 |",
+        "bass": "C,4 C,2 | C,4 E,2 | G,4 G,,2 | C,4 C,2 |"
+      },
+      "underlay": "1.~Praise the Lord in heaven- _ ly pla- ces,",
+      "additionalUnderlay": [
+        "2.~Let the sky and clouds _ for- ev- er",
+        "3.~In the earth let all _ things praise Him,",
+        "4.~Hills and moun- tains, praise _ your Mak- er,",
+        "5.~Kings and princ- es, bow _ be- fore Him,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 G2 | F4 E2 | (D2 G2) ^F2 | G6 |",
+        "alto": "E4 C2 | (C2 B,2) C2 | D4 D2 | D6 |",
+        "tenor": "G,4 G,2 | (A,2 G,2) G,2 | G,4 C2 | B,6 |",
+        "bass": "C,4 E,2 | D,4 C,2 | B,,4 A,,2 | G,,6 |"
+      },
+      "underlay": "Ye His hosts and an- _ gels bright;",
+      "additionalUnderlay": [
+        "Praise His glo- rious maj- _ es- ty;",
+        "Seas and all that they _ con- tain,",
+        "Praise Him, all ye flocks _ and herds,",
+        "Earth- ly judg- es, give _ Him praise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 A2 | (G2 c2) e2 | (d2 A2) B2 | d4 c2 |",
+        "alto": "E4 ^D2 | E4 G2 | F4 F2 | E4 E2 |",
+        "tenor": "(C2 G,2) ^F,2 | G,4 C2 | (B,2 C2) D2 | C4 A,2 |",
+        "bass": "C,4 C,2 | C,4 C,2 | G,4 ^G,2 | A,4 A,2 |"
+      },
+      "underlay": "Sun and moon _ de- clare _ His glo- ry,",
+      "additionalUnderlay": [
+        "At His word _ they were _ cre- a- ted,",
+        "Storm- y winds _ that do _ His pleas- ure,",
+        "Woods and fields _ and fruit- _ ful vine- yards,",
+        "All ye peo- _ ple, tell _ His glo- ry,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 A2 | (G2 c2) f2 | e4 d2 | c6 |]",
+        "alto": "F4 F2 | G4 A2 | (G2 ^F2) =F2 | E6 |]",
+        "tenor": "A,4 C2 | C4 C2 | C4 B,2 | C6 |]",
+        "bass": "F,4 F,2 | E,4 D,2 | (G,2 A,2) G,2 | C,6 |]"
+      },
+      "underlay": "Praise Him, all _ ye stars of light.",
+      "additionalUnderlay": [
+        "Or- dered by _ His firm de- cree.",
+        "Hail and light- _ ning, snow and rain.",
+        "Creep- ing things _ and fly- ing birds.",
+        "Old and young, _ your voi- ces raise."
+      ]
+    }
+  ]
+}

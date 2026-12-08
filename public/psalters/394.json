@@ -1,0 +1,129 @@
+{
+  "identifier": "394",
+  "title": "Our Glorious King",
+  "psalm": 145,
+  "tune": "Gerard",
+  "composer": "Arranged by Arthur S. Sullivan",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 88,
+  "printPage": 338,
+  "scanLeaf": 343,
+  "stanzasInScore": 3,
+  "verses": [
+    "I will extol Thee, O my God,\nAnd praise Thee, O my King;\nYea, every day and evermore\nThy praises I will sing.\nGreat is the Lord, our mighty God,\nAnd greatly to be praised;\nHis greatness is unsearchable,\nAbove all glory raised.",
+    "Each generation to the next\nShall testimony bear,\nAnd to Thy praise, from age to age,\nThy wondrous acts declare.\nUpon Thy glorious majesty\nAnd honor I will dwell,\nAnd all Thy grand and glorious works\nAnd all Thy greatness tell.",
+    "Thy mighty acts and terrible\nShall men with awe confess;\nOf Thy great goodness they shall sing,\nAnd perfect righteousness.\nMost gracious and compassionate\nIs God Who reigns above;\nHis wrath is ever slow to rise,\nUnbounded is His love."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "FG | A2 G2 F2 GA | B2 A2 G2 |",
+        "alto": "F2 | F2 E2 F2 D F | E2 F2 E2 |",
+        "tenor": "A,B, | C2 C2 A,2 DC | B,2 C2 C2 |",
+        "bass": "F,2 | F,2 C,2 F,2 B, A, | G,2 F,2 C,2 |"
+      },
+      "underlay": "1.~I _ will ex- tol Thee, _ O my God,",
+      "additionalUnderlay": [
+        "2.~Each _ gen- er- a- tion _ to the next",
+        "3.~Thy _ might- y acts and _ ter- ri- ble"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 A2 Bc d2 | c6 |",
+        "alto": "E2 | F2 F2 F2 F2 | F6 |",
+        "tenor": "C2 | C2 C2 B,2 B,2 | A,6 |",
+        "bass": "B,2 | A,2 F,2 D,2 B,,2 | F,6 |"
+      },
+      "underlay": "And praise Thee, O _ my King;",
+      "additionalUnderlay": [
+        "Shall tes- ti- mo- _ ny bear,",
+        "Shall men with awe _ con- fess;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "AB | c2 c2 A2 F2 | B2 A2 G2 |",
+        "alto": "F2 | E2 E2 F2 F2 | F2 F2 E2 |",
+        "tenor": "C2 | C2 G,2 F,2 A,2 | D2 C2 C2 |",
+        "bass": "F,2 | C,2 C,2 D,2 D,2 | B,,2 F,2 C,2 |"
+      },
+      "underlay": "Yea, _ ev- ’ry day and ev- er- more",
+      "additionalUnderlay": [
+        "And _ to Thy praise, from age to age,",
+        "Of _ Thy great good- ness they shall sing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FG | AB c2 A2 G2 | F6 |",
+        "alto": "F2 | F2 C2 F2 E2 | F6 |",
+        "tenor": "A,2 | F,2 F,2 C2 B,2 | A,6 |",
+        "bass": "F,2 | D,2 A,,B,, C,2 C,2 | F,,6 |"
+      },
+      "underlay": "Thy _ prais- _ es I will sing.",
+      "additionalUnderlay": [
+        "Thy _ won- _ drous acts de- clare.",
+        "And _ per- _ fect right- eous- ness."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E2 D2 E2 G2 | F3 E D2 |",
+        "alto": "D2 | ^C2 D2 D2 C2 | D3 ^C D2 |",
+        "tenor": "F,2 | G,2 A,2 B,2 A,2 | A,3 G, F,2 |",
+        "bass": "D,2 | E,2 F,2 G,2 A,2 | D,3 D, D,2 |"
+      },
+      "underlay": "Great is the Lord, our might- y God,",
+      "additionalUnderlay": [
+        "Up- on Thy glo- rious maj- es- ty",
+        "Most gra- cious and com- pas- sion- ate"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 F2 E2 D2 | C6 |",
+        "alto": "F2 | E2 D2 C2 =B,2 | C6 |",
+        "tenor": "=B,2 | C2 A,2 G,2 F,2 | E,6 |",
+        "bass": "D,2 | E,2 F,2 G,2 G,,2 | C,6 |"
+      },
+      "underlay": "And great- ly to be praised;",
+      "additionalUnderlay": [
+        "And hon- or I will dwell,",
+        "Is God Who reigns a- bove;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C2 | c2 B2 A2 GA | B2 A2 G2 |",
+        "alto": "C2 | A2 G2 ^F2 E F | GE F2 E2 |",
+        "tenor": "C,2 | C2 C2 C2 B,A, | G,2 C2 C2 |",
+        "bass": "C,2 | A,,2 B,,C, D,2 D,2 | G,,2 A,,B,, C,2 |"
+      },
+      "underlay": "His great- ness is un- _ search- a- ble,",
+      "additionalUnderlay": [
+        "And all Thy grand and _ glo- rious works",
+        "His wrath is ev- er _ slow to rise,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FG | AB c2 A2 G2 | F6 |]",
+        "alto": "F2 | F G A2 F2 E2 | F6 |]",
+        "tenor": "A,2 | C3 C C2 B,2 | A,6 |]",
+        "bass": "D,2 | A,,2 G,,F,, C,2 C,2 | F,,6 |]"
+      },
+      "underlay": "A- _ bove _ all glo- ry raised.",
+      "additionalUnderlay": [
+        "And _ all _ Thy great- ness tell.",
+        "Un- _ bound- _ ed is His love."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "identifier": "377",
+  "title": "Divine Love",
+  "psalm": 136,
+  "tune": "Beloit",
+  "composer": "Carl G. Reissiger",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 107,
+  "printPage": 322,
+  "scanLeaf": 327,
+  "stanzasInScore": 5,
+  "verses": [
+    "O thank the Lord, the Lord of love,\nO thank the God, all gods above;\nHis tender mercies ever sure\nTo all eternity endure.",
+    "O thank the mighty King of kings,\nWhose arm has done such wondrous things;\nHis tender mercies ever sure\nTo all eternity endure.",
+    "His wisdom gave the heavens their birth,\nAnd on the waters spread the earth;\nHis tender mercies ever sure\nTo all eternity endure.",
+    "He taught yon glorious lights their way,\nHe made the sun to rule the day;\nHis tender mercies ever sure\nTo all eternity endure.",
+    "He set the moon, with milder light,\nAnd shining stars to rule the night;\nHis tender mercies ever sure\nTo all eternity endure.",
+    "He thought on us amid our woes,\nAnd rescued us from all our foes;\nHis tender mercies ever sure\nTo all eternity endure.",
+    "Give thanks to heaven’s Almighty King,\nWho daily feeds each living thing;\nHis tender mercies ever sure\nTo all eternity endure."
+  ],
+  "printSystemBreaks": [
+    7,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | (D2 E2) F2 | (G2 A2) B2 | (B2 c2) ^G2 | A4 |",
+        "alto": "B,2 | B,4 B,2 | B,4 D2 | (D2 F2) ^E2 | F4 |",
+        "tenor": "G,2 | G,4 D,2 | D,4 G,2 | (G,2 A,2) B,2 | C4 |",
+        "bass": "G,,2 | G,,4 G,,2 | G,,4 G,,2 | D,4 D,2 | D,4 |"
+      },
+      "underlay": "1.~O thank _ the Lord, _ the Lord _ of love,",
+      "additionalUnderlay": [
+        "2.~O thank _ the might- _ y King _ of kings,",
+        "3.~His wis- _ dom gave _ the heavens _ their birth,",
+        "4.~He taught _ yon glo- _ rious lights _ their way,",
+        "5.~He set _ the moon, _ with mild- _ er light,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | (D2 E2) F2 | (G2 A2) B2 | (B2 c2) ^G2 | A4 |",
+        "alto": "C2 | B,4 B,2 | B,4 D2 | (D2 F2) ^E2 | F4 |",
+        "tenor": "F,2 | G,4 D,2 | D,4 G,2 | (G,2 A,2) B,2 | C4 |",
+        "bass": "D,2 | G,,4 G,,2 | G,,4 G,,2 | D,4 D,2 | D,4 |"
+      },
+      "underlay": "O thank _ the God, _ all gods _ a- bove;",
+      "additionalUnderlay": [
+        "Whose arm _ has done _ such won- _ drous things;",
+        "And on _ the wa- _ ters spread _ the earth;",
+        "He made _ the sun _ to rule _ the day;",
+        "And shin- _ ing stars _ to rule _ the night;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | d4 d2 | (d2 e2) d2 | (d2 c2) B2 | (d2 c2) |",
+        "alto": "F2 | =F4 F2 | =F4 F2 | E4 E2 | E4 |",
+        "tenor": "C2 | B,4 B,2 | B,4 B,2 | G,4 G,2 | (^G,2 A,2) |",
+        "bass": "D,2 | G,,4 G,2 | G,4 G,2 | C,4 C,2 | C,4 |"
+      },
+      "underlay": "His ten- der mer- _ cies ev- _ er sure _",
+      "additionalUnderlay": [
+        "His ten- der mer- _ cies ev- _ er sure _",
+        "His ten- der mer- _ cies ev- _ er sure _",
+        "His ten- der mer- _ cies ev- _ er sure _",
+        "His ten- der mer- _ cies ev- _ er sure _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | (G2 F2) G2 | B4 A2 | B4 A2 | G4 |]",
+        "alto": "E2 | (D2 C2) B,2 | ^C4 C2 | D4 C2 | B,4 |]",
+        "tenor": "C2 | (B,2 A,2) G,2 | E,4 G,2 | F,4 F,2 | G,4 |]",
+        "bass": "C,2 | D,4 E,2 | A,,4 A,,2 | D,4 D,2 | G,,4 |]"
+      },
+      "underlay": "To all _ e- ter- ni- ty en- dure.",
+      "additionalUnderlay": [
+        "To all _ e- ter- ni- ty en- dure.",
+        "To all _ e- ter- ni- ty en- dure.",
+        "To all _ e- ter- ni- ty en- dure.",
+        "To all _ e- ter- ni- ty en- dure."
+      ]
+    }
+  ]
+}

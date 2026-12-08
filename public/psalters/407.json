@@ -1,0 +1,137 @@
+{
+  "identifier": "407",
+  "title": "The Promise of Victory",
+  "psalm": 149,
+  "tune": "Houghton",
+  "composer": "Henry J. Gauntlett",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 100,
+  "printPage": 349,
+  "scanLeaf": 354,
+  "stanzasInScore": 4,
+  "verses": [
+    "O praise ye the Lord\nAnd sing a new song,\nAmid all His saints\nHis praises prolong;\nThe praise of their Maker\nHis people shall sing,\nAnd children of Zion\nRejoice in their King.",
+    "With timbrel and harp\nAnd joyful acclaim,\nWith gladness and mirth,\nSing praise to His Name;\nFor God in His people\nHis pleasure doth seek,\nWith robes of salvation\nHe clotheth the meek.",
+    "In glory exult,\nYe saints of the Lord;\nWith songs in the night\nHigh praises accord;\nGo forth in His service\nAnd strong in His might\nTo conquer all evil\nAnd stand for the right.",
+    "For this is His word:\nHis saints shall not fail,\nBut over the earth\nTheir power shall prevail;\nAll kingdoms and nations\nShall yield to their sway.\nTo God give the glory\nAnd praise Him for aye."
+  ],
+  "printSystemBreaks": [
+    9,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | B2 G2 E2 | D4 |",
+        "alto": "D2 | D2 D2 C2 | B,4 |",
+        "tenor": "B,2 | B,2 D2 G,2 | B,4 |",
+        "bass": "G,2 | G,2 B,,2 C,2 | G,4 |"
+      },
+      "underlay": "1.~O praise ye the Lord",
+      "additionalUnderlay": [
+        "2.~With tim- brel and harp",
+        "3.~In glo- ry ex- ult,",
+        "4.~For this is His word:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | B2 G2 E2 | D4 |",
+        "alto": "D2 | D2 D2 C2 | B,4 |",
+        "tenor": "B,2 | B,2 D2 G,2 | B,4 |",
+        "bass": "G,2 | G,2 B,,2 C,2 | G,4 |"
+      },
+      "underlay": "And sing a new song,",
+      "additionalUnderlay": [
+        "And joy- ful ac- claim,",
+        "Ye saints of the Lord;",
+        "His saints shall not fail,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | c2 c2 A2 | d4 |",
+        "alto": "G2 | G2 G2 F2 | G4 |",
+        "tenor": "B,2 | E2 E2 D2 | D4 |",
+        "bass": "E,2 | A,,2 A,,2 D,2 | B,,4 |"
+      },
+      "underlay": "A- mid all His saints",
+      "additionalUnderlay": [
+        "With glad- ness and mirth,",
+        "With songs in the night",
+        "But o- ver the earth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 F2 E2 | D4 |",
+        "alto": "G2 | F2 D2 ^C2 | D4 |",
+        "tenor": "D2 | D2 A,2 G,2 | F,4 |",
+        "bass": "G,,2 | A,,2 A,,2 A,,2 | D,4 |"
+      },
+      "underlay": "His prais- es pro- long;",
+      "additionalUnderlay": [
+        "Sing praise to His Name;",
+        "High prais- es ac- cord;",
+        "Their power shall pre- vail;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 G2 B2 | B2 A2 |",
+        "alto": "D2 | D2 D2 G2 | G2 F2 |",
+        "tenor": "F,2 | A,2 B,2 D2 | D2 D2 |",
+        "bass": "D,2 | D,2 B,,2 G,,2 | D,2 D,2 |"
+      },
+      "underlay": "The praise of their Mak- er",
+      "additionalUnderlay": [
+        "For God in His peo- ple",
+        "Go forth in His serv- ice",
+        "All king- doms and na- tions"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 d2 e2 | d4 |",
+        "alto": "G2 | G2 G2 G2 | G4 |",
+        "tenor": "D2 | C2 B,2 C2 | B,4 |",
+        "bass": "G,2 | E,2 D,2 C,2 | G,4 |"
+      },
+      "underlay": "His peo- ple shall sing,",
+      "additionalUnderlay": [
+        "His pleas- ure doth seek,",
+        "And strong in His might",
+        "Shall yield to their sway."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d2 c2 c2 | c2 B2 |",
+        "alto": "=F2 | E2 E2 E2 | D2 D2 |",
+        "tenor": "B,2 | B,2 A,2 A,2 | A,2 G,2 |",
+        "bass": "G,2 | ^G,2 A,2 =G,2 | F,2 G,2 |"
+      },
+      "underlay": "And chil- dren of Zi- on",
+      "additionalUnderlay": [
+        "With robes of sal- va- tion",
+        "To con- quer all e- vil",
+        "To God give the glo- ry"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | A2 G2 F2 | G4 |]",
+        "alto": "D2 | E2 D2 D2 | D4 |]",
+        "tenor": "D2 | C2 B,2 A,2 | B,4 |]",
+        "bass": "G,,2 | C,2 D,2 D,2 | G,,4 |]"
+      },
+      "underlay": "Re- joice in their King.",
+      "additionalUnderlay": [
+        "He cloth- eth the meek.",
+        "And stand for the right.",
+        "And praise Him for aye."
+      ]
+    }
+  ]
+}

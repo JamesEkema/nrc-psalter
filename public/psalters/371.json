@@ -1,0 +1,120 @@
+{
+  "identifier": "371",
+  "title": "The Unity of Brotherhood",
+  "psalm": 133,
+  "tune": "Jubilee",
+  "composer": "Arthur S. Sullivan",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 92,
+  "printPage": 316,
+  "scanLeaf": 321,
+  "stanzasInScore": 2,
+  "verses": [
+    "Behold, how pleasant and how good\nThat we, one Lord confessing,\nTogether dwell in brotherhood,\nOur unity expressing.\n’Tis like the oil on Aaron’s head,\nThe seal of ordination,\nThat o’er his robes the sweetness shed\nOf perfect consecration.",
+    "Behold, how pleasant and how good\nThat we, one Lord confessing,\nTogether dwell in brotherhood,\nOur unity expressing.\n’Tis like the dew from Hermon fair\nOn Zion’s hill descending;\nThe Lord commands His blessing there\nIn life that is unending."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B,2 | G2 G2 G2 G2 | A3 G F2 |",
+        "alto": "B,2 | E2 E2 E2 E2 | D3 D D2 |",
+        "tenor": "B,,2 | B,2 B,2 B,2 B,G, | F,3 F, B,2 |",
+        "bass": "B,,2 | E,2 G,2 B,2 G, E, | B,,3 B,, B,,2 |"
+      },
+      "underlay": "1.~Be- hold, how pleas- ant and how good",
+      "additionalUnderlay": [
+        "2.~Be- hold, how pleas- ant and how good"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 c2 G2 FE | F4 E2 |",
+        "alto": "D2 | E2 E2 E2 FE | D4 E2 |",
+        "tenor": "B,2 | E,2 C2 B,2 =A,2 | A,4 G,2 |",
+        "bass": "A,,2 | G,,2 A,,2 B,,2 C,2 | B,,4 E,2 |"
+      },
+      "underlay": "That we, one Lord con- _ fess- ing,",
+      "additionalUnderlay": [
+        "That we, one Lord con- _ fess- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B,2 | G2 G2 G2 G2 | =A3 G F2 |",
+        "alto": "B,2 | E2 E2 E2 E2 | E3 E C2 |",
+        "tenor": "B,,2 | B,2 B,2 B,2 B,2 | C3 B, =A,2 |",
+        "bass": "B,,2 | E,2 G,2 B,2 G,E, | C,3 C, F,2 |"
+      },
+      "underlay": "To- geth- er dwell in broth- er- hood,",
+      "additionalUnderlay": [
+        "To- geth- er dwell in broth- er- hood,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 d2 B2 =AG | =A4 B2 |",
+        "alto": "F2 | F2 ^F2 G2 E2 | E4 D2 |",
+        "tenor": "A,2 | B,2 B,2 B,2 C2 | C4 B,2 |",
+        "bass": "E,2 | D,2 D,2 E,2 C,2 | F,4 B,,2 |"
+      },
+      "underlay": "Our u- ni- ty ex- _ press- ing.",
+      "additionalUnderlay": [
+        "Our u- ni- ty ex- _ press- ing."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e3 d c2 B2 | A2 c2 B2 |",
+        "alto": "D2 | E3 E E2 E2 | E2 E2 D2 |",
+        "tenor": "B,2 | B,3 B, E2 B,2 | C2 A,2 F,2 |",
+        "bass": "B,A, | G,3 G, A,2 G,2 | F,2 F,2 B,,2 |"
+      },
+      "underlay": "’Tis like the oil on Aar- on’s head,",
+      "additionalUnderlay": [
+        "’Tis like the dew from Her- mon fair"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 B2 A2 GF | E4 D2 |",
+        "alto": "F2 | E2 E2 E2 C2 | B,4 B,2 |",
+        "tenor": "B,2 | B,2 _D2 C2 B,A, | G,4 F,2 |",
+        "bass": "D,2 | E,2 G,,2 A,,2 A,,2 | B,,4 B,,2 |"
+      },
+      "underlay": "The seal of or- di- _ na- tion,",
+      "additionalUnderlay": [
+        "On Zi- on’s hill de- _ scend- ing;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B,2 | G2 G2 G2 G2 | A3 G F2 |",
+        "alto": "B,2 | E2 E2 E2 E2 | D3 D D2 |",
+        "tenor": "B,,2 | B,2 B,2 B,2 B,G, | F,3 F, B,2 |",
+        "bass": "B,,2 | E,2 G,2 B,2 G, E, | B,,3 B,, B,,2 |"
+      },
+      "underlay": "That o’er his robes the sweet- ness shed",
+      "additionalUnderlay": [
+        "The Lord com- mands His bless- ing there"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 c2 G2 FE | F4 E2 |]",
+        "alto": "D2 | E2 E2 E2 FE | D4 E2 |]",
+        "tenor": "B,2 | E,2 C2 B,2 =A,2 | A,4 G,2 |]",
+        "bass": "A,,2 | G,,2 A,,2 B,,2 C,2 | B,,4 E,2 |]"
+      },
+      "underlay": "Of per- fect con- se- _ cra- tion.",
+      "additionalUnderlay": [
+        "In life that is un- _ end- ing."
+      ]
+    }
+  ]
+}

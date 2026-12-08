@@ -1,0 +1,85 @@
+{
+  "identifier": "388",
+  "title": "Christ Our Refuge and Portion",
+  "psalm": 142,
+  "tune": "Saxby",
+  "composer": "Timothy R. Matthews",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 101,
+  "printPage": 331,
+  "scanLeaf": 336,
+  "stanzasInScore": 5,
+  "verses": [
+    "To Thee, O Lord, I humbly cry,\nTo Thee my supplication make,\nTo Thee I bring my sad complaint,\nTo Thee my bitter grief I take.",
+    "Thou knowest, Lord, my deep distress,\nThe lonely path, the hidden snare,\nHow refuge faileth, friends forsake,\nAnd no man for my soul doth care.",
+    "My prayer is unto Thee, O Lord,\nNo refuge but in Thee I know,\nNo portion but in Thee I find;\nLord, in my need Thy mercy show.",
+    "Be Thou my Saviour, O my Lord,\nFor I am weak and foes are strong;\nMy captive soul from prison bring,\nAnd glad shall be my thankful song.",
+    "Around me shall the righteous throng,\nAnd crowned with joy Thy saints shall be,\nTheir hearts made glad because the Lord\nIn richest grace hath dealt with me."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | F4 E2 | E4 D2 | E6 |",
+        "alto": "E2 E2 E2 | D4 E2 | C4 B,2 | B,6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | F,4 F,2 | G,6 |",
+        "bass": "E,2 E,2 E,2 | B,,4 G,,2 | A,,4 B,,2 | E,6 |"
+      },
+      "underlay": "1.~To Thee, O Lord, I hum- bly cry,",
+      "additionalUnderlay": [
+        "2.~Thou know- est, Lord, my deep dis- tress,",
+        "3.~My prayer is un- to Thee, O Lord,",
+        "4.~Be Thou my Sav- iour, O my Lord,",
+        "5.~A- round me shall the right- eous throng,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 | G4 B2 | B4 =A2 | B6 |",
+        "alto": "D2 D2 D2 | E4 F2 | E4 E2 | D6 |",
+        "tenor": "B,2 B,2 B,2 | B,4 B,2 | C4 F,2 | F,6 |",
+        "bass": "B,,2 B,,2 B,,2 | E,4 D,2 | C,4 C,2 | B,,6 |"
+      },
+      "underlay": "To Thee my sup- pli- ca- tion make,",
+      "additionalUnderlay": [
+        "The lone- ly path, the hid- den snare,",
+        "No ref- uge but in Thee I know,",
+        "For I am weak and foes are strong;",
+        "And crowned with joy Thy saints shall be,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | d4 e2 | B4 A2 | G6 |",
+        "alto": "E2 E2 A2 | A4 G2 | F4 F2 | E6 |",
+        "tenor": "A,2 A,2 A,2 | A,4 B,2 | B,4 B,2 | B,6 |",
+        "bass": "A,,2 A,,2 A,,2 | F,4 E,2 | D,4 D,2 | E,6 |"
+      },
+      "underlay": "To Thee I bring my sad com- plaint,",
+      "additionalUnderlay": [
+        "How ref- uge fail- eth, friends for- sake,",
+        "No por- tion but in Thee I find;",
+        "My cap- tive soul from pris- on bring,",
+        "Their hearts made glad be- cause the Lord"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | F4 E2 | E4 D2 | E6 |]",
+        "alto": "D2 F2 E2 | C4 C2 | B,4 B,2 | B,6 |]",
+        "tenor": "=B,2 D2 C2 | A,4 A,2 | (G,2 F,2) F,2 | G,6 |]",
+        "bass": "G,,2 =B,,2 C,2 | F,4 A,,2 | B,,4 B,,2 | E,6 |]"
+      },
+      "underlay": "To Thee my bit- ter grief I take.",
+      "additionalUnderlay": [
+        "And no man for my soul doth care.",
+        "Lord, in my need Thy mer- cy show.",
+        "And glad shall be my thank- ful song.",
+        "In rich- est grace hath dealt with me."
+      ]
+    }
+  ]
+}

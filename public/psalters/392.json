@@ -1,0 +1,124 @@
+{
+  "identifier": "392",
+  "title": "Trustful Praise and Prayer",
+  "psalm": 144,
+  "tune": "Exmouth",
+  "composer": "A. Browns",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 87,
+  "printPage": 336,
+  "scanLeaf": 341,
+  "stanzasInScore": 6,
+  "verses": [
+    "Blest be the Lord, my rock, my might,\nMy constant helper in the fight,\nMy shield, my righteousness,\nMy strong high tower, my Saviour true,\nWho doth my enemies subdue,\nMy shelter in distress.",
+    "Lord, what is man, what hath he wrought,\nThe son of man, that in Thy thought\nTo hold him Thou shouldst deign?\nFor man is like a breath, a sigh,\nHis days on earth as quickly fly\nAs shadows o’er the plain.",
+    "Lord, bow Thy heavens, in might descend,\nTouch Thou the hills, the mountains rend,\nAnd they shall smoke and flame;\nAs arrows send Thy lightnings out\nTo put Thy enemies to rout,\nAnd fill Thy foes with shame.",
+    "Stretch forth Thy hand and rescue me\nFrom trouble’s dark and raging sea,\nAnd from the alien throng,\nWhose mouth but vanity doth speak,\nWhose hand of strength against the weak\nIs filled with craft and wrong.",
+    "Now will I sing a glad new song,\nThy praise, O God, I will prolong,\nFor Thou hast heard my prayer;\nSalvation Thou dost give to kings,\nThy own dost keep, with sheltering wings,\nFrom hurtful sword and snare.",
+    "O Thou to Whom in trust I flee,\nStretch forth Thy hand and rescue me\nFrom all the alien throng,\nWhose mouth but vanity doth speak,\nWhose hand of strength against the weak\nIs filled with craft and wrong."
+  ],
+  "printSystemBreaks": [
+    5,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | A2 E2 F2 A2 | A2 G2 A2 |",
+        "alto": "C2 | C2 E2 D2 C2 | F2 E2 E2 |",
+        "tenor": "E,2 | E,2 A,2 A,2 A,2 | B,2 B,2 C2 |",
+        "bass": "A,,2 | A,,2 C,2 D,2 F,2 | D,2 E,2 A,,2 |"
+      },
+      "underlay": "1.~Blest be the Lord, my rock, my might,",
+      "additionalUnderlay": [
+        "2.~Lord, what is man, what hath he wrought,",
+        "3.~Lord, bow Thy heavens, in might de- scend,",
+        "4.~Stretch forth Thy hand and res- cue me",
+        "5.~Now will I sing a glad new song,",
+        "6.~O Thou to Whom in trust I flee,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c2 A2 B2 E2 | A2 G2 F2 |",
+        "alto": "E2 | E2 E2 E2 E2 | =D2 E2 D2 |",
+        "tenor": "A,2 | A,2 A,2 G,2 B,2 | B,2 B,2 B,2 |",
+        "bass": "A,,2 | A,,2 C,2 E,2 G,2 | F,2 E,2 B,,2 |"
+      },
+      "underlay": "My con- stant help- er in the fight,",
+      "additionalUnderlay": [
+        "The son of man, that in Thy thought",
+        "Touch Thou the hills, the moun- tains rend,",
+        "From troub- le’s dark and rag- ing sea,",
+        "Thy praise, O God, I will pro- long,",
+        "Stretch forth Thy hand and res- cue me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | G2 A2 G2 F2 | E6 |",
+        "alto": "F2 | E2 F2 E2 =D2 | E6 |",
+        "tenor": "B,2 | B,2 C2 B,3 A, | G,6 |",
+        "bass": "=D,2 | E,2 A,,2 B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "My shield, my right- eous- ness,",
+      "additionalUnderlay": [
+        "To hold him Thou shouldst deign?",
+        "And they shall smoke and flame;",
+        "And from the al- ien throng,",
+        "For Thou hast heard my prayer;",
+        "From all the al- ien throng,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 E2 FG A2 | A2 B2 G2 |",
+        "alto": "E2 | D2 E2 D2 C2 | C2 =D2 E2 |",
+        "tenor": "A,2 | A,2 A,2 D,2 E,2 | F,2 A,2 B,2 |",
+        "bass": "C,2 | D,2 C,2 B,,2 A,,2 | F,2 F,2 E,2 |"
+      },
+      "underlay": "My strong high tower, _ my Sav- iour true,",
+      "additionalUnderlay": [
+        "For man is like _ a breath, a sigh,",
+        "As ar- rows send _ Thy light- nings out",
+        "Whose mouth but van- _ i- ty doth speak,",
+        "Sal- va- tion Thou _ dost give to kings,",
+        "Whose mouth but van- _ i- ty doth speak,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 e2 d2 c2 | B2 A2 G2 |",
+        "alto": "E2 | E2 E2 F2 E2 | D2 =D2 E2 |",
+        "tenor": "G,2 | A,2 A,2 A,2 A,2 | F,2 A,2 B,2 |",
+        "bass": "E,2 | A,2 C,2 D,2 A,,2 | D,2 F,2 E,2 |"
+      },
+      "underlay": "Who doth my en- e- mies sub- due,",
+      "additionalUnderlay": [
+        "His days on earth as quick- ly fly",
+        "To put Thy en- e- mies to rout,",
+        "Whose hand of strength a- gainst the weak",
+        "Thy own dost keep, with shel- t’ring wings,",
+        "Whose hand of strength a- gainst the weak"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | F2 B2 A2 G2 | A6 |]",
+        "alto": "E2 | D2 F2 E2 E2 | E6 |]",
+        "tenor": "A,2 | A,2 D2 C2 B,2 | C6 |]",
+        "bass": "C,2 | D,2 B,,2 E,2 E,2 | A,,6 |]"
+      },
+      "underlay": "My shel- ter in dis- tress.",
+      "additionalUnderlay": [
+        "As shad- ows o’er the plain.",
+        "And fill Thy foes with shame.",
+        "Is filled with craft and wrong.",
+        "From hurt- ful sword and snare.",
+        "Is filled with craft and wrong."
+      ]
+    }
+  ]
+}

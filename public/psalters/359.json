@@ -1,0 +1,81 @@
+{
+  "identifier": "359",
+  "title": "Conscious Dependence on God",
+  "psalm": 127,
+  "tune": "Rose Hill",
+  "composer": "Joseph E. Sweetser",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 105,
+  "printPage": 307,
+  "scanLeaf": 312,
+  "stanzasInScore": 4,
+  "verses": [
+    "Unless the Lord the house shall build,\nThe weary builders toil in vain;\nUnless the Lord the city shield,\nThe guards a useless watch maintain.",
+    "In vain you rise ere morning break,\nAnd late your nightly vigils keep,\nAnd of the bread of toil partake;\nGod gives to His beloved sleep.",
+    "Lo, children are a great reward,\nA gift from God in very truth;\nWith arrows is his quiver stored\nWho joys in children of his youth.",
+    "And blest the man whose age is cheered\nBy stalwart sons and daughters fair;\nNo enemies by him are feared,\nNo lack of love, no want of care."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | (B2 c2) d2 | d4 c2 | B4 z2 |",
+        "alto": "D2 D2 D2 | D4 G2 | (F2 G2) D2 | D4 z2 |",
+        "tenor": "G,2 G,2 G,2 | (G,2 A,2) B,2 | (A,2 B,2) A,2 | G,4 z2 |",
+        "bass": "G,2 G,2 G,2 | G,4 G,2 | D,4 D,2 | G,,4 z2 |"
+      },
+      "underlay": "1.~Un- less the Lord _ the house shall build,",
+      "additionalUnderlay": [
+        "2.~In vain you rise _ ere morn- ing- break,",
+        "3.~Lo, chil- dren are _ a great re- ward,",
+        "4.~And blest the man _ whose age is cheered"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | (A2 d2) F2 | (G2 F2) E2 | D4 z2 |",
+        "alto": "^C2 D2 E2 | (D2 F2) D2 | (E2 D2) ^C2 | D4 z2 |",
+        "tenor": "E,2 F,2 G,2 | (F,2 A,2) A,2 | A,4 G,2 | F,4 z2 |",
+        "bass": "A,,2 A,,2 A,,2 | D,4 D,2 | A,,4 A,,2 | D,4 z2 |"
+      },
+      "underlay": "The wea- ry build- _ ers toil _ in vain;",
+      "additionalUnderlay": [
+        "And late your night- _ ly vig- _ ils keep,",
+        "A gift from God _ in ver- _ y truth;",
+        "By stal- wart sons _ and daugh- _ ters fair;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | (c2 B2) d2 | e4 e2 | A4 z2 |",
+        "alto": "D2 D2 D2 | (E2 D2) G2 | G4 G2 | F4 z2 |",
+        "tenor": "G,2 G,2 G,2 | G,4 B,2 | C4 C2 | C4 z2 |",
+        "bass": "G,2 G,2 G,2 | G,4 G,2 | C,4 C,2 | D,4 z2 |"
+      },
+      "underlay": "Un- less the Lord _ the cit- y shield,",
+      "additionalUnderlay": [
+        "And of the bread _ of toil par- take;",
+        "With ar- rows is _ his quiv- er stored",
+        "No en- e- mies _ by him are feared,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 d2 d2 | (d2 c2) A2 | (B2 c2) A2 | G4 z2 |]",
+        "alto": "D2 =F2 F2 | E4 E2 | D4 C2 | B,4 z2 |]",
+        "tenor": "B,2 B,2 B,2 | G,4 G,2 | (G,2 A,2) F,2 | G,4 z2 |]",
+        "bass": "G,2 G,2 G,2 | C,4 C,2 | D,4 D,2 | G,,4 z2 |]"
+      },
+      "underlay": "The guards a use- _ less watch _ main- tain.",
+      "additionalUnderlay": [
+        "God gives to His _ be- lov- _ ed sleep.",
+        "Who joys in chil- _ dren of _ his youth.",
+        "No lack of love, _ no want _ of care."
+      ]
+    }
+  ]
+}

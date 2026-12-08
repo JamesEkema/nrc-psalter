@@ -1,0 +1,141 @@
+{
+  "identifier": "389",
+  "title": "Contrite Trust",
+  "psalm": 143,
+  "tune": "Invitation",
+  "composer": "Frederick C. Maker",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 98,
+  "printPage": 332,
+  "scanLeaf": 337,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, hear me in distress,\nRegard my suppliant cry,\nAnd in Thy faithfulness\nAnd righteousness reply.\nIn judgment do not cause\nThy servant to be tried;\nBefore Thy holy laws\nNo man is justified.",
+    "The enemy has sought\nMy soul in dust to tread;\nTo darkness I am brought,\nForgotten as the dead.\nMy spirit, crushed with grief,\nIs sad and overborne;\nMy heart finds no relief,\nBut desolate I mourn.",
+    "Recalling former days\nAnd all Thy wondrous deeds,\nThe memory of Thy ways\nTo hope and comfort leads.\nTo Thee I stretch my hands,\nLet me not plead in vain;\nI wait as weary lands\nWait for refreshing rain.",
+    "My failing spirit see,\nO Lord, to me make haste;\nHide not Thy face from me,\nLest bitter death I taste.\nO let the morn return,\nLet mercy light my day;\nFor Thee in faith I yearn,\nO guide me in the way.",
+    "Lord, save me from my foe,\nTo Thee for help I flee;\nTeach me Thy way to know,\nI have no God but Thee.\nBy Thy good Spirit led\nFrom trouble and distress,\nMy erring feet shall tread\nThe path of uprightness.",
+    "O Lord, for Thy Name’s sake\nRevive my fainting heart;\nMy soul from trouble take,\nFor just and true Thou art.\nRemove my enemy,\nMy cruel foe reward;\nIn mercy rescue me\nWho am Thy servant, Lord."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | G3 F F2 |",
+        "alto": "E4 E2 E2 | E3 D D2 |",
+        "tenor": "B,4 B,2 B,2 | B,3 B, B,2 |",
+        "bass": "E,4 E,2 E,2 | E,3 B,, B,,2 |"
+      },
+      "underlay": "1.~Lord, hear me in dis- tress,",
+      "additionalUnderlay": [
+        "2.~The en- e- my has sought",
+        "3.~Re- call- ing for- mer days",
+        "4.~My fail- ing spir- it see,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 A2 G2 F2 | G8 |",
+        "alto": "E2 | E2 E2 E2 D2 | E8 |",
+        "tenor": "B,2 | C2 C2 B,2 B,2 | B,8 |",
+        "bass": "E,2 | A,,2 A,,2 B,,2 B,,2 | E,8 |"
+      },
+      "underlay": "Re- gard my sup- pliant cry,",
+      "additionalUnderlay": [
+        "My soul in dust to tread;",
+        "And all Thy won- drous deeds,",
+        "O Lord, to me make haste;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 c2 c2 | c3 B B2 |",
+        "alto": "E4 E2 E2 | E3 E E2 |",
+        "tenor": "A,4 A,2 A,2 | A,3 G, G,2 |",
+        "bass": "A,,4 A,,2 C,2 | E,3 E, E,2 |"
+      },
+      "underlay": "And in Thy faith- ful- ness",
+      "additionalUnderlay": [
+        "To dark- ness I am brought,",
+        "The mem- ’ry of Thy ways",
+        "Hide not Thy face from me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 G2 F2 E2 | F8 |",
+        "alto": "F2 | E2 E2 C2 C2 | D8 |",
+        "tenor": "B,2 | B,2 B,2 =A,2 A,2 | B,8 |",
+        "bass": "D,2 | E,2 E,2 F,2 F,2 | B,,8 |"
+      },
+      "underlay": "And right- eous- ness re- ply.",
+      "additionalUnderlay": [
+        "For- got- ten as the dead.",
+        "To hope and com- fort leads.",
+        "Lest bit- ter death I taste."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 E2 F2 | G3 G G2 |",
+        "alto": "E4 E2 E2 | E3 E E2 |",
+        "tenor": "G,4 G,2 A,2 | B,3 B, B,2 |",
+        "bass": "E,4 E,2 E,2 | E,3 E, E,2 |"
+      },
+      "underlay": "In judg- ment do not cause",
+      "additionalUnderlay": [
+        "My spir- it, crushed with grief,",
+        "To Thee I stretch my hands,",
+        "O let the morn re- turn,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 B2 A2 G2 | c8 |",
+        "alto": "D2 | E2 E2 D2 E2 | E8 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | A,8 |",
+        "bass": "F,2 | G,2 G,2 F,2 E,2 | A,,8 |"
+      },
+      "underlay": "Thy serv- ant to be tried;",
+      "additionalUnderlay": [
+        "Is sad and o- ver- borne;",
+        "Let me not plead in vain;",
+        "Let mer- cy light my day;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 c2 B2 | e3 E E2 |",
+        "alto": "F4 D2 D2 | E3 E E2 |",
+        "tenor": "B,4 B,2 B,2 | B,3 B, B,2 |",
+        "bass": "A,4 A,2 A,2 | G,3 G,, G,,2 |"
+      },
+      "underlay": "Be- fore Thy ho- ly laws",
+      "additionalUnderlay": [
+        "My heart finds no re- lief,",
+        "I wait as wea- ry lands",
+        "For Thee in faith I yearn,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G2 G2 A3 D | E8 |]",
+        "alto": "E2 | E2 E2 C3 B, | B,8 |]",
+        "tenor": "C2 | B,2 G,2 F,2 A,2 | G,8 |]",
+        "bass": "A,,2 | B,,2 B,,2 B,,2 B,,2 | E,8 |]"
+      },
+      "underlay": "No man is jus- ti- fied.",
+      "additionalUnderlay": [
+        "But des- o- late I mourn.",
+        "Wait for re- fresh- ing rain.",
+        "O guide me in the way."
+      ]
+    }
+  ]
+}

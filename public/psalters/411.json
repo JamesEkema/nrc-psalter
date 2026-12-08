@@ -1,0 +1,71 @@
+{
+  "identifier": "411",
+  "title": "The Offering of Praise",
+  "psalm": 150,
+  "tune": "Sabbath Evening",
+  "composer": "Theodore E. Perkins",
+  "meter": "2/2",
+  "key": "D",
+  "bpm": 160,
+  "printPage": 352,
+  "scanLeaf": 357,
+  "stanzasInScore": 2,
+  "verses": [
+    "Praise ye the Lord, ye hosts above,\nIn yonder heavenly height,\nAnd bless the Lord, ye saints below,\nWho in His praise delight.",
+    "By all His creatures let His Name\nBe honored and adored;\nLet all that breathe, in praise unite\nTo glorify the Lord."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "(F2 G2) | A4 d4 | d4 B4 | (A2 F2) (D2 E2) | F4 |",
+        "alto": "(D2 E2) | F4 F4 | G4 G4 | (F2 D2) (D2 C2) | D4 |",
+        "tenor": "A,4 | D4 A,4 | B,4 D4 | (D2 A,2) (F,2 G,2) | A,4 |",
+        "bass": "D,4 | D,4 D,4 | D,4 D,4 | D,4 D,4 | D,4 |"
+      },
+      "underlay": "1.~Praise _ ye the Lord, ye hosts _ a- _ bove,",
+      "additionalUnderlay": [
+        "2.~By _ all His crea- tures let _ His _ Name"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(F2 G2) | A4 (G2 F2) | E4 E4 | E4 |",
+        "alto": "(D2 E2) | F4 (E2 D2) | C4 D4 | C4 |",
+        "tenor": "A,4 | D4 A,4 | A,4 (^G,2 B,2) | A,4 |",
+        "bass": "D,4 | D,4 (C,2 D,2) | E,4 E,4 | A,,4 |"
+      },
+      "underlay": "In _ yon- der _ heaven- ly height,",
+      "additionalUnderlay": [
+        "Be _ hon- ored _ and a- dored;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(F2 G2) | A4 d4 | d4 B4 | (A2 F2) (D2 E2) | F4 |",
+        "alto": "(D2 E2) | F4 F4 | G4 G4 | (F2 D2) (D2 C2) | D4 |",
+        "tenor": "A,4 | D4 A,4 | B,4 D4 | (D2 A,2) (F,2 G,2) | A,4 |",
+        "bass": "D,4 | D,4 D,4 | D,4 D,4 | D,4 D,4 | D,4 |"
+      },
+      "underlay": "And _ bless the Lord, ye saints _ be- _ low,",
+      "additionalUnderlay": [
+        "Let _ all that breathe, in praise _ u- _ nite"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | A4 (D2 E2) | F4 E4 | D4 |]",
+        "alto": "D4 | D4 D4 | D4 C4 | D4 |]",
+        "tenor": "G,4 | A,4 (B,2 _B,2) | A,4 G,4 | F,4 |]",
+        "bass": "G,4 | F,4 G,4 | A,4 A,,4 | D,4 |]"
+      },
+      "underlay": "Who in His _ praise de- light.",
+      "additionalUnderlay": [
+        "To glo- ri- _ fy the Lord."
+      ]
+    }
+  ]
+}

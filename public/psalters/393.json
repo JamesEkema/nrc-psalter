@@ -1,0 +1,116 @@
+{
+  "identifier": "393",
+  "title": "National Prosperity",
+  "psalm": 144,
+  "tune": "Shortle",
+  "composer": "Charles G. Goodrich",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 95,
+  "printPage": 337,
+  "scanLeaf": 342,
+  "stanzasInScore": 3,
+  "verses": [
+    "O happy land, whose sons in youth,\nIn sturdy strength and noble truth,\nLike plants in vigor spring;\nWhose daughters fair, a queenly race,\nAre like the cornerstones that grace\nThe palace of a king.\nThe palace of a king.",
+    "O happy land, when flock and field\nTheir rich, abundant increase yield,\nAnd blessings multiply;\nWhen plenty all thy people share,\nAnd no invading foe is there,\nAnd no distressful cry.\nAnd no distressful cry.",
+    "O happy people, favored land,\nTo whom the Lord with liberal hand\nHath thus His goodness shown;\nYea, surely is that people blest\nBy whom Jehovah is confessed\nTo be their God alone.\nTo be their God alone."
+  ],
+  "printSystemBreaks": [
+    5,
+    11,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "CE | G2 G2 A2 B2 | c3 G G2 |",
+        "alto": "CE | G2 C2 F2 F2 | E3 E E2 |",
+        "tenor": "C,E, | G,2 G,2 G,2 G,2 | G,3 C C2 |",
+        "bass": "C,E, | G,2 E,2 D,2 G,,2 | C,3 C, C,2 |"
+      },
+      "underlay": "1.~O _ hap- py land, whose sons in youth,",
+      "additionalUnderlay": [
+        "2.~O _ hap- py land, when flock and field",
+        "3.~O _ hap- py peo- ple, fa- vored land,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "EG | A2 A2 B2 c2 | d3 G G2 |",
+        "alto": "EG | A2 D2 F2 E2 | F3 D D2 |",
+        "tenor": "E,G, | A,2 A,2 G,2 G,2 | G,3 B, B,2 |",
+        "bass": "E,G, | A,2 F,2 D,2 C,2 | B,,3 F, F,2 |"
+      },
+      "underlay": "In _ stur- dy strength and no- ble truth,",
+      "additionalUnderlay": [
+        "Their _ rich, a- bun- dant in- crease yield,",
+        "To _ whom the Lord with lib- eral hand"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 G2 A3 B | G6 |",
+        "alto": "G2 | G2 D2 E2 ^F2 | G6 |",
+        "tenor": "C2 | D2 B,2 C2 D2 | B,6 |",
+        "bass": "E,2 | D,2 D,2 D,3 D, | G,6 |"
+      },
+      "underlay": "Like plants in vig- or spring;",
+      "additionalUnderlay": [
+        "And bless- ings mul- ti- ply;",
+        "Hath thus His good- ness shown;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "GE | C2 E2 G2 ^G2 | B3 A A2 |",
+        "alto": "GE | C2 C2 C2 E2 | F3 F F2 |",
+        "tenor": "G,E, | C,2 C2 C2 C2 | C3 C C2 |",
+        "bass": "G,E, | C,2 G,2 E,2 C,2 | F,3 F, F,2 |"
+      },
+      "underlay": "Whose _ daugh- ters fair, a queen- ly race,",
+      "additionalUnderlay": [
+        "When _ plen- ty all thy peo- ple share,",
+        "Yea, _ sure- ly is that peo- ple blest"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "AF | D2 F2 A2 d2 | e3 d d2 |",
+        "alto": "AF | D2 D2 D2 F2 | F3 F F2 |",
+        "tenor": "A,F, | D,2 D2 D2 A,2 | B,3 B, B,2 |",
+        "bass": "A,F, | D,2 A,2 F,2 D,2 | G,3 G, G,2 |"
+      },
+      "underlay": "Are _ like the cor- ner- stones that grace",
+      "additionalUnderlay": [
+        "And _ no in- vad- ing foe is there,",
+        "By _ whom Je- ho- vah is con- fessed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 G2 B2 A2 | G2 |",
+        "alto": "G2 | G2 G2 F2 F2 | D2 |",
+        "tenor": "D2 | C2 C2 C2 C2 | B,2 |",
+        "bass": "F,2 | E,2 E,2 F,2 F,2 | F,2 |"
+      },
+      "underlay": "The pal- ace of a king.",
+      "additionalUnderlay": [
+        "And no dis- tress- ful cry.",
+        "To be their God a- lone."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C2 G2 F2 | E4 D4 | C6 |]",
+        "alto": "C2 D2 D2 | C4 (C2 B,2) | C6 |]",
+        "tenor": "G,2 A,2 A,2 | G,4 (G,2 F,2) | E,6 |]",
+        "bass": "E,2 D,2 F,2 | G,4 G,,4 | C,6 |]"
+      },
+      "underlay": "The pal- ace of a king.",
+      "additionalUnderlay": [
+        "And no dis- tress- ful cry.",
+        "To be their God a- lone."
+      ]
+    }
+  ]
+}

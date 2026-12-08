@@ -1,0 +1,83 @@
+{
+  "identifier": "412",
+  "title": "The Exaltation of God",
+  "psalm": 150,
+  "tune": "Louisville",
+  "composer": "John Zundel",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 98,
+  "printPage": 352,
+  "scanLeaf": 357,
+  "stanzasInScore": 2,
+  "verses": [
+    "Praise ye the Lord, His saints\nWho throng His courts below,\nAnd ye, His hosts in heaven above,\nHis glorious praises show.\nHis glorious praises show.",
+    "Let all His creatures join\nTo praise His holy Name;\nLet all that breathe, their Maker bless\nAnd celebrate His fame.\nAnd celebrate His fame."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | A3 c B2 G2 | A6 |",
+        "alto": "E2 | E3 E E2 E2 | E6 |",
+        "tenor": "C2 | C3 E D2 B,2 | C6 |",
+        "bass": "A,2 | A,3 A, E,2 E,2 | A,6 |"
+      },
+      "underlay": "1.~Praise ye the Lord, His saints",
+      "additionalUnderlay": [
+        "2.~Let all His crea- tures join"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F3 A G2 F2 | E6 |",
+        "alto": "C2 | D3 F E2 D2 | C6 |",
+        "tenor": "A,2 | A,3 A, A,2 A,2 | A,6 |",
+        "bass": "A,,2 | A,,3 A,, A,,2 A,,2 | A,,6 |"
+      },
+      "underlay": "Who throng His courts be- low,",
+      "additionalUnderlay": [
+        "To praise His ho- ly Name;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G3 A B2 G2 | A3 B c2 |",
+        "alto": "E2 | E3 E E2 E2 | E3 E E2 |",
+        "tenor": "C2 | B,3 C D2 B,2 | C3 D E2 |",
+        "bass": "A,2 | E,3 E, E,2 E,2 | A,3 A, A,2 |"
+      },
+      "underlay": "And ye, His hosts in heaven a- bove,",
+      "additionalUnderlay": [
+        "Let all that breathe, their Mak- er bless"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e2 d2 c2 B2 | A2 |",
+        "alto": "_G2 | F2 F2 A2 G2 | F2 |",
+        "tenor": "A,2 | A,2 B,2 E2 D2 | C2 |",
+        "bass": "C,2 | D,2 D,2 E,2 =E,2 | F,2 |"
+      },
+      "underlay": "His glo- rious prais- es show.",
+      "additionalUnderlay": [
+        "And cel- e- brate His fame."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 c2 B2 | A4 G4 | A6 |]",
+        "alto": "F2 F2 F2 | E4 E4 | E6 |]",
+        "tenor": "B,2 =A,2 B,2 | C4 (B,2 D2) | C6 |]",
+        "bass": "B,,2 C,2 D,2 | E,4 E,4 | A,6 |]"
+      },
+      "underlay": "His glo- rious prais- es show.",
+      "additionalUnderlay": [
+        "And cel- e- brate His fame."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "identifier": "353",
+  "title": "Divine Deliverance",
+  "psalm": 124,
+  "tune": "Old",
+  "composer": "Genevan Psalter",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 111,
+  "printPage": 302,
+  "scanLeaf": 307,
+  "stanzasInScore": 3,
+  "verses": [
+    "Now Israel may say, and that in truth,\nIf that the Lord had not our right maintained,\nIf that the Lord had not with us remained,\nWhen cruel men against us rose to strive,\nWe surely had been swallowed up alive.",
+    "Yea, when their wrath against us fiercely rose,\nThe swelling tide had o’er us spread its wave,\nThe raging stream had then become our grave,\nThe surging flood, in proudly swelling roll,\nMost surely then had overwhelmed our soul.",
+    "Blest be the Lord Who made us not their prey;\nAs from the snare a bird escapeth free,\nTheir net is rent and so escaped are we;\nOur only help is in Jehovah’s Name,\nWho made the earth and all the heavenly frame."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 G2 A2 | B4 A4 | G2 F2 F2 E2 | F8 |",
+        "alto": "C4 E2 F2 | F4 F4 | E2 D2 D2 C2 | C8 |",
+        "tenor": "A,4 C2 C2 | D4 C4 | C2 A,2 B,2 G,2 | A,8 |",
+        "bass": "F,4 C,2 F,2 | B,,4 F,4 | C,2 D,2 B,,2 C,2 | F,,8 |"
+      },
+      "underlay": "1.~Now Is- ra- el may say, and that in truth,",
+      "additionalUnderlay": [
+        "2.~Yea, when their wrath a- gainst us fierce- ly rose,",
+        "3.~Blest be the Lord Who made us not their prey;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 B2 c2 | d4 c4 | B2 A2 G2 F2 | G8 |",
+        "alto": "F4 F2 F2 | F4 F4 | E2 F2 D2 D2 | E8 |",
+        "tenor": "C4 B,2 A,2 | B,4 A,4 | C2 C2 B,2 A,2 | C8 |",
+        "bass": "F,4 D,2 F,2 | B,,4 F,4 | G,2 F,2 B,,2 D,2 | C,8 |"
+      },
+      "underlay": "If that the Lord had not our right main- tained,",
+      "additionalUnderlay": [
+        "The swell- ing tide had o’er us spread its wave,",
+        "As from the snare a bird es- cap- eth free,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C4 F2 F2 | E4 F4 | G2 B2 A2 G2 | A8 |",
+        "alto": "A,4 A,2 A,2 | C4 C4 | D2 G2 F2 E2 | F8 |",
+        "tenor": "F,4 F,2 F,2 | G,4 A,4 | G,2 D2 C2 C2 | C8 |",
+        "bass": "F,4 D,2 D,2 | (C,2 B,,2) A,,4 | B,,2 G,,2 A,,2 C,2 | F,8 |"
+      },
+      "underlay": "If that the Lord had not with us re- mained,",
+      "additionalUnderlay": [
+        "The rag- ing stream had then be- come our grave,",
+        "Their net is rent and so es- caped are we;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 c2 B2 | A4 G4 | A2 c2 c2 =B2 | c8 |",
+        "alto": "C4 C2 E2 | F4 G4 | F2 G2 F2 F2 | E8 |",
+        "tenor": "F,4 F,2 G,2 | A,4 C4 | C2 G,2 A,2 G,2 | G,8 |",
+        "bass": "A,,4 A,,2 C,2 | F,4 E,4 | F,2 E,2 D,2 D,2 | C,8 |"
+      },
+      "underlay": "When cru- el men a- gainst us rose to strive,",
+      "additionalUnderlay": [
+        "The surg- ing flood, in proud- ly swell- ing roll,",
+        "Our on- ly help is in Je- ho- vah’s Name,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 G2 F2 | E2 F2 G2 B2 | A4 G4 | F8 |]",
+        "alto": "F4 E2 D2 | ^C2 D2 E2 F2 | F4 E4 | F8 |]",
+        "tenor": "(F,2 C2) B,2 A,2 | A,2 A,2 C2 D2 | C6 B,2 | A,8 |]",
+        "bass": "F,4 C,2 D,2 | A,,2 D,2 C,2 B,,2 | C,4 C,4 | F,,8 |]"
+      },
+      "underlay": "We sure- ly had been swal- lowed up a- live.",
+      "additionalUnderlay": [
+        "Most sure- ly then had o- ver- whelmed our soul.",
+        "Who made the earth and all the heaven- ly frame."
+      ]
+    }
+  ]
+}

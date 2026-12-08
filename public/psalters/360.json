@@ -1,0 +1,85 @@
+{
+  "identifier": "360",
+  "title": "Family Happiness",
+  "psalm": 128,
+  "tune": "Jude",
+  "composer": "William H. Jude",
+  "meter": "3/2",
+  "key": "Bb",
+  "bpm": 134,
+  "printPage": 308,
+  "scanLeaf": 313,
+  "stanzasInScore": 5,
+  "verses": [
+    "Blest the man that fears Jehovah,\nWalking ever in His ways;\nBy thy toil thou shalt be prospered\nAnd be happy all thy days.",
+    "In thy wife thou shalt have gladness,\nShe shall fill thy home with good,\nHappy in her loving service\nAnd the joys of motherhood.",
+    "Joyful children, sons and daughters,\nShall about thy table meet,\nOlive plants, in strength and beauty,\nFull of hope and promise sweet.",
+    "Lo, on him that fears Jehovah\nShall this blessedness attend,\nFor Jehovah out of Zion\nShall to thee His blessing send.",
+    "Thou shalt see God’s kingdom prosper\nAll thy days, till life shall cease,\nThou shalt see thy children’s children;\nOn Thy people, Lord, be peace."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "d2 F2 | c4 c4 c2 F2 | B4 B4 |",
+        "alto": "D2 D2 | E4 E4 E2 E2 | D4 D4 |",
+        "tenor": "B,2 B,2 | A,4 A,4 A,2 C2 | B,4 B,4 |",
+        "bass": "B,,2 B,,2 | F,,4 F,,4 F,2 F,2 | B,,4 B,,4 |"
+      },
+      "underlay": "1.~Blest the man that fears Je- ho- vah,",
+      "additionalUnderlay": [
+        "2.~In thy wife thou shalt have glad- ness,",
+        "3.~Joy- ful chil- dren, sons and daugh- ters,",
+        "4.~Lo, on him that fears Je- ho- vah",
+        "5.~Thou shalt see God’s king- dom pros- per"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 | B6 G2 B2 c2 | d8 |",
+        "alto": "F2 ^F2 | G6 G2 G2 G2 | ^F8 |",
+        "tenor": "B,2 B,2 | B,6 B,2 G,2 G,2 | A,8 |",
+        "bass": "D,2 D,2 | E,6 E,2 E,2 E,2 | D,8 |"
+      },
+      "underlay": "Walk- ing ev- er in His ways;",
+      "additionalUnderlay": [
+        "She shall fill thy home with good,",
+        "Shall a- bout thy ta- ble meet,",
+        "Shall this bless- ed- ness at- tend,",
+        "All thy days, till life shall cease,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 G2 | c4 c4 c2 F2 | B4 B4 |",
+        "alto": "F2 F2 | =E4 E4 _E2 E2 | D4 D4 |",
+        "tenor": "=B,2 D2 | C4 B,4 A,2 C2 | B,4 B,4 |",
+        "bass": "G,2 G,2 | C,4 C,4 F,2 F,2 | B,,4 B,,4 |"
+      },
+      "underlay": "By thy toil thou shalt be pros- pered",
+      "additionalUnderlay": [
+        "Hap- py in her lov- ing serv- ice",
+        "Ol- ive plants, in strength and beau- ty,",
+        "For Je- ho- vah out of Zi- on",
+        "Thou shalt see thy chil- dren’s chil- dren;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 | e4 G4 d2 c2 | B8 |]",
+        "alto": "F2 F2 | E4 E4 E2 E2 | D8 |]",
+        "tenor": "B,2 B,2 | B,4 B,4 A,2 A,2 | B,8 |]",
+        "bass": "_A,2 A,2 | G,4 G,4 F,2 F,2 | B,,8 |]"
+      },
+      "underlay": "And be hap- py all thy days.",
+      "additionalUnderlay": [
+        "And the joys of moth- er- hood.",
+        "Full of hope and prom- ise sweet.",
+        "Shall to thee His bless- ing send.",
+        "On Thy peo- ple, Lord, be peace."
+      ]
+    }
+  ]
+}

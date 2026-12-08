@@ -1,0 +1,71 @@
+{
+  "identifier": "413",
+  "title": "The Hallelujah Chorus",
+  "psalm": 150,
+  "tune": "Sicilian Hymn",
+  "composer": "Sicilian Melody",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 83,
+  "printPage": 353,
+  "scanLeaf": 358,
+  "stanzasInScore": 2,
+  "verses": [
+    "Hallelujah! Hallelujah!\nEarth and heaven in sweet accord\nJoin to sound Jehovah’s praises,\nTell the glory of the Lord.",
+    "Hallelujah! Hallelujah!\nMagnify Jehovah’s Name;\nPraise the living God, your Maker,\nAll that breathe, His praise proclaim."
+  ],
+  "printSystemBreaks": [
+    3,
+    5
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 c2 BA GA | B2 c2 BA G2 |",
+        "alto": "E2 E2 E2 E2 | E2 E2 E2 E2 |",
+        "tenor": "G,2 A,2 G,F, E,F, | G,2 A,2 G,F, E,2 |",
+        "bass": "E,2 E,2 E,2 E,2 | E,2 E,2 E,2 E,2 |"
+      },
+      "underlay": "1.~Hal- le- lu- _ jah! _ Hal- le- lu- _ jah!",
+      "additionalUnderlay": [
+        "2.~Hal- le- lu- _ jah! _ Hal- le- lu- _ jah!"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 c2 de | d2 c2 B4 |",
+        "alto": "E2 F2 F2 F G | F2 FE D4 |",
+        "tenor": "G,2 B,2 =A,2 B,2 | B,2 =A,2 B,4 |",
+        "bass": "E,2 D,2 C,2 B,,E, | F,2 F,2 B,,4 |"
+      },
+      "underlay": "Earth and heaven in _ sweet ac- cord",
+      "additionalUnderlay": [
+        "Mag- ni- fy Je- _ ho- vah’s Name;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "FG FG A2 A2 | GA GA B2 B2 |",
+        "alto": "D E D E F2 F2 | E F E F G2 G2 |",
+        "tenor": "B,2 B,2 B,2 B,2 | B,2 B,2 B,2 B,2 |",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | E,2 E,2 E,2 E,2 |"
+      },
+      "underlay": "Join _ to _ sound Je- ho- _ vah’s _ prais- es,",
+      "additionalUnderlay": [
+        "Praise _ the _ liv- ing God, _ your _ Mak- er,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "ed cB ec BA | G2 F2 E4 |]",
+        "alto": "E2 E2 E2 EF | E2 D2 E4 |]",
+        "tenor": "CB, A,G, CA, G,C | B,3 A, G,4 |]",
+        "bass": "E,2 E,2 E,2 G,A, | B,2 B,,2 E,4 |]"
+      },
+      "underlay": "Tell _ the _ glo- _ ry _ of the Lord.",
+      "additionalUnderlay": [
+        "All _ that _ breathe, _ His _ praise pro- claim."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "identifier": "382",
+  "title": "A Vision of God",
+  "psalm": 139,
+  "tune": "Woodworth",
+  "composer": "William B. Bradbury",
+  "meter": "6/4",
+  "key": "Eb",
+  "bpm": 101,
+  "printPage": 326,
+  "scanLeaf": 331,
+  "stanzasInScore": 5,
+  "verses": [
+    "Lord, Thou hast searched me, and dost know\nWhere’er I rest, where’er I go;\nThou knowest all that I have planned\nAnd all my ways are in Thy hand.",
+    "My words from Thee I cannot hide,\nI feel Thy power on every side;\nO wondrous knowledge, awful might,\nUnfathomed depth, unmeasured height!",
+    "Where can I go apart from Thee,\nOr whither from Thy presence flee?\nIn heaven? it is Thy dwelling fair;\nIn death’s abode? lo, Thou art there.",
+    "If I the wings of morning take,\nAnd far away my dwelling make,\nThe hand that leadeth me is Thine,\nAnd my support Thy power divine.",
+    "If deepest darkness cover me,\nThe darkness hideth not from Thee;\nTo Thee both night and day are bright,\nThe darkness shineth as the light."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "EF | G4 G2 (B3 A) G2 | (F3 G) A2 G4 |",
+        "alto": "E2 | E4 E2 (G3 F) E2 | (D3 E) F2 E4 |",
+        "tenor": "G,A, | B,4 B,2 B,4 B,2 | B,4 B,2 B,4 |",
+        "bass": "E,2 | E,4 E,2 E,4 E,2 | B,,4 B,,2 E,4 |"
+      },
+      "underlay": "1.~Lord, _ Thou hast searched _ me, and _ dost know",
+      "additionalUnderlay": [
+        "2.~My _ words from Thee _ I can- _ not hide,",
+        "3.~Where _ can I go _ a- part _ from Thee,",
+        "4.~If _ I the wings _ of morn- _ ing take,",
+        "5.~If _ deep- est dark- _ ness cov- _ er me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (B2 F2) G2 A4 c2 | c4 B2 G4 |",
+        "alto": "G2 | F4 E2 F4 A2 | A4 G2 E4 |",
+        "tenor": "E2 | D4 B,2 B,4 D2 | E4 E2 B,4 |",
+        "bass": "E,2 | B,4 B,2 B,4 B,,2 | E,4 E,2 E,4 |"
+      },
+      "underlay": "Wher- e’er _ I rest, wher- e’er I go;",
+      "additionalUnderlay": [
+        "I feel _ Thy pow’r on ev- ’ry side;",
+        "Or whith- _ er from Thy pres- ence flee?",
+        "And far _ a- way my dwell- ing make,",
+        "The dark- _ ness hid- eth not from Thee;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "EF | G4 G2 (B3 A) G2 | c4 c2 (e3 d) |",
+        "alto": "E2 | E4 E2 (G3 F) E2 | A4 A2 A4 |",
+        "tenor": "G,A, | B,4 B,2 B,4 E2 | E4 E2 (C3 D) |",
+        "bass": "E,2 | E,4 E,2 (E,3 F,) G,2 | A,4 A,2 A,4 |"
+      },
+      "underlay": "Thou _ know- est all _ that I have planned _",
+      "additionalUnderlay": [
+        "O _ won- drous knowl- _ edge, aw- ful might, _",
+        "In _ heaven? it is _ Thy dwell- ing fair; _",
+        "The _ hand that lead- _ eth me is Thine, _",
+        "To _ Thee both night _ and day are bright, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B4 B2 (B3 A) G2 | F6 B6 | G6- G4 |]",
+        "alto": "A2 | G4 G2 (G3 F) E2 | D6 D6 | E6- E4 |]",
+        "tenor": "E2 | E4 E2 B,4 B,2 | B,6 B,6 | B,6- B,4 |]",
+        "bass": "A,2 | E,4 E,2 E,4 E,2 | B,6 B,,6 | E,6- E,4 |]"
+      },
+      "underlay": "And all my ways _ are in Thy hand. _",
+      "additionalUnderlay": [
+        "Un- fath- omed depth, _ un- meas- ured height! _",
+        "In death’s a- bode? _ lo, Thou art there. _",
+        "And my sup- port _ Thy power di- vine. _",
+        "The dark- ness shin- _ eth as the light. _"
+      ]
+    }
+  ]
+}

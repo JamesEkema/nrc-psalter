@@ -1,0 +1,111 @@
+{
+  "identifier": "376",
+  "title": "Enduring Mercy",
+  "psalm": 136,
+  "tune": "Better Land",
+  "composer": "William F. Sherwin",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 69,
+  "printPage": 321,
+  "scanLeaf": 326,
+  "stanzasInScore": 4,
+  "verses": [
+    "Praise Jehovah for His love,\nGod of gods, enthroned above;\nPraise the mighty King of kings,\nWho alone doth wondrous things;\nFor His mercy doth endure,\nEver faithful, ever sure.",
+    "God by wisdom framed the skies,\nMade the earth from ocean rise,\nGave the sun by day for light,\nMoon and stars to rule the night;\nFor His mercy doth endure,\nEver faithful, ever sure.",
+    "He made Egypt’s greatness vain,\nCaused their firstborn to be slain,\nBrought forth Israel from their land,\nStretching out His mighty hand;\nFor His mercy doth endure,\nEver faithful, ever sure.",
+    "God the sea asunder clave,\nBrought His people through the wave,\nDrowned their foes beneath the deep,\nThrough the desert led His sheep;\nFor His mercy doth endure,\nEver faithful, ever sure.",
+    "Mighty kings of mighty name\nHe destroyed and put to shame,\nMade their land a heritage\nFor His saints from age to age;\nFor His mercy doth endure,\nEver faithful, ever sure.",
+    "God remembered all our woe,\nRescued us from every foe,\nFood to all He doth supply,\nPraise the Lord enthroned on high;\nFor His mercy doth endure,\nEver faithful, ever sure."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E3/2 E1/2 | E3 A G A | B4 |",
+        "alto": "C3/2 C1/2 | C3 E D C | E4 |",
+        "tenor": "A,3/2 A,1/2 | A,3 E, E, A, | G,4 |",
+        "bass": "A,,3/2 A,,1/2 | A,,3 C, B,, A,, | E,4 |"
+      },
+      "underlay": "1.~Praise Je- ho- vah for His love,",
+      "additionalUnderlay": [
+        "2.~God by wis- dom framed the skies,",
+        "3.~He made E- gypt’s great- ness vain,",
+        "4.~God the sea a- sun- der clave,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E3/2 E1/2 | B3 B A B | c4 |",
+        "alto": "E3/2 E1/2 | D3 D C E | E4 |",
+        "tenor": "E,3/2 E,1/2 | G,3 G, A, G, | A,4 |",
+        "bass": "E,3/2 E,1/2 | E,3 E, E, E, | A,4 |"
+      },
+      "underlay": "God of gods, en- throned a- bove;",
+      "additionalUnderlay": [
+        "Made the earth from o- cean rise,",
+        "Caused their first- born to be slain,",
+        "Bro’t His peo- ple thro’ the wave,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 B1/2 | A3 F B A | G4 |",
+        "alto": "=E3/2 G1/2 | F3 F =D F | E4 |",
+        "tenor": "G,3/2 C1/2 | C3 A, F, B, | B,4 |",
+        "bass": "C,3/2 C,1/2 | F,3 F, B,, B,, | E,4 |"
+      },
+      "underlay": "Praise the might- y King of kings,",
+      "additionalUnderlay": [
+        "Gave the sun by day for light,",
+        "Bro’t forth Is- rael from their land,",
+        "Drowned their foes be- neath the deep,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 A1/2 | G E G2 F2 | E4 |",
+        "alto": "E3/2 E1/2 | E E E2 B,2 | B,4 |",
+        "tenor": "C3/2 C1/2 | B, G, B,2 A,2 | G,4 |",
+        "bass": "A,,3/2 A,,1/2 | B,, B,, B,,2 B,,2 | E,4 |"
+      },
+      "underlay": "Who a- lone doth won- drous things;",
+      "additionalUnderlay": [
+        "Moon and stars to rule the night;",
+        "Stretch- ing out His might- y hand;",
+        "Through the des- ert led His sheep;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2 d1/2 | e3 c B A | F4 |",
+        "alto": "E3/2 E1/2 | A3 E E E | D4 |",
+        "tenor": "A,3/2 B,1/2 | C3 A, G, A, | A,4 |",
+        "bass": "A,3/2 A,1/2 | A,3 A,, B,, C, | D,4 |"
+      },
+      "underlay": "For His mer- cy doth en- dure,",
+      "additionalUnderlay": [
+        "For His mer- cy doth en- dure,",
+        "For His mer- cy doth en- dure,",
+        "For His mer- cy doth en- dure,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A3/2 F1/2 | E3 A B c | A4 |]",
+        "alto": "F3/2 D1/2 | C3 C D E | C4 |]",
+        "tenor": "A,3/2 A,1/2 | A,3 A, G, G, | A,4 |]",
+        "bass": "D,3/2 D,1/2 | E,3 E, E, E, | A,,4 |]"
+      },
+      "underlay": "Ev- er faith- ful, ev- er sure.",
+      "additionalUnderlay": [
+        "Ev- er faith- ful, ev- er sure.",
+        "Ev- er faith- ful, ev- er sure.",
+        "Ev- er faith- ful, ev- er sure."
+      ]
+    }
+  ]
+}

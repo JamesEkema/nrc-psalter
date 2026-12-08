@@ -1,0 +1,100 @@
+{
+  "identifier": "406",
+  "title": "Exultant Praise",
+  "psalm": 149,
+  "tune": "Christmas",
+  "composer": "Arranged from Handel",
+  "meter": "4/4",
+  "key": "D",
+  "bpm": 86,
+  "printPage": 348,
+  "scanLeaf": 353,
+  "stanzasInScore": 5,
+  "verses": [
+    "Praise ye the Lord among His saints,\nNew songs of gladness sing;\nLet Zion’s children praise and bless\nTheir Maker and their King.\nTheir Maker and their King.",
+    "Yea, let them praise His blessed Name\nWith all abounding joy,\nThe sounding timbrel and the harp\nIn songs of praise employ.\nIn songs of praise employ.",
+    "The Lord takes pleasure in His saints,\nHe is His people’s strength,\nAnd He will glorify the meek\nWith victory at length.\nWith victory at length.",
+    "Ye saints, by day and night rejoice,\nExult and joyful stand,\nJehovah’s praises in your mouth,\nHis sword within your hand.\nHis sword within your hand.",
+    "This is the glorious judgment given:\nHis saints shall rule the earth;\nThen bless the Lord, His glory tell,\nAnd celebrate His worth.\nAnd celebrate His worth."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3/2G1/2 | A2 d2 c2 B2 | A2 D3/2E1/2 F2 |",
+        "alto": "D3/2 C1/2 | D2 F2 EF G2 | D2 D3/2C1/2 D2 |",
+        "tenor": "A,2 | A,2 A,2 A,2 B,C | D2 A,2 A,2 |",
+        "bass": "D,3/2E,1/2 | F,2 D,2 A,2 G,2 | F,2 F,3/2E,1/2 D,2 |"
+      },
+      "underlay": "1.~Praise _ ye the Lord a- mong His _ saints,",
+      "additionalUnderlay": [
+        "2.~Yea, _ let them praise His bless- ed _ Name",
+        "3.~The _ Lord takes pleas- ure in His _ saints,",
+        "4.~Ye _ saints, by day and night re- _ joice,",
+        "5.~This _ is the glo- rious judg- ment _ giv’n:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3/2G1/2 | A2 A2 A2 GF | (F2 E4) |",
+        "alto": "D2 | D2 D2 DF ED | (D2 C4) |",
+        "tenor": "A,2 | A,2 F,2 D2 B,2 | A,6 |",
+        "bass": "D,3/2E,1/2 | F,2 D,2 F,2 G,2 | A,6 |"
+      },
+      "underlay": "New _ songs of glad- ness _ sing; _",
+      "additionalUnderlay": [
+        "With _ all a- bound- ing _ joy, _",
+        "He _ is His peo- ple’s _ strength, _",
+        "Ex- _ ult and joy- ful _ stand, _",
+        "His _ saints shall rule the _ earth; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c3/2d1/2 | e2 A2 G2 G2 | G2 FE F2 |",
+        "alto": "A2 | AG F2 E2 C2 | D2 D2 D2 |",
+        "tenor": "E2 | E2 DC B,2 A,2 | A,2 A,G, A,2 |",
+        "bass": "A,,3/2B,,1/2 | C,2 D,2 E,2 A,,2 | D,2 D,2 D,2 |"
+      },
+      "underlay": "Let _ Zi- on’s chil- dren praise and _ bless",
+      "additionalUnderlay": [
+        "The _ sound- ing tim- brel and the _ harp",
+        "And _ He will glo- ri- fy the _ meek",
+        "Je- _ ho- vah’s prais- es in your _ mouth,",
+        "Then _ bless the Lord, His glo- ry _ tell,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "dc | B2 A2 G2 F2 | (B2 A4) |",
+        "alto": "F2 | G2 F2 D2 D2 | D6 |",
+        "tenor": "A,2 | D2 DC B,2 A,2 | (G,2 F,4) |",
+        "bass": "D,2 | D,2 D,2 D,2 D,2 | D,6 |"
+      },
+      "underlay": "Their _ Mak- er and their King. _",
+      "additionalUnderlay": [
+        "In _ songs of praise em- ploy. _",
+        "With _ vic- to- ry at length. _",
+        "His _ sword with- in your hand. _",
+        "And _ cel- e- brate His worth. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | A2 d2 F2 E2 | D6 |]",
+        "alto": "E2 | F2 D3/2E1/2 D2 C2 | D6 |]",
+        "tenor": "B,3/2C1/2 | D2 A,3/2B,1/2 A,2 G,2 | F,6 |]",
+        "bass": "G,2 | F,2 F,3/2 G,1/2 A,2 A,,2 | D,6 |]"
+      },
+      "underlay": "Their Mak- er and their King.",
+      "additionalUnderlay": [
+        "In songs of praise em- ploy.",
+        "With vic- to- ry at length.",
+        "His sword with- in your hand.",
+        "And cel- e- brate His worth."
+      ]
+    }
+  ]
+}

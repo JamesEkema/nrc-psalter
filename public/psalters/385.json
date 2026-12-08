@@ -1,0 +1,129 @@
+{
+  "identifier": "385",
+  "title": "Peril and Prayer",
+  "psalm": 140,
+  "tune": "Petition",
+  "composer": "Arranged from Haydn",
+  "meter": "3/2",
+  "key": "Ab",
+  "bpm": 131,
+  "printPage": 329,
+  "scanLeaf": 334,
+  "stanzasInScore": 3,
+  "verses": [
+    "Deliver me from evil,\nPreserve me, Lord, from wrong;\nAgainst the foes that gather\nBe Thou my helper strong.\nFrom those who plot to hurt me\nAnd spread their treacherous snare\nPreserve me, Lord, and keep me\nSafeguarded in Thy care.",
+    "O Lord, I have confessed Thee\nTo be my God alone;\nO hear my supplication\nAnd be Thy mercy shown;\nO God the Lord, my Saviour,\nMy shield amid the strife,\nLet not the wicked triumph\nWho plot against my life.",
+    "Let evil smite the evil\nAnd cause their overthrow;\nThe needy and afflicted\nThe Lord will help, I know;\nThy saints, redeemed from evil,\nTheir thanks to Thee shall give;\nThe righteous and the upright\nShall in Thy presence live."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E4 | c6 B2 A2 G2 | (G2 F2) E4 |",
+        "alto": "C4 | E6 D2 C2 E2 | (E2 D2) C4 |",
+        "tenor": "A,4 | A,6 G,2 A,2 A,2 | A,4 A,4 |",
+        "bass": "A,,4 | A,6 E,2 F,2 C,2 | (D,2 F,2) A,4 |"
+      },
+      "underlay": "1.~De- liv- er me from e- _ vil,",
+      "additionalUnderlay": [
+        "2.~O Lord, I have con- fessed _ Thee",
+        "3.~Let e- vil smite the e- _ vil"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | d6 c2 B2 A2 | (A4 G4) |",
+        "alto": "C4 | F6 F2 F2 F2 | E8 |",
+        "tenor": "A,4 | B,6 E2 D2 C2 | (C4 B,4) |",
+        "bass": "F,4 | B,,6 C,2 D,2 =D,2 | E,8 |"
+      },
+      "underlay": "Pre- serve me, Lord, from wrong; _",
+      "additionalUnderlay": [
+        "To be my God a- lone; _",
+        "And cause their o- ver- throw; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | c6 A2 B2 c2 | (d3 e) f4 |",
+        "alto": "D4 | C6 E2 E2 A2 | A4 A4 |",
+        "tenor": "B,4 | E6 C2 D2 E2 | (D3 C) D4 |",
+        "bass": "G,4 | A,6 A,2 G,2 _G,2 | (F,3 E,) D,4 |"
+      },
+      "underlay": "A- gainst the foes that gath- _ er",
+      "additionalUnderlay": [
+        "O hear my sup- pli- ca- _ tion",
+        "The need- y and af- flict- _ ed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(d2 B2) | A6 c2 B2 E2 | A8 |",
+        "alto": "F4 | E6 E2 E2 D2 | C8 |",
+        "tenor": "(A,2 B,2) | C6 A,2 A,2 G,2 | A,8 |",
+        "bass": "D,4 | E,6 E,2 E,2 E,2 | A,,8 |"
+      },
+      "underlay": "Be _ Thou my help- er strong.",
+      "additionalUnderlay": [
+        "And _ be Thy mer- cy shown;",
+        "The _ Lord will help, I know;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | B6 B2 B2 B2 | (B2 c2) d4 |",
+        "alto": "E4 | G6 G2 G2 E2 | (G2 A2) G4 |",
+        "tenor": "G,4 | B,6 E2 B,2 G,2 | (D2 C2) B,4 |",
+        "bass": "E,4 | E,6 E,2 E,2 E,2 | E,4 E,4 |"
+      },
+      "underlay": "From those who plot to hurt _ me",
+      "additionalUnderlay": [
+        "O God the Lord, my Sav- _ iour,",
+        "Thy saints, re- deemed from e- _ vil,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 | c6 c2 c2 =d2 | e8 |",
+        "alto": "E4 | E6 E2 E2 A2 | G8 |",
+        "tenor": "A,4 | A,6 C2 A,2 A,2 | B,8 |",
+        "bass": "A,4 | A,6 A,2 A,2 F,2 | E,8 |"
+      },
+      "underlay": "And spread their treach- ’rous snare",
+      "additionalUnderlay": [
+        "My shield a- mid the strife,",
+        "Their thanks to Thee shall give;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | c6 A2 B2 c2 | (d3 e) f4 |",
+        "alto": "D4 | C6 E2 E2 A2 | A4 A4 |",
+        "tenor": "B,4 | E6 C2 D2 E2 | (D3 C) D4 |",
+        "bass": "G,4 | A,6 A,2 G,2 _G,2 | (F,3 E,) D,4 |"
+      },
+      "underlay": "Pre- serve me, Lord, and keep _ me",
+      "additionalUnderlay": [
+        "Let not the wick- ed tri- _ umph",
+        "The right- eous and the up- _ right"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(d2 B2) | A6 c2 B2 E2 | A8 |]",
+        "alto": "F4 | E6 E2 E2 D2 | C8 |]",
+        "tenor": "(A,2 B,2) | C6 A,2 A,2 G,2 | A,8 |]",
+        "bass": "D,4 | E,6 E,2 E,2 E,2 | A,,8 |]"
+      },
+      "underlay": "Safe- _ guard- ed in Thy care.",
+      "additionalUnderlay": [
+        "Who _ plot a- gainst my life.",
+        "Shall _ in Thy pres- ence live."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "identifier": "370",
+  "title": "The Communion of Saints",
+  "psalm": 133,
+  "tune": "Pressly",
+  "composer": "Charles H. Gabriel",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 79,
+  "printPage": 315,
+  "scanLeaf": 320,
+  "stanzasInScore": 2,
+  "verses": [
+    "How good and pleasant is the sight\nWhen brethren make it their delight\nTo dwell in blest accord;\nSuch love is like anointing oil\nThat consecrates for holy toil\nThe servants of the Lord.",
+    "Such love in peace and joy distils,\nAs o’er the slopes of Hermon’s hills\nRefreshing dew descends;\nThe Lord commands His blessing there,\nAnd they that walk in love shall share\nIn life that never ends."
+  ],
+  "printSystemBreaks": [
+    5,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | A3 A A F d c | c6 |",
+        "alto": "F2 | F3 F F F F F | F6 |",
+        "tenor": "A,2 | C3 C C A, B, A, | A,6 |",
+        "bass": "F,2 | F,3 F, F, F, F, F, | F,6 |"
+      },
+      "underlay": "1.~How good and pleas- ant is the sight",
+      "additionalUnderlay": [
+        "2.~Such love in peace and joy dis- tils,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | c3 B G G A B | A6 |",
+        "alto": "F2 | E3 G E E F G | F6 |",
+        "tenor": "C2 | C3 C C C C C | C6 |",
+        "bass": "F,2 | C,3 C, C, C, C, C, | F,6 |"
+      },
+      "underlay": "When breth- ren make it their de- light",
+      "additionalUnderlay": [
+        "As o’er the slopes of Her- mon’s hills"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d3 d c2 =B2 | c6 |",
+        "alto": "F2 | F3 F E2 F2 | E6 |",
+        "tenor": "A,2 | A,3 A, G,2 G,2 | G,6 |",
+        "bass": "F,2 | D,3 D, G,2 G,2 | C,6 |"
+      },
+      "underlay": "To dwell in blest ac- cord;",
+      "additionalUnderlay": [
+        "Re- fresh- ing dew de- scends;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | c3 A d c B A | B6 |",
+        "alto": "E2 | F3 F ^F A G F | G6 |",
+        "tenor": "B,2 | A,3 C C D D D | D6 |",
+        "bass": "C,2 | F,3 F, D, D, D, D, | G,6 |"
+      },
+      "underlay": "Such love is like a- noint- ing oil",
+      "additionalUnderlay": [
+        "The Lord com- mands His bless- ing there,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B3 G c B A G | A6 |",
+        "alto": "G2 | G3 G E G F E | F6 |",
+        "tenor": "_D2 | C3 C C C C C | C6 |",
+        "bass": "F,2 | E,3 E, C, C, C, C, | F,6 |"
+      },
+      "underlay": "That con- se- crates for ho- ly toil",
+      "additionalUnderlay": [
+        "And they that walk in love shall share"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | G3 G F2 E2 | F6 |]",
+        "alto": "F2 | D3 D C2 C2 | C6 |]",
+        "tenor": "C2 | B,3 B, A,2 G,2 | A,6 |]",
+        "bass": "A,,2 | B,,3 B,, C,2 C,2 | F,6 |]"
+      },
+      "underlay": "The serv- ants of the Lord.",
+      "additionalUnderlay": [
+        "In life that nev- er ends."
+      ]
+    }
+  ]
+}

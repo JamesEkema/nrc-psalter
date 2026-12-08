@@ -2,7 +2,7 @@
 
 [Open the live NRC Psalter demo](https://jamesekema.github.io/nrc-psalter/)
 
-An installable Angular 21 practice app with Psalters 1–350 from the 1912 print, including alternate tunes. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony once per verse, or drag the playhead within the current verse. Change the tempo or choose any key from the transposition menu. Choose from organs, pianos, and strings, and adjust the amount of reverb while the music plays.
+An installable Angular 21 practice app with Psalters 1–413 from the 1912 print, including alternate tunes. Search by selection number, title, tune, or lyrics. Read the score or the lyrics, play the four-part harmony once per verse, or drag the playhead within the current verse. Change the tempo or choose any key from the transposition menu. Choose from organs, pianos, and strings, and adjust the amount of reverb while the music plays.
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, Psalm index, and favorites. Lyric results show a highlighted excerpt and its stanza number. Use the star beside the Psalter number to save a favorite in this browser. **Sound** contains the playback settings. The reverb slider blends in a generated church response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
@@ -46,7 +46,7 @@ The models are included in **Ready offline**. On first use in a session, the bro
 
 Check the default tempo every time a setting is added. Match the tune in the older Psalter catalog to its one-verse piano recording. Align the app score’s chord changes to the recording and use the median quarter-note BPM through the verse, allowing for pauses, held endings, and differences in recording key. Use quarter-note BPM even for compound meter and cut time. Spot-check ambiguous matches before updating the score file’s `bpm` value. Keep the reference recordings outside the app and repository. [Older recording files](https://github.com/jrvermeer/PsalterFiles/tree/master/1912/Audio) · [PRCA recording credits](https://www.prca.org/about-1927-psalter)
 
-The catalog has measured defaults for 350 settings. Nos. 2b, 17, 23b, 33, 46, 91 (Abends), 116b, 135b, 140b, 156 (Bone Pastor), 199 (Missionary Chant), 201 (Mobile), 204b, 212b, 234 (Calm), 247 (Lafayette), 260b (Ely), and 289b (Woodstock) have provisional defaults while a matching reference is unavailable.
+The catalog has measured defaults for 413 settings. Nos. 2b, 17, 23b, 33, 46, 91 (Abends), 116b, 135b, 140b, 156 (Bone Pastor), 199 (Missionary Chant), 201 (Mobile), 204b, 212b, 234 (Calm), 247 (Lafayette), 260b (Ely), 289b (Woodstock), 354b, 365b, 384 (Bingham), 389b, and 391b have provisional defaults while a matching reference is unavailable.
 
 ## Regression checks
 
@@ -72,6 +72,7 @@ The catalog has measured defaults for 350 settings. Nos. 2b, 17, 23b, 33, 46, 91
 - Nos. 176–200 were converted from Fort Macleod MusicXML. No. 199 includes the alternate tune “Morning Hymn,” and No. 200 includes its printed chorus. [1912 print, pages 149–167](https://archive.org/details/psalterwithrespo00unit/page/n154/mode/1up)
 - Nos. 201–250 were converted from Fort Macleod MusicXML. They include five alternate tunes, the chorus for No. 202, the printed repeat for No. 211, and No. 226’s change from C minor to C major. [1912 print, pages 168–216](https://archive.org/details/psalterwithrespo00unit/page/n173/mode/1up)
 - Nos. 251–350 were converted from Fort Macleod MusicXML. They include Ely and Woodstock as alternate tunes, the choruses for Nos. 283 and 284, and the opening repeat and written-out return for No. 345. [1912 print, pages 217–300](https://archive.org/details/psalterwithrespo00unit/page/n222/mode/1up)
+- Nos. 351–413 complete the numbered selections in the 1912 print. They include five alternate tunes, the refrain for No. 351, and the repeat spanning both printed systems in No. 389’s second tune. [1912 print, pages 300–353](https://archive.org/details/psalterwithrespo00unit/page/n305/mode/1up)
 - Default keys follow the score images in Jonathan Vermeer’s older Psalter collection. Check those keys when importing more settings. Preserve MusicXML beam groups when writing ABC by joining the notes in each beam without spaces. [Older score images](https://github.com/jrvermeer/PsalterFiles/tree/master/1912/Score)
 - Import MusicXML system breaks as `printSystemBreaks`, recording the number of written measures before each new system. Spot-check against the older score images and adjust the break positions when the encoded score uses a different repeat layout.
 - Use No. 56 to check zoomed wrapping and barline weight. In the overview, check the printed system breaks and the strong bar after “needs.” At larger sizes, measures can cross printed system breaks to keep lines balanced. Keep the paired lyric rows together through repeats.

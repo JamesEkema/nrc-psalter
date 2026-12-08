@@ -34,7 +34,7 @@ export class PsalterPageComponent {
   readonly stepRequested = output<-1 | 1>();
   readonly findRequested = output<void>();
   readonly minBpm = 48;
-  readonly maxBpm = 160;
+  readonly maxBpm = 180;
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
   readonly compact = input(false);

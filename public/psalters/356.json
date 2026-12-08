@@ -1,0 +1,129 @@
+{
+  "identifier": "356",
+  "title": "The Divine Protection",
+  "psalm": 125,
+  "tune": "Knowhead",
+  "composer": "Charles H. Gabriel",
+  "meter": "6/8",
+  "key": "Ab",
+  "bpm": 80,
+  "printPage": 305,
+  "scanLeaf": 310,
+  "stanzasInScore": 3,
+  "verses": [
+    "All who with heart confiding\nDepend on God alone,\nLike Zion’s mount abiding,\nShall ne’er be overthrown.\nLike Zion’s city bounded\nBy guarding mountains broad,\nHis people are surrounded\nForever by their God.",
+    "No scepter of oppression\nShall hold unbroken sway,\nLest unto base transgression\nThe righteous turn away.\nThy favor be imparted\nTo godly men, O Lord;\nBless all that are pure-hearted,\nThe good with good reward.",
+    "The men who falsehood cherish,\nForsaking truth and right,\nWith wicked men shall perish,\nGod will their sin requite.\nFrom sin Thy saints defending,\nTheir joy, O Lord, increase\nWith mercy never ending\nAnd everlasting peace."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E | E2 E F2 G | F3 E2 |",
+        "alto": "C | C2 C C2 C | D3 D2 |",
+        "tenor": "A, | A,2 A, A,2 A, | G,3 G,2 |",
+        "bass": "A,, | A,,2 A,, A,,2 A,, | B,,3 B,,2 |"
+      },
+      "underlay": "1.~All who with heart con- fid- ing",
+      "additionalUnderlay": [
+        "2.~No scep- ter of op- pres- sion",
+        "3.~The men who false- hood cher- ish,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E | A2 A B2 B | c3- c2 |",
+        "alto": "D | E2 E E2 E | E3- E2 |",
+        "tenor": "G, | A,2 A, G,2 G, | A,3- A,2 |",
+        "bass": "B,, | C,2 C, E,2 E, | A,3- A,2 |"
+      },
+      "underlay": "De- pend on God a- lone, _",
+      "additionalUnderlay": [
+        "Shall hold un- bro- ken sway, _",
+        "For- sak- ing truth and right, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c | d2 d F2 d | c3 E2 |",
+        "alto": "E | F2 F D2 F | E3 C2 |",
+        "tenor": "A, | A,2 A, A,2 A, | A,3 A,2 |",
+        "bass": "A, | D,2 D, D,2 D, | A,,3 A,,2 |"
+      },
+      "underlay": "Like Zi- on’s mount a- bid- ing,",
+      "additionalUnderlay": [
+        "Lest un- to base trans- gres- sion",
+        "With wick- ed men shall per- ish,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c | B2 F A2 =D | E3- E2 |",
+        "alto": "E | =D2 D D2 B, | B,3- B,2 |",
+        "tenor": "A, | F,2 B, F,2 A, | G,3- G,2 |",
+        "bass": "A,, | B,,2 B,, B,,2 B,, | E,3- E,2 |"
+      },
+      "underlay": "Shall ne’er be o- ver- thrown. _",
+      "additionalUnderlay": [
+        "The right- eous turn a- way. _",
+        "God will their sin re- quite. _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E | c2 c e2 A | d3 G2 |",
+        "alto": "E | E2 E E2 E | E3 E2 |",
+        "tenor": "G, | A,2 A, C2 A, | G,3 B,2 |",
+        "bass": "E, | A,,2 A,, A,,2 C, | B,,3 E,2 |"
+      },
+      "underlay": "Like Zi- on’s cit- y bound- ed",
+      "additionalUnderlay": [
+        "Thy fa- vor be im- part- ed",
+        "From sin Thy saints de- fend- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E | d2 F GA B | c3- c2 |",
+        "alto": "E | E2 D D C E | E3- E2 |",
+        "tenor": "G, | G,2 A, B,A, G, | A,3- A,2 |",
+        "bass": "E, | E,2 E, E,2 E, | A,3- A,2 |"
+      },
+      "underlay": "By guard- ing moun- _ tains broad, _",
+      "additionalUnderlay": [
+        "To god- ly men, _ O Lord; _",
+        "Their joy, O Lord, _ in- crease _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c | e2 c AB c | d3 FG |",
+        "alto": "E | A2 A _G2 G | F3 D E |",
+        "tenor": "A, | C2 A, A,2 A, | A,3 A,2 |",
+        "bass": "A, | A,2 A, A,2 A, | D,3 D,2 |"
+      },
+      "underlay": "His peo- ple are _ sur- round- ed _",
+      "additionalUnderlay": [
+        "Bless all that are _ pure- heart- ed, _",
+        "With mer- cy nev- _ er end- ing _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A | c2 c Bc B | A3- A2 |]",
+        "alto": "F | E2 E D E D | C3- C2 |]",
+        "tenor": "A, | A,2 A, G,2 G, | A,3- A,2 |]",
+        "bass": "D, | E,2 E, E,2 E, | A,,3- A,,2 |]"
+      },
+      "underlay": "For- ev- er by _ their God. _",
+      "additionalUnderlay": [
+        "The good with good _ re- ward. _",
+        "And ev- er- last- _ ing peace. _"
+      ]
+    }
+  ]
+}

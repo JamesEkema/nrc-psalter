@@ -1,0 +1,80 @@
+{
+  "identifier": "361",
+  "title": "Conflict and Victory",
+  "psalm": 129,
+  "tune": "Ashwell",
+  "composer": "Lowell Mason",
+  "meter": "2/2",
+  "key": "D",
+  "bpm": 116,
+  "printPage": 308,
+  "scanLeaf": 313,
+  "stanzasInScore": 4,
+  "verses": [
+    "Through all the years, may Israel say,\nMy bitter foes have oft assailed,\nHave sought my hurt in fierce array,\nYet over me have not prevailed.",
+    "Though scars of conflict and distress\nRemain to tell of trials past,\nJehovah in His righteousness\nHas safely brought us through at last.",
+    "The foes of Zion shall be brought\nTo hopeless flight and put to shame;\nTheir wicked plans shall come to nought\nAnd all mankind forget their name.",
+    "To them no kindly friend shall say,\nGod bless you now and speed you well;\nNo grateful heart for them shall pray,\nMay God’s rich blessing on you dwell."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 | F2 F2 F2 F2 | G4 F4 | E4 |",
+        "alto": "D4 | D2 D2 D2 D2 | E4 D4 | C4 |",
+        "tenor": "A,4 | A,2 A,2 A,2 A,2 | A,4 A,4 | A,4 |",
+        "bass": "D,4 | D,2 D,2 D,2 D,2 | C,4 D,4 | A,,4 |"
+      },
+      "underlay": "1.~Through all the years, may Is- rael say,",
+      "additionalUnderlay": [
+        "2.~Though scars of con- flict and dis- tress",
+        "3.~The foes of Zi- on shall be brought",
+        "4.~To them no kind- ly friend shall say,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | ^G2 A2 F2 B2 | A4 ^G4 | A4 |",
+        "alto": "E4 | D2 E2 D2 F2 | E4 E4 | E4 |",
+        "tenor": "C4 | B,2 A,2 A,2 D2 | C4 B,4 | C4 |",
+        "bass": "A,,4 | B,,2 C,2 D,2 B,,2 | E,4 E,4 | A,,4 |"
+      },
+      "underlay": "My bit- ter foes have oft as- sailed,",
+      "additionalUnderlay": [
+        "Re- main to tell of tri- als past,",
+        "To hope- less flight and put to shame;",
+        "God bless you now and speed you well;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 | F2 F2 F2 F2 | E4 F4 | G4 |",
+        "alto": "D4 | D2 D2 D2 D2 | B,4 ^D4 | E4 |",
+        "tenor": "A,4 | A,2 A,2 A,2 A,2 | G,4 A,4 | B,4 |",
+        "bass": "D,4 | D,2 D,2 D,2 D,2 | G,4 F,4 | E,4 |"
+      },
+      "underlay": "Have sought my hurt in fierce ar- ray,",
+      "additionalUnderlay": [
+        "Je- ho- vah in His right- eous- ness",
+        "Their wick- ed plans shall come to nought",
+        "No grate- ful heart for them shall pray,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E4 | A2 G2 F2 E2 | D4 E4 | F4 |]",
+        "alto": "C4 | C2 E2 D2 C2 | B,4 C4 | D4 |]",
+        "tenor": "A,4 | A,2 A,2 A,2 G,2 | F,4 A,4 | A,4 |]",
+        "bass": "A,,4 | A,,2 A,,2 D,2 A,,2 | B,,4 A,,4 | D,4 |]"
+      },
+      "underlay": "Yet o- ver me have not pre- vailed.",
+      "additionalUnderlay": [
+        "Has safe- ly bro’t us thro’ at last.",
+        "And all man- kind for- get their name.",
+        "May God’s rich bless- ing on you dwell."
+      ]
+    }
+  ]
+}
