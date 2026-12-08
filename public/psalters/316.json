@@ -1,0 +1,84 @@
+{
+  "identifier": "316",
+  "title": "The World-Wide Praise of God",
+  "psalm": 117,
+  "tune": "Braun",
+  "composer": "Johann G. Braun",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 86,
+  "printPage": 274,
+  "scanLeaf": 279,
+  "stanzasInScore": 1,
+  "verses": [
+    "All men on earth that live,\nTo God all glory give,\nPraise ye the Lord;\nHis lovingkindness bless,\nHis constant faithfulness\nAnd changeless truth confess;\nPraise ye the Lord."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 G2 | F3 F E2 |",
+        "alto": "E2 E2 E2 | D3 D E2 |",
+        "tenor": "B,2 B,2 B,2 | A,3 A, G,2 |",
+        "bass": "E,2 E,2 G,,2 | B,,3 B,, E,2 |"
+      },
+      "underlay": "All men on earth that live,"
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 G2 | c3 d e2 |",
+        "alto": "E2 F2 G2 | A3 A G2 |",
+        "tenor": "G,2 B,2 E2 | E3 B, B,2 |",
+        "bass": "E,2 D,2 E,2 | A,3 F, E,2 |"
+      },
+      "underlay": "To God all glo- ry give,"
+    },
+    {
+      "notes": {
+        "soprano": "E2 E2 F2 | G6 |",
+        "alto": "C2 C2 C2 | D6 |",
+        "tenor": "G,2 G,2 C2 | =B,6 |",
+        "bass": "C,2 C,2 A,,2 | G,,6 |"
+      },
+      "underlay": "Praise ye the Lord;"
+    },
+    {
+      "notes": {
+        "soprano": "e2 e2 e2 | d3 c =B2 |",
+        "alto": "E2 E2 G2 | G3 G G2 |",
+        "tenor": "C2 C2 C2 | =B,3 E D2 |",
+        "bass": "C,2 C,2 E,2 | G,3 G, G,2 |"
+      },
+      "underlay": "His lov- ing- kind- ness bless,"
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | B3 A G2 |",
+        "alto": "E2 E2 E2 | E3 E E2 |",
+        "tenor": "C2 C2 A,2 | G,3 C B,2 |",
+        "bass": "A,2 A,2 A,,2 | E,3 E, E,2 |"
+      },
+      "underlay": "His con- stant faith- ful- ness"
+    },
+    {
+      "notes": {
+        "soprano": "A2 A2 A2 | G3 F E2 |",
+        "alto": "C2 F2 E2 | D3 D E2 |",
+        "tenor": "F,2 =B,2 C2 | G,2 G,2 G,2 |",
+        "bass": "F,2 D,2 C,2 | =B,,3 B,, C,2 |"
+      },
+      "underlay": "And change- less truth con- fess;"
+    },
+    {
+      "notes": {
+        "soprano": "F2 C2 D2 | E6 |]",
+        "alto": "C2 C2 B,2 | B,6 |]",
+        "tenor": "A,2 A,2 F,2 | G,6 |]",
+        "bass": "A,,2 A,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "Praise ye the Lord."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "identifier": "303",
+  "title": "Christ Our Priest-King",
+  "psalm": 110,
+  "tune": "All Saints New",
+  "composer": "Henry S. Cutler",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 93,
+  "printPage": 265,
+  "scanLeaf": 270,
+  "stanzasInScore": 3,
+  "verses": [
+    "The Lord unto His Christ hath said,\nSit Thou at My right hand\nUntil I make Thy enemies\nSubmit to Thy command.\nA scepter prospered by the Lord\nThy mighty hand shall wield;\nFrom Zion Thou shalt rule the world,\nAnd all Thy foes shall yield.",
+    "Thy people will be gladly Thine\nWhen Thou shalt come in might\nLike dawning day, like hopeful youth,\nWith holy beauty bright.\nA priesthood that shall never end\nThe Lord hath given Thee;\nThis He hath sworn, and evermore\nFulfilled His word shall be.",
+    "Thou shalt subdue the kings of earth\nWith God at Thy right hand;\nThe nations Thou shalt rule in might\nAnd judge in every land.\nThe Christ, refreshed by living streams,\nShall neither faint nor fall,\nAnd He shall be the glorious Head,\nExalted over all."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | D3 E F2 B2 | B3 A A2 |",
+        "alto": "D2 | B,3 C D2 D2 | E3 E E2 |",
+        "tenor": "B,2 | B,3 B, B,2 D2 | C3 C C2 |",
+        "bass": "B,,2 | B,,3 B,, B,,2 B,,2 | C,3 C, C,2 |"
+      },
+      "underlay": "1.~The Lord un- to His Christ hath said,",
+      "additionalUnderlay": [
+        "2.~Thy peo- ple will be glad- ly Thine",
+        "3.~Thou shalt sub- due the kings of earth"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 d2 e2 d2 | c6 |",
+        "alto": "F2 | G2 F2 E2 F2 | F2 =E2 F2 |",
+        "tenor": "B,2 | B,2 B,2 B,2 B,2 | C2 B,2 A,2 |",
+        "bass": "D,2 | E,2 F,2 G,2 B,2 | (A,2 G,2 F,2) |"
+      },
+      "underlay": "Sit Thou at My right hand",
+      "additionalUnderlay": [
+        "When Thou shalt come in might",
+        "With God at Thy right hand;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | d3 c B2 A2 | A3 G G2 |",
+        "alto": "F2 | F3 F F2 ^F2 | ^F3 G G2 |",
+        "tenor": "A,2 | B,3 A, B,2 C2 | C3 B, B,2 |",
+        "bass": "F,2 | B,,3 C, D,2 D,2 | E,3 E, E,2 |"
+      },
+      "underlay": "Un- til I make Thy en- e- mies",
+      "additionalUnderlay": [
+        "Like dawn- ing day, like hope- ful youth,",
+        "The na- tions Thou shalt rule in might"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 B2 A3 B | B6 |",
+        "alto": "E2 | E2 D2 C3 D | D6 |",
+        "tenor": "B,2 | A,2 B,2 C3 B, | B,6 |",
+        "bass": "E,2 | F,2 F,2 F,3 B,, | B,,6 |"
+      },
+      "underlay": "Sub- mit to Thy com- mand.",
+      "additionalUnderlay": [
+        "With ho- ly beau- ty bright.",
+        "And judge in ev- ’ry land."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 A2 A2 | G3 G G2 |",
+        "alto": "F2 | G2 G2 G2 ^F2 | G3 D E2 |",
+        "tenor": "D2 | D2 D2 D2 C2 | =B,3 B, C2 |",
+        "bass": "B,2 | G,2 G,2 D,2 D,2 | G,,3 G,, C,2 |"
+      },
+      "underlay": "A scep- ter pros- pered by the Lord",
+      "additionalUnderlay": [
+        "A priest- hood that shall nev- er end",
+        "The Christ, re- freshed by liv- ing streams,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F2 F2 F2 F2 | F6 |",
+        "alto": "E2 | E2 D2 C2 B,2 | (A,2 C2 B,2) |",
+        "tenor": "C2 | C2 B,2 A,2 G,2 | (F,2 A,2 B,2) |",
+        "bass": "C,2 | F,2 F,2 F,2 F,2 | (F,2 E,2 D,2) |"
+      },
+      "underlay": "Thy might- y hand shall wield;",
+      "additionalUnderlay": [
+        "The Lord hath giv- en Thee;",
+        "Shall nei- ther faint nor fall,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | D3 E F2 B2 | B3 A A2 |",
+        "alto": "A,2 | B,3 C D2 D2 | E3 E E2 |",
+        "tenor": "F,2 | F,3 F, F,2 D2 | C3 C C2 |",
+        "bass": "C,2 | B,,3 B,, B,,2 B,,2 | C,3 C, C,2 |"
+      },
+      "underlay": "From Zi- on Thou shalt rule the world,",
+      "additionalUnderlay": [
+        "This He hath sworn, and ev- er- more",
+        "And He shall be the glo- rious Head,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | d2 c2 B2 A2 | B6 |]",
+        "alto": "F2 | F2 G2 F2 E2 | D6 |]",
+        "tenor": "B,2 | B,2 G,2 D2 C2 | B,6 |]",
+        "bass": "D,2 | B,,2 E,2 F,2 F,2 | B,,6 |]"
+      },
+      "underlay": "And all Thy foes shall yield.",
+      "additionalUnderlay": [
+        "Ful- filled His word shall be.",
+        "Ex- alt- ed o- ver all."
+      ]
+    }
+  ]
+}

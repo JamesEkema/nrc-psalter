@@ -1,0 +1,81 @@
+{
+  "identifier": "332",
+  "title": "The Immutable Word",
+  "psalm": 119,
+  "tune": "Rockingham New",
+  "composer": "Lowell Mason",
+  "meter": "3/2",
+  "key": "G",
+  "bpm": 117,
+  "printPage": 286,
+  "scanLeaf": 291,
+  "stanzasInScore": 4,
+  "verses": [
+    "Forever settled in the heavens,\nThy word, O Lord, shall firmly stand;\nThy faithfulness shall never fail;\nThe earth abides at Thy command.",
+    "Thy word and works unmoved remain,\nThy every purpose to fulfill;\nAll things are Thine and Thee obey,\nAnd all as servants wait Thy will.",
+    "I should have perished in my woe\nHad not I loved Thy law divine;\nThat law I never can forget;\nO save me, Lord, for I am Thine.",
+    "The wicked would destroy my soul,\nBut on Thy truth I muse with awe;\nImperfect I have found all else,\nBut boundless is Thy wondrous law."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 | F2 G2 A4 B4 | d2 B2 A4 |",
+        "alto": "D4 | C2 B,2 D4 D4 | D2 D2 F4 |",
+        "tenor": "B,4 | A,2 G,2 F,4 G,4 | A,2 G,2 D4 |",
+        "bass": "G,4 | D,2 E,2 D,4 G,4 | F,2 G,2 D,4 |"
+      },
+      "underlay": "1.~For- ev- er set- tled in the heavens,",
+      "additionalUnderlay": [
+        "2.~Thy word and works un- moved re- main,",
+        "3.~I should have per- ished in my woe",
+        "4.~The wick- ed would de- stroy my soul,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 | A2 G2 E4 D4 | G2 A2 G4 |",
+        "alto": "D4 | C2 B,2 C4 B,4 | B,2 D2 D4 |",
+        "tenor": "D4 | F,2 G,2 G,4 G,4 | G,2 C2 B,4 |",
+        "bass": "G,4 | D,2 E,2 C,4 G,,4 | E,2 D,2 G,4 |"
+      },
+      "underlay": "Thy word, O Lord, shall firm- ly stand;",
+      "additionalUnderlay": [
+        "Thy ev- ’ry pur- pose to ful- fill;",
+        "Had not I loved Thy law di- vine;",
+        "But on Thy truth I muse with awe;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 | d2 d2 e4 d4 | B2 A2 A4 |",
+        "alto": "D4 | D2 G2 G4 F4 | G2 E2 F4 |",
+        "tenor": "B,4 | A,2 B,2 C4 A,4 | B,2 ^C2 D4 |",
+        "bass": "G,4 | F,2 G,2 C,4 D,4 | G,2 A,2 D,4 |"
+      },
+      "underlay": "Thy faith- ful- ness shall nev- er fail;",
+      "additionalUnderlay": [
+        "All things are Thine and Thee o- bey,",
+        "That law I nev- er can for- get;",
+        "Im- per- fect I have found all else,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 | B2 G2 E4 D4 | G2 A2 G4 |]",
+        "alto": "F4 | G2 D2 C4 B,4 | B,2 D2 D4 |]",
+        "tenor": "D4 | D2 G,2 G,4 G,4 | G,2 C2 B,4 |]",
+        "bass": "D,4 | G,2 B,,2 C,4 G,,4 | E,2 D,2 G,,4 |]"
+      },
+      "underlay": "The earth a- bides at Thy com- mand.",
+      "additionalUnderlay": [
+        "And all as serv- ants wait Thy will.",
+        "O save me, Lord, for I am Thine.",
+        "But bound- less is Thy won- drous law."
+      ]
+    }
+  ]
+}

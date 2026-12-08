@@ -1,0 +1,85 @@
+{
+  "identifier": "278",
+  "title": "The Fatherly Love of God",
+  "psalm": 103,
+  "tune": "Avondale",
+  "composer": "Charles H. Gabriel",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 75,
+  "printPage": 240,
+  "scanLeaf": 245,
+  "stanzasInScore": 5,
+  "verses": [
+    "The tender love a father has\nFor all his children dear,\nSuch love the Lord bestows on them\nWho worship Him in fear.",
+    "The Lord remembers we are dust,\nAnd all our frailty knows;\nMan’s days are like the tender grass,\nAnd as the flower he grows.",
+    "The flower is withered by the wind\nThat smites with blighting breath;\nSo man is quickly swept away\nBefore the blast of death.",
+    "Unchanging is the love of God,\nFrom age to age the same,\nDisplayed to all who do His will\nAnd reverence His Name.",
+    "Those who His gracious covenant keep\nThe Lord will ever bless;\nTheir children’s children shall rejoice\nTo see His righteousness."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G3 E A G G3/2 F1/2 | E6 |",
+        "alto": "E2 | E3 E E E D3/2 D1/2 | E6 |",
+        "tenor": "B,2 | B,3 G, C B, B,3/2 A,1/2 | G,6 |",
+        "bass": "E,2 | E,3 E, E, E, B,,3/2 B,,1/2 | E,6 |"
+      },
+      "underlay": "1.~The ten- der love a fa- ther has",
+      "additionalUnderlay": [
+        "2.~The Lord re- mem- bers we are dust,",
+        "3.~The flow’r is with- ered by the wind",
+        "4.~Un- chang- ing is the love of God,",
+        "5.~Those who His gra- cious cov- enant keep"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | E3 E A2 E2 | G6 |",
+        "alto": "_D2 | C3 C C2 _C2 | B,6 |",
+        "tenor": "G,2 | A,3 A, A,2 A,2 | G,6 |",
+        "bass": "E,2 | A,,3 A,, A,,2 A,,2 | E,6 |"
+      },
+      "underlay": "For all his chil- dren dear,",
+      "additionalUnderlay": [
+        "And all our frail- ty knows;",
+        "That smites with blight- ing breath;",
+        "From age to age the same,",
+        "The Lord will ev- er bless;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B3 F =E F G3/2 A1/2 | G6 |",
+        "alto": "B,2 | D3 D ^C D E3/2 F1/2 | E6 |",
+        "tenor": "E,2 | F,3 B, B, B, B,3/2 B,1/2 | B,6 |",
+        "bass": "E,2 | B,,3 B,, B,, B,, B,,3/2 B,,1/2 | E,6 |"
+      },
+      "underlay": "Such love the Lord be- stows on them",
+      "additionalUnderlay": [
+        "Man’s days are like the ten- der grass,",
+        "So man is quick- ly swept a- way",
+        "Dis- played to all who do His will",
+        "Their chil- dren’s chil- dren shall re- joice"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | E3 E D2 F2 | E6 |]",
+        "alto": "C2 | B,3 B, B,2 B,2 | B,6 |]",
+        "tenor": "A,2 | G,3 G, F,2 A,2 | G,6 |]",
+        "bass": "A,,2 | B,,3 B,, B,,2 B,,2 | E,6 |]"
+      },
+      "underlay": "Who wor- ship Him in fear.",
+      "additionalUnderlay": [
+        "And as the flow’r he grows.",
+        "Be- fore the blast of death.",
+        "And rev- er- ence His Name.",
+        "To see His right- eous- ness."
+      ]
+    }
+  ]
+}

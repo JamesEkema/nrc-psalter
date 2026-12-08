@@ -1,0 +1,92 @@
+{
+  "identifier": "259",
+  "title": "The Universal King",
+  "psalm": 96,
+  "tune": "Wesley",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 101,
+  "printPage": 225,
+  "scanLeaf": 230,
+  "stanzasInScore": 6,
+  "verses": [
+    "Sing to the Lord, sing His praise, all ye peoples,\nNew be your song as new honors ye pay;\nSing of His majesty, bless Him forever,\nShow His salvation from day to day.",
+    "Tell of His wondrous works, tell of His glory,\nTill through the nations His Name is revered;\nPraise and exalt Him, for He is almighty,\nGod over all let the Lord be feared.",
+    "Vain are the heathen gods, idols and helpless;\nGod made the heavens, and His glory they tell;\nHonor and majesty shine out before Him,\nBeauty and strength in His temple dwell.",
+    "Give unto God Most High glory and honor,\nCome with your offerings and humbly draw near;\nIn holy beauty now worship Jehovah,\nTremble before Him with godly fear.",
+    "Make all the nations know God reigns forever;\nEarth is established as He did decree;\nRighteous and just is the King of the nations,\nJudging the people with equity.",
+    "Let heaven and earth be glad; waves of the ocean,\nForest and field, exultation express;\nFor God is coming, the Judge of the nations,\nComing to judge in His righteousness."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B4 A G | F2 F2 F2 | G2 B2 G2 | G2 F2 z2 |",
+        "alto": "D4 E E | F2 D2 F2 | E2 E2 E2 | E2 D2 z2 |",
+        "tenor": "F,4 F, A, | B,2 B,2 B,2 | B,2 G,2 B,2 | B,2 B,2 z2 |",
+        "bass": "B,,4 C, C, | D,2 B,,2 D,2 | E,2 E,2 G,2 | B,2 B,,2 z2 |"
+      },
+      "underlay": "1.~Sing to the Lord, sing His praise, all ye peo- ples,",
+      "additionalUnderlay": [
+        "2.~Tell of His won- drous works, tell of His glo- ry,",
+        "3.~Vain are the hea- then gods, i- dols and help- less;",
+        "4.~Give un- to God Most High glo- ry and hon- or,",
+        "5.~Make all the na- tions know God reigns for- ev- er;",
+        "6.~Let heaven and earth be glad; waves of the o- cean,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 c c | B4 A A | G2 F2 =E2 | F6 |",
+        "alto": "F4 F F | (F2 =E2) F F | D2 C2 C2 | C6 |",
+        "tenor": "B,4 C C | C4 C C | B,2 A,2 G,2 | A,6 |",
+        "bass": "B,4 A, A, | G,4 F, F, | B,,2 C,2 C,2 | F,6 |"
+      },
+      "underlay": "New be your song as new hon- ors ye pay;",
+      "additionalUnderlay": [
+        "Till through the na- tions His Name is re- vered;",
+        "God made the heavens, and His glo- ry they tell;",
+        "Come with your of- f’rings and hum- bly draw near;",
+        "Earth is es- tab- lished as He did de- cree;",
+        "For- est and field, ex- ul- ta- tion ex- press;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 A G | F2 F2 F2 | e2 e2 d2 | d2 c2 z2 |",
+        "alto": "D4 E E | F2 D2 F2 | E2 F2 F2 | F2 F2 z2 |",
+        "tenor": "F,4 F, A, | B,2 B,2 B,2 | B,2 C2 B,2 | B,2 A,2 z2 |",
+        "bass": "B,,4 C, C, | D,2 B,,2 D,2 | G,2 A,2 B,2 | F,2 F,2 z2 |"
+      },
+      "underlay": "Sing of His maj- es- ty, bless Him for- ev- er,",
+      "additionalUnderlay": [
+        "Praise and ex- alt Him, for He is al- might- y,",
+        "Hon- or and maj- es- ty shine out be- fore Him,",
+        "In ho- ly beau- ty now wor- ship Je- ho- vah,",
+        "Right- eous and just is the King of the na- tions,",
+        "For God is com- ing, the Judge of the na- tions,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "f4 d e | f2 A2 B2 | (e2 d2) c2 | B6 |]",
+        "alto": "F4 F F | F2 E2 D2 | (G2 F2) E2 | D6 |]",
+        "tenor": "D4 B, B, | B,2 C2 B,2 | B,4 A,2 | B,6 |]",
+        "bass": "B,,4 B,, C, | D,2 F,2 G,2 | (E,2 F,2) F,2 | B,,6 |]"
+      },
+      "underlay": "Show His sal- va- tion from day _ to day.",
+      "additionalUnderlay": [
+        "God o- ver all let the Lord _ be feared.",
+        "Beau- ty and strength in His tem- _ ple dwell.",
+        "Trem- ble be- fore Him with god- _ ly fear.",
+        "Judg- ing the peo- ple with eq- _ ui- ty.",
+        "Com- ing to judge in His right- _ eous- ness."
+      ]
+    }
+  ]
+}

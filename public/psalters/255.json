@@ -1,0 +1,138 @@
+{
+  "identifier": "255",
+  "title": "Adoration and Submission",
+  "psalm": 95,
+  "tune": "Love Divine",
+  "composer": "John Zundel",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 96,
+  "printPage": 221,
+  "scanLeaf": 226,
+  "stanzasInScore": 4,
+  "verses": [
+    "Now with joyful exultation\nLet us sing Jehovah’s praise,\nTo the Rock of our salvation\nLoud hosannas let us raise;\nThankful tribute gladly bringing,\nLet us come before Him now,\nAnd, with psalms His praises singing,\nJoyful in His presence bow.",
+    "For, how great a God, and glorious,\nIs Jehovah Whom we sing;\nOver idol-gods victorious,\nGreat is He, our God and King.\nIn His hand are earth’s deep places,\nHis the strength of all the hills,\nHis the sea whose bounds He traces,\nHis the land His bounty fills.",
+    "To the Lord, such might revealing,\nLet us come with reverence meet,\nAnd, before our Maker kneeling,\nLet us worship at His feet.\nHe is our own God and leads us,\nWe the people of His care;\nWith a shepherd’s hand He feeds us\nAs His flock in pastures fair.",
+    "While He proffers peace and pardon\nLet us hear His voice today,\nLest, if we our hearts should harden,\nWe should perish in the way;\nLest to us, so unbelieving,\nHe in judgment shall declare:\nYe, so long My Spirit grieving,\nNever in My rest can share."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 F2 | d2 cd c2 B2 |",
+        "alto": "D2 D2 E2 D2 | F2 E F E2 D2 |",
+        "tenor": "F,2 F,2 G,2 F,2 | B,2 A,2 A,2 B,2 |",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | B,,2 F,2 F,2 B,,2 |"
+      },
+      "underlay": "1.~Now with joy- ful ex- ul- _ ta- tion",
+      "additionalUnderlay": [
+        "2.~For, how great a God, and _ glo- rious,",
+        "3.~To the Lord, such might re- _ veal- ing,",
+        "4.~While He prof- fers peace and _ par- don"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 G2 B2 G2 | F2 EF D4 |",
+        "alto": "F2 E2 G2 E2 | D2 C2 B,4 |",
+        "tenor": "B,2 B,2 B,2 B,2 | B,2 A,2 F,4 |",
+        "bass": "E,2 E,2 E,2 E,2 | F,2 F,,2 B,,4 |"
+      },
+      "underlay": "Let us sing Je- ho- vah’s _ praise,",
+      "additionalUnderlay": [
+        "Is Je- ho- vah Whom we _ sing;",
+        "Let us come with rev- ’rence _ meet,",
+        "Let us hear His voice to- _ day,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 F2 | d2 cd c2 B2 |",
+        "alto": "D2 D2 E2 D2 | F2 E F E2 D2 |",
+        "tenor": "F,2 F,2 G,2 F,2 | B,2 A,2 A,2 B,2 |",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | B,,2 F,2 ^F,2 G,2 |"
+      },
+      "underlay": "To the Rock of our sal- _ va- tion",
+      "additionalUnderlay": [
+        "O- ver i- dol- gods vic- _ to- rious,",
+        "And, be- fore our Mak- er _ kneel- ing,",
+        "Lest, if we our hearts should _ hard- en,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 e2 d2 B2 | A2 GA B4 |",
+        "alto": "E2 G2 F2 F2 | E2 E2 D4 |",
+        "tenor": "B,2 B,2 B,2 D2 | C2 F,2 F,4 |",
+        "bass": "E,2 E,2 F,2 F,2 | F,2 F,,2 B,,4 |"
+      },
+      "underlay": "Loud ho- san- nas let us _ raise;",
+      "additionalUnderlay": [
+        "Great is He, our God and _ King.",
+        "Let us wor- ship at His _ feet.",
+        "We should per- ish in the _ way;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 A2 | G2 AG ^F2 D2 |",
+        "alto": "D2 G2 G2 ^F2 | G2 D2 D2 D2 |",
+        "tenor": "G,2 D2 D2 C2 | B,2 CB, A,2 D,2 |",
+        "bass": "G,,2 B,,2 D,2 D,2 | D,2 D,2 D,2 D,2 |"
+      },
+      "underlay": "Thank- ful trib- ute glad- ly _ bring- ing,",
+      "additionalUnderlay": [
+        "In His hand are earth’s deep _ pla- ces,",
+        "He is our own God and _ leads us,",
+        "Lest to us, so un- be- _ liev- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 e2 d2 | c2 cd c4 |",
+        "alto": "D2 F2 G2 F2 | F2 =E2 (F2 _E2) |",
+        "tenor": "B,2 B,2 B,2 B,2 | A,2 B,2 A,4 |",
+        "bass": "B,,2 B,,2 B,2 B,,2 | C,2 C,2 F,4 |"
+      },
+      "underlay": "Let us come be- fore Him _ now,",
+      "additionalUnderlay": [
+        "His the strength of all the _ hills,",
+        "We the peo- ple of His _ care;",
+        "He in judg- ment shall de- _ clare:"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 G2 F2 | d2 cd c2 B2 |",
+        "alto": "D2 D2 E2 D2 | F2 E F E2 D2 |",
+        "tenor": "F,2 F,2 G,2 F,2 | B,2 A,2 A,2 B,2 |",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | B,,2 F,2 ^F,2 G,2 |"
+      },
+      "underlay": "And, with psalms His prais- es _ sing- ing,",
+      "additionalUnderlay": [
+        "His the sea whose bounds He _ tra- ces,",
+        "With a shep- herd’s hand He _ feeds us",
+        "Ye, so long My Spir- it _ griev- ing,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 e2 d2 B2 | A2 GA B4 |]",
+        "alto": "E2 G2 F2 F2 | E2 E2 D4 |]",
+        "tenor": "B,2 B,2 B,2 D2 | C2 F,2 F,4 |]",
+        "bass": "E,2 E,2 F,2 F,2 | F,2 F,,2 B,,4 |]"
+      },
+      "underlay": "Joy- ful in His pres- ence _ bow.",
+      "additionalUnderlay": [
+        "His the land His boun- ty _ fills.",
+        "As His flock in pas- tures _ fair.",
+        "Nev- er in My rest can _ share."
+      ]
+    }
+  ]
+}

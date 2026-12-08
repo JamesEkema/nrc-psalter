@@ -1,0 +1,81 @@
+{
+  "identifier": "281",
+  "title": "A Mindful God",
+  "psalm": 103,
+  "tune": "Talmar",
+  "composer": "Isaac B. Woodbury",
+  "meter": "3/2",
+  "key": "Eb",
+  "bpm": 124,
+  "printPage": 243,
+  "scanLeaf": 248,
+  "stanzasInScore": 4,
+  "verses": [
+    "Mindful of our human frailty\nIs the God in Whom we trust;\nHe Whose years are everlasting,\nHe remembers we are dust.",
+    "Man is like the tender flower,\nAnd His days are like the grass,\nWithered where it lately flourished\nBy the blighting winds that pass.",
+    "Changeless is Jehovah’s mercy\nUnto those who fear His Name,\nFrom eternity abiding\nTo eternity the same.",
+    "All the faithful to His covenant\nShall behold His righteousness;\nHe will be their strength and refuge,\nAnd their children’s children bless."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 G2 | G4 E4 F2 F2 | G4 G4 |",
+        "alto": "E2 E2 | E4 E4 D2 D2 | E4 E4 |",
+        "tenor": "B,2 B,2 | B,4 B,4 B,2 B,2 | B,4 B,4 |",
+        "bass": "E,2 E,2 | E,4 G,4 B,2 B,2 | E,4 E,4 |"
+      },
+      "underlay": "1.~Mind- ful of our hu- man frail- ty",
+      "additionalUnderlay": [
+        "2.~Man is like the ten- der flow- er,",
+        "3.~Change- less is Je- ho- vah’s mer- cy",
+        "4.~All the faith- ful to His cov- enant"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c2 | B4 G4 E2 G2 | F8 |",
+        "alto": "G2 A2 | G4 E4 E2 E2 | D8 |",
+        "tenor": "E2 E2 | E4 B,4 B,2 B,2 | B,8 |",
+        "bass": "E,2 E,2 | E,4 E,4 G,2 E,2 | B,,8 |"
+      },
+      "underlay": "Is the God in Whom we trust;",
+      "additionalUnderlay": [
+        "And His days are like the grass,",
+        "Un- to those who fear His Name,",
+        "Shall be- hold His right- eous- ness;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 | G4 E4 F2 F2 | G4 G4 |",
+        "alto": "E2 E2 | E4 E4 D2 D2 | E4 E4 |",
+        "tenor": "B,2 B,2 | B,4 B,4 B,2 B,2 | B,4 B,4 |",
+        "bass": "E,2 E,2 | E,4 G,4 B,2 B,2 | E,4 E,4 |"
+      },
+      "underlay": "He Whose years are ev- er- last- ing,",
+      "additionalUnderlay": [
+        "With- ered where it late- ly flour- ished",
+        "From e- ter- ni- ty a- bid- ing",
+        "He will be their strength and ref- uge,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 c2 | B2 G2 F4 F4 | E8 |]",
+        "alto": "G2 A2 | G2 E2 E4 D4 | E8 |]",
+        "tenor": "E2 E2 | E2 B,2 B,4 A,4 | G,8 |]",
+        "bass": "E,2 E,2 | E,2 G,2 B,4 B,,4 | E,8 |]"
+      },
+      "underlay": "He re- mem- bers we are dust.",
+      "additionalUnderlay": [
+        "By the blight- ing winds that pass.",
+        "To e- ter- ni- ty the same.",
+        "And their chil- dren’s chil- dren bless."
+      ]
+    }
+  ]
+}

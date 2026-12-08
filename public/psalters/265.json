@@ -1,0 +1,129 @@
+{
+  "identifier": "265",
+  "title": "The Majesty and Holiness of God",
+  "psalm": 99,
+  "tune": "Ellacombe",
+  "composer": "German Melody",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 103,
+  "printPage": 231,
+  "scanLeaf": 236,
+  "stanzasInScore": 3,
+  "verses": [
+    "Jehovah reigns in majesty;\nLet all the nations quake.\nHe dwells between the cherubim;\nLet earth’s foundations shake.\nSupreme in Zion is the Lord,\nExalted gloriously;\nYe nations, praise His name with awe,\nThe Holy One is He.",
+    "The mighty King loves justice well,\nAnd equity ordains;\nHe rules His people righteously\nAnd faithfulness maintains.\nO magnify the Lord our God,\nLet Him exulted be;\nIn worship at His footstool bow,\nThe Holy One is He.",
+    "When priests and prophets called on God,\nHe their petitions heard;\nHis cloudy pillar led them on,\nAnd they obeyed His word.\nThough sending judgments for their sins,\nHe pardoned graciously;\nExalt the Lord and worship Him,\nThe Holy One is He."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 | B2 AG F2 B2 | D2 E2 F2 |",
+        "alto": "F2 | B2 AG F2 F2 | D2 CB, C2 |",
+        "tenor": "F,2 | B,2 A,G, F,2 B,2 | B,2 B,2 A,2 |",
+        "bass": "F,2 | B,2 A,G, F,2 D,2 | G,2 G,2 F,2 |"
+      },
+      "underlay": "1.~Je- ho- vah _ reigns in maj- es- ty;",
+      "additionalUnderlay": [
+        "2.~The might- y _ King loves jus- tice well,",
+        "3.~When priests and _ proph- ets called on God,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | GA B2 c2 c2 | d6 |",
+        "alto": "D2 | E2 F2 G2 F2 | F6 |",
+        "tenor": "B,2 | B,2 B,2 B,2 A,2 | B,6 |",
+        "bass": "B,,2 | E,2 D,2 E,2 F,2 | B,,6 |"
+      },
+      "underlay": "Let all _ the na- tions quake.",
+      "additionalUnderlay": [
+        "And eq- _ ui- ty or- dains;",
+        "He their _ pe- ti- tions heard;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 AG F2 B2 | D2 E2 F2 |",
+        "alto": "F2 | B2 AG F2 F2 | D2 CB, C2 |",
+        "tenor": "F,2 | B,2 A,G, F,2 B,2 | B,2 B,2 A,2 |",
+        "bass": "F,2 | B,2 A,G, F,2 D,2 | G,2 G,2 F,2 |"
+      },
+      "underlay": "He dwells be- _ tween the cher- u- bim;",
+      "additionalUnderlay": [
+        "He rules His _ peo- ple right- eous- ly",
+        "His cloud- y _ pil- lar led them on,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | GA B2 B2 A2 | B6 |",
+        "alto": "D2 | E2 DE F2 F2 | F6 |",
+        "tenor": "B,2 | B,2 B,2 C2 C2 | D6 |",
+        "bass": "B,,2 | E,2 G,2 F,2 F,2 | B,,6 |"
+      },
+      "underlay": "Let earth’s _ foun- da- tions shake.",
+      "additionalUnderlay": [
+        "And faith- _ ful- ness main- tains.",
+        "And they _ o- beyed His word."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Bc | d2 c2 d2 e2 | c2 AB c2 |",
+        "alto": "D E | F2 F2 F2 G2 | F2 F2 F2 |",
+        "tenor": "B,2 | B,2 C2 B,2 B,2 | A,2 F,G, A,2 |",
+        "bass": "B,2 | B,2 A,2 B,2 E,2 | F,2 F,2 F,2 |"
+      },
+      "underlay": "Su- _ preme in Zi- on is the _ Lord,",
+      "additionalUnderlay": [
+        "O _ mag- ni- fy the Lord our _ God,",
+        "Though _ send- ing judg- ments for their _ sins,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Bc | d2 c2 d2 e2 | c6 |",
+        "alto": "D E | F2 F2 F2 G2 | F6 |",
+        "tenor": "B,2 | B,2 C2 B,2 B,2 | A,6 |",
+        "bass": "B,2 | B,2 A,2 B,2 E,2 | F,6 |"
+      },
+      "underlay": "Ex- _ alt- ed glo- rious- ly;",
+      "additionalUnderlay": [
+        "Let _ Him ex- alt- ed be;",
+        "He _ par- doned gra- cious- ly;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 AG F2 B2 | D2 E2 F2 |",
+        "alto": "F2 | B2 AG F2 F2 | D2 CB, C2 |",
+        "tenor": "F,2 | B,2 A,G, F,2 B,2 | B,2 B,2 A,2 |",
+        "bass": "F,2 | B,2 A,G, F,2 D,2 | G,2 G,2 F,2 |"
+      },
+      "underlay": "Ye na- tions, _ praise His name with awe,",
+      "additionalUnderlay": [
+        "In wor- ship _ at His foot- stool bow,",
+        "Ex- alt the _ Lord and wor- ship Him,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | GA B2 B2 A2 | B6 |]",
+        "alto": "D2 | E2 DE F2 F2 | F6 |]",
+        "tenor": "B,2 | B,2 B,2 C2 C2 | D6 |]",
+        "bass": "B,,2 | E,2 G,2 F,2 F,2 | B,,6 |]"
+      },
+      "underlay": "The Ho- _ ly One is He.",
+      "additionalUnderlay": [
+        "The Ho- _ ly One is He.",
+        "The Ho- _ ly One is He."
+      ]
+    }
+  ]
+}

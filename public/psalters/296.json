@@ -1,0 +1,117 @@
+{
+  "identifier": "296",
+  "title": "Providential Visitations",
+  "psalm": 107,
+  "tune": "Greatorex",
+  "composer": "Chester G. Allen",
+  "meter": "9/8",
+  "key": "Ab",
+  "bpm": 88,
+  "printPage": 258,
+  "scanLeaf": 263,
+  "stanzasInScore": 5,
+  "verses": [
+    "Springs and streams no longer bless\nAll the dry and thirsty land;\nFertile fields in verdant dress\nGod converts to desert sand;\nFor that they who dwell therein\nTurn to wickedness and sin.",
+    "Once again the waters well,\nAll the desert blossoms fair;\nThere He makes the hungry dwell,\nThere a city they prepare,\nPlant their vines and sow their fields,\nAnd the earth her increase yields.",
+    "Now He blesses them indeed,\nThey are greatly multiplied;\nOn the hills their cattle feed,\nFast increasing, spreading wide;\nThen again they are brought low\nThrough oppression, grief, and woe.",
+    "His contempt the princes taste;\nDriven out they helpless fly,\nWandering in the trackless waste;\nBut He lifts the needy high,\nWhere no evil shall annoy,\nAnd with children gives him joy.",
+    "When His righteous judgments come,\nStrong to bless and to destroy,\nAll iniquity is dumb,\nAll the righteous sing for joy;\nWho Jehovah wisely heed,\nIn His works His mercy read."
+  ],
+  "printSystemBreaks": [
+    4,
+    9,
+    14
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "EF E | c3 A3 BA F | E6 |",
+        "alto": "C D C | E3 E3 F2 D | E6 |",
+        "tenor": "A,2 A, | A,3 C3 D2 D | C6 |",
+        "bass": "A,2 A, | A,3 A,,3 D,2 D, | A,,6 |"
+      },
+      "underlay": "1.~Springs _ and streams no lon- _ ger bless",
+      "additionalUnderlay": [
+        "2.~Once _ a- gain the wa- _ ters well,",
+        "3.~Now _ He bless- es them _ in- deed,",
+        "4.~His _ con- tempt the princ- _ es taste;",
+        "5.~When _ His right- eous judg- _ ments come,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Ac e | d3 B3 AB G | A6 |",
+        "alto": "C E _G | F3 F3 E2 E | E6 |",
+        "tenor": "A,2 A, | B,3 D3 CD B, | C6 |",
+        "bass": "A,,2 C, | D,3 D,3 E,2 E, | A,,6 |"
+      },
+      "underlay": "All _ the dry and thirst- _ y land;",
+      "additionalUnderlay": [
+        "All _ the des- ert blos- _ soms fair;",
+        "They _ are great- ly mul- _ ti- plied;",
+        "Driv- _ en out they help- _ less fly,",
+        "Strong _ to bless and to _ de- stroy,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Bc d | c3 A3 ed c | B6 |",
+        "alto": "E2 E | E3 E3 E2 E | E6 |",
+        "tenor": "G,A, B, | A,3 C3 CB, A, | G,6 |",
+        "bass": "E,2 E, | E,3 E,3 E,2 E, | E,6 |"
+      },
+      "underlay": "Fer- _ tile fields in ver- _ dant dress",
+      "additionalUnderlay": [
+        "There _ He makes the hun- _ gry dwell,",
+        "On _ the hills their cat- _ tle feed,",
+        "Wan- _ d’ring in the track- _ less waste;",
+        "All _ in- iq- ui- ty _ is dumb,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "BA B | c3 c3 BA F | E6 |",
+        "alto": "E2 E | E3 E3 =D F D | E6 |",
+        "tenor": "G,F, G, | A,3 A,3 F,B, A, | G,6 |",
+        "bass": "E,2 E, | A,3 A,,3 B,,2 B,, | E,6 |"
+      },
+      "underlay": "God _ con- verts to des- _ ert sand;",
+      "additionalUnderlay": [
+        "There _ a cit- y they _ pre- pare,",
+        "Fast _ in- creas- ing, spread- _ ing wide;",
+        "But _ He lifts the need- _ y high,",
+        "All _ the right- eous sing _ for joy;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "EF E | c3 A3 BA F | E6 |",
+        "alto": "C D C | E3 E3 F2 D | E6 |",
+        "tenor": "A,2 A, | A,3 C3 D2 D | C6 |",
+        "bass": "A,2 A, | A,3 A,,3 D,2 D, | A,,6 |"
+      },
+      "underlay": "For _ that they who dwell _ there- in",
+      "additionalUnderlay": [
+        "Plant _ their vines and sow _ their fields,",
+        "Then _ a- gain they are _ brought low",
+        "Where _ no e- vil shall _ an- noy,",
+        "Who _ Je- ho- vah wise- _ ly heed,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "Ac e | d3 B3 AB G | A6 |]",
+        "alto": "C E _G | F3 F3 E2 E | E6 |]",
+        "tenor": "A,2 A, | B,3 D3 CD B, | C6 |]",
+        "bass": "A,,2 C, | D,3 D,3 E,2 E, | A,,6 |]"
+      },
+      "underlay": "Turn _ to wick- ed- ness _ and sin.",
+      "additionalUnderlay": [
+        "And _ the earth her in- _ crease yields.",
+        "Through _ op- pres- sion, grief, _ and woe.",
+        "And _ with chil- dren gives _ him joy.",
+        "In _ His works His mer- _ cy read."
+      ]
+    }
+  ]
+}

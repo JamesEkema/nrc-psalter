@@ -1,0 +1,82 @@
+{
+  "identifier": "307",
+  "title": "Bondage and Deliverance",
+  "psalm": 114,
+  "tune": "Bloomfield Chant",
+  "composer": "William B. Bradbury",
+  "meter": "3/2",
+  "key": "G",
+  "bpm": 120,
+  "printPage": 268,
+  "scanLeaf": 273,
+  "stanzasInScore": 4,
+  "verses": [
+    "When Israel out of Egypt went,\nFrom people of a speech unknown,\nThe Lord among His people dwelt,\nAnd there He set His royal throne.",
+    "The sea beheld and fled away,\nThe Jordan’s waters backward turned,\nThe lofty mountains and the hills\nWith trembling awe our God discerned.",
+    "What aileth thee, O troubled sea?\nThou Jordan, why thy riven tide?\nYe mountains and ye little hills,\nWhy thus dismayed on every side?",
+    "O tremble, earth, before the Lord,\nIn presence of Jehovah fear,\nBeneath Whose touch the flinty rock\nBecame a fount of waters clear."
+  ],
+  "printSystemBreaks": [
+    3,
+    6,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 D2 D2 | G2 G2 G4 A4 | B6 |",
+        "alto": "B,2 B,2 B,2 | B,2 B,2 B,4 D4 | D6 |",
+        "tenor": "G,2 G,2 G,2 | G,2 G,2 G,4 F,4 | G,6 |",
+        "bass": "G,2 G,2 G,2 | G,2 G,2 E,4 D,4 | G,6 |"
+      },
+      "underlay": "1.~When Is- rael out of E- gypt went,",
+      "additionalUnderlay": [
+        "2.~The sea be- held and fled a- way,",
+        "3.~What ail- eth thee, O troub- led sea?",
+        "4.~O trem- ble, earth, be- fore the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | B2 B2 B4 ^c4 | d6 |",
+        "alto": "^D2 D2 D2 | E2 E2 E4 G4 | F6 |",
+        "tenor": "F,2 F,2 F,2 | G,2 G,2 G,4 A,4 | A,6 |",
+        "bass": "B,,2 B,,2 B,,2 | E,2 E,2 E,4 [E,A,,]4 | D,6 |"
+      },
+      "underlay": "From peo- ple of a speech un- known,",
+      "additionalUnderlay": [
+        "The Jor- dan’s wa- ters back- ward turned,",
+        "Thou Jor- dan, why thy riv- en tide?",
+        "In pres- ence of Je- ho- vah fear,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 d2 B2 | G6 G2 G2 F2 | E6 |",
+        "alto": "D2 D2 D2 | D6 D2 D2 D2 | C6 |",
+        "tenor": "B,2 B,2 B,2 | B,6 B,2 B,2 G,2 | G,6 |",
+        "bass": "G,2 G,2 G,2 | G,6 G,,2 G,,2 B,,2 | C,6 |"
+      },
+      "underlay": "The Lord a- mong His peo- ple dwelt,",
+      "additionalUnderlay": [
+        "The loft- y moun- tains and the hills",
+        "Ye moun- tains and ye lit- tle hills,",
+        "Be- neath Whose touch the flint- y rock"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 e2 e2 | d2 B2 G4 A4 | G6 |]",
+        "alto": "G2 G2 G2 | G2 D2 D4 D4 | D6 |]",
+        "tenor": "G,2 G,2 G,2 | G,2 G,2 B,4 C4 | B,6 |]",
+        "bass": "C,2 C,2 C,2 | B,,2 G,,2 D,4 D,4 | [G,G,,]6 |]"
+      },
+      "underlay": "And there He set His roy- al throne.",
+      "additionalUnderlay": [
+        "With trem- bling awe our God dis- cerned.",
+        "Why thus dis- mayed on ev- ’ry side?",
+        "Be- came a fount of wa- ters clear."
+      ]
+    }
+  ]
+}

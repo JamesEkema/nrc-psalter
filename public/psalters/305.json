@@ -1,0 +1,90 @@
+{
+  "identifier": "305",
+  "title": "The Blessed Life",
+  "psalm": 112,
+  "tune": "Welton",
+  "composer": "H. A. César Malan",
+  "meter": "2/2",
+  "key": "Bb",
+  "bpm": 155,
+  "printPage": 266,
+  "scanLeaf": 271,
+  "stanzasInScore": 6,
+  "verses": [
+    "How blest the man who fears the Lord\nAnd greatly loves God’s holy will;\nHis children share his great reward,\nAnd blessings all their days shall fill.",
+    "Abounding wealth shall bless his home,\nHis righteousness shall still endure,\nTo him shall light arise in gloom,\nFor he is merciful and pure.",
+    "The man whose hand the weak befriends\nIn judgment shall his cause maintain;\nA peace unmoved his life attends,\nAnd long his memory shall remain.",
+    "Of evil tidings not afraid,\nHis trust is in the Lord alone;\nHis heart is steadfast, undismayed,\nFor he shall see his foes o’erthrown.",
+    "With kind remembrance of the poor,\nFor their distress his gifts provide;\nHis righteousness shall thus endure,\nHis name in honor shall abide.",
+    "To shame the wicked shall be brought,\nWhile righteous men shall favor gain;\nUnrighteous hopes shall come to naught,\nIts due reward shall sin obtain."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | B6 d2 | c4 c4 | d8 |",
+        "alto": "D4 D2 D2 | D6 F2 | F4 F4 | F8 |",
+        "tenor": "B,4 B,2 B,2 | B,6 B,2 | B,4 A,4 | B,8 |",
+        "bass": "B,,4 B,,2 B,,2 | B,,6 B,,2 | F,4 F,4 | B,8 |"
+      },
+      "underlay": "1.~How blest the man who fears the Lord",
+      "additionalUnderlay": [
+        "2.~A- bound- ing wealth shall bless his home,",
+        "3.~The man whose hand the weak be- friends",
+        "4.~Of e- vil ti- dings not a- fraid,",
+        "5.~With kind re- mem- brance of the poor,",
+        "6.~To shame the wick- ed shall be brought,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 B2 G2 | F4 (B2 d2) | (c2 B2) (A2 G2) | F8 |",
+        "alto": "E4 G2 E2 | F4 F4 | (F2 G2) (F2 =E2) | F8 |",
+        "tenor": "B,4 B,2 B,2 | B,4 (D2 B,2) | (A,2 C2) (C2 B,2) | A,8 |",
+        "bass": "E,4 E,2 E,2 | D,4 B,,4 | C,4 C,4 | F,8 |"
+      },
+      "underlay": "And great- ly loves God’s _ ho- _ ly _ will;",
+      "additionalUnderlay": [
+        "His right- eous- ness shall _ still _ en- _ dure,",
+        "In judg- ment shall his _ cause _ main- _ tain;",
+        "His trust is in the _ Lord _ a- _ lone;",
+        "For their dis- tress his _ gifts _ pro- _ vide;",
+        "While right- eous men shall _ fa- _ vor _ gain;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | B6 d2 | c4 c4 | d8 |",
+        "alto": "D4 D2 D2 | D6 F2 | F4 F4 | F8 |",
+        "tenor": "B,4 B,2 B,2 | B,6 B,2 | B,4 A,4 | B,8 |",
+        "bass": "B,,4 B,,2 B,,2 | B,,6 B,,2 | F,4 F,4 | B,8 |"
+      },
+      "underlay": "His chil- dren share his great re- ward,",
+      "additionalUnderlay": [
+        "To him shall light a- rise in gloom,",
+        "A peace un- moved his life at- tends,",
+        "His heart is stead- fast, un- dis- mayed,",
+        "His right- eous- ness shall thus en- dure,",
+        "Un- right- eous hopes shall come to naught,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 B2 G2 | F4 B4 | d4 c4 | B8 |]",
+        "alto": "E4 G2 E2 | F4 D4 | F4 E4 | D8 |]",
+        "tenor": "B,4 B,2 B,2 | B,4 B,4 | B,4 A,4 | B,8 |]",
+        "bass": "E,4 E,2 E,2 | D,4 G,4 | F,4 F,4 | B,,8 |]"
+      },
+      "underlay": "And bless- ings all their days shall fill.",
+      "additionalUnderlay": [
+        "For he is mer- ci- ful and pure.",
+        "And long his mem- ’ry shall re- main.",
+        "For he shall see his foes o’er- thrown.",
+        "His name in hon- or shall a- bide.",
+        "Its due re- ward shall sin ob- tain."
+      ]
+    }
+  ]
+}

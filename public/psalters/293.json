@@ -1,0 +1,103 @@
+{
+  "identifier": "293",
+  "title": "Emancipation from Spiritual Slavery",
+  "psalm": 107,
+  "tune": "Dix",
+  "composer": "Arranged from Conrad Kocher",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 92,
+  "printPage": 255,
+  "scanLeaf": 260,
+  "stanzasInScore": 3,
+  "verses": [
+    "Rebels, who had dared to show\nProud contempt of God Most High,\nBound in iron and in woe,\nShades of death and darkness nigh,\nHumbled low with toil and pain,\nFell, and looked for help in vain.",
+    "To Jehovah then they cried\nIn their trouble, and He saved,\nThrew the prison open wide\nWhere they lay to death enslaved,\nBade the gloomy shadows flee,\nBroke their bonds and set them free.",
+    "Sons of men, awake to praise\nGod the Lord Who reigns above,\nGracious in His works and ways,\nWondrous in redeeming love;\nIron bars He breaks like clay,\nAnd the brazen gates give way."
+  ],
+  "printSystemBreaks": [
+    3,
+    6,
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 GA B2 A2 | d2 d2 c4 |",
+        "alto": "E2 E2 E2 E2 | F2 E2 E4 |",
+        "tenor": "C2 DC B,2 C2 | A,2 B,2 A,4 |",
+        "bass": "A,2 B, A, G,2 A,2 | F,2 G,2 A,4 |"
+      },
+      "underlay": "1.~Reb- els, _ who had dared to show",
+      "additionalUnderlay": [
+        "2.~To Je- _ ho- vah then they cried",
+        "3.~Sons of _ men, a- wake to praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 F2 | E2 E2 E4 |",
+        "alto": "D2 E2 E2 D2 | C2 B,2 C4 |",
+        "tenor": "A,2 B,2 A,2 A,2 | A,2 G,2 A,4 |",
+        "bass": "D,2 D,2 C,2 D,2 | E,2 E,2 A,,4 |"
+      },
+      "underlay": "Proud con- tempt of God Most High,",
+      "additionalUnderlay": [
+        "In their troub- le, and He saved,",
+        "God the Lord Who reigns a- bove,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 GA B2 A2 | d2 d2 c4 |",
+        "alto": "E2 E2 E2 E2 | F2 E2 E4 |",
+        "tenor": "C2 DC B,2 C2 | A,2 B,2 A,4 |",
+        "bass": "A,2 B, A, G,2 A,2 | F,2 G,2 A,4 |"
+      },
+      "underlay": "Bound in _ i- ron and in woe,",
+      "additionalUnderlay": [
+        "Threw the _ pris- on o- pen wide",
+        "Gra- cious _ in His works and ways,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 F2 | E2 E2 E4 |",
+        "alto": "D2 E2 E2 D2 | C2 B,2 C4 |",
+        "tenor": "A,2 B,2 A,2 A,2 | A,2 G,2 A,4 |",
+        "bass": "D,2 D,2 C,2 D,2 | E,2 E,2 A,,4 |"
+      },
+      "underlay": "Shades of death and dark- ness nigh,",
+      "additionalUnderlay": [
+        "Where they lay to death en- slaved,",
+        "Won- drous in re- deem- ing love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A2 c2 | e3 d c4 |",
+        "alto": "E3 D C2 F2 | E2 E2 E4 |",
+        "tenor": "A,2 G,2 A,2 A,2 | B,2 G,2 A,4 |",
+        "bass": "A,2 E,2 F,2 F,2 | G,2 E,2 A,4 |"
+      },
+      "underlay": "Hum- bled low with toil and pain,",
+      "additionalUnderlay": [
+        "Bade the gloom- y shad- ows flee,",
+        "I- ron bars He breaks like clay,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 G2 A2 d2 | c2 B2 A4 |]",
+        "alto": "D2 E2 E2 D2 | E3 D C4 |]",
+        "tenor": "A,2 B,2 A,2 A,2 | A,2 G,2 A,4 |]",
+        "bass": "D,2 D,2 C,2 F,2 | E,2 E,2 A,,4 |]"
+      },
+      "underlay": "Fell, and looked for help in vain.",
+      "additionalUnderlay": [
+        "Broke their bonds and set them free.",
+        "And the bra- zen gates give way."
+      ]
+    }
+  ]
+}

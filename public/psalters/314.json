@@ -1,0 +1,71 @@
+{
+  "identifier": "314",
+  "title": "World-Wide Worship",
+  "psalm": 117,
+  "tune": "Sabbath Bell",
+  "composer": "John H. Tenney",
+  "meter": "3/4",
+  "key": "Bb",
+  "bpm": 60,
+  "printPage": 273,
+  "scanLeaf": 278,
+  "stanzasInScore": 2,
+  "verses": [
+    "With thankful voice praise ye the Lord,\nJehovah’s praise in song record;\nYea, all ye people everywhere,\nJehovah’s worthy praise declare.",
+    "For lovingkindness ever great\nToward us and all who on Him wait,\nFor truth to endless years the same,\nPraise ye Jehovah’s holy Name."
+  ],
+  "printSystemBreaks": [
+    4,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F F B | d3 B G A | B3 |",
+        "alto": "D D D | F3 F E E | D3 |",
+        "tenor": "B, B, B, | B,3 B, B, F, | F,3 |",
+        "bass": "B,, B,, B,, | B,,3 D, E, F, | B,,3 |"
+      },
+      "underlay": "1.~With thank- ful voice praise ye the Lord,",
+      "additionalUnderlay": [
+        "2.~For lov- ing- kind- ness ev- er great"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c c B | A3 G F E | D3 |",
+        "alto": "E E D | C3 E D C | B,3 |",
+        "tenor": "F, F, F, | F,3 F, F, F, | F,3 |",
+        "bass": "F, F, F, | F,3 F, F, F, | B,,3 |"
+      },
+      "underlay": "Je- ho- vah’s praise in song re- cord;",
+      "additionalUnderlay": [
+        "Tow’rd us and all who on Him wait,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F B c | d3 e f d | c3 |",
+        "alto": "D F F | F3 F F F | F3 |",
+        "tenor": "B, B, A, | B,3 C D B, | A,3 |",
+        "bass": "B,, D, F, | B,3 B, B, B, | F,3 |"
+      },
+      "underlay": "Yea, all ye peo- ple ev- ’ry- where,",
+      "additionalUnderlay": [
+        "For truth to end- less years the same,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c d c | B c B2 A2 | B3 |]",
+        "alto": "F F E | D G F2 E2 | D3 |]",
+        "tenor": "A, B, A, | B, E D2 C2 | B,3 |]",
+        "bass": "F, B, F, | G, E, F,2 F,2 | B,,3 |]"
+      },
+      "underlay": "Je- ho- vah’s wor- thy praise de- clare.",
+      "additionalUnderlay": [
+        "Praise ye Je- ho- vah’s ho- ly Name."
+      ]
+    }
+  ]
+}

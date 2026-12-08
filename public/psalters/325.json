@@ -1,0 +1,81 @@
+{
+  "identifier": "325",
+  "title": "Instruction in the Divine Law",
+  "psalm": 119,
+  "tune": "Bishop",
+  "composer": "Joseph P. Holbrook",
+  "meter": "2/2",
+  "key": "F",
+  "bpm": 148,
+  "printPage": 281,
+  "scanLeaf": 286,
+  "stanzasInScore": 4,
+  "verses": [
+    "Teach me, O Lord, Thy way of truth,\nAnd from it I will not depart;\nThat I may steadfastly obey,\nGive me an understanding heart.",
+    "In Thy commandments make me walk,\nFor in Thy law my joy shall be;\nGive me a heart that loves Thy will,\nFrom discontent and envy free.",
+    "Turn Thou my eyes from vanity,\nAnd cause me in Thy ways to tread;\nO let Thy servant prove Thy word\nAnd thus to godly fear be led.",
+    "Turn Thou away reproach and fear;\nThy righteous judgments I confess;\nTo know Thy precepts I desire,\nRevive me in Thy righteousness."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | c4 A4 | F4 G4 | A8 |",
+        "alto": "F4 F2 F2 | F4 C4 | D4 E4 | F8 |",
+        "tenor": "C4 C2 C2 | C4 F,4 | A,4 C4 | C8 |",
+        "bass": "F,4 F,2 F,2 | A,4 F,4 | D,4 C,4 | F,8 |"
+      },
+      "underlay": "1.~Teach me, O Lord, Thy way of truth,",
+      "additionalUnderlay": [
+        "2.~In Thy com- mand- ments make me walk,",
+        "3.~Turn Thou my eyes from van- i- ty,",
+        "4.~Turn Thou a- way re- proach and fear;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | G4 F4 | d4 G4 | G8 |",
+        "alto": "F4 F2 F2 | E4 D4 | F4 F4 | E8 |",
+        "tenor": "C4 C2 C2 | C4 A,4 | B,4 D4 | C8 |",
+        "bass": "F,4 F,2 F,2 | C,4 D,4 | B,,4 =B,,4 | C,8 |"
+      },
+      "underlay": "And from it I will not de- part;",
+      "additionalUnderlay": [
+        "For in Thy law my joy shall be;",
+        "And cause me in Thy ways to tread;",
+        "Thy right- eous judg- ments I con- fess;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | c4 A4 | F4 G4 | A8 |",
+        "alto": "F4 F2 F2 | F4 C4 | D4 E4 | F8 |",
+        "tenor": "C4 C2 C2 | C4 F,4 | A,4 C4 | C8 |",
+        "bass": "F,4 F,2 F,2 | A,4 F,4 | D,4 C,4 | F,8 |"
+      },
+      "underlay": "That I may stead- fast- ly o- bey,",
+      "additionalUnderlay": [
+        "Give me a heart that loves Thy will,",
+        "O let Thy serv- ant prove Thy word",
+        "To know Thy pre- cepts I de- sire,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 A2 A2 | (B2 c2) d4 | F4 E4 | F8 |]",
+        "alto": "F4 F2 F2 | F4 F4 | C4 C4 | C8 |]",
+        "tenor": "C4 C2 C2 | (B,2 A,2) B,4 | A,4 B,4 | A,8 |]",
+        "bass": "F,4 F,2 _E,2 | (D,2 C,2) B,,4 | C,4 C,4 | [F,F,,]8 |]"
+      },
+      "underlay": "Give me an un- _ der- stand- ing heart.",
+      "additionalUnderlay": [
+        "From dis- con- tent _ and en- vy free.",
+        "And thus to god- _ ly fear be led.",
+        "Re- vive me in _ Thy right- eous- ness."
+      ]
+    }
+  ]
+}

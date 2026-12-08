@@ -1,0 +1,94 @@
+{
+  "identifier": "315",
+  "title": "The Universal Fellowship of Worship",
+  "psalm": 117,
+  "tune": "Kinross",
+  "composer": "George C. Stebbins",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 93,
+  "printPage": 274,
+  "scanLeaf": 279,
+  "stanzasInScore": 1,
+  "verses": [
+    "Praise Jehovah, all ye nations,\nAll ye people, praise proclaim;\nFor His grace and lovingkindness\nO sing praises to His Name.\nFor the greatness of His mercy\nConstant praise to Him accord;\nEvermore His truth endureth;\nHallelujah, praise the Lord."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B3 B A2 G2 | c2 B2 BA G2 |",
+        "alto": "G3 G D2 D2 | G2 G2 F2 D2 |",
+        "tenor": "D3 D C2 B,2 | E2 D2 DC B,2 |",
+        "bass": "G,3 G, G,2 G,2 | G,2 G,2 D,2 G,,2 |"
+      },
+      "underlay": "Praise Je- ho- vah, all ye na- _ tions,"
+    },
+    {
+      "notes": {
+        "soprano": "E2 F2 G2 B2 | B2 AG A4 |",
+        "alto": "C2 D2 D2 G2 | G2 E2 F4 |",
+        "tenor": "G,2 A,2 G,2 D2 | ^C2 C2 D4 |",
+        "bass": "C,2 C,2 B,,2 G,,2 | E,2 A,,2 D,4 |"
+      },
+      "underlay": "All ye peo- ple, praise pro- _ claim;"
+    },
+    {
+      "notes": {
+        "soprano": "c3 c B2 A2 | d2 d2 dc B2 |",
+        "alto": "G3 G G2 G2 | G2 F2 G2 D2 |",
+        "tenor": "C3 C D2 E2 | D2 C2 B,A, G,2 |",
+        "bass": "E,3 E, D,2 C,2 | B,,2 A,,2 G,,2 G,,2 |"
+      },
+      "underlay": "For His grace and lov- ing- kind- _ ness"
+    },
+    {
+      "notes": {
+        "soprano": "A2 E2 G2 FE | F3 G G4 |",
+        "alto": "E2 E2 D2 D2 | D3 D D4 |",
+        "tenor": "G,2 A,2 B,2 B,2 | C3 B, B,4 |",
+        "bass": "C,2 C,2 D,2 D,2 | D,3 G,, G,,4 |"
+      },
+      "underlay": "O sing prais- es _ to His Name."
+    },
+    {
+      "notes": {
+        "soprano": "d3 d c2 B2 | e2 d2 dc B2 |",
+        "alto": "G3 G G2 G2 | G2 G2 F2 G2 |",
+        "tenor": "B,3 B, E2 D2 | C2 D2 D2 D2 |",
+        "bass": "G,3 G, G,2 G,2 | C2 B,2 A,2 G,2 |"
+      },
+      "underlay": "For the great- ness of His mer- _ cy"
+    },
+    {
+      "notes": {
+        "soprano": "A2 G2 c2 B2 | B2 AG A4 |",
+        "alto": "D2 D2 G2 G2 | G2 E2 F4 |",
+        "tenor": "C2 B,2 C2 D2 | E2 ^C2 D4 |",
+        "bass": "F,2 G,2 E,2 D,2 | ^C,2 A,,2 D,4 |"
+      },
+      "underlay": "Con- stant praise to Him ac- _ cord;"
+    },
+    {
+      "notes": {
+        "soprano": "B3 B c2 A2 | d2 d2 dc B2 |",
+        "alto": "G3 G F2 F2 | G2 F2 G2 D2 |",
+        "tenor": "D3 D D2 D2 | D2 C2 B,A, G,2 |",
+        "bass": "G,3 G, A,2 C2 | B,2 A,2 G,2 G,,2 |"
+      },
+      "underlay": "Ev- er- more His truth en- dur- _ eth;"
+    },
+    {
+      "notes": {
+        "soprano": "A2 E2 G2 FE | F3 G G4 |]",
+        "alto": "E2 E2 D2 D2 | D3 D D4 |]",
+        "tenor": "G,2 A,2 B,2 B,2 | C3 B, B,4 |]",
+        "bass": "C,2 C,2 D,2 D,2 | D,3 G,, G,,4 |]"
+      },
+      "underlay": "Hal- le- lu- jah, _ praise the Lord."
+    }
+  ]
+}

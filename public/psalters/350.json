@@ -1,0 +1,86 @@
+{
+  "identifier": "350",
+  "title": "Devotion to the Church",
+  "psalm": 122,
+  "tune": "Illa",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 127,
+  "printPage": 300,
+  "scanLeaf": 305,
+  "stanzasInScore": 5,
+  "verses": [
+    "With joy I heard my friends exclaim,\nCome, let us in God’s temple meet;\nWithin thy gates, O Zion blest,\nShall ever stand our willing feet.",
+    "How beautiful doth Zion stand,\nA city built compact and fair;\nThe people of the Lord unite\nWith joy and praise to worship there.",
+    "They come to learn the will of God,\nTo pay their vows, His grace to own,\nFor there is judgment’s royal seat,\nMessiah’s sure and lasting throne.",
+    "For Zion’s peace let prayer be made;\nMay all that love thee prosper well;\nWithin thy walls let peace abide,\nAnd gladness with thy children dwell.",
+    "For sake of friends and kindred dear,\nMy heart’s desire is Zion’s peace,\nAnd for the house of God, the Lord,\nMy loving care shall never cease."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | E4 (F2 A2) | (A2 G2) (F2 E2) | F8 |",
+        "alto": "C4 C2 C2 | C4 C4 | C4 C4 | C8 |",
+        "tenor": "A,4 A,2 A,2 | B,4 (A,2 C2) | (C2 B,2) (A,2 G,2) | A,8 |",
+        "bass": "F,4 F,2 F,2 | G,4 F,4 | C,4 C,4 | F,8 |"
+      },
+      "underlay": "1.~With joy I heard my _ friends _ ex- _ claim,",
+      "additionalUnderlay": [
+        "2.~How beau- ti- ful doth _ Zi- _ on _ stand,",
+        "3.~They come to learn the _ will _ of _ God,",
+        "4.~For Zi- on’s peace let _ prayer _ be _ made;",
+        "5.~For sake of friends and _ kin- _ dred _ dear,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | A4 F4 | B4 A4 | G8 |",
+        "alto": "E4 E2 E2 | F4 F4 | E4 F4 | E8 |",
+        "tenor": "C4 C2 C2 | C4 C4 | C4 C4 | C8 |",
+        "bass": "C,4 C,2 C,2 | F,4 A,4 | G,4 F,4 | C,8 |"
+      },
+      "underlay": "Come, let us in God’s tem- ple meet;",
+      "additionalUnderlay": [
+        "A cit- y built com- pact and fair;",
+        "To pay their vows, His grace to own,",
+        "May all that love thee pros- per well;",
+        "My heart’s de- sire is Zi- on’s peace,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F4 F2 F2 | E4 (F2 A2) | (A2 G2) (F2 E2) | F8 |",
+        "alto": "C4 C2 C2 | C4 C4 | C4 C4 | C8 |",
+        "tenor": "A,4 A,2 A,2 | B,4 (A,2 C2) | (C2 B,2) (A,2 G,2) | A,8 |",
+        "bass": "F,4 F,2 F,2 | G,4 F,4 | C,4 C,4 | F,8 |"
+      },
+      "underlay": "With- in thy gates, O _ Zi- _ on _ blest,",
+      "additionalUnderlay": [
+        "The peo- ple of the _ Lord _ u- _ nite",
+        "For there is judg- ment’s _ roy- _ al _ seat,",
+        "With- in thy walls let _ peace _ a- _ bide,",
+        "And for the house of _ God, _ the _ Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 G2 G2 | c4 (F2 G2) | A4 G4 | F8 |]",
+        "alto": "E4 E2 E2 | F4 F4 | F4 E4 | F8 |]",
+        "tenor": "C4 C2 C2 | C4 D4 | C6 B,2 | A,8 |]",
+        "bass": "C,4 C,2 B,,2 | A,,4 B,,4 | C,4 C,4 | F,8 |]"
+      },
+      "underlay": "Shall ev- er stand our _ will- ing feet.",
+      "additionalUnderlay": [
+        "With joy and praise to _ wor- ship there.",
+        "Mes- si- ah’s sure and _ last- ing throne.",
+        "And glad- ness with thy _ chil- dren dwell.",
+        "My lov- ing care shall _ nev- er cease."
+      ]
+    }
+  ]
+}

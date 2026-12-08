@@ -1,0 +1,80 @@
+{
+  "identifier": "288",
+  "title": "The Creator Glorified",
+  "psalm": 104,
+  "tune": "Moline",
+  "composer": "William J. Kirkpatrick",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 102,
+  "printPage": 250,
+  "scanLeaf": 255,
+  "stanzasInScore": 4,
+  "verses": [
+    "O Lord, how manifold the works\nIn wisdom wrought by Thee;\nThe wealth of Thy creation fills\nThe earth and mighty sea.",
+    "Let God rejoice in all His works,\nAnd let His works proclaim\nFor evermore their Maker’s praise\nAnd glorify His Name.",
+    "While life shall last, my thankful lips\nA song to God will raise,\nAnd while my being I possess,\nMy Maker I will praise.",
+    "My heart shall think upon His grace\nIn meditation sweet;\nMy soul, rejoicing in the Lord,\nHis praises shall repeat."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | (E2 c2) B2 | (B2 A2) F2 | E4 C2 | E4 |",
+        "alto": "C2 | (C2 E2) D2 | C4 D2 | C4 A,2 | C4 |",
+        "tenor": "A,2 | A,4 E,2 | E,4 A,2 | A,4 E,2 | A,4 |",
+        "bass": "A,,2 | A,,4 A,,2 | A,,4 A,,2 | A,,4 A,,2 | A,,4 |"
+      },
+      "underlay": "1.~O Lord, _ how man- _ i- fold the works",
+      "additionalUnderlay": [
+        "2.~Let God _ re- joice _ in all His works,",
+        "3.~While life _ shall last, _ my thank- ful lips",
+        "4.~My heart _ shall think _ up- on His grace"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (E2 B2) A2 | (G2 d2) c2 | B4 |",
+        "alto": "C2 | E2- E2 E2 | E4 E2 | E4 |",
+        "tenor": "A,2 | (G,2 D2) C2 | B,4 A,2 | G,4 |",
+        "bass": "A,,2 | E,4 E,2 | E,4 E,2 | E,4 |"
+      },
+      "underlay": "In wis- _ dom wrought _ by Thee;",
+      "additionalUnderlay": [
+        "And let _ His works _ pro- claim",
+        "A song _ to God _ will raise,",
+        "In med- _ i- ta- _ tion sweet;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | (e2 d2) c2 | (c2 B2) A2 | (A2 B2) c2 | E4 |",
+        "alto": "G2 | A4 A2 | E4 E2 | (C2 D2) E2 | C4 |",
+        "tenor": "B,2 | (C2 F2) E2 | (E2 D2) C2 | A,4 A,2 | A,4 |",
+        "bass": "E,2 | A,4 A,2 | A,4 A,2 | A,,4 A,,2 | A,,4 |"
+      },
+      "underlay": "The wealth _ of Thy _ cre- a- _ tion fills",
+      "additionalUnderlay": [
+        "For ev- _ er- more _ their Mak- _ er’s praise",
+        "And while _ my be- _ ing I _ pos- sess,",
+        "My soul, _ re- joic- _ ing in _ the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (F2 B2) A2 | A4 G2 | A4 |]",
+        "alto": "C2 | (D2 F2) F2 | E4 E2 | E4 |]",
+        "tenor": "A,2 | (A,2 D2) D2 | C4 B,2 | C4 |]",
+        "bass": "A,,2 | D,4 D,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "The earth _ and might- y sea.",
+      "additionalUnderlay": [
+        "And glo- _ ri- fy His Name.",
+        "My Mak- _ er I will praise.",
+        "His prais- _ es shall re- peat."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "identifier": "279",
+  "title": "The Universal Debt of Praise",
+  "psalm": 103,
+  "tune": "Remsen",
+  "composer": "Joseph P. Holbrook",
+  "meter": "6/4",
+  "key": "Ab",
+  "bpm": 124,
+  "printPage": 241,
+  "scanLeaf": 246,
+  "stanzasInScore": 4,
+  "verses": [
+    "Established in the highest heavens\nThe Lord has set His throne,\nAnd over all His kingdom rules,\nFor He is God alone.",
+    "Ye angels that excel in strength,\nBless ye the Lord, your God;\nOrdained to hear and do His will,\nProclaim His praise abroad.",
+    "Bless ye the Lord, all ye His hosts\nThat serve the Lord, your King,\nAnd wait His pleasure to perform,\nTo Him your praises bring.",
+    "Bless ye the Lord, all ye His works\nIn His dominion broad,\nAnd, never ceasing, O my soul,\nBless thou the Lord, thy God."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | c4 c2 c4 B2 | A4 F2 A4 |",
+        "alto": "C2 | E4 E2 E4 C2 | D4 D2 D4 |",
+        "tenor": "A,2 | A,4 A,2 A,4 _G,2 | F,4 A,2 F,4 |",
+        "bass": "A,,2 | A,,4 A,,2 A,,4 A,,2 | D,4 D,2 D,4 |"
+      },
+      "underlay": "1.~Es- tab- lished in the high- est heavens",
+      "additionalUnderlay": [
+        "2.~Ye an- gels that ex- cel in strength,",
+        "3.~Bless ye the Lord, all ye His hosts",
+        "4.~Bless ye the Lord, all ye His works"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c4 c2 (c2 B2) A2 | (B6 e4) |",
+        "alto": "F2 | E4 E2 =D4 D2 | E6- E4 |",
+        "tenor": "A,2 | A,4 A,2 A,4 A,2 | G,6- G,4 |",
+        "bass": "D,2 | A,,4 A,2 F,4 F,2 | E,6- E,4 |"
+      },
+      "underlay": "The Lord has set _ His throne, _",
+      "additionalUnderlay": [
+        "Bless ye the Lord, _ your God; _",
+        "That serve the Lord, _ your King, _",
+        "In His do- min- _ ion broad, _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c4 c2 c4 B2 | A4 F2 A4 |",
+        "alto": "D2 | (C2 E2) E2 E4 C2 | D4 D2 D4 |",
+        "tenor": "B,2 | A,4 A,2 A,4 _G,2 | F,4 A,2 F,4 |",
+        "bass": "E,2 | A,,4 A,,2 A,,4 A,,2 | D,4 D,2 D,4 |"
+      },
+      "underlay": "And o- ver all His king- dom rules,",
+      "additionalUnderlay": [
+        "Or- dained to hear and do His will,",
+        "And wait His pleas- ure to per- form,",
+        "And, nev- er ceas- ing, O my soul,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c4 e2 B4 c2 | A6- A4 |]",
+        "alto": "F2 | E4 A2 G4 E2 | E6- E4 |]",
+        "tenor": "A,2 | A,4 C2 D4 E2 | C6- C4 |]",
+        "bass": "D,2 | E,4 E,2 E,4 E,2 | A,,6- A,,4 |]"
+      },
+      "underlay": "For He is God a- lone. _",
+      "additionalUnderlay": [
+        "Pro- claim His praise a- broad. _",
+        "To Him your prais- es bring. _",
+        "Bless thou the Lord, thy God. _"
+      ]
+    }
+  ]
+}

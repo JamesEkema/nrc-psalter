@@ -1,0 +1,81 @@
+{
+  "identifier": "327",
+  "title": "Comfort in Affliction",
+  "psalm": 119,
+  "tune": "Wilmot",
+  "composer": "Arranged from von Weber",
+  "meter": "4/4",
+  "key": "Bb",
+  "bpm": 90,
+  "printPage": 282,
+  "scanLeaf": 287,
+  "stanzasInScore": 4,
+  "verses": [
+    "Lord, Thy word to me remember,\nThou hast made me hope in Thee;\nThis my comfort in affliction\nThat Thy word hath quickened me.",
+    "Mocked by those who are unrighteous,\nStill to Thy commands I cleave;\nThinking on Thy former judgments,\nHelp and comfort I receive.",
+    "Wicked men Thy law forsaking\nStirred my indignation strong,\nFor in all my pilgrim journey\nThy commandments are my song.",
+    "Thou hast been my meditation\nAnd Thy law hath been my guide;\nI have kept Thy righteous precepts,\nAnd have found them true and tried."
+  ],
+  "printSystemBreaks": [
+    2,
+    5
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 d3/2c1/2 B2 F2 | B2 d3/2c1/2 B2 F2 |",
+        "alto": "D2 F3/2 E1/2 D2 D2 | D2 F3/2 E1/2 D2 D2 |",
+        "tenor": "F,2 F,2 F,2 B,2 | F,2 F,2 F,2 B,2 |",
+        "bass": "B,,2 B,,2 B,,2 B,,2 | B,,2 B,,2 B,,2 B,,2 |"
+      },
+      "underlay": "1.~Lord, Thy _ word to me re- _ mem- ber,",
+      "additionalUnderlay": [
+        "2.~Mocked by _ those who are un- _ right- eous,",
+        "3.~Wick- ed _ men Thy law for- _ sak- ing",
+        "4.~Thou hast _ been my med- i- _ ta- tion"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 B2 F2 d2 | dc BA B4 |",
+        "alto": "E2 E2 D2 F2 | F E D C D4 |",
+        "tenor": "B,2 B,2 B,2 B,2 | F,2 F,2 F,4 |",
+        "bass": "E,2 G,2 B,2 B,,2 | F,2 F,2 B,,4 |"
+      },
+      "underlay": "Thou hast made me hope _ in _ Thee;",
+      "additionalUnderlay": [
+        "Still to Thy com- mands _ I _ cleave;",
+        "Stirred my in- dig- na- _ tion _ strong,",
+        "And Thy law hath been _ my _ guide;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 G2 F2 B2 | dc BA B2 F2 |",
+        "alto": "E2 E2 F2 D2 | F E D C D2 D2 |",
+        "tenor": "B,2 B,2 B,2 B,2 | F,2 F,2 F,2 B,2 |",
+        "bass": "G,2 E,2 D,2 B,,2 | F,2 F,2 B,,2 B,,2 |"
+      },
+      "underlay": "This my com- fort in _ af- _ flic- tion",
+      "additionalUnderlay": [
+        "Think- ing on Thy for- _ mer _ judg- ments,",
+        "For in all my pil- _ grim _ jour- ney",
+        "I have kept Thy right- _ eous _ pre- cepts,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 B2 F2 d2 | c2 A2 B4 |]",
+        "alto": "E2 E2 D2 F2 | E2 E2 D4 |]",
+        "tenor": "B,2 B,2 B,2 B,2 | A,2 C2 B,4 |]",
+        "bass": "E,2 G,2 B,2 B,,2 | F,2 F,2 B,,4 |]"
+      },
+      "underlay": "That Thy word hath quick- ened me.",
+      "additionalUnderlay": [
+        "Help and com- fort I re- ceive.",
+        "Thy com- mand- ments are my song.",
+        "And have found them true and tried."
+      ]
+    }
+  ]
+}

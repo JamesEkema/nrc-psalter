@@ -1,0 +1,80 @@
+{
+  "identifier": "268",
+  "title": "Thanksgiving and Praise",
+  "psalm": 100,
+  "tune": "Old Hundredth",
+  "composer": "Genevan Psalter",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 73,
+  "printPage": 233,
+  "scanLeaf": 238,
+  "stanzasInScore": 4,
+  "verses": [
+    "All people that on earth do dwell,\nSing to the Lord with cheerful voice;\nHim serve with mirth, His praise forth tell,\nCome ye before Him and rejoice.",
+    "Know that the Lord is God indeed;\nWithout our aid He did us make;\nWe are His flock, He doth us feed,\nAnd for His sheep He doth us take.",
+    "O enter then His gates with joy,\nWithin His courts His praise proclaim;\nLet thankful songs your tongues employ,\nO bless and magnify His Name.",
+    "Because the Lord our God is good,\nHis mercy is forever sure;\nHis truth at all times firmly stood,\nAnd shall from age to age endure."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | G2 F2 E2 D2 | G2 A2 B2 |",
+        "alto": "D2 | D2 D2 B,2 B,2 | B,2 D2 D2 |",
+        "tenor": "B,2 | B,2 A,2 G,2 F,2 | E,2 F,2 G,2 |",
+        "bass": "G,2 | G,2 D,2 E,2 B,,2 | E,2 D,2 G,,2 |"
+      },
+      "underlay": "1.~All peo- ple that on earth do dwell,",
+      "additionalUnderlay": [
+        "2.~Know that the Lord is God in- deed;",
+        "3.~O en- ter then His gates with joy,",
+        "4.~Be- cause the Lord our God is good,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 A2 G2 | c2 B2 A2 |",
+        "alto": "D2 | D2 G2 F2 G2 | G2 G2 F2 |",
+        "tenor": "G,2 | B,2 D2 D2 B,2 | E2 D2 D2 |",
+        "bass": "G,2 | G,2 G,2 D,2 E,2 | C,2 G,,2 D,2 |"
+      },
+      "underlay": "Sing to the Lord with cheer- ful voice;",
+      "additionalUnderlay": [
+        "With- out our aid He did us make;",
+        "With- in His courts His praise pro- claim;",
+        "His mer- cy is for- ev- er sure;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 B2 A2 G2 | E2 F2 G2 |",
+        "alto": "E2 | F2 G2 F2 D2 | E2 D2 D2 |",
+        "tenor": "B,2 | D2 D2 D2 G,2 | CB, A,2 B,2 |",
+        "bass": "E,2 | D,2 G,2 D,2 B,,2 | C,2 D,2 G,,2 |"
+      },
+      "underlay": "Him serve with mirth, His praise forth tell,",
+      "additionalUnderlay": [
+        "We are His flock, He doth us feed,",
+        "Let thank- ful songs your tongues em- ploy,",
+        "His truth at all times firm- ly stood,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | B2 G2 A2 c2 | B2 A2 G2 |]",
+        "alto": "D2 | D2 G2 F2 EF | G2 F2 G2 |]",
+        "tenor": "B,2 | G,2 B,2 D2 E2 | D2 DC B,2 |]",
+        "bass": "G,2 | G,2 E,2 D,2 A,,2 | B,,C, D,2 G,,2 |]"
+      },
+      "underlay": "Come ye be- fore Him and re- joice.",
+      "additionalUnderlay": [
+        "And for His sheep He doth us take.",
+        "O bless and mag- ni- fy His Name.",
+        "And shall from age to age en- dure."
+      ]
+    }
+  ]
+}

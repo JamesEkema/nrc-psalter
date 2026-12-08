@@ -1,0 +1,80 @@
+{
+  "identifier": "344",
+  "title": "Quiet Trust",
+  "psalm": 121,
+  "tune": "St. Agnes",
+  "composer": "John B. Dykes",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 99,
+  "printPage": 294,
+  "scanLeaf": 299,
+  "stanzasInScore": 4,
+  "verses": [
+    "I to the hills will lift my eyes;\nO whence shall come my aid?\nMy help is from the Lord alone,\nWho heaven and earth has made.",
+    "He will not let thy foot be moved,\nThy guardian never sleeps;\nWith watchful and unslumbering care\nHis own He safely keeps.",
+    "Thy faithful keeper is the Lord,\nThy shelter and thy shade;\n’Neath sun or moon, by day or night,\nThou shalt not be afraid.",
+    "From evil He will keep thee safe,\nFor thee He will provide;\nThy going out, thy coming in,\nForever He will guide."
+  ],
+  "printSystemBreaks": [
+    7
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B2 B2 | A4 B2 | c4 F2 | G6 |",
+        "alto": "D2 D2 D2 | E4 D2 | (C2 E2) D2 | D6 |",
+        "tenor": "B,2 B,2 G,2 | C4 G,2 | A,4 A,2 | B,6 |",
+        "bass": "G,2 G,2 B,,2 | C,4 B,,2 | A,,4 D,2 | G,6 |"
+      },
+      "underlay": "1.~I to the hills will lift my eyes;",
+      "additionalUnderlay": [
+        "2.~He will not let thy foot be moved,",
+        "3.~Thy faith- ful keep- er is the Lord,",
+        "4.~From e- vil He will keep thee safe,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 D2 D2 | B4 A2 | A6 |",
+        "alto": "D2 D2 D2 | D4 ^C2 | D6 |",
+        "tenor": "C2 B,2 A,2 | G,4 G,2 | F,6 |",
+        "bass": "A,2 G,2 F,2 | G,4 E,2 | D,6 |"
+      },
+      "underlay": "O whence shall come my aid?",
+      "additionalUnderlay": [
+        "Thy guard- ian nev- er sleeps;",
+        "Thy shel- ter and thy shade;",
+        "For thee He will pro- vide;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 B2 | A4 G2 | F4 E2 | D6 |",
+        "alto": "E2 E2 D2 | C4 ^C2 | D4 ^C2 | D6 |",
+        "tenor": "E,2 F,2 ^G,2 | A,4 A,2 | A,4 G,2 | F,6 |",
+        "bass": "A,,2 A,,2 A,,2 | A,,4 A,,2 | D,4 D,2 | (D,4 C,2) |"
+      },
+      "underlay": "My help is from the Lord a- lone,",
+      "additionalUnderlay": [
+        "With watch- ful and un- slum- b’ring care",
+        "’Neath sun or moon, by day or night,",
+        "Thy go- ing out, thy com- ing in,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 E2 G2 | B4 A2 | G6 |]",
+        "alto": "D2 D2 C2 | (B,2 D2) C2 | B,6 |]",
+        "tenor": "G,2 G,2 G,2 | G,4 F,2 | G,6 |]",
+        "bass": "B,,2 C,2 E,2 | D,4 D,2 | G,,6 |]"
+      },
+      "underlay": "Who heaven and earth has made.",
+      "additionalUnderlay": [
+        "His own He safe- ly keeps.",
+        "Thou shalt not be a- fraid.",
+        "For- ev- er He will guide."
+      ]
+    }
+  ]
+}

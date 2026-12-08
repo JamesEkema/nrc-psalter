@@ -1,0 +1,80 @@
+{
+  "identifier": "267",
+  "title": "God the Righteous King",
+  "psalm": 99,
+  "tune": "St. Thomas",
+  "composer": "Aaron Williams",
+  "meter": "2/2",
+  "key": "G",
+  "bpm": 151,
+  "printPage": 232,
+  "scanLeaf": 237,
+  "stanzasInScore": 4,
+  "verses": [
+    "Jehovah reigns supreme:\nLet nations tremble now;\nHe dwells between the cherubim:\nLet earth before Him bow.",
+    "The Lord in Zion reigns\nO’er all the earth abroad;\nYe nations, praise His glorious Name,\nFor holy is our God.",
+    "The King Almighty lives\nJust judgment to maintain;\nHe rules His people righteously\nAnd makes His justice plain.",
+    "Exalt ye now the Lord,\nOur God in praises laud,\nAnd at His footstool worship Him,\nFor holy is our God."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D4 | G4 G4 | B4 (A2 G2) | A4 |",
+        "alto": "B,4 | D4 D4 | D4 (D3 ^C) | D4 |",
+        "tenor": "G,4 | G,4 B,4 | G,4 A,4 | F,4 |",
+        "bass": "G,,4 | B,,4 G,,4 | G,4 (F,2 E,2) | D,4 |"
+      },
+      "underlay": "1.~Je- ho- vah reigns su- _ preme:",
+      "additionalUnderlay": [
+        "2.~The Lord in Zi- on _ reigns",
+        "3.~The King Al- might- y _ lives",
+        "4.~Ex- alt ye now the _ Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(B2 c2) | d4 (c2 B2) | c4 B4 | A4 |",
+        "alto": "G4 | G4 (F2 G2) | (E2 F2) G4 | F4 |",
+        "tenor": "D4 | (D2 B,2) (C2 D2) | (C2 A,2) (B,2 G,2) | D4 |",
+        "bass": "(G,2 A,2) | B,4 (A,2 G,2) | A,4 G,4 | D,4 |"
+      },
+      "underlay": "Let _ na- tions _ trem- ble now;",
+      "additionalUnderlay": [
+        "O’er _ all the _ earth a- broad;",
+        "Just _ judg- ment _ to main- tain;",
+        "Our _ God in _ prais- es laud,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | B4 G4 | A4 D4 | G4 B4 | d4 |",
+        "alto": "D4 | D4 D4 | D4 D4 | D4 E4 | F4 |",
+        "tenor": "A,4 | G,4 G,4 | F,4 A,4 | B,4 G,4 | A,4 |",
+        "bass": "F,4 | G,4 B,,4 | D,4 F,4 | G,4 E,4 | D,4 |"
+      },
+      "underlay": "He dwells be- tween the cher- u- bim:",
+      "additionalUnderlay": [
+        "Ye na- tions, praise His glo- rious Name,",
+        "He rules His peo- ple right- eous- ly",
+        "And at His foot- stool wor- ship Him,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 | e4 (d2 c2) | B4 A4 | G4 |]",
+        "alto": "G4 | G4 G4 | G4 F4 | G4 |]",
+        "tenor": "D4 | C4 (D2 E2) | D4 C4 | B,4 |]",
+        "bass": "B,,4 | C,4 (B,,2 C,2) | D,4 D,4 | G,,4 |]"
+      },
+      "underlay": "Let earth be- _ fore Him bow.",
+      "additionalUnderlay": [
+        "For ho- ly _ is our God.",
+        "And makes His _ jus- tice plain.",
+        "For ho- ly _ is our God."
+      ]
+    }
+  ]
+}

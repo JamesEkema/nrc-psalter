@@ -1,0 +1,129 @@
+{
+  "identifier": "261",
+  "title": "The Victories of Jesus Christ",
+  "psalm": 98,
+  "tune": "Austrian Hymn",
+  "composer": "Josef Haydn",
+  "meter": "4/4",
+  "key": "F",
+  "bpm": 91,
+  "printPage": 227,
+  "scanLeaf": 232,
+  "stanzasInScore": 3,
+  "verses": [
+    "Sing a new song to Jehovah\nFor the wonders He hath wrought;\nHis right hand and arm most holy\nTriumph to His cause have brought.\nIn His love and tender mercy\nHe hath made salvation known,\nIn the sight of every nation\nHe His righteousness hath shown.",
+    "Truth and mercy toward His people\nHe hath ever kept in mind,\nAnd His full and free salvation\nHe hath shown to all mankind.\nSing, O earth, sing to Jehovah,\nPraises to Jehovah sing;\nWith the swelling notes of music\nShout before the Lord, the King.",
+    "Seas with all your fullness thunder,\nAll earth’s peoples now rejoice;\nFloods and hills in praise uniting\nTo the Lord lift up your voice.\nFor, behold, Jehovah cometh,\nRobed in justice and in might;\nHe alone will judge the nations,\nAnd His judgment shall be right."
+  ],
+  "printSystemBreaks": [
+    4,
+    8,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F3 G A2 G2 | B2 A2 GE F2 |",
+        "alto": "C3 C F2 E2 | C2 C2 C2 C2 |",
+        "tenor": "A,3 B, C2 C2 | G,2 A,2 B,2 A,2 |",
+        "bass": "F,3 F, F,2 C,2 | E,2 F,2 C,2 F,2 |"
+      },
+      "underlay": "1.~Sing a new song to Je- ho- _ vah",
+      "additionalUnderlay": [
+        "2.~Truth and mer- cy toward His peo- _ ple",
+        "3.~Seas with all your full- ness thun- _ der,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 c2 B2 A2 | G2 AF c4 |",
+        "alto": "F2 F2 G2 F2 | D2 F2 E4 |",
+        "tenor": "B,2 C2 C2 C2 | D2 D2 C4 |",
+        "bass": "B,2 A,2 E,2 F,2 | B,,2 =B,,2 C,4 |"
+      },
+      "underlay": "For the won- ders He hath _ wrought;",
+      "additionalUnderlay": [
+        "He hath ev- er kept in _ mind,",
+        "All earth’s peo- ples now re- _ joice;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F3 G A2 G2 | B2 A2 GE F2 |",
+        "alto": "C3 C F2 E2 | C2 C2 C2 C2 |",
+        "tenor": "A,3 B, C2 C2 | G,2 A,2 B,2 A,2 |",
+        "bass": "F,3 F, F,2 C,2 | E,2 F,2 C,2 F,2 |"
+      },
+      "underlay": "His right hand and arm most ho- _ ly",
+      "additionalUnderlay": [
+        "And His full and free sal- va- _ tion",
+        "Floods and hills in praise u- nit- _ ing"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 c2 B2 A2 | G2 AF c4 |",
+        "alto": "F2 F2 G2 F2 | D2 F2 E4 |",
+        "tenor": "B,2 C2 C2 C2 | D2 D2 C4 |",
+        "bass": "B,2 A,2 E,2 F,2 | B,,2 =B,,2 C,4 |"
+      },
+      "underlay": "Tri- umph to His cause have _ brought.",
+      "additionalUnderlay": [
+        "He hath shown to all man- _ kind.",
+        "To the Lord lift up your _ voice."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 A2 GE C2 | B2 A2 GE C2 |",
+        "alto": "C2 C2 C2 C2 | DE F2 EC C2 |",
+        "tenor": "E,2 F,2 E,G, B,A, | G,2 F,A, CG, E,2 |",
+        "bass": "C,2 C,2 C,2 C,2 | C,2 C,2 C,2 C,B,, |"
+      },
+      "underlay": "In His love _ and ten- der mer- _ cy",
+      "additionalUnderlay": [
+        "Sing, O earth, _ sing to Je- ho- _ vah,",
+        "For, be- hold, _ Je- ho- vah com- _ eth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 B2 A3 A | =B3 B c4 |",
+        "alto": "C2 DE F3 F | F3 F E4 |",
+        "tenor": "A,2 G,2 F,3 D | D3 D C4 |",
+        "bass": "A,,2 B,,C, D,3 D, | G,3 G, C,4 |"
+      },
+      "underlay": "He hath made sal- va- tion known,",
+      "additionalUnderlay": [
+        "Prais- es to Je- ho- vah sing;",
+        "Robed in jus- tice and in might;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "f3 e d2 c2 | d3 c cB A2 |",
+        "alto": "F3 F F2 F2 | F3 F E2 F2 |",
+        "tenor": "C3 C B,2 A,2 | B,3 C C2 C2 |",
+        "bass": "A,3 A, B,2 F,2 | B,3 A, G,2 F,2 |"
+      },
+      "underlay": "In the sight of ev- ’ry na- _ tion",
+      "additionalUnderlay": [
+        "With the swell- ing notes of mu- _ sic",
+        "He a- lone will judge the na- _ tions,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 AB cd BG | F2 AG F4 |]",
+        "alto": "E2 E2 F2 D2 | C2 E2 F4 |]",
+        "tenor": "C2 C2 CF, DB, | A,2 B,2 A,4 |]",
+        "bass": "C,2 B,,2 A,,2 B,,2 | C,2 C,2 F,4 |]"
+      },
+      "underlay": "He His _ right- _ eous- _ ness hath _ shown.",
+      "additionalUnderlay": [
+        "Shout be- _ fore _ the _ Lord, the _ King.",
+        "And His _ judg- _ ment _ shall be _ right."
+      ]
+    }
+  ]
+}

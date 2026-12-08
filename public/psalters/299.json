@@ -1,0 +1,88 @@
+{
+  "identifier": "299",
+  "title": "Exultant Confidence",
+  "psalm": 108,
+  "tune": "Ferguson",
+  "composer": "George Kingsley",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 103,
+  "printPage": 261,
+  "scanLeaf": 266,
+  "stanzasInScore": 5,
+  "verses": [
+    "My heart is fixed, O God,\nA grateful song I raise;\nAwake, O harp, in joyful strains,\nAwake, my soul, to praise.",
+    "Among the nations, Lord,\nTo Thee my song shall rise;\nThy truth is great above the heavens,\nThy mercies reach the skies.",
+    "Above the heavens, O God,\nAnd over all the earth,\nLet men exult Thy glorious Name\nAnd tell Thy matchless worth.",
+    "Stretch forth Thy mighty hand\nIn answer to our prayer,\nAnd let Thy own beloved ones\nThy great salvation share.",
+    "The holy God hath said,\nAll lands shall own My sway;\nMy people shall My glory share,\nThe heathen shall obey.",
+    "O who will lead our hosts\nTo triumph o’er the foe,\nIf Thou shalt cast us off, O God,\nNor with our armies go?",
+    "The help of man is vain,\nBe Thou our helper, Lord;\nThrough Thee we shall do valiantly\nIf Thou Thy aid afford."
+  ],
+  "printSystemBreaks": [
+    5,
+    11
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | (G2 E2) c2 | (c2 B2) A2 | G4 |",
+        "alto": "E2 | (E2 C2) E2 | (A2 G2) F2 | E4 |",
+        "tenor": "G,2 | G,4 G,2 | (A,2 B,2) C2 | C4 |",
+        "bass": "C,2 | C,4 C,2 | F,4 F,2 | C,4 |"
+      },
+      "underlay": "1.~My heart _ is fixed, _ O God,",
+      "additionalUnderlay": [
+        "2.~A- mong _ the na- _ tions, Lord,",
+        "3.~A- bove _ the heavens, _ O God,",
+        "4.~Stretch forth _ Thy might- _ y hand",
+        "5.~The ho- _ ly God _ hath said,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F4 G2 | E4 F2 | D4 |",
+        "alto": "C2 | C4 D2 | C4 D2 | B,4 |",
+        "tenor": "G,2 | A,4 G,2 | G,4 A,2 | G,4 |",
+        "bass": "C,2 | C,4 B,,2 | C,4 F,2 | G,,4 |"
+      },
+      "underlay": "A grate- ful song I raise;",
+      "additionalUnderlay": [
+        "To Thee my song shall rise;",
+        "And o- ver all the earth,",
+        "In an- swer to our prayer,",
+        "All lands shall own My sway;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G4 e2 | (e2 d2) c2 | (c2 B2) A2 | G4 |",
+        "alto": "D2 | E4 G2 | (G2 F2) G2 | (A2 G2) F2 | E4 |",
+        "tenor": "B,2 | C4 C2 | (C2 B,2) C2 | C4 C2 | C4 |",
+        "bass": "G,2 | C,4 C,2 | (C,2 D,2) E,2 | F,4 F,2 | C,4 |"
+      },
+      "underlay": "A- wake, O harp, _ in joy- _ ful strains,",
+      "additionalUnderlay": [
+        "Thy truth is great _ a- bove _ the heavens,",
+        "Let men ex- alt _ Thy glo- _ rious Name",
+        "And let Thy own _ be- lov- _ ed ones",
+        "My peo- ple shall _ My glo- _ ry share,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | (c2 d2) e2 | f4 B2 | c4 |]",
+        "alto": "D2 | G4 G2 | D4 F2 | E4 |]",
+        "tenor": "B,2 | (C2 B,2) C2 | B,4 G,2 | G,4 |]",
+        "bass": "F,2 | (E,2 D,2) C,2 | G,4 G,,2 | C,4 |]"
+      },
+      "underlay": "A- wake, _ my soul, to praise.",
+      "additionalUnderlay": [
+        "Thy mer- _ cies reach the skies.",
+        "And tell _ Thy match- less worth.",
+        "Thy great _ sal- va- tion share.",
+        "The hea- _ then shall o- bey."
+      ]
+    }
+  ]
+}

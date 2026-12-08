@@ -1,0 +1,93 @@
+{
+  "identifier": "253",
+  "title": "God the Righteous Judge",
+  "psalm": 94,
+  "tune": "Lytham",
+  "composer": "James Malley",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 117,
+  "printPage": 218,
+  "scanLeaf": 223,
+  "stanzasInScore": 5,
+  "verses": [
+    "O Lord, Thou Judge of all the earth,\nTo Whom all vengeance doth belong,\nArise and show Thy glory forth,\nRequite the proud, condemn the wrong.",
+    "How long, O Lord, in boastful pride\nShall wicked men triumphant stand?\nHow long shall they afflict Thy saints\nAnd devastate Thy chosen land?",
+    "The widow and the fatherless\nThey slay, and helpless strangers smite;\nThe faithful God they do not fear,\nThey say the Lord will not requite.",
+    "Be wise, ye fools and brutish men;\nShall not He see Who formed the eye?\nShall not He hear Who formed the ear,\nAnd judge, Who reigneth, God Most High?",
+    "The Lord will judge in righteousness,\nFrom Him all truth and knowledge flow;\nThe foolish thoughts of wicked men,\nHow vain they are the Lord doth know.",
+    "That man is blest whom Thou, O Lord,\nWith chastening hand dost teach Thy will,\nFor in the day when sinners fall\nThat man in peace abideth still.",
+    "The Lord will not cast off His own,\nNor His inheritance forsake;\nJust judgment shall at length prevail,\nAnd upright hearts shall courage take.",
+    "Who will arise for my defense\nAgainst the wicked in the land?\nAgainst iniquity and wrong\nWhat man for me will valiant stand?",
+    "Unless the Lord had been my help,\nMy life had quickly passed away;\nBut when my foot had almost slipped,\nO Lord, Thy mercy was my stay.",
+    "Amid the doubts that fill my mind\nThy comforts, Lord, bring joy to me;\nCan wickedness, though throned in might,\nHave fellowship, O Lord, with Thee?",
+    "The wicked, in their might arrayed,\nAgainst the righteous join their power,\nBut to the Lord I flee for help,\nHe is my refuge and my tower.",
+    "Our God, the refuge of His saints,\nWill fight against iniquity;\nAvenger of the innocent\nThe Lord omnipotent will be."
+  ],
+  "printSystemBreaks": [
+    5,
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G4 ^F2 G2 | A4 G4 | (G2 F2) (E2 F2) | G8 |",
+        "alto": "E4 E2 E2 | E4 E4 | D4 (E2 D2) | E8 |",
+        "tenor": "B,4 =A,2 B,2 | (C2 _C2) B,4 | (B,2 A,2) (G,2 A,2) | B,8 |",
+        "bass": "E,4 E,2 E,2 | E,4 E,4 | B,,4 B,,4 | E,8 |"
+      },
+      "underlay": "1.~O Lord, Thou Judge of all _ the _ earth,",
+      "additionalUnderlay": [
+        "2.~How long, O Lord, in boast- _ ful _ pride",
+        "3.~The wid- ow and the fa- _ ther- _ less",
+        "4.~Be wise, ye fools and brut- _ ish _ men;",
+        "5.~The Lord will judge in right- _ eous- _ ness,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A4 B2 c2 | B4 G4 | G4 (F2 E2) | F8 |",
+        "alto": "E4 E2 E2 | G4 E4 | E4 (D2 E2) | D8 |",
+        "tenor": "C4 G,2 C2 | E4 B,4 | B,4 (A,2 G,2) | [B,B,,]8 |",
+        "bass": "A,,4 E,2 A,,2 | E,4 E,4 | B,,4 B,,4 | (B,,2 C,2) (D,2 B,,2) |"
+      },
+      "underlay": "To Whom all venge- ance doth be- _ long,",
+      "additionalUnderlay": [
+        "Shall wick- ed men tri- um- phant _ stand?",
+        "They slay, and help- less stran- gers _ smite;",
+        "Shall not He see Who formed the _ eye?",
+        "From Him all truth and knowl- edge _ flow;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G4 ^F2 G2 | A4 G4 | (A2 B2) (c2 d2) | e8 |",
+        "alto": "E4 E2 E2 | E4 E4 | (E2 G2) (E2 B)A | G8 |",
+        "tenor": "B,4 =A,2 B,2 | (C2 _C2) B,4 | (C2 E2) (E2 F2) | B,8 |",
+        "bass": "E,4 E,2 E,2 | E,4 E,4 | (A,2 E,2) (A,G, F,2) | E,8 |"
+      },
+      "underlay": "A- rise and show Thy glo- _ ry _ forth,",
+      "additionalUnderlay": [
+        "How long shall they af- flict _ Thy _ saints",
+        "The faith- ful God they do _ not _ fear,",
+        "Shall not He hear Who formed _ the _ ear,",
+        "The fool- ish thoughts of wick- _ ed _ men,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e4 d2 c2 | B6 A2 | G4 F4 | E8 |]",
+        "alto": "E4 E2 E2 | G3 F E2 F2 | E4 D4 | E8 |]",
+        "tenor": "C4 B,2 A,2 | B,6 C2 | B,4 A,4 | G,8 |]",
+        "bass": "E,4 E,2 E,2 | E,3 F, G,2 A,2 | B,4 B,,4 | E,8 |]"
+      },
+      "underlay": "Re- quite the proud, con- demn the wrong.",
+      "additionalUnderlay": [
+        "And dev- as- tate Thy cho- sen land?",
+        "They say the Lord will not re- quite.",
+        "And judge, Who reign- eth, God Most High?",
+        "How vain they are the Lord doth know."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "identifier": "326",
+  "title": "Promised Mercies",
+  "psalm": 119,
+  "tune": "Sarah",
+  "composer": "Charles H. Gabriel",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 67,
+  "printPage": 282,
+  "scanLeaf": 287,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thy promised mercies send to me,\nThy great salvation, Lord;\nSo shall I answer those who scoff;\nMy trust is in Thy word.",
+    "My hope is in Thy judgment, Lord;\nTake not Thy truth from me,\nAnd in Thy law forevermore\nMy daily walk shall be.",
+    "And I will walk at liberty\nBecause Thy truth I seek;\nThy truth before the kings of earth\nWith boldness I will speak.",
+    "The Lord’s commands, which I have loved,\nShall still new joy impart;\nWith reverence I will hear Thy laws\nAnd keep them in my heart."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D D G | B3 c B3/2 A1/2 | A3 |",
+        "alto": "B, B, B, | D3 E D3/2 D1/2 | D3 |",
+        "tenor": "G, G, G, | G,3 G, G,3/2 F,1/2 | F,3 |",
+        "bass": "G,, G,, G,, | G,,3 G,, D,3/2 D,1/2 | D,3 |"
+      },
+      "underlay": "1.~Thy prom- ised mer- cies send to me,",
+      "additionalUnderlay": [
+        "2.~My hope is in Thy judg- ment, Lord;",
+        "3.~And I will walk at lib- er- ty",
+        "4.~The Lord’s com- mands, which I have loved,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D D F | A4 B2 | G3 |",
+        "alto": "C C C | C4 D2 | B,3 |",
+        "tenor": "F, F, A, | F,4 F,2 | G,3 |",
+        "bass": "D, D, D, | D,4 D,2 | G,,3 |"
+      },
+      "underlay": "Thy great sal- va- tion, Lord;",
+      "additionalUnderlay": [
+        "Take not Thy truth from me,",
+        "Be- cause Thy truth I seek;",
+        "Shall still new joy im- part;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D D G | B3 d d3/2 c1/2 | c4 |",
+        "alto": "B, B, B, | D3 =F E3/2 E1/2 | E4 |",
+        "tenor": "G, G, G, | G,3 G, G,3/2 G,1/2 | G,4 |",
+        "bass": "G, G, G, | G,3 B,, C,3/2 C,1/2 | C,4 |"
+      },
+      "underlay": "So shall I an- swer those who scoff;",
+      "additionalUnderlay": [
+        "And in Thy law for ev- er- more",
+        "Thy truth be- fore the kings of earth",
+        "With rev- ’rence I will hear Thy laws"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B3 G F A | G4 |]",
+        "alto": "E2 | D3 D D D | D4 |]",
+        "tenor": "G,2 | G,3 B, A, C | B,4 |]",
+        "bass": "C,2 | D,3 D, D, D, | G,,4 |]"
+      },
+      "underlay": "My trust is in Thy word.",
+      "additionalUnderlay": [
+        "My dai- ly walk shall be.",
+        "With bold- ness I will speak.",
+        "And keep them in my heart."
+      ]
+    }
+  ]
+}

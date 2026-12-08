@@ -1,0 +1,81 @@
+{
+  "identifier": "329",
+  "title": "The Divine Goodness",
+  "psalm": 119,
+  "tune": "Nilus",
+  "composer": "Charles H. Gabriel",
+  "meter": "6/4",
+  "key": "Eb",
+  "bpm": 115,
+  "printPage": 284,
+  "scanLeaf": 289,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou, Lord, hast dealt well with Thy servant,\nThy promise is faithful and just;\nInstruct me in judgment and knowledge,\nFor in Thy commandments I trust.",
+    "Before my affliction I wandered,\nBut now Thy good word I obey;\nO Thou, Who art holy and gracious,\nNow teach me Thy statutes, I pray.",
+    "The proud have assailed me with slander;\nThy precepts shall still be my guide;\nThy law is my joy and my treasure,\nThough sinners may boast in their pride.",
+    "Affliction has been for my profit,\nThat I to Thy statutes might hold;\nThy law to my soul is more precious\nThan thousands of silver and gold."
+  ],
+  "printSystemBreaks": [
+    5,
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | B2 B2 B2 B2 B2 B2 | e6 c4 |",
+        "alto": "E2 | G2 G2 G2 A2 A2 A2 | B6 A4 |",
+        "tenor": "B,2 | E2 E2 E2 D2 D2 D2 | E6 E4 |",
+        "bass": "E,2 | E,2 E,2 E,2 F,2 F,2 F,2 | G,6 A,4 |"
+      },
+      "underlay": "1.~Thou, Lord, hast dealt well with Thy serv- ant,",
+      "additionalUnderlay": [
+        "2.~Be- fore my af- flic- tion I wan- dered,",
+        "3.~The proud have as- sailed me with slan- der;",
+        "4.~Af- flic- tion has been for my prof- it,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 A2 G2 B2 A2 G2 | F6- F4 |",
+        "alto": "A2 | B2 D2 E2 F2 F2 E2 | D6- D4 |",
+        "tenor": "E2 | E2 B,2 B,2 B,2 B,2 B,2 | B,6- B,4 |",
+        "bass": "A,2 | G,2 F,2 E,2 D,2 D,2 E,2 | B,,6- B,,4 |"
+      },
+      "underlay": "Thy prom- ise is faith- ful and just; _",
+      "additionalUnderlay": [
+        "But now Thy good word I o- bey; _",
+        "Thy pre- cepts shall still be my guide; _",
+        "That I to Thy stat- utes might hold; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 | B2 B2 B2 c2 c2 c2 | d6 B4 |",
+        "alto": "E2 | F2 F2 F2 F2 F2 F2 | F6 F4 |",
+        "tenor": "=A,2 | B,2 B,2 B,2 =A,2 B,2 C2 | B,6 D4 |",
+        "bass": "C,2 | D,2 D,2 D,2 F,2 G,2 =A,2 | B,6 A,4 |"
+      },
+      "underlay": "In- struct me in judg- ment and knowl- edge,",
+      "additionalUnderlay": [
+        "O Thou, Who art ho- ly and gra- cious,",
+        "Thy law is my joy and my treas- ure,",
+        "Thy law to my soul is more pre- cious"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e2 B2 A2 G3 G F2 | E6- E4 |]",
+        "alto": "F2 | E2 E2 E2 E3 E D2 | E6- E4 |]",
+        "tenor": "D2 | B,2 E2 C2 B,3 B, A,2 | G,6- G,4 |]",
+        "bass": "A,2 | G,2 G,2 A,2 B,3 B, B,,2 | E,6- E,4 |]"
+      },
+      "underlay": "For in Thy com- mand- ments I trust. _",
+      "additionalUnderlay": [
+        "Now teach me Thy stat- utes, I pray. _",
+        "Though sin- ners may boast in their pride. _",
+        "Than thou- sands of sil- ver and gold. _"
+      ]
+    }
+  ]
+}

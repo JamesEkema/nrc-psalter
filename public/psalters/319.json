@@ -1,0 +1,87 @@
+{
+  "identifier": "319",
+  "title": "Deliverance and Victory",
+  "psalm": 118,
+  "tune": "Stonefield",
+  "composer": "Samuel Stanley",
+  "meter": "3/4",
+  "key": "Eb",
+  "bpm": 99,
+  "printPage": 277,
+  "scanLeaf": 282,
+  "stanzasInScore": 5,
+  "verses": [
+    "Give thanks and praise to God above,\nFor everlasting is His love;\nPraise Him, ye saints, your Saviour praise,\nForever good in all His ways.",
+    "Let all His servants tell abroad\nThe neverfailing grace of God;\nLet all who fear Jehovah’s Name\nHis everlasting love proclaim.",
+    "In bondage of distress and grief\nTo God I cried, and sought relief;\nIn wondrous love He heard my plea\nAnd set my soul at liberty.",
+    "Though foes assail I will not fear,\nFor at my side the Lord is near;\nThe Lord my helper, I shall win\nThe victory o’er the hosts of sin.",
+    "Who put their trust in God Most High\nOn everlasting strength rely;\nTheir confidence shall pass away\nWho make the arm of flesh their stay."
+  ],
+  "printSystemBreaks": [
+    5,
+    10,
+    15
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | (G3/2A1/2 G2) F2 | E4 B2 | (B2 c2) d2 | e4 |",
+        "alto": "E2 | E4 D2 | E4 E2 | E4 A2 | G4 |",
+        "tenor": "G,2 | (B,3/2C1/2 B,2) A,2 | G,4 E2 | E4 B,2 | B,4 |",
+        "bass": "E,2 | E,4 B,,2 | C,4 G,2 | (G,2 A,2) F,2 | E,4 |"
+      },
+      "underlay": "1.~Give thanks _ _ and praise to God _ a- bove,",
+      "additionalUnderlay": [
+        "2.~Let all _ _ His serv- ants tell _ a- broad",
+        "3.~In bond- _ _ age of dis- tress _ and grief",
+        "4.~Though foes _ _ as- sail I will _ not fear,",
+        "5.~Who put _ _ their trust in God _ Most High"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e2 | e4 e2 | d4 B2 | (c2 B2) =A2 | B4 |",
+        "alto": "G2 | E4 G2 | F4 F2 | (G2 F2) F2 | F4 |",
+        "tenor": "B,2 | B,4 B,2 | (B,2 F2) F2 | (E2 D2) C2 | D4 |",
+        "bass": "E,2 | G,4 E,2 | B,4 D,2 | (E,2 F,2) F,2 | B,,4 |"
+      },
+      "underlay": "For ev- er- last- ing is _ His love;",
+      "additionalUnderlay": [
+        "The nev- er- fail- ing grace _ of God;",
+        "To God I cried, and sought _ re- lief;",
+        "For at my side the Lord _ is near;",
+        "On ev- er- last- ing strength _ re- ly;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (B2 c)B AG | A4 A2 | (A2 B)A GF | G4 |",
+        "alto": "G2 | (G2 A)G F=E | F4 F2 | (F2 G)F ED | E4 |",
+        "tenor": "z2 | z6 | z6 | z6 | z4 |",
+        "bass": "E,2 | C,4 C,2 | F,4 F,2 | B,,4 B,,2 | E,4 |"
+      },
+      "underlay": "Praise Him, _ _ ye _ saints, your Sav- _ _ iour _ praise,",
+      "additionalUnderlay": [
+        "Let all _ _ who _ fear Je- ho- _ _ vah’s _ Name",
+        "In won- _ _ drous _ love He heard _ _ my _ plea",
+        "The Lord _ _ my _ help- er, I _ _ shall _ win",
+        "Their con- _ _ fi- _ dence shall pass _ _ a- _ way"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | (B2 c2) d2 | e4 B2 | (BA) G2 F2 | E4 |]",
+        "alto": "G2 | E4 A2 | G4 EG | (GF) E2 D2 | E4 |]",
+        "tenor": "E2 | E4 B,2 | B,4 B,2 | (B,C) B,2 A,2 | G,4 |]",
+        "bass": "E,2 | (G,2 A,2) F,2 | E,4 G,2 | (G,A,) B,2 B,,2 | E,4 |]"
+      },
+      "underlay": "For- ev- _ er good in all _ _ His ways.",
+      "additionalUnderlay": [
+        "His ev- _ er- last- ing love _ _ pro- claim.",
+        "And set _ my soul at lib- _ _ er- ty.",
+        "The vic- _ t’ry o’er the hosts _ _ of sin.",
+        "Who make _ the arm of flesh _ _ their stay."
+      ]
+    }
+  ]
+}

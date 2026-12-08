@@ -1,0 +1,110 @@
+{
+  "identifier": "295",
+  "title": "The Sovereign of the Sea",
+  "psalm": 107,
+  "tune": "Rosefield",
+  "composer": "H. A. César Malan",
+  "meter": "2/4",
+  "key": "Bb",
+  "bpm": 89,
+  "printPage": 257,
+  "scanLeaf": 262,
+  "stanzasInScore": 4,
+  "verses": [
+    "They that traffic on the sea,\nWhile unceasing watch they keep,\nSee Jehovah’s majesty\nAnd His wonders in the deep;\nFor He bids the stormwind fly,\nLifting ocean’s waves on high.",
+    "By the billows heavenward tossed,\nDown to dreadful depths again,\nTroubled much, their courage lost,\nReeling, they like drunken men\nFind their skill and power o’erthrown;\nNone can save but God alone.",
+    "To Jehovah then they cry\nIn their trouble, and He saves,\nDrives the darkness from the sky,\nCalms the storm and stills the waves,\nMakes their sad forebodings cease,\nTo their haven guides in peace.",
+    "Sons of men, awake to praise\nGod the Lord Who reigns above,\nGracious in His works and ways,\nWondrous in redeeming love;\nPraise Him where the people meet,\nPraise Him in the elders’ seat."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "F2 F2 | B2 B2 | c2 Bc | d4 |",
+        "alto": "D2 D2 | F2 F2 | F2 F2 | F4 |",
+        "tenor": "B,2 B,2 | B,2 B,2 | A,2 B,A, | B,4 |",
+        "bass": "B,,2 B,,2 | D,2 D,2 | F,2 D, F, | B,4 |"
+      },
+      "underlay": "1.~They that traf- fic on the _ sea,",
+      "additionalUnderlay": [
+        "2.~By the bil- lows heaven- ward _ tossed,",
+        "3.~To Je- ho- vah then they _ cry",
+        "4.~Sons of men, a- wake to _ praise"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 BG | F2 Bd | c2 A2 | B4 |",
+        "alto": "E2 G E | F2 D F | E2 E2 | D4 |",
+        "tenor": "B,2 B,2 | B,2 B,2 | A,2 C2 | B,4 |",
+        "bass": "E,2 E,2 | D,2 B,,2 | F,2 F,2 | B,,4 |"
+      },
+      "underlay": "While un- _ ceas- ing _ watch they keep,",
+      "additionalUnderlay": [
+        "Down to _ dread- ful _ depths a- gain,",
+        "In their _ troub- le, _ and He saves,",
+        "God the _ Lord Who _ reigns a- bove,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 | B2 B2 | c2 Bc | d4 |",
+        "alto": "D2 D2 | F2 F2 | F2 F2 | F4 |",
+        "tenor": "B,2 B,2 | B,2 B,2 | A,2 B,A, | B,4 |",
+        "bass": "B,,2 B,,2 | D,2 D,2 | F,2 D, F, | B,4 |"
+      },
+      "underlay": "See Je- ho- vah’s maj- es- _ ty",
+      "additionalUnderlay": [
+        "Troub- led much, their cour- age _ lost,",
+        "Drives the dark- ness from the _ sky,",
+        "Gra- cious in His works and _ ways,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 BG | F2 Bd | c2 A2 | B4 |",
+        "alto": "E2 G E | F2 D F | E2 E2 | D4 |",
+        "tenor": "B,2 B,2 | B,2 B,2 | A,2 C2 | B,4 |",
+        "bass": "E,2 E,2 | D,2 B,,2 | F,2 F,2 | B,,4 |"
+      },
+      "underlay": "And His _ won- ders _ in the deep;",
+      "additionalUnderlay": [
+        "Reel- ing, _ they like _ drunk- en men",
+        "Calms the _ storm and _ stills the waves,",
+        "Won- drous _ in re- _ deem- ing love;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 | =E2 F2 | G2 F=E | F4 |",
+        "alto": "C2 C2 | C2 C2 | D2 C2 | C4 |",
+        "tenor": "A,2 A,2 | B,2 A,2 | B,2 A,G, | A,4 |",
+        "bass": "F,2 F,2 | G,2 F,2 | B,,2 C,2 | F,4 |"
+      },
+      "underlay": "For He bids the storm- wind _ fly,",
+      "additionalUnderlay": [
+        "Find their skill and power o’er- _ thrown;",
+        "Makes their sad fore- bod- ings _ cease,",
+        "Praise Him where the peo- ple _ meet,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 | B2 Bc | d2 c2 | B4 |]",
+        "alto": "C2 C2 | F2 D E | F2 E2 | D4 |]",
+        "tenor": "A,2 A,C | B,2 B,2 | B,2 A,2 | B,4 |]",
+        "bass": "F,2 F, E, | D,2 G,2 | F,2 F,2 | B,,4 |]"
+      },
+      "underlay": "Lift- ing o- cean’s _ waves on high.",
+      "additionalUnderlay": [
+        "None can save but _ God a- lone.",
+        "To their hav- en _ guides in peace.",
+        "Praise Him in the _ eld- ers’ seat."
+      ]
+    }
+  ]
+}

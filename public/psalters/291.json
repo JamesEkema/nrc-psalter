@@ -1,0 +1,96 @@
+{
+  "identifier": "291",
+  "title": "Sin and Divine Patience",
+  "psalm": 106,
+  "tune": "Nottingham",
+  "composer": "Jeremiah Clark",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 87,
+  "printPage": 253,
+  "scanLeaf": 258,
+  "stanzasInScore": 6,
+  "verses": [
+    "Their God and Saviour they forgot,\nTheir helper and their stay,\nBut Moses plead the promised grace\nAnd turned God’s wrath away.",
+    "Yea, they despised the pleasant land,\nThe promised land of God,\nAnd tempted Him to make them fall\nAnd scatter them abroad.",
+    "They sacrificed to heathen gods,\nAnd God their sin repaid;\nThen holy wrath avenged the wrong,\nAnd so the plague was stayed.",
+    "The Lord approved the righteous act\nOf him who sin abhorred,\nAnd honored him for evermore\nWith just and great reward.",
+    "By wicked strife they angered God,\nHis wrath they did provoke;\nAnd, stirred by their rebellious cries,\nTheir leader rashly spoke.",
+    "Ensnared, they served the heathen gods,\nAnd by them were beguiled;\nThe blood of children sacrificed\nThe very land defiled.",
+    "Against His own inheritance\nJehovah’s wrath arose,\nHis chosen people He condemned\nTo serve their heathen foes.",
+    "Though from their harsh oppressors’ hand\nOfttimes He set them free,\nRebellious still, they were brought low\nIn their iniquity.",
+    "When unto God they cried, He heard\nAnd turned again His face,\nIn boundless love remembering\nThe covenant of His grace.",
+    "He even touched their captor’s hearts,\nAnd  made their very foes\nCompassionate and pitiful\nTo feel his people’s woes.",
+    "Save us, O Lord, our gracious God,\nFrom alien lands reclaim,\nThat we may triumph in Thy praise\nAnd bless Thy holy Name.",
+    "Blessed be the Lord our covenant God,\nAll praise to Him accord;\nLet all the people say, Amen.\nPraise ye, praise ye the Lord."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D2 | G2 A2 F2 D2 | G2 A2 B2 |",
+        "alto": "D2 | D2 E2 D2 D2 | D2 D2 D2 |",
+        "tenor": "B,2 | B,2 C2 A,2 F,2 | G,2 F,2 G,2 |",
+        "bass": "G,2 | G,2 C,2 D,2 D,2 | B,,2 D,2 G,2 |"
+      },
+      "underlay": "1.~Their God and Sav- iour they for- got,",
+      "additionalUnderlay": [
+        "2.~Yea, they de- spised the pleas- ant land,",
+        "3.~They sac- ri- ficed to hea- then gods,",
+        "4.~The Lord ap- proved the right- eous act",
+        "5.~By wick- ed strife they an- gered God,",
+        "6.~En- snared, they served the hea- then gods,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 G2 B2 ^c2 | d6 |",
+        "alto": "F2 | G2 G2 G2 G2 | F6 |",
+        "tenor": "D2 | D2 D2 D2 G,2 | A,6 |",
+        "bass": "D,2 | G,2 B,2 G,2 E,2 | D,6 |"
+      },
+      "underlay": "Their help- er and their stay,",
+      "additionalUnderlay": [
+        "The prom- ised land of God,",
+        "And God their sin re- paid;",
+        "Of him who sin ab- horred,",
+        "His wrath they did pro- voke;",
+        "And by them were be- guiled;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 A2 G2 F2 | E2 A2 F2 |",
+        "alto": "F2 | G2 F2 E2 D2 | C2 E2 D2 |",
+        "tenor": "D2 | D2 D2 B,2 B,2 | G,2 C2 A,2 |",
+        "bass": "D,2 | G,2 D,2 E,2 B,,2 | C,2 A,,2 D,2 |"
+      },
+      "underlay": "But Mo- ses plead the prom- ised grace",
+      "additionalUnderlay": [
+        "And tempt- ed Him to make them fall",
+        "Then ho- ly wrath a- venged the wrong,",
+        "And hon- ored him for ev- er- more",
+        "And, stirred by their re- bel- lious cries,",
+        "The blood of chil- dren sac- ri- ficed"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | d2 dc B2 A2 | G6 |]",
+        "alto": "D2 | D2 E2 D3 C | B,6 |]",
+        "tenor": "F,2 | G,2 G,2 G,2 F,2 | G,6 |]",
+        "bass": "C,2 | B,,2 C,2 D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "And turned God’s _ wrath a- way.",
+      "additionalUnderlay": [
+        "And scat- ter _ them a- broad.",
+        "And so the _ plague was stayed.",
+        "With just and _ great re- ward.",
+        "Their lead- er _ rash- ly spoke.",
+        "The ver- y _ land de- filed."
+      ]
+    }
+  ]
+}

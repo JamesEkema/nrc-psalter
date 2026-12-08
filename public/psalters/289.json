@@ -1,0 +1,99 @@
+{
+  "identifier": "289",
+  "title": "The Unfailing Faithfulness of God",
+  "psalm": 105,
+  "tune": "Boardman",
+  "composer": "Arranged from L. Devereux",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 104,
+  "printPage": 250,
+  "scanLeaf": 255,
+  "stanzasInScore": 5,
+  "verses": [
+    "O praise the Lord, His deeds make known,\nAnd call upon His Name;\nSing ye to Him, His praises sing,\nHis wondrous works proclaim.",
+    "Let hearts rejoice that seek the Lord,\nHis holy Name adore;\nSeek ye Jehovah and His strength,\nSeek Him for evermore.",
+    "Ye children of God’s covenant,\nWho of His grace have heard,\nForget not all His wondrous deeds\nAnd judgments of His word.",
+    "The Lord our God is God alone,\nAll lands His judgments know;\nHis promise He remembers still,\nWhile generations go.",
+    "While yet our fathers were but few,\nSojourners in the land,\nHe sware that Canaan should be theirs,\nAnd made His covenant stand.",
+    "He suffered none to do them wrong\nIn all their pilgrim way;\nYea, for their sake were kings reproved\nAnd covered with dismay.",
+    "His stern command restrained their foes\nAnd filled them with alarm:\nTouch not My own anointed ones,\nNor do my prophets harm.",
+    "He wholly broke the staff of bread\nAnd called for famine sore,\nAnd He prepared His people’s way\nBy sending one before.",
+    "Then Joseph, sold to slavery,\nWith cruel chains was bound;\nTill his prediction came to pass,\nDistress and grief he found.",
+    "The king released him from his bonds\nAnd made him rule the land,\nSubjecting chiefs and senators\nTo his controlling hand.",
+    "To Egypt Israel followed then,\nAnd there grew great and strong,\nUntil their friends became their foes\nAnd did them grievous wrong.",
+    "God sent His servant Moses then,\nAnd Aaron, whom He chose;\nGreat signs and wonders they displayed\nTo terrify their foes.",
+    "In darkness they were taught to fear\nGod’s great and holy Name;\nOn man and beast, on vine and field,\nHis awful judgment came.",
+    "He smote the firstborn in the land,\nThe chief of all their strength,\nEnriched His people with the spoil\nAnd brought them forth at length.",
+    "He led them forth in health and strength,\nNone weak in all their band,\nAnd Egypt, filled with fear, rejoiced\nTo see them leave the land.",
+    "He spread a cloud to cover them,\nMost glorious and bright,\nAnd made a fiery pillar shine\nTo give them light by night.",
+    "At their request He sent them quails,\nAnd bread of heaven bestowed;\nAnd from the rock, to quench their thirst,\nThe living waters flowed.",
+    "His sacred word to Abraham\nHe kept, though waiting long,\nAnd brought His chosen people forth\nWith joy and thankful song.",
+    "The lands and toil of wicked men\nHe gave them to possess,\nThat they might keep His holy laws;\nJehovah praise and bless."
+  ],
+  "printSystemBreaks": [
+    9
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | e4 d2 | (c3 B) A2 | (A3 G) F2 | E4 |",
+        "alto": "A2 | A4 E2 | E4 E2 | (F3 E) D2 | C4 |",
+        "tenor": "C2 | C4 B,2 | A,3 G, A,2 | A,4 A,2 | A,4 |",
+        "bass": "A,2 | A,,4 A,,2 | A,,3 B,, C,2 | D,4 F,2 | A,4 |"
+      },
+      "underlay": "1.~O praise the Lord, _ His deeds _ make known,",
+      "additionalUnderlay": [
+        "2.~Let hearts re- joice _ that seek _ the Lord,",
+        "3.~Ye chil- dren of _ God’s cov- _ e- nant,",
+        "4.~The Lord our God _ is God _ a- lone,",
+        "5.~While yet our fa- _ thers were _ but few,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (E2 A2) A2 | (c3 B) A2 | B4 |",
+        "alto": "C2 | C4 E2 | A4 A2 | G4 |",
+        "tenor": "A,2 | A,4 C2 | (E3 D) C2 | B,4 |",
+        "bass": "A,2 | A,4 A,2 | A,4 A,2 | E,4 |"
+      },
+      "underlay": "And call _ up- on _ His Name;",
+      "additionalUnderlay": [
+        "His ho- _ ly Name _ a- dore;",
+        "Who of _ His grace _ have heard,",
+        "All lands _ His judg- _ ments know;",
+        "So- journ- _ ers in _ the land,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | e4 d2 | (c3 B) A2 | (A3 G) F2 | E4 |",
+        "alto": "E2 | A4 E2 | E4 E2 | (F3 E) D2 | C4 |",
+        "tenor": "E,2 | C4 B,2 | (A,3 G,) A,2 | A,4 A,2 | A,4 |",
+        "bass": "E,2 | A,,4 A,,2 | (A,,3 B,,) C,2 | D,4 F,2 | A,4 |"
+      },
+      "underlay": "Sing ye to Him, _ His prais- _ es sing,",
+      "additionalUnderlay": [
+        "Seek ye Je- ho- _ vah and _ His strength,",
+        "For- get not all _ His won- _ drous deeds",
+        "His prom- ise He _ re- mem- _ bers still,",
+        "He sware that Ca- _ naan should _ be theirs,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (F2 B2) A2 | (G3 F) G2 | A4 |]",
+        "alto": "E2 | (D2 F2) E2 | E4 E2 | E4 |]",
+        "tenor": "A,2 | A,2 D2 C2 | B,4 D2 | C4 |]",
+        "bass": "C,2 | D,2 B,,2 C,D, | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "His won- _ drous works _ pro- claim.",
+      "additionalUnderlay": [
+        "Seek Him _ for ev- _ er- more.",
+        "And judg- _ ments of _ His word.",
+        "While gen- _ er- a- _ tions go.",
+        "And made _ His cov- _ enant stand."
+      ]
+    }
+  ]
+}

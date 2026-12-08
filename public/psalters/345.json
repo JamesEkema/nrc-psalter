@@ -1,0 +1,99 @@
+{
+  "identifier": "345",
+  "title": "Our Unsleeping Guardian",
+  "psalm": 121,
+  "tune": "Guide",
+  "composer": "Marcus M. Wells",
+  "meter": "3/4",
+  "key": "G",
+  "bpm": 109,
+  "printPage": 295,
+  "scanLeaf": 300,
+  "stanzasInScore": 2,
+  "verses": [
+    "To the hills I lift my eyes;\nWhence shall help for me arise?\nFrom the Lord shall come my aid,\nWho the heaven and earth has made.\nHe will guide through dangers all,\nWill not suffer thee to fall;\nHe Who safe His people keeps\nSlumbers not and never sleeps.",
+    "Thy protector is the Lord,\nShade for thee He will afford;\nNeither sun nor moon shall smite,\nGod shall guard by day and night.\nHe will ever keep thy soul,\nWhat would harm He will control;\nIn the home and by the way\nHe will keep thee day by day."
+  ],
+  "printSystemBreaks": [
+    8,
+    16
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "D4 D2 | G4 G2 | (B3 A) G2 | A6 |",
+        "alto": "D4 D2 | D4 D2 | D4 G2 | F6 |",
+        "tenor": "B,4 B,2 | B,4 B,2 | (D3 C) B,2 | D6 |",
+        "bass": "G,4 G,2 | G,4 G,2 | G,4 G,2 | D,6 |"
+      },
+      "underlay": "1.~To the hills I lift _ my eyes;",
+      "additionalUnderlay": [
+        "From the Lord shall come _ my aid,",
+        "2.~Thy pro- tect- or is _ the Lord,",
+        "Nei- ther sun nor moon _ shall smite,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 | d4 G2 | (F3 G) A2 | G6 :|",
+        "alto": "G4 G2 | G4 D2 | D4 D2 | D6 :|",
+        "tenor": "D4 D2 | B,4 B,2 | (A,3 B,) C2 | B,6 :|",
+        "bass": "G,4 G,2 | G,4 G,2 | D,4 D,2 | G,,6 :|"
+      },
+      "underlay": "Whence shall help for me _ a- rise?",
+      "additionalUnderlay": [
+        "Who the heaven and earth _ has made.",
+        "Shade for thee He will _ af- ford;",
+        "God shall guard by day _ and night."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c4 c2 | B4 B2 | (A3 B) c2 | B6 |",
+        "alto": "F4 F2 | G4 G2 | (F3 G) A2 | G6 |",
+        "tenor": "A,4 A,2 | G,4 G,2 | D4 D2 | D6 |",
+        "bass": "D,4 D,2 | G,4 G,2 | D,4 D,2 | G,6 |"
+      },
+      "underlay": "He will guide thro’ dan- _ gers all,",
+      "additionalUnderlay": [
+        "He will ev- er keep _ thy soul,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d4 d2 | B4 B2 | c4 B2 | A6 |",
+        "alto": "G4 G2 | G4 G2 | A4 G2 | F6 |",
+        "tenor": "B,4 B,2 | D4 D2 | D4 D2 | D6 |",
+        "bass": "G,4 G,2 | G,4 G,2 | F,4 G,2 | D,6 |"
+      },
+      "underlay": "Will not suf- fer thee to fall;",
+      "additionalUnderlay": [
+        "What would harm He will con- trol;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D4 D2 | G4 G2 | (B3 A) G2 | A6 |",
+        "alto": "D4 D2 | D4 D2 | D4 G2 | F6 |",
+        "tenor": "B,4 B,2 | B,4 B,2 | (D3 C) B,2 | D6 |",
+        "bass": "G,,4 G,,2 | G,,4 G,,2 | G,4 G,2 | D,6 |"
+      },
+      "underlay": "He Who safe His peo- _ ple keeps",
+      "additionalUnderlay": [
+        "In the home and by _ the way"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 | d4 G2 | (F3 G) A2 | G6 |]",
+        "alto": "G4 G2 | G4 D2 | D4 D2 | D6 |]",
+        "tenor": "D4 D2 | B,4 B,2 | (A,3 B,) C2 | B,6 |]",
+        "bass": "G,4 G,2 | G,4 G,2 | D,4 D,2 | G,,6 |]"
+      },
+      "underlay": "Slum- bers not and nev- _ er sleeps.",
+      "additionalUnderlay": [
+        "He will keep thee day _ by day."
+      ]
+    }
+  ]
+}

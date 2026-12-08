@@ -1,0 +1,147 @@
+{
+  "identifier": "257",
+  "title": "The Evangel of the Kingdom",
+  "psalm": 96,
+  "tune": "St. Leonard",
+  "composer": "Henry Hiles",
+  "meter": "4/4",
+  "key": "G",
+  "bpm": 91,
+  "printPage": 222,
+  "scanLeaf": 227,
+  "stanzasInScore": 5,
+  "verses": [
+    "O sing a new song to the Lord,\nSing all the earth to God;\nIn daily praises bless His Name\nAnd tell His grace abroad.\nAmong the nations far and wide\nHis glory celebrate;\nTo all the peoples of the earth\nHis wondrous works relate.",
+    "The Lord is great above all gods,\nLet glad hosannas rise;\nThe heathen gods are idols vain;\nJehovah made the skies.\nGreat honor is before His face,\nAnd majesty divine;\nWithin His holy dwellingplace\nBoth strength and beauty shine.",
+    "Let all the peoples of the earth\nGive glory to the Lord,\nGive Him the glory due His Name\nAnd strength to Him accord;\nWith offerings come ye to His courts,\nIn holy beauty bow,\nLet all the earth with reverence come\nAnd serve Jehovah now.",
+    "To all the nations of the earth\nThe blessed tidings bring;\nTell all the world Jehovah reigns,\nThe universal King.\nThe world shall therefore stand unmoved,\nEstablished by His might;\nAnd just is He to judge the wrong\nAnd vindicate the right.",
+    "Let heaven and earth and sounding sea\nTo Him glad tribute bring;\nLet field and wood and all therein\nBefore Jehovah sing;\nFor, lo, He comes to judge the earth,\nAnd all the world shall see\nHis everlasting faithfulness,\nHis truth and equity."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | A2 c2 B2 A2 | A3 G G2 |",
+        "alto": "D2 | E2 G2 G2 G2 | F3 G G2 |",
+        "tenor": "B,2 | C2 E2 D2 ^C2 | C3 B, B,2 |",
+        "bass": "G,2 | G,2 G,2 G,2 G,2 | G,3 G, G,2 |"
+      },
+      "underlay": "1.~O sing a new song to the Lord,",
+      "additionalUnderlay": [
+        "2.~The Lord is great a- bove all gods,",
+        "3.~Let all the peo- ples of the earth",
+        "4.~To all the na- tions of the earth",
+        "5.~Let heaven and earth and sound- ing sea"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A2 A2 A2 A2 | A4 z2 |",
+        "alto": "G2 | G2 G2 G2 G2 | F4 z2 |",
+        "tenor": "B,2 | E2 A,2 E2 A,2 | A,4 z2 |",
+        "bass": "E,2 | C,2 C,2 ^C,2 C,2 | D,4 z2 |"
+      },
+      "underlay": "Sing all the earth to God;",
+      "additionalUnderlay": [
+        "Let glad ho- san- nas rise;",
+        "Give glo- ry to the Lord,",
+        "The bless- ed ti- dings bring;",
+        "To Him glad trib- ute bring;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 d2 c2 B2 | B3 A A2 |",
+        "alto": "F2 | G2 =F2 E2 F2 | E3 E E2 |",
+        "tenor": "D2 | D2 B,2 C2 D2 | C3 C C2 |",
+        "bass": "D,2 | G,2 G,2 G,2 G,2 | C,3 C, C,2 |"
+      },
+      "underlay": "In dai- ly prais- es bless His Name",
+      "additionalUnderlay": [
+        "The hea- then gods are i- dols vain;",
+        "Give Him the glo- ry due His Name",
+        "Tell all the world Je- ho- vah reigns,",
+        "Let field and wood and all there- in"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G2 G2 G2 F2 | G4 z2 |",
+        "alto": "E2 | D2 D2 D2 D2 | D4 z2 |",
+        "tenor": "_B,2 | A,2 B,2 C2 C2 | B,4 z2 |",
+        "bass": "^C,2 | D,2 D,2 D,2 D,2 | G,,4 z2 |"
+      },
+      "underlay": "And tell His grace a- broad.",
+      "additionalUnderlay": [
+        "Je- ho- vah made the skies.",
+        "And strength to Him ac- cord;",
+        "The u- ni- ver- sal King.",
+        "Be- fore Je- ho- vah sing;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "D2 | E2 F2 G2 G2 | A2 A2 B2 |",
+        "alto": "D2 | C2 D2 D2 E2 | G2 F2 G2 |",
+        "tenor": "G,2 | G,2 A,2 G,2 B,2 | E2 D2 D2 |",
+        "bass": "B,,2 | C,2 C,2 B,,2 E,2 | C,2 D,2 G,2 |"
+      },
+      "underlay": "A- mong the na- tions far and wide",
+      "additionalUnderlay": [
+        "Great hon- or is be- fore His face,",
+        "With of- f’rings come ye to His courts,",
+        "The world shall there- fore stand un- moved,",
+        "For, lo, He comes to judge the earth,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | B2 B2 ^c2 c2 | d6 |",
+        "alto": "G2 | A2 G2 G2 G2 | F6 |",
+        "tenor": "D2 | ^D2 E2 E2 E2 | (D2 A,2) B,2 |",
+        "bass": "G,2 | F,2 E,2 A,2 A,,2 | D,6 |"
+      },
+      "underlay": "His glo- ry cel- e- brate;",
+      "additionalUnderlay": [
+        "And maj- es- ty di- vine;",
+        "In ho- ly beau- ty bow,",
+        "Es- tab- lished by His might;",
+        "And all the world shall see"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | d2 =f2 e2 B2 | d2 c2 B2 |",
+        "alto": "F2 | G2 B2 B2 ^G2 | ^G2 A2 G2 |",
+        "tenor": "C2 | B,2 D2 D2 D2 | B,2 C2 D2 |",
+        "bass": "D,2 | G,,2 G,2 ^G,2 E,2 | A,2 A,,2 B,,2 |"
+      },
+      "underlay": "To all the peo- ples of the earth",
+      "additionalUnderlay": [
+        "With- in His ho- ly dwell- ing- place",
+        "Let all the earth with rev- ’rence come",
+        "And just is He to judge the wrong",
+        "His ev- er- last- ing faith- ful- ness,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 G2 G2 F2 | G6 |]",
+        "alto": "A2 | D2 ^C2 =C2 C2 | B,6 |]",
+        "tenor": "E2 | B,2 _B,2 A,2 A,2 | G,6 |]",
+        "bass": "C,2 | D,2 D,2 D,2 D,2 | G,,6 |]"
+      },
+      "underlay": "His won- drous works re- late.",
+      "additionalUnderlay": [
+        "Both strength and beau- ty shine.",
+        "And serve Je- ho- vah now.",
+        "And vin- di- cate the right.",
+        "His truth and eq- ui- ty."
+      ]
+    }
+  ]
+}

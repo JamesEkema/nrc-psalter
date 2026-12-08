@@ -1,0 +1,81 @@
+{
+  "identifier": "330",
+  "title": "Illumination and Testimony",
+  "psalm": 119,
+  "tune": "Marchfield",
+  "composer": "Edward A. Collier",
+  "meter": "3/4",
+  "key": "Ab",
+  "bpm": 105,
+  "printPage": 284,
+  "scanLeaf": 289,
+  "stanzasInScore": 4,
+  "verses": [
+    "Thou, Who didst make and fashion me,\nO make me wise, Thy law to learn;\nThen they that fear Thee shall be glad\nWhen they my hope in God discern.",
+    "Thou, Lord, art just in all Thy ways,\nAnd faithful Thou chastenest me;\nI pray Thee, let Thy promised grace\nThy servant’s help and comfort be.",
+    "Show mercy, Lord, that I may live,\nFor in Thy law is all my joy;\nWhile those who wrong me are rebuked,\nThy precepts shall my thought employ.",
+    "Let those that fear Thee turn to me,\nThy truth to them will I proclaim;\nInstruct my heart to keep Thy law,\nThat I may not be put to shame."
+  ],
+  "printSystemBreaks": [
+    7,
+    13
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 | c4 B2 | A4 G2 | (F2 G2) A2 | E4 |",
+        "alto": "E2 | E4 D2 | C4 =E2 | D4 D2 | C4 |",
+        "tenor": "E,2 | (A,2 E,2) F,G, | A,4 B,2 | A,4 A,2 | A,4 |",
+        "bass": "E,2 | A,,4 A,,2 | A,,4 C,2 | D,4 F,2 | A,4 |"
+      },
+      "underlay": "1.~Thou, Who didst make and fash- _ ion me,",
+      "additionalUnderlay": [
+        "2.~Thou, Lord, art just in all _ Thy ways,",
+        "3.~Show mer- cy, Lord, that I _ may live,",
+        "4.~Let those that fear Thee turn _ to me,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | G4 A2 | B4 c2 | (e2 d2) c2 | B4 |",
+        "alto": "E2 | E4 E2 | E4 E2 | G4 A2 | G4 |",
+        "tenor": "C2 | D4 C2 | G,4 A,2 | B,4 A,C | E4 |",
+        "bass": "A,2 | E,4 E,2 | E,4 E,2 | E,4 E,2 | E,4 |"
+      },
+      "underlay": "O make me wise, Thy law _ to learn;",
+      "additionalUnderlay": [
+        "And faith- ful Thou chas- ten- _ est me;",
+        "For in Thy law is all _ my joy;",
+        "Thy truth to them will I _ pro- claim;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "d2 | c4 B2 | A4 G2 | F4 F2 | E4 |",
+        "alto": "E2 | E4 D2 | C4 =E2 | D4 D2 | C4 |",
+        "tenor": "B,2 | C4 G,2 | A,4 B,2 | A,4 A,2 | A,4 |",
+        "bass": "G,2 | A,4 E,2 | F,4 C,2 | D,4 D,2 | A,,4 |"
+      },
+      "underlay": "Then they that fear Thee shall be glad",
+      "additionalUnderlay": [
+        "I pray Thee, let Thy prom- ised grace",
+        "While those who wrong me are re- buked,",
+        "In- struct my heart to keep Thy law,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | (E2 A2) B2 | (c2 e2) d2 | c4 B2 | A4 |]",
+        "alto": "D2 | C2 E2 E2 | (E2 _G2) F2 | (E2 =D2) _D2 | C4 |]",
+        "tenor": "B,2 | A,4 G,2 | A,4 A,2 | (A,2 F,2) G,2 | A,4 |]",
+        "bass": "G,,2 | (A,,2 C,2) E,2 | (A,2 C,2) D,2 | E,4 E,2 | A,,4 |]"
+      },
+      "underlay": "When they _ my hope _ in God dis- cern.",
+      "additionalUnderlay": [
+        "Thy serv- _ ant’s help _ and com- fort be.",
+        "Thy pre- _ cepts shall _ my thought em- ploy.",
+        "That I _ may not _ be put to shame."
+      ]
+    }
+  ]
+}

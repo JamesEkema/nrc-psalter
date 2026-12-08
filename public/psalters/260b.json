@@ -1,0 +1,90 @@
+{
+  "identifier": "260b",
+  "title": "Divine Sovereignty",
+  "psalm": 97,
+  "tune": "Ely",
+  "composer": "Thomas Turton",
+  "meter": "4/4",
+  "key": "Ab",
+  "bpm": 96,
+  "printPage": 226,
+  "scanLeaf": 231,
+  "stanzasInScore": 6,
+  "verses": [
+    "Jehovah reigns; let earth be glad\nAnd all the isles their joy make known;\nWith clouds and darkness He is clad,\nOn truth and justice rests His throne.",
+    "Consuming fire destroys His foes,\nAround the world his lightnings blaze;\nThe trembling earth His presence knows,\nThe mountains melt before His gaze.",
+    "The heavens His righteousness proclaim,\nThrough earth His glory shines abroad;\nFrom idol-worship turn with shame\nAnd bow before the living God.",
+    "Thy Church rejoices to behold\nThy judgments in the earth, O Lord;\nThy glory to the world unfold,\nSupreme o’er all be Thou adored.",
+    "All ye that truly love the Lord,\nHate sin, for He is just and pure;\nTo saints His help He will accord\nAnd keep them in His love secure.",
+    "For good men light and joy are sown\nTo bless them in the harvesttime;\nYe saints, your joy in God make known\nAnd ever praise His Name sublime."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "A2 | A2 B2 c2 A2 | F2 G2 A2 |",
+        "alto": "E2 | E2 E2 E2 E2 | E2 D2 C2 |",
+        "tenor": "C2 | C2 B,2 A,2 A,2 | A,2 B,2 E,2 |",
+        "bass": "A,2 | A,2 G,2 A,2 C,2 | D,2 B,,2 A,,2 |"
+      },
+      "underlay": "1.~Je- ho- vah reigns; let earth be glad",
+      "additionalUnderlay": [
+        "2.~Con- sum- ing fire de- stroys His foes,",
+        "3.~The heavens His right- eous- ness pro- claim,",
+        "4.~Thy Church re- joi- ces to be- hold",
+        "5.~All ye that tru- ly love the Lord,",
+        "6.~For good men light and joy are sown"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 A2 G2 A2 | G2 F2 E2 |",
+        "alto": "E2 | E2 =D2 E2 E2 | E2 =D2 E2 |",
+        "tenor": "G,2 | A,2 A,2 B,2 A,2 | B,3 A, G,2 |",
+        "bass": "E,2 | A,2 F,2 E,2 C,2 | B,,2 B,,2 E,2 |"
+      },
+      "underlay": "And all the isles their joy make known;",
+      "additionalUnderlay": [
+        "A- round the world his light- nings blaze;",
+        "Through earth His glo- ry shines a- broad;",
+        "Thy judg- ments in the earth, O Lord;",
+        "Hate sin, for He is just and pure;",
+        "To bless them in the har- vest- time;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | e2 d2 c2 A2 | d2 c2 B2 |",
+        "alto": "E2 | E2 G2 A2 F2 | FG A2 G2 |",
+        "tenor": "G,2 | A,2 B,2 C2 FE | D2 E2 E2 |",
+        "bass": "E,D, | C,2 E,2 A,2 D C | B,2 A,2 E,2 |"
+      },
+      "underlay": "With clouds and dark- ness He is clad,",
+      "additionalUnderlay": [
+        "The trem- bling earth His pres- ence knows,",
+        "From i- dol- wor- ship turn with shame",
+        "Thy glo- ry to the world un- fold,",
+        "To saints His help He will ac- cord",
+        "Ye saints, your joy in God make known"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | F2 A2 E2 c2 | B2 B2 A2 |]",
+        "alto": "E2 | E2 D2 C2 E2 | F2 ED C2 |]",
+        "tenor": "E,A, | A,2 A,2 A,2 A,2 | A,2 G,2 A,2 |]",
+        "bass": "C,2 | D,2 F,2 A,2 C,2 | D,2 E,2 A,,2 |]"
+      },
+      "underlay": "On truth and jus- tice rests His throne.",
+      "additionalUnderlay": [
+        "The moun- tains melt be- fore His gaze.",
+        "And bow be- fore the liv- ing God.",
+        "Su- preme o’er all be Thou a- dored.",
+        "And keep them in His love se- cure.",
+        "And ev- er praise His Name sub- lime."
+      ]
+    }
+  ]
+}

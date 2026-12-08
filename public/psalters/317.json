@@ -1,0 +1,138 @@
+{
+  "identifier": "317",
+  "title": "God an All-Sufficient Helper",
+  "psalm": 118,
+  "tune": "Heavenly Fold",
+  "composer": "William F. Sherwin",
+  "meter": "4/4",
+  "key": "C",
+  "bpm": 93,
+  "printPage": 275,
+  "scanLeaf": 280,
+  "stanzasInScore": 4,
+  "verses": [
+    "O praise the Lord, for He is good;\nLet all in heaven above\nAnd all His saints on earth proclaim\nHis everlasting love.\nIn my distress I called on God;\nIn grace He answered me,\nRemoved my bonds, enlarged my place,\nFrom trouble set me free.",
+    "The Lord with me, I will not fear\nThough human might oppose;\nThe Lord my helper, I shall be\nTriumphant o’er my foes.\nNo trust in men, or kings of men,\nCan confidence afford,\nBut they are strong, and sure their trust,\nWhose hope is in the Lord.",
+    "Though nations compass me about,\nThe swarming hosts of sin,\nYet in the Name of God the Lord\nI shall the victory win.\nThe Lord hath helped and kept me safe\nWhen foes were fierce and strong;\nThe Lord my Saviour is become,\nHe is my strength and song.",
+    "Salvation’s joyful song is heard\nWhere’er the righteous dwell;\nFor them God’s hand is strong to save\nAnd doeth all things well.\nI shall not die, but live and tell\nThe wonders of the Lord;\nHe hath not given my soul to death,\nBut chastened and restored."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "C2 | D2 E2 F2 E2 | E3 D C2 |",
+        "alto": "C2 | C2 C2 C2 C2 | B,3 B, C2 |",
+        "tenor": "E,2 | F,2 G,2 A,2 G,2 | G,3 F, E,2 |",
+        "bass": "C,2 | C,2 C,2 C,2 C,2 | G,,3 G,, A,,2 |"
+      },
+      "underlay": "1.~O praise the Lord, for He is good;",
+      "additionalUnderlay": [
+        "2.~The Lord with me, I will not fear",
+        "3.~Though na- tions com- pass me a- bout,",
+        "4.~Sal- va- tion’s joy- ful song is heard"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "E2 | c2 B2 A2 ^G2 | A6 |",
+        "alto": "D2 | E2 F2 E2 E2 | E6 |",
+        "tenor": "B,2 | C2 C2 C2 B,2 | C6 |",
+        "bass": "^G,,2 | A,,2 D,2 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "Let all in heaven a- bove",
+      "additionalUnderlay": [
+        "Though hu- man might op- pose;",
+        "The swarm- ing hosts of sin,",
+        "Wher- e’er the right- eous dwell;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | c2 d2 e2 c2 | G3 E G2 |",
+        "alto": "F2 | E2 F2 G2 E2 | E3 C E2 |",
+        "tenor": "D2 | C2 G,2 G,2 G,2 | G,3 G, G,2 |",
+        "bass": "G,,2 | C,2 B,,2 C,2 C,2 | C,3 C, C,2 |"
+      },
+      "underlay": "And all His saints on earth pro- claim",
+      "additionalUnderlay": [
+        "The Lord my help- er, I shall be",
+        "Yet in the Name of God the Lord",
+        "For them God’s hand is strong to save"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | B2 G2 A2 ^F2 | G6 |",
+        "alto": "E2 | D2 D2 D2 D2 | D6 |",
+        "tenor": "G,2 | G,2 B,2 C2 A,2 | B,6 |",
+        "bass": "C,2 | D,2 D,2 D,2 D,2 | G,6 |"
+      },
+      "underlay": "His ev- er- last- ing love.",
+      "additionalUnderlay": [
+        "Tri- um- phant o’er my foes.",
+        "I shall the vic- t’ry win.",
+        "And do- eth all things well."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | B2 B2 B2 AB | c3 G G2 |",
+        "alto": "G2 | F2 F2 F2 F2 | E3 E E2 |",
+        "tenor": "G,2 | D2 D2 D2 D2 | C2 C2 C2 |",
+        "bass": "G,2 | G,,2 D,2 B,,2 G,,2 | C,2 G,2 E,2 |"
+      },
+      "underlay": "In my dis- tress I _ called on God;",
+      "additionalUnderlay": [
+        "No trust in men, or _ kings of men,",
+        "The Lord hath helped and _ kept me safe",
+        "I shall not die, but _ live and tell"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B2 B2 B2 AB | (c4 d2) |",
+        "alto": "G2 | F2 F2 F2 F2 | (E4 F2) |",
+        "tenor": "E2 | D2 D2 D2 D2 | (C4 B,2) |",
+        "bass": "C,2 | G,2 G,2 ^G,2 G,2 | (A,4 G,2) |"
+      },
+      "underlay": "In grace He an- swered _ me, _",
+      "additionalUnderlay": [
+        "Can con- fi- dence af- _ ford, _",
+        "When foes were fierce and _ strong; _",
+        "The won- ders of the _ Lord; _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | e3 d c2 B2 | A2 G2 F2 |",
+        "alto": "G2 | G3 F E2 D2 | C2 E2 D2 |",
+        "tenor": "B,2 | C3 B, A,2 ^G,2 | A,2 _B,2 A,2 |",
+        "bass": "G,2 | C3 G, A,2 E,2 | F,2 ^C,2 D,2 |"
+      },
+      "underlay": "Re- moved my bonds, en- larged my place,",
+      "additionalUnderlay": [
+        "But they are strong, and sure their trust,",
+        "The Lord my Sav- iour is be- come,",
+        "He hath not giv’n my soul to death,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 | G2 E2 C2 D2 | C6 |]",
+        "alto": "D2 | E2 C2 C2 B,2 | C6 |]",
+        "tenor": "G,2 | G,2 G,2 E,2 F,2 | E,6 |]",
+        "bass": "B,,2 | C,2 C,2 G,,2 G,,2 | C,6 |]"
+      },
+      "underlay": "From troub- le set me free.",
+      "additionalUnderlay": [
+        "Whose hope is in the Lord.",
+        "He is my strength and song.",
+        "But chas- tened and re- stored."
+      ]
+    }
+  ]
+}

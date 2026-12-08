@@ -1,0 +1,80 @@
+{
+  "identifier": "269",
+  "title": "Universal Praise",
+  "psalm": 100,
+  "tune": "Ben Avon",
+  "composer": "George C. Stebbins",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 108,
+  "printPage": 234,
+  "scanLeaf": 239,
+  "stanzasInScore": 4,
+  "verses": [
+    "All people that dwell on the earth,\nYour songs to Jehovah now raise;\nCome, serve Him with gladness and joy,\nApproach Him with anthems of praise.",
+    "Know ye that Jehovah is God,\nOur Sovereign and Maker is He;\nHis people, forever His own,\nThe sheep of His pasture are we.",
+    "With thankfulness enter His gates,\nHis praise in His temple proclaim;\nYour voices in thanksgiving raise,\nAnd bless ye His glorious Name.",
+    "For gracious and good is the Lord,\nHis mercy to us never ends;\nHis faithfulness, true to His word,\nThrough ages unending extends."
+  ],
+  "printSystemBreaks": [
+    10
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "c2 | c2 B2 A2 | G2 F2 E2 | F6- |",
+        "alto": "F2 | F2 F2 F2 | E2 C2 C2 | C6- |",
+        "tenor": "A,2 | A,2 D2 C2 | B,2 A,2 G,2 | A,6- |",
+        "bass": "F,2 | F,2 F,2 F,2 | C,2 C,2 C,2 | F,6- |"
+      },
+      "underlay": "1.~All peo- ple that dwell on the earth,",
+      "additionalUnderlay": [
+        "2.~Know ye that Je- ho- vah is God,",
+        "3.~With thank- ful- ness en- ter His gates,",
+        "4.~For gra- cious and good is the Lord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 z2 | c2 | f2 e2 d2 | c2 A2 F2 | G6- |",
+        "alto": "C2 z2 | F2 | A2 G2 F2 | G2 F2 F2 | E6- |",
+        "tenor": "A,2 z2 | A,2 | C2 B,2 A,2 | C2 C2 C2 | C6- |",
+        "bass": "F,2 z2 | F,2 | F,2 C,2 D,2 | E,2 F,2 A,,2 | C,6- |"
+      },
+      "underlay": "_ Your songs to Je- ho- vah now raise;",
+      "additionalUnderlay": [
+        "_ Our Sov- ’reign and Mak- er is He;",
+        "_ His praise in His tem- ple pro- claim;",
+        "_ His mer- cy to us nev- er ends;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 z2 | A2 | B2 A2 B2 | d2 c2 B2 | A6- |",
+        "alto": "E2 z2 | F2 | F2 _E2 D2 | D2 _E2 D2 | ^C6- |",
+        "tenor": "C2 z2 | C2 | B,2 F,2 F,2 | F,2 F,2 G,2 | E,6- |",
+        "bass": "C,2 z2 | F,2 | D,2 C,2 B,,2 | B,,2 A,,2 G,,2 | A,,6- |"
+      },
+      "underlay": "_ Come, serve Him with glad- ness and joy,",
+      "additionalUnderlay": [
+        "_ His peo- ple, for- ev- er His own,",
+        "_ Your voi- ces in thanks- giv- ing raise,",
+        "_ His faith- ful- ness, true to His word,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "A2 z2 | A2 | c2 B2 G2 | F2 E2 G2 | F6- | F2 z2 |]",
+        "alto": "^C2 z2 | C2 | D2 D2 D2 | C2 C2 C2 | C6- | C2 z2 |]",
+        "tenor": "E,2 z2 | F,2 | F,2 G,2 B,2 | A,2 G,2 B,2 | A,6- | A,2 z2 |]",
+        "bass": "A,,2 z2 | F,,2 | B,,2 B,,2 B,,2 | C,2 C,2 C,2 | F,6- | F,2 z2 |]"
+      },
+      "underlay": "_ Ap- proach Him with an- thems of praise. _",
+      "additionalUnderlay": [
+        "_ The sheep of His pas- ture are we. _",
+        "_ And bless ye His glo- ri- ous Name. _",
+        "_ Through a- ges un- end- ing ex- tends. _"
+      ]
+    }
+  ]
+}

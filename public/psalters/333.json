@@ -1,0 +1,80 @@
+{
+  "identifier": "333",
+  "title": "The Profit of Bible Study",
+  "psalm": 119,
+  "tune": "Aletta",
+  "composer": "William B. Bradbury",
+  "meter": "3/4",
+  "key": "F",
+  "bpm": 115,
+  "printPage": 286,
+  "scanLeaf": 291,
+  "stanzasInScore": 4,
+  "verses": [
+    "How I love Thy law, O Lord!\nDaily joy its truths afford;\nIn its constant light I go,\nWise to conquer every foe.",
+    "Thy commandments in my heart\nTruest wisdom can impart;\nTo my eyes Thy precepts show\nWisdom more than sages know.",
+    "While my heart Thy word obeys,\nI am kept from evil ways;\nFrom Thy law, with Thee to guide,\nI have never turned aside.",
+    "Sweeter are Thy words to me\nThan all other good can be;\nSafe I walk, Thy truth my light,\nHating falsehood, loving right."
+  ],
+  "printSystemBreaks": [
+    8
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "(A2 c2) F2 | G4 G2 | (G2 F2) G2 | A6 |",
+        "alto": "F4 F2 | E4 E2 | (E2 D2) E2 | F6 |",
+        "tenor": "(C2 A,2) A,2 | C4 C2 | C4 C2 | C6 |",
+        "bass": "F,4 F,2 | C,4 C,2 | C,4 C,2 | F,6 |"
+      },
+      "underlay": "1.~How _ I love Thy law, _ O Lord!",
+      "additionalUnderlay": [
+        "2.~Thy _ com- mand- ments in _ my heart",
+        "3.~While _ my heart Thy word _ o- beys,",
+        "4.~Sweet- _ er are Thy words _ to me"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(A2 c2) F2 | G4 G2 | (G2 A2) G2 | F6 |",
+        "alto": "F4 F2 | E4 E2 | E4 E2 | F6 |",
+        "tenor": "(C2 A,2) A,2 | C4 C2 | (B,2 C2) B,2 | A,6 |",
+        "bass": "F,4 F,2 | C,4 C,2 | C,4 C,2 | F,6 |"
+      },
+      "underlay": "Dai- _ ly joy its truths _ af- ford;",
+      "additionalUnderlay": [
+        "Tru- _ est wis- dom can _ im- part;",
+        "I _ am kept from e- _ vil ways;",
+        "Than _ all oth- er good _ can be;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B4 B2 | A4 A2 | G4 F2 | c6 |",
+        "alto": "F4 F2 | F4 F2 | C4 D2 | E6 |",
+        "tenor": "D4 D2 | C4 C2 | C4 =B,2 | C2 B,2 G,2 |",
+        "bass": "F,4 F,2 | F,4 F,2 | E,4 D,2 | [C,C]6 |"
+      },
+      "underlay": "In its con- stant light I go,",
+      "additionalUnderlay": [
+        "To my eyes Thy pre- cepts show",
+        "From Thy law, with Thee to guide,",
+        "Safe I walk, Thy truth my light,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "(c2 A2) F2 | G4 G2 | (G2 A2) G2 | F6 |]",
+        "alto": "F4 F2 | E4 E2 | E4 E2 | F6 |]",
+        "tenor": "(A,2 C2) A,2 | G,4 B,2 | (B,2 C2) B,2 | A,6 |]",
+        "bass": "F,4 F,2 | C,4 C,2 | C,4 C,2 | F,6 |]"
+      },
+      "underlay": "Wise _ to con- quer ev- _ ’ry foe.",
+      "additionalUnderlay": [
+        "Wis- _ dom more than sa- _ ges know.",
+        "I _ have nev- er turned _ a- side.",
+        "Hat- _ ing false- hood, lov- _ ing right."
+      ]
+    }
+  ]
+}

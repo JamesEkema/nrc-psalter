@@ -1,0 +1,85 @@
+{
+  "identifier": "320",
+  "title": "Thankfulness and Triumphant Joy",
+  "psalm": 118,
+  "tune": "Appleton",
+  "composer": "William Boyce",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 85,
+  "printPage": 278,
+  "scanLeaf": 283,
+  "stanzasInScore": 5,
+  "verses": [
+    "Ye gates of peace and joy untold,\nYe gates of righteousness, unfold,\nThat I may enter in and raise\nA song of thankfulness and praise.",
+    "Within Thy gates, O God of grace,\nThy saints shall find a dwellingplace;\nMy thanks and praise to Thee I bear,\nMy Saviour, Who hast heard my prayer.",
+    "What wondrous things the Lord hath wrought!\nThe stone the builders set at naught,\nEstablished by no human hand,\nThe chiefest cornerstone doth stand.",
+    "In this the day the Lord hath made\nTo Him be joyful honors paid;\nLet us Thy full salvation see,\nO Lord, send now prosperity.",
+    "Hosanna! Praise to Him proclaim\nWho cometh in Jehovah’s Name;\nMay blessing from God’s dwellingplace\nDescend on us in boundless grace."
+  ],
+  "printSystemBreaks": [
+    4
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 B B B3 B | E2 F2 G4 |",
+        "alto": "E2 E E E3 E | E2 D2 E4 |",
+        "tenor": "G,2 G, G, G,3 G, | B,2 B,2 B,4 |",
+        "bass": "E,2 E, E, E,3 E, | G,2 B,2 E,4 |"
+      },
+      "underlay": "1.~Ye gates of peace and joy un- told,",
+      "additionalUnderlay": [
+        "2.~With- in Thy gates, O God of grace,",
+        "3.~What won- drous things the Lord hath wrought!",
+        "4.~In this the day the Lord hath made",
+        "5.~Ho- san- na! Praise to Him pro- claim"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B B e2 d2 | c2 c2 B4 |",
+        "alto": "G2 G F E2 F2 | G2 FE D4 |",
+        "tenor": "B,2 B, B, G,=A, B,2 | B,2 =A,2 B,4 |",
+        "bass": "E,2 E, D, C,2 B,,2 | E,2 F,2 B,,4 |"
+      },
+      "underlay": "Ye gates of right- eous- ness, un- fold,",
+      "additionalUnderlay": [
+        "Thy saints shall find a dwell- ing- place;",
+        "The stone the build- ers set at naught,",
+        "To Him be joy- ful hon- ors paid;",
+        "Who com- eth in Je- ho- vah’s Name;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B B B3 B | A2 G2 c4 |",
+        "alto": "G2 G F E3 E | D2 E2 E4 |",
+        "tenor": "B,2 B, D E3 B, | B,2 B,2 A,4 |",
+        "bass": "E,2 E, A, G,3 G, | F,2 E,2 A,4 |"
+      },
+      "underlay": "That I may en- ter in and raise",
+      "additionalUnderlay": [
+        "My thanks and praise to Thee I bear,",
+        "Es- tab- lished by no hu- man hand,",
+        "Let us Thy full sal- va- tion see,",
+        "May bless- ing from God’s dwell- ing- place"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 B B A2 G2 | F2 F2 E4 |]",
+        "alto": "E2 E E D2 E2 | E2 D2 E4 |]",
+        "tenor": "B,2 B, B, B,2 B,2 | C2 B,A, G,4 |]",
+        "bass": "G,2 G, G, F,2 E,2 | A,,2 B,,2 E,4 |]"
+      },
+      "underlay": "A song of thank- ful- ness and praise.",
+      "additionalUnderlay": [
+        "My Sav- iour, Who hast heard my prayer.",
+        "The chief- est cor- ner- stone doth stand.",
+        "O Lord, send now pros- per- i- ty.",
+        "De- scend on us in bound- less grace."
+      ]
+    }
+  ]
+}

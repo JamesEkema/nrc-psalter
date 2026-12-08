@@ -1,0 +1,95 @@
+{
+  "identifier": "273",
+  "title": "The Deliverance of Zion",
+  "psalm": 102,
+  "tune": "Selena",
+  "composer": "Isaac B. Woodbury",
+  "meter": "3/2",
+  "key": "Ab",
+  "bpm": 111,
+  "printPage": 237,
+  "scanLeaf": 242,
+  "stanzasInScore": 7,
+  "verses": [
+    "Thou, O Jehovah, shalt endure,\nThy throne forever is the same;\nAnd to all generations sure\nShall be Thy great memorial Name.",
+    "The time for Zion’s help is near,\nThe time appointed in Thy love;\nO let Thy gracious aid appear,\nLook Thou in mercy from above.",
+    "O Lord, regard the prayer of those\nWho love the walls of Zion well,\nWhose hearts are heavy for her woes,\nWho sad amid her ruins dwell.",
+    "Thy power and glory shall appear,\nAnd Zion’s walls shall be restored;\nThen all the kings of earth shall fear\nAnd heathen nations serve the Lord.",
+    "The Lord has heard and answered prayer\nAnd saved His people in distress;\nThis to the coming age declare,\nThat they His holy Name may bless.",
+    "The Lord, exalted on His throne,\nLooked down from heaven with pitying eye\nTo still the lowly captive’s moan\nAnd save His people doomed to die.",
+    "All men in Zion shall declare\nHis gracious Name with one accord,\nWhen kings and nations gather there\nTo serve and worship God the Lord."
+  ],
+  "printSystemBreaks": [
+    6
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "E2 E2 E2 | F6 E2 E2 =D2 | E6 |",
+        "alto": "C2 C2 C2 | D6 E2 B,2 B,2 | B,6 |",
+        "tenor": "A,2 A,2 A,2 | A,6 A,2 G,2 F,2 | G,6 |",
+        "bass": "A,,2 A,,2 A,,2 | D,6 C,2 B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "1.~Thou, O Je- ho- vah, shalt en- dure,",
+      "additionalUnderlay": [
+        "2.~The time for Zi- on’s help is near,",
+        "3.~O Lord, re- gard the prayer of those",
+        "4.~Thy power and glo- ry shall ap- pear,",
+        "5.~The Lord has heard and an- swered prayer",
+        "6.~The Lord, ex- alt- ed on His throne,",
+        "7.~All men in Zi- on shall de- clare"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 G2 A2 | B6 A2 A2 G2 | A6 |",
+        "alto": "E2 E2 E2 | E6 E2 E2 E2 | E6 |",
+        "tenor": "B,2 B,2 C2 | D6 C2 C2 B,2 | C6 |",
+        "bass": "E,2 E,2 E,2 | E,6 E,2 E,2 E,2 | A,,6 |"
+      },
+      "underlay": "Thy throne for- ev- er is the same;",
+      "additionalUnderlay": [
+        "The time ap- point- ed in Thy love;",
+        "Who love the walls of Zi- on well,",
+        "And Zi- on’s walls shall be re- stored;",
+        "And saved His peo- ple in dis- tress;",
+        "Looked down from heaven with pit- ying eye",
+        "His gra- cious Name with one ac- cord,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 c2 c2 | d6 c2 B2 A2 | F6 |",
+        "alto": "E2 E2 E2 | F6 E2 D2 C2 | D6 |",
+        "tenor": "A,2 A,2 A,2 | A,6 A,2 G,2 A,2 | A,6 |",
+        "bass": "A,2 A,2 A,2 | A,6 A,2 E,2 F,2 | D,6 |"
+      },
+      "underlay": "And to all gen- er- a- tions sure",
+      "additionalUnderlay": [
+        "O let Thy gra- cious aid ap- pear,",
+        "Whose hearts are heav- y for her woes,",
+        "Then all the kings of earth shall fear",
+        "This to the com- ing age de- clare,",
+        "To still the low- ly cap- tive’s moan",
+        "When kings and na- tions gath- er there"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "F2 F2 F2 | E2 E2 E4 E4 | E6 |]",
+        "alto": "D2 D2 D2 | E2 D2 C4 (B,2 D2) | C6 |]",
+        "tenor": "A,2 A,2 A,2 | A,2 G,2 A,4 (G,2 B,2) | A,6 |]",
+        "bass": "D,2 D,2 D,2 | C,2 B,,2 A,,4 E,4 | A,,6 |]"
+      },
+      "underlay": "Shall be Thy great me- mo- rial Name.",
+      "additionalUnderlay": [
+        "Look Thou in mer- cy from a- bove.",
+        "Who sad a- mid her ru- ins dwell.",
+        "And hea- then na- tions serve the Lord.",
+        "That they His ho- ly Name may bless.",
+        "And save His peo- ple doomed to die.",
+        "To serve and wor- ship God the Lord."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "identifier": "318",
+  "title": "Thoughts for the Sanctuary",
+  "psalm": 118,
+  "tune": "Zerah",
+  "composer": "Lowell Mason",
+  "meter": "3/4",
+  "key": "C",
+  "bpm": 75,
+  "printPage": 276,
+  "scanLeaf": 281,
+  "stanzasInScore": 5,
+  "verses": [
+    "The glorious gates of righteousness\nThrow open unto me,\nAnd I will enter them with praise,\nO Lord, my God, to Thee.\nAnd I will enter them with praise,\nO Lord, my God, to Thee.",
+    "This is Thy temple-gate, O Lord,\nThe just shall enter there;\nMy Saviour, I will give Thee thanks,\nO Thou that hearest prayer.\nMy Saviour, I will give Thee thanks,\nO Thou that hearest prayer.",
+    "The stone rejected and despised\nIs now the corner-stone;\nHow wondrous are the ways of God,\nUnfathomed and unknown!\nHow wondrous are the ways of God,\nUnfathomed and unknown!",
+    "In this the day that Thou hast made\nTriumphantly we sing;\nSend now prosperity, O Lord,\nO Lord, salvation bring.\nSend now prosperity, O Lord,\nO Lord, salvation bring.",
+    "Hosanna! Ever blest be He\nThat cometh in God’s Name,\nThe blessing of Jehovah’s house\nUpon you we proclaim.\nThe blessing of Jehovah’s house\nUpon you we proclaim.",
+    "The light of joy to shine on us\nThe Lord our God hath made;\nNow be the precious sacrifice\nUpon His altar laid.\nNow be the precious sacrifice\nUpon His altar laid.",
+    "O Lord, my God, I praise Thy Name,\nAll other names above;\nO give Him thanks, for He is good\nAnd boundless is His love.\nO give Him thanks, for He is good\nAnd boundless is His love."
+  ],
+  "printSystemBreaks": [
+    6,
+    12
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "G2 | c3/2 c1/2 c2 E2 | D3/2 G1/2 G2 |",
+        "alto": "E2 | E3/2 E1/2 E2 C2 | B,3/2 D1/2 D2 |",
+        "tenor": "G,2 | G,3/2 G,1/2 G,2 G,2 | G,3/2 B,1/2 B,2 |",
+        "bass": "C,2 | C,3/2 C,1/2 C,2 C,E, | G,3/2 G,1/2 G,2 |"
+      },
+      "underlay": "1.~The glo- rious gates of right- eous- ness",
+      "additionalUnderlay": [
+        "2.~This is Thy tem- ple- gate, O Lord,",
+        "3.~The stone re- ject- ed and de- spised",
+        "4.~In this the day that Thou hast made",
+        "5.~Ho- san- na! Ev- er blest be He"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | G3 E F D | E4 |",
+        "alto": "E2 | E3 C D B, | C4 |",
+        "tenor": "C2 | C3 G, G, G, | G,4 |",
+        "bass": "C,E, | G,3 G, G, G,, | C,4 |"
+      },
+      "underlay": "Throw o- pen un- to me,",
+      "additionalUnderlay": [
+        "The just shall en- ter there;",
+        "Is now the cor- ner- stone;",
+        "Tri- um- phant- ly we sing;",
+        "That com- eth in God’s Name,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A3/2 A1/2 c2 A2 | G3/2 c1/2 c2 |",
+        "alto": "E2 | F3/2 F1/2 A2 F2 | E3/2 E1/2 E2 |",
+        "tenor": "C2 | C3/2 C1/2 C2 C2 | C3/2 G,1/2 G,2 |",
+        "bass": "C,2 | F,3/2 F,1/2 F,2 F,2 | C,3/2 C,1/2 C,2 |"
+      },
+      "underlay": "And I will en- ter them with praise,",
+      "additionalUnderlay": [
+        "My Sav- iour, I will give Thee thanks,",
+        "How won- drous are the ways of God,",
+        "Send now pros- per- i- ty, O Lord,",
+        "The bless- ing of Je- ho- vah’s house"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | A3 A c A | G3 |",
+        "alto": "E2 | F3 F A F | E3 |",
+        "tenor": "C2 | C3 C C C | C3 |",
+        "bass": "C,2 | F,3 F, F, F, | C,3 |"
+      },
+      "underlay": "O Lord, my God, to Thee.",
+      "additionalUnderlay": [
+        "O Thou that hear- est prayer.",
+        "Un- fath- omed and un- known!",
+        "O Lord, sal- va- tion bring.",
+        "Up- on you we pro- claim."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "C E G | c3 G c d | e3 |",
+        "alto": "C E G | c3 G G G | G3 |",
+        "tenor": "C, E, G, | C3 G, G, B, | C3 |",
+        "bass": "C, E, G, | C3 G, E, G, | C3 |"
+      },
+      "underlay": "And I will en- ter them with praise,",
+      "additionalUnderlay": [
+        "My Sav- iour, I will give Thee thanks,",
+        "How won- drous are the ways of God,",
+        "Send now pros- per- i- ty, O Lord,",
+        "The bless- ing of Je- ho- vah’s house"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "e e e | f4 B2 | c4 |]",
+        "alto": "A A A | A4 G2 | G4 |]",
+        "tenor": "^C C C | D4 F2 | E4 |]",
+        "bass": "A, A, A, | D,4 G,2 | C,4 |]"
+      },
+      "underlay": "O Lord, my God, to Thee.",
+      "additionalUnderlay": [
+        "O Thou that hear- est prayer.",
+        "Un- fath- omed and un- known!",
+        "O Lord, sal- va- tion bring.",
+        "Up- on you we pro- claim."
+      ]
+    }
+  ]
+}

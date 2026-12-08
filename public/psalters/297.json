@@ -1,0 +1,129 @@
+{
+  "identifier": "297",
+  "title": "The Praise of the Redeemed",
+  "psalm": 107,
+  "tune": "Ostend",
+  "composer": "Lowell Mason",
+  "meter": "4/4",
+  "key": "Eb",
+  "bpm": 96,
+  "printPage": 259,
+  "scanLeaf": 264,
+  "stanzasInScore": 3,
+  "verses": [
+    "O praise the Lord, for He is good,\nHis mercies still endure;\nThus let His ransomed testify,\nFrom all their foes secure.\nHe has redeemed His captive saints\nFrom adversaries’ hands,\nHas gathered them and brought them back\nIn peace from hostile lands.",
+    "They wandered in the wilderness\nBy want and hunger pressed;\nIn trouble then they cried to God,\nHe saved their souls distressed.\nHe made the way before them plain,\nHimself became their guide;\nHe brought them to a city strong\nWherein they might abide.",
+    "O praise the Lord, ye sons of men,\nFor all His goodness shown;\nO praise Him for the wondrous works\nTo you He has made known.\nThe longing soul that turns to Him\nHe fully satisfies;\nHe fills with good each hungering one\nThat for His mercy cries."
+  ],
+  "printSystemBreaks": [
+    6,
+    12,
+    18
+  ],
+  "phrases": [
+    {
+      "notes": {
+        "soprano": "B2 | G3 A B2 B2 | c2 B2 B2 |",
+        "alto": "E2 | E3 E E2 E2 | E2 E2 E2 |",
+        "tenor": "G,2 | E,3 F, G,2 G,2 | A,2 G,2 G,2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | E,2 E,2 E,2 |"
+      },
+      "underlay": "1.~O praise the Lord, for He is good,",
+      "additionalUnderlay": [
+        "2.~They wan- dered in the wil- der- ness",
+        "3.~O praise the Lord, ye sons of men,"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F3 G A2 B2 | G6 |",
+        "alto": "E2 | D3 E F2 G2 | E6 |",
+        "tenor": "B,2 | B,3 B, B,2 B,2 | B,6 |",
+        "bass": "E,2 | B,,3 B,, B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "His mer- cies still en- dure;",
+      "additionalUnderlay": [
+        "By want and hun- ger pressed;",
+        "For all His good- ness shown;"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | G3 A B2 B2 | c2 B2 B2 |",
+        "alto": "E2 | E3 E E2 E2 | E2 E2 E2 |",
+        "tenor": "G,2 | E,3 F, G,2 G,2 | A,2 G,2 G,2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | E,2 E,2 E,2 |"
+      },
+      "underlay": "Thus let His ran- somed tes- ti- fy,",
+      "additionalUnderlay": [
+        "In troub- le then they cried to God,",
+        "O praise Him for the won- drous works"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "G2 | F3 F G2 F2 | E6 |",
+        "alto": "E2 | E3 E D2 D2 | E6 |",
+        "tenor": "B,2 | B,3 B, B,2 A,2 | G,6 |",
+        "bass": "E,2 | B,,3 B,, B,,2 B,,2 | E,6 |"
+      },
+      "underlay": "From all their foes se- cure.",
+      "additionalUnderlay": [
+        "He saved their souls dis- tressed.",
+        "To you He has made known."
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e3 B B2 e2 | e3 c c2 |",
+        "alto": "E2 | E3 E E2 E2 | E3 A A2 |",
+        "tenor": "G,2 | G,3 G, G,2 G,2 | C3 E E2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | A,3 A, A,2 |"
+      },
+      "underlay": "He has re- deemed His cap- tive saints",
+      "additionalUnderlay": [
+        "He made the way be- fore them plain,",
+        "The long- ing soul that turns to Him"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B3 F F2 A2 | (G3 A) B2 |",
+        "alto": "A2 | F3 D D2 F2 | (E3 F) G2 |",
+        "tenor": "E2 | D3 B, B,2 B,2 | B,6 |",
+        "bass": "A,2 | B,3 B, B,2 B,,2 | E,6 |"
+      },
+      "underlay": "From ad- ver- sa- ries’ hands, _ _",
+      "additionalUnderlay": [
+        "Him- self be- came their guide; _ _",
+        "He ful- ly sat- is- fies; _ _"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "B2 | e3 B B2 e2 | e3 c c2 |",
+        "alto": "E2 | E3 E E2 E2 | E3 A A2 |",
+        "tenor": "G,2 | G,3 G, G,2 G,2 | C3 E E2 |",
+        "bass": "E,2 | E,3 E, E,2 E,2 | A,3 A, A,2 |"
+      },
+      "underlay": "Has gath- ered them and brought them back",
+      "additionalUnderlay": [
+        "He brought them to a cit- y strong",
+        "He fills with good each hun- g’ring one"
+      ]
+    },
+    {
+      "notes": {
+        "soprano": "c2 | B3 F G2 F2 | E6 |]",
+        "alto": "A2 | F3 D D2 D2 | E6 |]",
+        "tenor": "E2 | D3 B, B,2 A,2 | G,6 |]",
+        "bass": "A,2 | B,3 B, B,2 B,,2 | E,6 |]"
+      },
+      "underlay": "In peace from hos- tile lands.",
+      "additionalUnderlay": [
+        "Where- in they might a- bide.",
+        "That for His mer- cy cries."
+      ]
+    }
+  ]
+}
