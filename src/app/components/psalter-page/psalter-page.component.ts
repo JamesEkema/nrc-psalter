@@ -93,7 +93,7 @@ export class PsalterPageComponent {
   private activeNotes = new Set<SVGElement>();
   private playingNote?: SVGElement;
   private lastFollowTarget?: Element;
-  private ownScrollPosition?: number;
+  private followTouchStart?: Touch;
   private followScrollFrame?: number;
   private followScrollDestination?: number;
   private readonly reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -232,12 +232,24 @@ export class PsalterPageComponent {
     this.followCurrentPosition(true);
   }
 
-  @HostListener('window:scroll')
-  onReaderScroll(): void {
-    const ownScroll = this.ownScrollPosition !== undefined &&
-      Math.abs(window.scrollY - this.ownScrollPosition) < 1;
-    this.ownScrollPosition = undefined;
-    if (!ownScroll && !document.querySelector('dialog[open]')) this.suspendFollowing();
+  // Safari can deliver scroll events after playback, focus, or the browser chrome moves the page.
+  @HostListener('window:touchstart', ['$event'])
+  onFollowTouchStart(event: TouchEvent): void {
+    const target = event.target;
+    this.followTouchStart = event.touches.length === 1 && target instanceof Element &&
+      !target.closest('dialog, .selection-library, .reader-toolbar, input, select') ? event.touches[0] : undefined;
+  }
+
+  @HostListener('window:touchmove', ['$event'])
+  onFollowTouchMove(event: TouchEvent): void {
+    const start = this.followTouchStart;
+    if (!start || event.touches.length !== 1) return;
+    const touch = event.touches[0];
+    const vertical = Math.abs(touch.clientY - start.clientY);
+    if (touch.identifier === start.identifier && vertical > 10 && vertical > Math.abs(touch.clientX - start.clientX)) {
+      this.followTouchStart = undefined;
+      this.suspendFollowing();
+    }
   }
 
   @HostListener('window:wheel', ['$event'])
@@ -246,6 +258,16 @@ export class PsalterPageComponent {
         !(event.target instanceof Element && event.target.closest('dialog, .selection-library'))) {
       this.suspendFollowing();
     }
+  }
+
+  @HostListener('window:keydown', ['$event'])
+  onFollowKey(event: KeyboardEvent): void {
+    if (event.defaultPrevented || event.altKey || event.metaKey || event.ctrlKey ||
+        !['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) return;
+    const target = event.target;
+    if (target instanceof Element && (target.closest('dialog, .selection-library, input, select, textarea, [contenteditable]') ||
+        (event.key === ' ' && target.closest('button, [role="button"]')))) return;
+    this.suspendFollowing();
   }
 
   private suspendFollowing(): void {
@@ -370,9 +392,7 @@ export class PsalterPageComponent {
   }
 
   private scrollReaderBy(amount: number): void {
-    const previous = window.scrollY;
     window.scrollBy({ top: amount, behavior: 'instant' });
-    if (window.scrollY !== previous) this.ownScrollPosition = window.scrollY;
   }
 
   beginSwipe(event: PointerEvent): void {
