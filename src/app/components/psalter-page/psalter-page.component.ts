@@ -14,6 +14,12 @@ interface ScoreAnchor {
   readonly y: number;
 }
 
+interface ScorePassage {
+  readonly system: Element;
+  readonly start: number;
+  readonly middle: number;
+}
+
 @Component({
   selector: 'app-psalter-page',
   templateUrl: './psalter-page.component.html',
@@ -83,6 +89,7 @@ export class PsalterPageComponent {
   private readonly scoreViewport = viewChild<ElementRef<HTMLDivElement>>('scoreViewport');
   private readonly scoreFrame = viewChild<ElementRef<HTMLDivElement>>('scoreFrame');
   private readonly drawnNotes = new Map<number, SVGElement>();
+  private scorePassages: readonly ScorePassage[] = [];
   private activeNotes = new Set<SVGElement>();
   private playingNote?: SVGElement;
   private lastFollowTarget?: Element;
@@ -120,6 +127,7 @@ export class PsalterPageComponent {
     effect(() => {
       const score = this.score()?.nativeElement;
       this.drawnNotes.clear();
+      this.scorePassages = [];
       if (!score || !this.enabledVoices().size) return;
 
       const music = this.music();
@@ -138,6 +146,22 @@ export class PsalterPageComponent {
       for (const { absEl, svgEl } of engraved.getSelectableArray()) {
         if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
       }
+      const systems = new Map(Array.from(this.drawnNotes, ([character, note]) =>
+        [character, note.closest('.abcjs-staff-wrapper')] as const));
+      const passages: { system: Element; start: number }[] = [];
+      let lastOnset = -Infinity;
+      // Walk playback order, including returns to the same printed system at a repeat.
+      for (const { start, startChar } of [...music.notes].sort((a, b) => a.start - b.start)) {
+        const system = systems.get(startChar);
+        if (!system || start - lastOnset < 0.000001) continue;
+        lastOnset = start;
+        if (system !== passages.at(-1)?.system) passages.push({ system, start });
+      }
+      this.scorePassages = passages.map(({ system, start }, index) => ({
+        system,
+        start,
+        middle: (start + (passages[index + 1]?.start ?? music.duration)) / 2,
+      }));
 
       const anchor = this.zoomAnchor;
       this.zoomAnchor = undefined;
@@ -240,14 +264,22 @@ export class PsalterPageComponent {
     }
     if (document.querySelector('dialog[open]')) return;
 
-    const note = this.tab() === 'score' ? this.playingNote : undefined;
-    const target = this.tab() === 'score' ? note?.closest('.abcjs-staff-wrapper') :
-      this.readerBody()?.nativeElement.querySelector(`[data-stanza="${verse}"]`);
-    if (!target) return;
-
     const headerBottom = this.expandedHeader()?.nativeElement.getBoundingClientRect().bottom ?? 0;
     const top = Math.max(0, headerBottom) + 12;
     const bottom = (this.readerToolbar()?.nativeElement.getBoundingClientRect().top ?? window.innerHeight) - 12;
+    const score = this.tab() === 'score';
+    if (score && this.scorePassages.length > 1 && !this.reducedMotion.matches) {
+      this.cancelFollowScroll();
+      this.lastFollowTarget = undefined;
+      this.followScore(top, bottom);
+      return;
+    }
+
+    const note = score ? this.playingNote : undefined;
+    const target = score ? note?.closest('.abcjs-staff-wrapper') :
+      this.readerBody()?.nativeElement.querySelector(`[data-stanza="${verse}"]`);
+    if (!target) return;
+
     const viewportHeight = Math.max(1, bottom - top);
     let bounds = target.getBoundingClientRect();
     // A zoomed system can exceed the viewport. Keep its sounding notes visible in that case.
@@ -263,6 +295,40 @@ export class PsalterPageComponent {
     } else if (bounds.bottom > readingBottom) {
       this.scrollFollowBy(Math.min(bounds.top - top, bounds.bottom - readingBottom));
     }
+  }
+
+  private followScore(top: number, bottom: number): void {
+    const position = this.audio.position();
+    const passages = this.scorePassages;
+    if (position < 0 || bottom <= top) return;
+
+    const nextIndex = passages.findIndex(passage => passage.start > position);
+    const index = nextIndex === -1 ? passages.length - 1 : Math.max(0, nextIndex - 1);
+    const current = passages[index];
+    const bounds = current.system.getBoundingClientRect();
+    const readingLine = (top + bottom) / 2;
+    const center = (bounds.top + bounds.bottom) / 2 - readingLine;
+    const beforeMiddle = position < current.middle;
+    const neighbor = passages[index + (beforeMiddle ? -1 : 1)];
+    let edgeTime = beforeMiddle ? 0 : this.music().duration;
+    let edge = beforeMiddle ? Math.min(center, bounds.top - top) : Math.max(center, bounds.bottom - bottom);
+
+    if (neighbor) {
+      const neighborBounds = neighbor.system.getBoundingClientRect();
+      const neighborCenter = (neighborBounds.top + neighborBounds.bottom) / 2 - readingLine;
+      const forward = beforeMiddle ? neighborCenter <= center : neighborCenter >= center;
+      // A backward repeat repositions when it starts, keeping the current line in view until then.
+      edgeTime = forward ? neighbor.middle : beforeMiddle ? current.start : neighbor.start;
+      edge = forward ? neighborCenter : center;
+    }
+
+    const span = Math.abs(edgeTime - current.middle);
+    const fraction = span ? Math.min(1, Math.abs(position - current.middle) / span) : 0;
+    let distance = center + (edge - center) * fraction;
+    // At high zoom, a whole system may be taller than the reading area.
+    const note = this.playingNote?.getBoundingClientRect();
+    if (note) distance = Math.max(note.bottom - bottom, Math.min(distance, note.top - top));
+    if (Math.abs(distance) >= 1) this.scrollReaderBy(distance);
   }
 
   private scrollFollowBy(amount: number): void {
