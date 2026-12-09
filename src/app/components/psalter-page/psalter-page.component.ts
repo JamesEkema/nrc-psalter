@@ -1,4 +1,4 @@
-import { Component, computed, effect, ElementRef, HostListener, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
+import { Component, computed, DestroyRef, effect, ElementRef, HostListener, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
 import { AbcVisualParams, renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
@@ -87,6 +87,9 @@ export class PsalterPageComponent {
   private playingNote?: SVGElement;
   private lastFollowTarget?: Element;
   private ownScrollPosition?: number;
+  private followScrollFrame?: number;
+  private followScrollDestination?: number;
+  private readonly reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   private swipeStart?: PointerEvent;
   private zoomAnchor?: ScoreAnchor;
   private readonly engravingOptions = computed<AbcVisualParams>(() => ({
@@ -110,6 +113,7 @@ export class PsalterPageComponent {
   private readonly scoreMeasurements = computed(() => measureScore(this.music(), this.engravingOptions()));
 
   constructor() {
+    inject(DestroyRef).onDestroy(() => this.cancelFollowScroll());
     effect(() => {
       if (!this.audio.playing()) this.scrubPreview.set(null);
     });
@@ -212,8 +216,17 @@ export class PsalterPageComponent {
     if (!ownScroll && !document.querySelector('dialog[open]')) this.suspendFollowing();
   }
 
+  @HostListener('window:wheel', ['$event'])
+  onFollowWheel(event: Event): void {
+    if (event instanceof WheelEvent && event.deltaY && !event.ctrlKey &&
+        !(event.target instanceof Element && event.target.closest('dialog, .selection-library'))) {
+      this.suspendFollowing();
+    }
+  }
+
   private suspendFollowing(): void {
     if (this.followPlayback() && (this.audio.playing() || this.audio.paused())) {
+      this.cancelFollowScroll();
       this.followSuspended.set(true);
     }
   }
@@ -222,6 +235,7 @@ export class PsalterPageComponent {
     const verse = this.activeStanza();
     if (!verse || this.followSuspended()) {
       this.lastFollowTarget = undefined;
+      this.cancelFollowScroll();
       return;
     }
     if (document.querySelector('dialog[open]')) return;
@@ -234,15 +248,59 @@ export class PsalterPageComponent {
     const headerBottom = this.expandedHeader()?.nativeElement.getBoundingClientRect().bottom ?? 0;
     const top = Math.max(0, headerBottom) + 12;
     const bottom = (this.readerToolbar()?.nativeElement.getBoundingClientRect().top ?? window.innerHeight) - 12;
+    const viewportHeight = Math.max(1, bottom - top);
     let bounds = target.getBoundingClientRect();
     // A zoomed system can exceed the viewport. Keep its sounding notes visible in that case.
-    if (note && bounds.height > bottom - top) bounds = note.getBoundingClientRect();
+    if (note && bounds.height > viewportHeight) bounds = note.getBoundingClientRect();
     else if (target === this.lastFollowTarget && !force) return;
 
     this.lastFollowTarget = target;
-    if (bounds.top >= top && bounds.bottom <= bottom) return;
-    if (bounds.height > bottom - top && bounds.top <= top && bounds.bottom >= bottom && !force) return;
-    this.scrollReaderBy(bounds.top - top);
+    const readingBottom = bottom - Math.min(64, viewportHeight / 7);
+    if (bounds.top < top) {
+      if (bounds.height <= viewportHeight || bounds.bottom < bottom || force) {
+        this.scrollFollowBy(bounds.top - top);
+      }
+    } else if (bounds.bottom > readingBottom) {
+      this.scrollFollowBy(Math.min(bounds.top - top, bounds.bottom - readingBottom));
+    }
+  }
+
+  private scrollFollowBy(amount: number): void {
+    const start = window.scrollY;
+    const scrollLimit = (document.scrollingElement?.scrollHeight ?? document.documentElement.scrollHeight) - window.innerHeight;
+    const destination = Math.max(0, Math.min(scrollLimit, start + amount));
+    const distance = destination - start;
+    if (Math.abs(distance) < 2 || Math.abs(destination - (this.followScrollDestination ?? Infinity)) < 8) return;
+
+    this.cancelFollowScroll();
+    if (this.reducedMotion.matches) {
+      this.scrollReaderBy(distance);
+      return;
+    }
+
+    this.followScrollDestination = destination;
+    const began = performance.now();
+    const duration = Math.min(650, Math.max(260, Math.abs(distance) * 0.8));
+    const step = (now: number) => {
+      if (document.querySelector('dialog[open]')) {
+        this.lastFollowTarget = undefined;
+        this.cancelFollowScroll();
+        return;
+      }
+
+      const progress = Math.min(1, (now - began) / duration);
+      const eased = progress * progress * (3 - 2 * progress);
+      this.scrollReaderBy(start + distance * eased - window.scrollY);
+      if (progress < 1) this.followScrollFrame = requestAnimationFrame(step);
+      else this.cancelFollowScroll();
+    };
+    this.followScrollFrame = requestAnimationFrame(step);
+  }
+
+  private cancelFollowScroll(): void {
+    if (this.followScrollFrame !== undefined) cancelAnimationFrame(this.followScrollFrame);
+    this.followScrollFrame = undefined;
+    this.followScrollDestination = undefined;
   }
 
   private scrollReaderBy(amount: number): void {
