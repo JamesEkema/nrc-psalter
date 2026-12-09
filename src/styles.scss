@@ -83,6 +83,16 @@ svg { display: block; }
   color: var(--ink);
   box-shadow: 0 -12px 32px var(--shadow);
 }
+@media (min-width: 761px) {
+  .sound-sheet {
+    width: min(42rem, calc(100% - 32px));
+    max-height: calc(100dvh - max(16px, env(safe-area-inset-top)));
+  }
+  .sound-sheet .sheet-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .sound-sheet .sheet-controls .voice-parts,
+  .sound-sheet .sheet-controls > :last-child { grid-column: 1 / -1; }
+  .sound-sheet .voice-parts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 .reader-sheet::backdrop { background: #2e162962; }
 body:has(.reader-sheet[open]) { overflow: hidden; }
 .sheet-content { padding: 14px 18px calc(20px + env(safe-area-inset-bottom)); }
