@@ -94,6 +94,7 @@
 }
 .selection-library .search { flex-shrink: 0; }
 .selection-library .selection-list {
+  grid-auto-rows: max-content;
   min-block-size: 0;
   margin-bottom: 0;
   padding: 4px;
