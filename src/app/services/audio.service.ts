@@ -1,7 +1,8 @@
-import { computed, inject, Injectable, NgZone, signal } from '@angular/core';
+import { computed, effect, inject, Injectable, NgZone, signal } from '@angular/core';
 import { renderInstrument } from './modeled-instrument';
 import { VerseMusic } from './notation';
 import { loadSamplePack, removeRetiredOrganSamples, startBufferedNote } from './instrument-pack';
+import { keepScreenAwake } from './screen-wake-lock';
 import {
   BufferedInstrument, bufferedInstruments, churchReverbGains, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
   SynthInstrument, synthesizedInstruments, usesInstrumentBuffer,
@@ -101,6 +102,9 @@ export class AudioService {
 
   constructor() {
     void removeRetiredOrganSamples();
+    effect(onCleanup => {
+      if (this.playing()) onCleanup(keepScreenAwake());
+    });
   }
 
   async play(selection: MediaSelection, music: VerseMusic, bpm: number, verseCount: number): Promise<void> {
