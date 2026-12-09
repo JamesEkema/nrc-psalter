@@ -240,8 +240,12 @@ export class AppComponent {
   toggleExpandedScore(): void {
     const expanding = !this.scoreExpanded();
     if (expanding) this.scrollBeforeExpand = window.scrollY;
+    const restoreFocus = document.activeElement?.classList.contains('expand-score');
     this.scoreExpanded.set(expanding);
-    requestAnimationFrame(() => window.scrollTo({ top: expanding ? 0 : this.scrollBeforeExpand, behavior: 'instant' }));
+    requestAnimationFrame(() => {
+      if (restoreFocus) document.querySelector<HTMLButtonElement>('.expand-score')?.focus({ preventScroll: true });
+      window.scrollTo({ top: expanding ? 0 : this.scrollBeforeExpand, behavior: 'instant' });
+    });
   }
 
   @HostListener('document:keydown.escape', ['$event'])

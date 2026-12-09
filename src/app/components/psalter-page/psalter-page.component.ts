@@ -71,7 +71,7 @@ export class PsalterPageComponent {
 
   private readonly readerBody = viewChild<ElementRef<HTMLDivElement>>('readerBody');
   private readonly readerToolbar = viewChild<ElementRef<HTMLElement>>('readerToolbar');
-  private readonly readerTabs = viewChild<ElementRef<HTMLDivElement>>('readerTabs');
+  private readonly expandedHeader = viewChild<ElementRef<HTMLElement>>('expandedHeader');
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
   private readonly scoreViewport = viewChild<ElementRef<HTMLDivElement>>('scoreViewport');
   private readonly scoreFrame = viewChild<ElementRef<HTMLDivElement>>('scoreFrame');
@@ -224,8 +224,8 @@ export class PsalterPageComponent {
       this.readerBody()?.nativeElement.querySelector(`[data-stanza="${verse}"]`);
     if (!target) return;
 
-    const tabs = this.readerTabs()?.nativeElement.getBoundingClientRect();
-    const top = this.expanded() && tabs ? Math.max(12, tabs.bottom + 12) : 12;
+    const headerBottom = this.expandedHeader()?.nativeElement.getBoundingClientRect().bottom ?? 0;
+    const top = Math.max(0, headerBottom) + 12;
     const bottom = (this.readerToolbar()?.nativeElement.getBoundingClientRect().top ?? window.innerHeight) - 12;
     let bounds = target.getBoundingClientRect();
     // A zoomed system can exceed the viewport. Keep its sounding notes visible in that case.
