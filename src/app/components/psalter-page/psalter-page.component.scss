@@ -45,8 +45,8 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .notation-viewport { margin: 4px auto 0; max-width: 700px; overflow: clip; touch-action: pan-y; }
 .notation-frame { margin-inline: auto; }
 .notation ::ng-deep .is-playing .abcjs-notehead {
-  fill: #a12b70;
-  stroke: #a12b70;
+  fill: #2458b8;
+  stroke: #2458b8;
   stroke-width: 1px;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
