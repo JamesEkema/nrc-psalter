@@ -1,4 +1,4 @@
-import { Component, computed, effect, ElementRef, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
+import { Component, computed, effect, ElementRef, HostListener, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
 import { AbcVisualParams, renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
@@ -18,6 +18,7 @@ interface ScoreAnchor {
   selector: 'app-psalter-page',
   templateUrl: './psalter-page.component.html',
   styleUrl: './psalter-page.component.scss',
+  host: { '[class.compact-reader]': 'compact()', '[class.expanded-reader]': 'expanded()' },
   standalone: false,
 })
 export class PsalterPageComponent {
@@ -38,6 +39,12 @@ export class PsalterPageComponent {
   readonly bpm = linkedSignal(() => this.psalter().bpm);
   readonly transposition = signal(0);
   readonly compact = input(false);
+  readonly expanded = input(false);
+  readonly expandRequested = output<void>();
+  readonly followPlayback = signal(this.storage.followPlayback);
+  readonly followSuspended = signal(false);
+  readonly activeStanza = computed(() =>
+    this.followPlayback() && (this.audio.playing() || this.audio.paused()) ? this.audio.verseNumber() : 0);
   readonly scoreZoom = signal(this.storage.scoreZoom);
   readonly scoreWidth = computed(() => Math.min(100, this.scoreZoom() * 100));
   readonly keyOptions = computed(() => transpositionOptions(this.psalter().key));
@@ -62,11 +69,17 @@ export class PsalterPageComponent {
     Math.min(100, Math.max(0, 100 * this.audio.position() / this.music().duration)));
   readonly scrubValue = computed(() => this.scrubPreview() ?? this.progress());
 
+  private readonly readerBody = viewChild<ElementRef<HTMLDivElement>>('readerBody');
+  private readonly readerToolbar = viewChild<ElementRef<HTMLElement>>('readerToolbar');
+  private readonly readerTabs = viewChild<ElementRef<HTMLDivElement>>('readerTabs');
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
   private readonly scoreViewport = viewChild<ElementRef<HTMLDivElement>>('scoreViewport');
   private readonly scoreFrame = viewChild<ElementRef<HTMLDivElement>>('scoreFrame');
   private readonly drawnNotes = new Map<number, SVGElement>();
   private activeNotes = new Set<SVGElement>();
+  private playingNote?: SVGElement;
+  private lastFollowTarget?: Element;
+  private ownScrollPosition?: number;
   private swipeStart?: PointerEvent;
   private zoomAnchor?: ScoreAnchor;
   private readonly engravingOptions = computed<AbcVisualParams>(() => ({
@@ -120,7 +133,7 @@ export class PsalterPageComponent {
       const note = anchor && this.drawnNotes.get(anchor.note);
       if (note) {
         requestAnimationFrame(() => {
-          if (note.isConnected) window.scrollBy(0, note.getBoundingClientRect().top - anchor.y);
+          if (note.isConnected) this.scrollReaderBy(note.getBoundingClientRect().top - anchor.y);
         });
       }
     });
@@ -145,11 +158,18 @@ export class PsalterPageComponent {
       this.score();
 
       const active = new Set<SVGElement>();
+      let latestStart = -Infinity;
+      this.playingNote = undefined;
       if (playbackActive) {
         for (const note of notes) {
           if (position < note.start || position >= note.start + note.duration) continue;
           const element = this.drawnNotes.get(note.startChar);
-          if (element) active.add(element);
+          if (!element) continue;
+          active.add(element);
+          if (note.start > latestStart) {
+            latestStart = note.start;
+            this.playingNote = element;
+          }
         }
       }
 
@@ -160,7 +180,68 @@ export class PsalterPageComponent {
         if (!this.activeNotes.has(element)) element.classList.add('is-playing');
       }
       this.activeNotes = active;
+      this.followCurrentPosition();
+      if (!playbackActive) this.followSuspended.set(false);
     });
+  }
+
+  changeFollowPlayback(event: Event): void {
+    const enabled = (event.target as HTMLInputElement).checked;
+    this.followPlayback.set(enabled);
+    this.storage.followPlayback = enabled;
+    this.followSuspended.set(false);
+  }
+
+  backToPlaying(): void {
+    this.followSuspended.set(false);
+    this.followCurrentPosition(true);
+  }
+
+  @HostListener('window:scroll')
+  onReaderScroll(): void {
+    const ownScroll = this.ownScrollPosition !== undefined &&
+      Math.abs(window.scrollY - this.ownScrollPosition) < 1;
+    this.ownScrollPosition = undefined;
+    if (!ownScroll && !document.querySelector('dialog[open]')) this.suspendFollowing();
+  }
+
+  private suspendFollowing(): void {
+    if (this.followPlayback() && (this.audio.playing() || this.audio.paused())) {
+      this.followSuspended.set(true);
+    }
+  }
+
+  private followCurrentPosition(force = false): void {
+    const verse = this.activeStanza();
+    if (!verse || this.followSuspended()) {
+      this.lastFollowTarget = undefined;
+      return;
+    }
+    if (document.querySelector('dialog[open]')) return;
+
+    const note = this.tab() === 'score' ? this.playingNote : undefined;
+    const target = this.tab() === 'score' ? note?.closest('.abcjs-staff-wrapper') :
+      this.readerBody()?.nativeElement.querySelector(`[data-stanza="${verse}"]`);
+    if (!target) return;
+
+    const tabs = this.readerTabs()?.nativeElement.getBoundingClientRect();
+    const top = this.expanded() && tabs ? Math.max(12, tabs.bottom + 12) : 12;
+    const bottom = (this.readerToolbar()?.nativeElement.getBoundingClientRect().top ?? window.innerHeight) - 12;
+    let bounds = target.getBoundingClientRect();
+    // A zoomed system can exceed the viewport. Keep its sounding notes visible in that case.
+    if (note && bounds.height > bottom - top) bounds = note.getBoundingClientRect();
+    else if (target === this.lastFollowTarget && !force) return;
+
+    this.lastFollowTarget = target;
+    if (bounds.top >= top && bounds.bottom <= bottom) return;
+    if (bounds.height > bottom - top && bounds.top <= top && bounds.bottom >= bottom && !force) return;
+    this.scrollReaderBy(bounds.top - top);
+  }
+
+  private scrollReaderBy(amount: number): void {
+    const previous = window.scrollY;
+    window.scrollBy({ top: amount, behavior: 'instant' });
+    if (window.scrollY !== previous) this.ownScrollPosition = window.scrollY;
   }
 
   beginSwipe(event: PointerEvent): void {
@@ -205,6 +286,7 @@ export class PsalterPageComponent {
   private setScoreZoom(zoom: number, anchor?: ScoreAnchor): void {
     const next = Math.round(clampScoreZoom(zoom) * 100) / 100;
     if (Math.abs(next - this.scoreZoom()) < .03 && next !== 1) return;
+    if (next !== this.scoreZoom()) this.suspendFollowing();
     this.zoomAnchor = next === this.scoreZoom() ? undefined : anchor;
     this.scoreZoom.set(next);
     this.storage.scoreZoom = next;

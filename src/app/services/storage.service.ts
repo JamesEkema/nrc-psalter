@@ -39,6 +39,14 @@ export class StorageService {
     this.write('favorites', JSON.stringify(identifiers));
   }
 
+  get followPlayback(): boolean {
+    return this.read('follow-playback') === 'true';
+  }
+
+  set followPlayback(enabled: boolean) {
+    this.write('follow-playback', String(enabled));
+  }
+
   get soundInstrument(): string | null {
     const instrument = this.read('instrument');
     if (instrument === 'piano') return 'kawaiGrandPiano';

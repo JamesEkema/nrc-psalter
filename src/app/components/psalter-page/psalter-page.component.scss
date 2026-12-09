@@ -171,17 +171,3 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .sheet-controls .range-control input { height: 40px; }
 .sheet-play { display: flex; justify-content: flex-end; margin-top: 11px; }
 .sheet-play .play { min-height: 44px; }
-@media (max-width: 1200px) {
-  :host { display: block; }
-  article { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; }
-  article.playback-active { padding-bottom: 25px; }
-  .selection-header { padding: 19px 16px 11px; }
-  .reader-tabs { gap: 12px; align-items: center; padding-inline: 15px; }
-  .reader-tabs button { min-height: 46px; }
-  .reader-steps { display: flex; margin-left: auto; }
-  .reader-steps button { width: 44px; justify-content: center; border: 0; border-radius: 7px; }
-  .reader-steps button:disabled { opacity: .36; cursor: default; }
-  .reader-body { touch-action: pan-y pinch-zoom; display: flow-root; }
-  .score-panel { margin: 12px 13px 16px; padding-inline: 9px; }
-  .lyrics { columns: 1; margin-inline: 10px; }
-}

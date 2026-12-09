@@ -1,4 +1,4 @@
-<header class="topbar">
+<header class="topbar" [hidden]="scoreExpanded()">
   <div class="container topbar-content">
     <a class="brand" href="./" aria-label="NRC Psalter home">
       <img src="icons/psalter-plum-192.png" alt="" width="36" height="36">
@@ -58,7 +58,7 @@
   </div>
 </dialog>
 
-<div class="container content-shell">
+<div class="container content-shell" [class.score-expanded]="scoreExpanded()">
   @if (updateReady()) {
     <div class="update-banner">
       <span role="status">Update ready</span>
@@ -110,7 +110,8 @@
         }
       </section>
     } @else if (score.value(); as entry) {
-      <app-psalter-page [psalter]="entry" [compact]="compact()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
+      <app-psalter-page [psalter]="entry" [compact]="compact()" [expanded]="scoreExpanded()"
+        (expandRequested)="toggleExpandedScore()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
         [favorite]="isFavorite()" (favoriteToggled)="toggleFavorite(entry.identifier)"
         (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>
     } @else {

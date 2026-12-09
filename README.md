@@ -6,6 +6,8 @@ An installable Angular 21 practice app with Psalters 1–413 from the 1912 print
 
 On a phone, the reader opens directly to the last selection. Swipe across the score or lyrics, or use the adjacent selection buttons. **Find** opens a number jump, text search, Psalm index, and favorites. Lyric results show a highlighted excerpt and its stanza number. Use the star beside the Psalter number to save a favorite in this browser. **Sound** contains the playback settings. The reverb slider blends in a generated church response. Turn Soprano, Alto, Tenor, or Bass on or off under **Voice parts** to change both the score and the music. The app remembers your choices.
 
+Use **Expand score** beside the reader tabs to give the music the full width and keep playback and Find within reach. Enable **Follow playback** in Sound on compact screens, or in the desktop playback controls. When you scroll or zoom during playback, **Back to playing** returns to the current system or stanza and resumes following.
+
 ## Development and release branches
 
 `release` is the source branch for published builds. Commit directly to it through v1. To publish, build from `release` with `npm run build -- --base-href /nrc-psalter/` and publish the contents of `dist/browser` to `gh-pages`. GitHub Pages serves that build at the live demo URL above.

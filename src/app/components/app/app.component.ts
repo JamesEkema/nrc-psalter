@@ -49,7 +49,10 @@ export class AppComponent {
   readonly buildId = signal('');
   readonly updateReady = signal(false);
   readonly showInstallHelp = signal(false);
-  readonly compact = signal(this.compactLayout.matches);
+  private readonly narrowLayout = signal(this.compactLayout.matches);
+  readonly scoreExpanded = signal(false);
+  readonly compact = computed(() => this.narrowLayout() || this.scoreExpanded());
+  private scrollBeforeExpand = 0;
   readonly readerView = signal<'score' | 'lyrics'>('score');
   readonly findModes = findModes;
   readonly findMode = signal<FindMode>('number');
@@ -234,9 +237,23 @@ export class AppComponent {
     this.selectedPsalm.set(null);
   }
 
+  toggleExpandedScore(): void {
+    const expanding = !this.scoreExpanded();
+    if (expanding) this.scrollBeforeExpand = window.scrollY;
+    this.scoreExpanded.set(expanding);
+    requestAnimationFrame(() => window.scrollTo({ top: expanding ? 0 : this.scrollBeforeExpand, behavior: 'instant' }));
+  }
+
+  @HostListener('document:keydown.escape', ['$event'])
+  exitExpandedScore(event: Event): void {
+    if (this.scoreExpanded() && !event.defaultPrevented && !document.querySelector('dialog[open]')) {
+      this.toggleExpandedScore();
+    }
+  }
+
   @HostListener('window:resize')
   updateLayout(): void {
-    this.compact.set(this.compactLayout.matches);
+    this.narrowLayout.set(this.compactLayout.matches);
   }
 
   @HostListener('window:online')
