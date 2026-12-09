@@ -36,8 +36,15 @@ export class PsalterPageComponent {
   readonly findRequested = output<void>();
   readonly minBpm = 48;
   readonly maxBpm = 180;
-  readonly bpm = linkedSignal(() => this.psalter().bpm);
-  readonly transposition = signal(0);
+  readonly bpm = linkedSignal(() => {
+    const { identifier, bpm } = this.psalter();
+    const saved = this.storage.psalterSetting(identifier, 'tempo');
+    return saved !== undefined && saved >= this.minBpm && saved <= this.maxBpm ? saved : bpm;
+  });
+  readonly transposition = linkedSignal(() => {
+    const saved = this.storage.psalterSetting(this.psalter().identifier, 'transposition');
+    return saved !== undefined && this.keyOptions().some(option => option.shift === saved) ? saved : 0;
+  });
   readonly compact = input(false);
   readonly expanded = input(false);
   readonly expandRequested = output<void>();
@@ -306,7 +313,9 @@ export class PsalterPageComponent {
   }
 
   changeKey(event: Event): void {
-    this.transposition.set(Number((event.target as HTMLSelectElement).value));
+    const shift = Number((event.target as HTMLSelectElement).value);
+    this.transposition.set(shift);
+    this.storage.savePsalterSetting(this.psalter().identifier, 'transposition', shift);
     this.audio.update(this.music(), this.bpm());
   }
 
@@ -316,6 +325,7 @@ export class PsalterPageComponent {
 
   changeTempo(event: Event): void {
     this.previewTempo(event);
+    this.storage.savePsalterSetting(this.psalter().identifier, 'tempo', this.bpm());
     this.audio.update(this.music(), this.bpm());
   }
 

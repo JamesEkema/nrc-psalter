@@ -47,6 +47,17 @@ export class StorageService {
     this.write('follow-playback', String(enabled));
   }
 
+  psalterSetting(identifier: string, setting: 'tempo' | 'transposition'): number | undefined {
+    const saved = this.read(`psalter.${identifier}.${setting}`);
+    if (saved === null) return undefined;
+    const value = Number(saved);
+    return Number.isInteger(value) ? value : undefined;
+  }
+
+  savePsalterSetting(identifier: string, setting: 'tempo' | 'transposition', value: number): void {
+    this.write(`psalter.${identifier}.${setting}`, String(value));
+  }
+
   get soundInstrument(): string | null {
     const instrument = this.read('instrument');
     if (instrument === 'piano') return 'kawaiGrandPiano';

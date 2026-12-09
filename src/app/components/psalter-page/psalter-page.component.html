@@ -2,7 +2,10 @@
   @if (expanded()) {
     <header class="expanded-score-header score-caption" #expandedHeader>
       <div class="expanded-score-heading">
-        <h1 id="selection-title" tabindex="-1">Psalter {{ psalter().identifier }}</h1>
+        <div class="expanded-score-title">
+          <h1 id="selection-title" tabindex="-1">Psalter {{ psalter().identifier }}</h1>
+          <span>{{ psalter().title }}</span>
+        </div>
         <ng-container *ngTemplateOutlet="voiceSummary"></ng-container>
       </div>
       <ng-container *ngTemplateOutlet="scoreControls"></ng-container>

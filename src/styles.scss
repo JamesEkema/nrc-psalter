@@ -147,7 +147,16 @@ body:has(.reader-sheet[open]) { overflow: hidden; }
   border-bottom: 1px solid var(--line);
   background: var(--paper);
 }
-.expanded-score-heading h1 { font: 650 1.18rem/1.25 var(--heading); }
+.expanded-score-heading { min-width: 0; }
+.expanded-score-title { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; }
+.expanded-score-title h1 { flex: none; font: 650 1.18rem/1.25 var(--heading); }
+.expanded-score-title span {
+  flex: 1 1 10ch;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .expanded-score-heading .score-voices { display: block; }
 app-psalter-page.expanded-reader.compact-reader {
   .notation-viewport { max-width: none; }
