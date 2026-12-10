@@ -1,5 +1,5 @@
 import { Component, computed, DestroyRef, effect, ElementRef, HostListener, inject, input, linkedSignal, model, output, signal, viewChild } from '@angular/core';
-import { AbcVisualParams, renderAbc } from 'abcjs';
+import { AbcElem, AbcVisualParams, renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
 import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
@@ -136,6 +136,7 @@ export class PsalterPageComponent {
       const breaks = wrapScore(music, measurements, staffwidth);
       const [engraved] = renderAbc(score, music.abc, {
         ...this.engravingOptions(),
+        selectTypes: false,
         staffwidth,
         // abcjs expects one array of zero-based bar indices per music section.
         lineBreaks: [breaks.map(end => end - 1)] as unknown as number[],
@@ -143,8 +144,17 @@ export class PsalterPageComponent {
       hideDuplicateTuplets(score, engraved);
       alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
       markScoreBarlines(score, music, breaks);
-      for (const { absEl, svgEl } of engraved.getSelectableArray()) {
-        if (absEl.type === 'note') this.drawnNotes.set(absEl.abcelem.startChar, svgEl);
+      // abcjs attaches the rendered element to each note even with tap selection disabled.
+      for (const line of engraved.lines) {
+        for (const staff of line.staff ?? []) {
+          for (const voice of staff.voices ?? []) {
+            for (const note of voice) {
+              if (note.el_type !== 'note') continue;
+              const element = (note as typeof note & Partial<Pick<AbcElem, 'abselem'>>).abselem;
+              if (element?.type === 'note' && element.elemset[0]) this.drawnNotes.set(note.startChar, element.elemset[0]);
+            }
+          }
+        }
       }
       const systems = new Map(Array.from(this.drawnNotes, ([character, note]) =>
         [character, note.closest('.abcjs-staff-wrapper')] as const));
