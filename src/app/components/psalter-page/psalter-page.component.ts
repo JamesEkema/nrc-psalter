@@ -2,7 +2,7 @@ import { Component, computed, DestroyRef, effect, ElementRef, HostListener, inje
 import { AbcElem, AbcVisualParams, renderAbc } from 'abcjs';
 import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
-import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service';
+import { Psalter, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { clampScoreZoom, ScoreHighlight, StorageService } from '../../services/storage.service';
 import { hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures, wrapScore } from './score-layout';
@@ -78,7 +78,6 @@ export class PsalterPageComponent {
   readonly voices = voices;
   readonly enabledVoices = signal<ReadonlySet<Voice>>(new Set(this.storage.soundVoices));
   readonly music = computed(() => readVerse(this.psalter(), this.transposition(), this.enabledVoices()));
-  readonly source = computed(() => `${scanUrl}/page/n${this.psalter().scanLeaf}/mode/1up`);
   readonly scoreKeyLabel = computed(() =>
     `${this.music().key} ${this.psalter().key.endsWith('m') ? 'minor' : 'major'}`);
   readonly scoreStanzaLabel = computed(() => {

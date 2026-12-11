@@ -44,7 +44,6 @@ export interface Psalter extends Selection {
   readonly phrases: readonly Phrase[];
 }
 
-export const scanUrl = 'https://archive.org/details/psalterwithrespo00unit';
 
 function searchable(text: string): string {
   return text.toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();

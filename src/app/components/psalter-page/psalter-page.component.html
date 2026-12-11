@@ -95,7 +95,6 @@
         } @else {
           <p class="voice-parts-empty" role="status">Turn on a voice part to show the score and play it.</p>
         }
-        <a class="scan-link" [href]="source()" target="_blank" rel="noopener">1912 edition, p. {{ psalter().printPage }}</a>
       </section>
       @if (psalter().verses.length > scoredCount) {
         <ng-container *ngTemplateOutlet="stanzas; context: { $implicit: psalter().verses.slice(scoredCount), first: scoredCount + 1 }"></ng-container>

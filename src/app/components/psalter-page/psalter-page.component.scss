@@ -64,7 +64,6 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   vector-effect: non-scaling-stroke;
 }
 .notation ::ng-deep .score-bar-emphasis { stroke: #292c25; stroke-width: 1.15; }
-.scan-link { display: block; width: fit-content; margin-left: auto; font-size: .81rem; color: var(--muted); }
 .lyrics {
   columns: 2;
   column-gap: 40px;
