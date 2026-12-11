@@ -49,6 +49,14 @@
       </label>
       <p>Turn on Follow playback in Sound to scroll with the music.</p>
       <label class="experiment-control">
+        <span>Playback highlight</span>
+        <select (change)="changeScoreHighlight($event)">
+          <option value="notes" [selected]="scoreHighlight() === 'notes'">Notes</option>
+          <option value="bar" [selected]="scoreHighlight() === 'bar'">Moving bar</option>
+          <option value="both" [selected]="scoreHighlight() === 'both'">Both</option>
+        </select>
+      </label>
+      <label class="experiment-control">
         <span>Tone</span>
         <select (change)="changeTone($event)">
           <option value="original" [selected]="audio.tone() === 'original'">Original</option>
@@ -129,6 +137,7 @@
       </section>
     } @else if (score.value(); as entry) {
       <app-psalter-page [psalter]="entry" [compact]="compact()" [expanded]="scoreExpanded()" [horizontalScore]="horizontalScore()"
+        [scoreHighlight]="scoreHighlight()"
         (expandRequested)="toggleExpandedScore()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
         [favorite]="isFavorite()" (favoriteToggled)="toggleFavorite(entry.identifier)"
         (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>

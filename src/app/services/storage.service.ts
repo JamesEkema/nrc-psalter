@@ -1,6 +1,8 @@
 import { Injectable } from '@angular/core';
 import { Voice, voices } from './psalter.service';
 
+export type ScoreHighlight = 'notes' | 'bar' | 'both';
+
 export function clampScoreZoom(zoom: number): number {
   return Math.min(3, Math.max(0.55, zoom));
 }
@@ -53,6 +55,15 @@ export class StorageService {
 
   set horizontalScore(enabled: boolean) {
     this.write('horizontal-score', String(enabled));
+  }
+
+  get scoreHighlight(): ScoreHighlight {
+    const saved = this.read('score-highlight');
+    return saved === 'bar' || saved === 'both' ? saved : 'notes';
+  }
+
+  set scoreHighlight(mode: ScoreHighlight) {
+    this.write('score-highlight', mode);
   }
 
   psalterSetting(identifier: string, setting: 'tempo' | 'transposition'): number | undefined {

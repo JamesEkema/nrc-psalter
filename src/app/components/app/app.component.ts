@@ -52,6 +52,7 @@ export class AppComponent {
   private readonly narrowLayout = signal(this.compactLayout.matches);
   readonly scoreExpanded = signal(false);
   readonly horizontalScore = signal(this.storage.horizontalScore);
+  readonly scoreHighlight = signal(this.storage.scoreHighlight);
   readonly compact = computed(() => this.narrowLayout() || this.scoreExpanded());
   private scrollBeforeExpand = 0;
   readonly readerView = signal<'score' | 'lyrics'>('score');
@@ -132,6 +133,13 @@ export class AppComponent {
     const horizontal = (event.target as HTMLSelectElement).value === 'horizontal';
     this.horizontalScore.set(horizontal);
     this.storage.horizontalScore = horizontal;
+  }
+
+  changeScoreHighlight(event: Event): void {
+    const mode = (event.target as HTMLSelectElement).value;
+    if (mode !== 'notes' && mode !== 'bar' && mode !== 'both') return;
+    this.scoreHighlight.set(mode);
+    this.storage.scoreHighlight = mode;
   }
 
   changeTone(event: Event): void {
