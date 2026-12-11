@@ -53,6 +53,7 @@ export class AppComponent {
   readonly scoreExpanded = signal(false);
   readonly horizontalScore = signal(this.storage.horizontalScore);
   readonly scoreHighlight = signal(this.storage.scoreHighlight);
+  readonly wrappedFollowPosition = signal(this.storage.wrappedFollowPosition);
   readonly compact = computed(() => this.narrowLayout() || this.scoreExpanded());
   private scrollBeforeExpand = 0;
   readonly readerView = signal<'score' | 'lyrics'>('score');
@@ -137,9 +138,15 @@ export class AppComponent {
 
   changeScoreHighlight(event: Event): void {
     const mode = (event.target as HTMLSelectElement).value;
-    if (mode !== 'notes' && mode !== 'bar' && mode !== 'both') return;
+    if (mode !== 'notes' && mode !== 'bar' && mode !== 'measure') return;
     this.scoreHighlight.set(mode);
     this.storage.scoreHighlight = mode;
+  }
+
+  changeWrappedFollowPosition(event: Event): void {
+    const position = (event.target as HTMLSelectElement).value === 'upper' ? 'upper' : 'center';
+    this.wrappedFollowPosition.set(position);
+    this.storage.wrappedFollowPosition = position;
   }
 
   changeTone(event: Event): void {

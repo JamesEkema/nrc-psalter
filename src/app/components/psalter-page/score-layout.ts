@@ -106,6 +106,21 @@ export function markScoreBarlines(
   });
 }
 
+export function scoreMeasureIndex(element: Element): number {
+  return Number(element.getAttribute('class')?.match(/\babcjs-m(\d+)\b/)?.[1] ?? 0);
+}
+
+export function scoreMeasureEnds(system: Element): ReadonlyMap<number, Element> {
+  const ends = new Map<number, Element>();
+  for (const bar of system.querySelectorAll('.abcjs-bar')) {
+    const measure = scoreMeasureIndex(bar);
+    const current = ends.get(measure);
+    // The opening repeat can share an index with the bar at the end of its first measure.
+    if (!current || bar.getBoundingClientRect().right > current.getBoundingClientRect().right) ends.set(measure, bar);
+  }
+  return ends;
+}
+
 export function hideDuplicateTuplets(score: HTMLElement, tune: TuneObject): void {
   const systems = score.querySelectorAll('.abcjs-staff-wrapper');
   const musicLines = tune.lines.filter(line => line.staff);

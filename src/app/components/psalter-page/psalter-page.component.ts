@@ -4,8 +4,10 @@ import { AudioService } from '../../services/audio.service';
 import { filterScoreVoices, readVerse, transpositionOptions } from '../../services/notation';
 import { Psalter, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
-import { clampScoreZoom, ScoreHighlight, StorageService } from '../../services/storage.service';
-import { hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures, wrapScore } from './score-layout';
+import { clampScoreZoom, ScoreHighlight, StorageService, WrappedFollowPosition } from '../../services/storage.service';
+import {
+  hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures, scoreMeasureEnds, scoreMeasureIndex, wrapScore,
+} from './score-layout';
 import { alignHorizontalLyrics, alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
 
@@ -24,11 +26,13 @@ interface ScorePassage {
 interface ScoreOnset {
   readonly notehead: Element;
   readonly system: Element;
+  readonly measure: number;
   readonly start: number;
 }
 
 interface ScorePlayhead {
   readonly system: Element;
+  readonly measure: number;
   readonly x: number;
 }
 
@@ -67,6 +71,7 @@ export class PsalterPageComponent {
   readonly expanded = input(false);
   readonly horizontalScore = input(false);
   readonly scoreHighlight = input<ScoreHighlight>('notes');
+  readonly wrappedFollowPosition = input<WrappedFollowPosition>('center');
   readonly expandRequested = output<void>();
   readonly followPlayback = signal(this.storage.followPlayback);
   readonly followSuspended = signal(false);
@@ -105,6 +110,7 @@ export class PsalterPageComponent {
   private readonly drawnNotes = new Map<number, SVGElement>();
   private scorePassages: readonly ScorePassage[] = [];
   private scoreOnsets: readonly ScoreOnset[] = [];
+  private readonly measureEnds = new WeakMap<Element, ReadonlyMap<number, Element>>();
   private activeNotes = new Set<SVGElement>();
   private playingNote?: SVGElement;
   private lastFollowTarget?: Element;
@@ -202,8 +208,9 @@ export class PsalterPageComponent {
         if (!system || start - lastOnset < 0.000001) continue;
         lastOnset = start;
         if (system !== passages.at(-1)?.system) passages.push({ system, start });
-        const notehead = this.drawnNotes.get(startChar)?.querySelector('.abcjs-notehead');
-        if (notehead) onsets.push({ notehead, system, start });
+        const note = this.drawnNotes.get(startChar);
+        const notehead = note?.querySelector('.abcjs-notehead');
+        if (note && notehead) onsets.push({ notehead, system, measure: scoreMeasureIndex(note), start });
       }
       this.scoreOnsets = onsets;
       this.scorePassages = passages.map(({ system, start }, index) => ({
@@ -255,7 +262,7 @@ export class PsalterPageComponent {
           if (position < note.start || position >= note.start + note.duration) continue;
           const element = this.drawnNotes.get(note.startChar);
           if (!element) continue;
-          if (mode !== 'bar') active.add(element);
+          if (mode === 'notes') active.add(element);
           if (note.start > latestStart) {
             latestStart = note.start;
             this.playingNote = element;
@@ -271,7 +278,7 @@ export class PsalterPageComponent {
       }
       this.activeNotes = active;
       const playhead = playbackActive && mode !== 'notes' ? this.scorePlayhead(position) : undefined;
-      this.drawScoreCursor(playhead);
+      this.drawScoreCursor(mode, playhead);
       this.followCurrentPosition(false, playhead);
       if (!playbackActive) this.followSuspended.set(false);
     });
@@ -400,10 +407,10 @@ export class PsalterPageComponent {
       // A line break or backward repeat moves the cursor when the next note begins.
       if (nextX >= x) x += (nextX - x) * Math.max(0, (position - current.start) / (next.start - current.start));
     }
-    return { system: current.system, x };
+    return { system: current.system, measure: current.measure, x };
   }
 
-  private drawScoreCursor(playhead?: ScorePlayhead): void {
+  private drawScoreCursor(mode: ScoreHighlight, playhead?: ScorePlayhead): void {
     const cursor = this.scoreCursor()?.nativeElement;
     const frame = this.scoreFrame()?.nativeElement;
     if (!cursor || !frame) return;
@@ -413,9 +420,22 @@ export class PsalterPageComponent {
     const frameBounds = frame.getBoundingClientRect();
     const system = playhead.system.getBoundingClientRect();
     const scale = frameBounds.width / (frame.offsetWidth || 1) || 1;
-    const x = (playhead.x - frameBounds.left) / scale - 1;
+    let left = playhead.x - 1;
+    let width = '';
+    if (mode === 'measure') {
+      let ends = this.measureEnds.get(playhead.system);
+      if (!ends) {
+        ends = scoreMeasureEnds(playhead.system);
+        this.measureEnds.set(playhead.system, ends);
+      }
+      left = ends.get(playhead.measure - 1)?.getBoundingClientRect().right ?? system.left;
+      const right = ends.get(playhead.measure)?.getBoundingClientRect().right ?? system.right;
+      width = `${Math.max(0, (right - left) / scale)}px`;
+    }
+    const x = (left - frameBounds.left) / scale;
     const y = (system.top - frameBounds.top) / scale;
     cursor.style.height = `${system.height / scale}px`;
+    cursor.style.width = width;
     cursor.style.transform = `translate3d(${x}px, ${y}px, 0)`;
   }
 
@@ -445,7 +465,7 @@ export class PsalterPageComponent {
     const index = nextIndex === -1 ? passages.length - 1 : Math.max(0, nextIndex - 1);
     const current = passages[index];
     const bounds = current.system.getBoundingClientRect();
-    const readingLine = (top + bottom) / 2;
+    const readingLine = top + (bottom - top) * (this.wrappedFollowPosition() === 'upper' ? 1 / 3 : 1 / 2);
     const center = (bounds.top + bounds.bottom) / 2 - readingLine;
     const beforeMiddle = position < current.middle;
     const neighbor = passages[index + (beforeMiddle ? -1 : 1)];

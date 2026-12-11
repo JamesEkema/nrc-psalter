@@ -43,11 +43,12 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .score-option svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; }
 .score-option select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .notation-viewport { margin: 4px auto 0; max-width: 700px; overflow: clip; touch-action: pan-y; }
-.notation-frame { position: relative; margin-inline: auto; }
+.notation-frame { position: relative; isolation: isolate; margin-inline: auto; }
 .score-cursor {
   position: absolute; inset: 0 auto auto 0; width: 2px; z-index: 1;
   pointer-events: none; background: var(--accent); opacity: .55;
 }
+.score-cursor.measure-highlight { z-index: -1; opacity: .13; }
 .notation-viewport.horizontal-notation {
   max-width: none; overflow-x: auto; overscroll-behavior-x: contain; touch-action: pan-x pan-y;
 }

@@ -49,11 +49,18 @@
       </label>
       <p>Turn on Follow playback in Sound to scroll with the music.</p>
       <label class="experiment-control">
+        <span>Wrapped follow position</span>
+        <select (change)="changeWrappedFollowPosition($event)">
+          <option value="center" [selected]="wrappedFollowPosition() === 'center'">Centered</option>
+          <option value="upper" [selected]="wrappedFollowPosition() === 'upper'">Upper third</option>
+        </select>
+      </label>
+      <label class="experiment-control">
         <span>Playback highlight</span>
         <select (change)="changeScoreHighlight($event)">
           <option value="notes" [selected]="scoreHighlight() === 'notes'">Notes</option>
           <option value="bar" [selected]="scoreHighlight() === 'bar'">Moving bar</option>
-          <option value="both" [selected]="scoreHighlight() === 'both'">Both</option>
+          <option value="measure" [selected]="scoreHighlight() === 'measure'">Measure</option>
         </select>
       </label>
       <label class="experiment-control">
@@ -137,7 +144,7 @@
       </section>
     } @else if (score.value(); as entry) {
       <app-psalter-page [psalter]="entry" [compact]="compact()" [expanded]="scoreExpanded()" [horizontalScore]="horizontalScore()"
-        [scoreHighlight]="scoreHighlight()"
+        [scoreHighlight]="scoreHighlight()" [wrappedFollowPosition]="wrappedFollowPosition()"
         (expandRequested)="toggleExpandedScore()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
         [favorite]="isFavorite()" (favoriteToggled)="toggleFavorite(entry.identifier)"
         (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>

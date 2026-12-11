@@ -88,7 +88,8 @@
             <div class="notation-frame" #scoreFrame [style.width.%]="horizontalScore() ? null : scoreWidth()">
               <div class="notation" #score></div>
               @if (scoreHighlight() !== 'notes') {
-                <span #scoreCursor class="score-cursor" aria-hidden="true" hidden></span>
+                <span #scoreCursor class="score-cursor" [class.measure-highlight]="scoreHighlight() === 'measure'"
+                  aria-hidden="true" hidden></span>
               }
             </div>
           </div>

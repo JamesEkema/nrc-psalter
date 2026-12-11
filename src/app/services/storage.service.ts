@@ -1,7 +1,8 @@
 import { Injectable } from '@angular/core';
 import { Voice, voices } from './psalter.service';
 
-export type ScoreHighlight = 'notes' | 'bar' | 'both';
+export type ScoreHighlight = 'notes' | 'bar' | 'measure';
+export type WrappedFollowPosition = 'center' | 'upper';
 
 export function clampScoreZoom(zoom: number): number {
   return Math.min(3, Math.max(0.55, zoom));
@@ -59,11 +60,19 @@ export class StorageService {
 
   get scoreHighlight(): ScoreHighlight {
     const saved = this.read('score-highlight');
-    return saved === 'bar' || saved === 'both' ? saved : 'notes';
+    return saved === 'bar' || saved === 'measure' ? saved : 'notes';
   }
 
   set scoreHighlight(mode: ScoreHighlight) {
     this.write('score-highlight', mode);
+  }
+
+  get wrappedFollowPosition(): WrappedFollowPosition {
+    return this.read('wrapped-follow-position') === 'upper' ? 'upper' : 'center';
+  }
+
+  set wrappedFollowPosition(position: WrappedFollowPosition) {
+    this.write('wrapped-follow-position', position);
   }
 
   psalterSetting(identifier: string, setting: 'tempo' | 'transposition'): number | undefined {
