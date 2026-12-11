@@ -6,11 +6,12 @@ import { Psalter, scanUrl, Voice, voices } from '../../services/psalter.service'
 import { instrumentOptions, instruments } from '../../services/sound';
 import { clampScoreZoom, StorageService } from '../../services/storage.service';
 import { hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures, wrapScore } from './score-layout';
-import { alignScoreLyrics } from './score-lyrics';
+import { alignHorizontalLyrics, alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
 
 interface ScoreAnchor {
   readonly note: number;
+  readonly x: number;
   readonly y: number;
 }
 
@@ -18,6 +19,11 @@ interface ScorePassage {
   readonly system: Element;
   readonly start: number;
   readonly middle: number;
+}
+
+interface ScoreOnset {
+  readonly notehead: Element;
+  readonly start: number;
 }
 
 @Component({
@@ -53,6 +59,7 @@ export class PsalterPageComponent {
   });
   readonly compact = input(false);
   readonly expanded = input(false);
+  readonly horizontalScore = input(false);
   readonly expandRequested = output<void>();
   readonly followPlayback = signal(this.storage.followPlayback);
   readonly followSuspended = signal(false);
@@ -90,6 +97,7 @@ export class PsalterPageComponent {
   private readonly scoreFrame = viewChild<ElementRef<HTMLDivElement>>('scoreFrame');
   private readonly drawnNotes = new Map<number, SVGElement>();
   private scorePassages: readonly ScorePassage[] = [];
+  private scoreOnsets: readonly ScoreOnset[] = [];
   private activeNotes = new Set<SVGElement>();
   private playingNote?: SVGElement;
   private lastFollowTarget?: Element;
@@ -125,25 +133,45 @@ export class PsalterPageComponent {
       if (!this.audio.playing()) this.scrubPreview.set(null);
     });
     effect(() => {
+      this.psalter().identifier;
+      const viewport = this.scoreViewport()?.nativeElement;
+      if (this.horizontalScore() && viewport) viewport.scrollLeft = 0;
+    });
+    effect(() => {
       const score = this.score()?.nativeElement;
       this.drawnNotes.clear();
       this.scorePassages = [];
+      this.scoreOnsets = [];
       if (!score || !this.enabledVoices().size) return;
 
       const music = this.music();
       const measurements = this.scoreMeasurements();
-      const staffwidth = measurements.overviewWidth / Math.max(1, this.scoreZoom());
-      const breaks = wrapScore(music, measurements, staffwidth);
+      const horizontal = this.horizontalScore();
+      const staffwidth = horizontal
+        ? measurements.barWidths.reduce((total, width) => total + width, measurements.margins)
+        : measurements.overviewWidth / Math.max(1, this.scoreZoom());
+      const breaks = horizontal ? [] : wrapScore(music, measurements, staffwidth);
       const [engraved] = renderAbc(score, music.abc, {
         ...this.engravingOptions(),
         selectTypes: false,
+        ...(horizontal ? { responsive: undefined, scale: this.scoreZoom() } : {}),
         staffwidth,
         // abcjs expects one array of zero-based bar indices per music section.
         lineBreaks: [breaks.map(end => end - 1)] as unknown as number[],
       });
       hideDuplicateTuplets(score, engraved);
-      alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
-      markScoreBarlines(score, music, breaks);
+      if (horizontal) {
+        alignHorizontalLyrics(score, music.repeatMeasures);
+        const svg = score.querySelector('svg');
+        if (svg) {
+          const width = svg.width.baseVal.value;
+          const height = svg.height.baseVal.value;
+          svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+          svg.style.setProperty('--strip-width', `${width}px`);
+          svg.style.setProperty('--strip-ratio', String(width / height * this.scoreZoom()));
+        }
+      } else alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
+      markScoreBarlines(score, music, breaks, horizontal);
       // abcjs attaches the rendered element to each note even with tap selection disabled.
       for (const line of engraved.lines) {
         for (const staff of line.staff ?? []) {
@@ -159,6 +187,7 @@ export class PsalterPageComponent {
       const systems = new Map(Array.from(this.drawnNotes, ([character, note]) =>
         [character, note.closest('.abcjs-staff-wrapper')] as const));
       const passages: { system: Element; start: number }[] = [];
+      const onsets: ScoreOnset[] = [];
       let lastOnset = -Infinity;
       // Walk playback order, including returns to the same printed system at a repeat.
       for (const { start, startChar } of [...music.notes].sort((a, b) => a.start - b.start)) {
@@ -166,7 +195,10 @@ export class PsalterPageComponent {
         if (!system || start - lastOnset < 0.000001) continue;
         lastOnset = start;
         if (system !== passages.at(-1)?.system) passages.push({ system, start });
+        const notehead = horizontal && this.drawnNotes.get(startChar)?.querySelector('.abcjs-notehead');
+        if (notehead) onsets.push({ notehead, start });
       }
+      this.scoreOnsets = onsets;
       this.scorePassages = passages.map(({ system, start }, index) => ({
         system,
         start,
@@ -178,7 +210,11 @@ export class PsalterPageComponent {
       const note = anchor && this.drawnNotes.get(anchor.note);
       if (note) {
         requestAnimationFrame(() => {
-          if (note.isConnected) this.scrollReaderBy(note.getBoundingClientRect().top - anchor.y);
+          if (!note.isConnected) return;
+          const bounds = note.getBoundingClientRect();
+          const viewport = this.scoreViewport()?.nativeElement;
+          if (horizontal && viewport) viewport.scrollLeft += bounds.left - anchor.x;
+          this.scrollReaderBy(bounds.top - anchor.y);
         });
       }
     });
@@ -199,6 +235,7 @@ export class PsalterPageComponent {
       const notes = this.music().notes;
       const position = this.audio.position();
       const playbackActive = this.audio.playing() || this.audio.paused();
+      this.horizontalScore();
       this.scoreZoom();
       this.score();
 
@@ -256,7 +293,9 @@ export class PsalterPageComponent {
     if (!start || event.touches.length !== 1) return;
     const touch = event.touches[0];
     const vertical = Math.abs(touch.clientY - start.clientY);
-    if (touch.identifier === start.identifier && vertical > 10 && vertical > Math.abs(touch.clientX - start.clientX)) {
+    const horizontal = Math.abs(touch.clientX - start.clientX);
+    const strip = start.target instanceof Element && !!start.target.closest('.horizontal-notation');
+    if (touch.identifier === start.identifier && (strip ? Math.max(vertical, horizontal) > 10 : vertical > 10 && vertical > horizontal)) {
       this.followTouchStart = undefined;
       this.suspendFollowing();
     }
@@ -264,7 +303,7 @@ export class PsalterPageComponent {
 
   @HostListener('window:wheel', ['$event'])
   onFollowWheel(event: Event): void {
-    if (event instanceof WheelEvent && event.deltaY && !event.ctrlKey &&
+    if (event instanceof WheelEvent && (event.deltaY || (this.horizontalScore() && event.deltaX)) && !event.ctrlKey &&
         !(event.target instanceof Element && event.target.closest('dialog, .selection-library'))) {
       this.suspendFollowing();
     }
@@ -272,9 +311,11 @@ export class PsalterPageComponent {
 
   @HostListener('window:keydown', ['$event'])
   onFollowKey(event: KeyboardEvent): void {
-    if (event.defaultPrevented || event.altKey || event.metaKey || event.ctrlKey ||
-        !['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) return;
     const target = event.target;
+    const inStrip = target instanceof Element && target.closest('.horizontal-notation');
+    const scrollsSideways = inStrip && (event.key === 'ArrowLeft' || event.key === 'ArrowRight');
+    if (event.defaultPrevented || event.altKey || event.metaKey || event.ctrlKey ||
+        (!scrollsSideways && !['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key))) return;
     if (target instanceof Element && (target.closest('dialog, .selection-library, input, select, textarea, [contenteditable]') ||
         (event.key === ' ' && target.closest('button, [role="button"]')))) return;
     this.suspendFollowing();
@@ -300,15 +341,17 @@ export class PsalterPageComponent {
     const top = Math.max(0, headerBottom) + 12;
     const bottom = (this.readerToolbar()?.nativeElement.getBoundingClientRect().top ?? window.innerHeight) - 12;
     const score = this.tab() === 'score';
-    if (score && this.scorePassages.length > 1 && !this.reducedMotion.matches) {
+    const horizontal = score && this.horizontalScore();
+    if (horizontal) this.followHorizontalScore(force);
+    if (score && !horizontal && this.scorePassages.length > 1 && !this.reducedMotion.matches) {
       this.cancelFollowScroll();
       this.lastFollowTarget = undefined;
       this.followScore(top, bottom);
       return;
     }
 
-    const note = score ? this.playingNote : undefined;
-    const target = score ? note?.closest('.abcjs-staff-wrapper') :
+    const note = score && !horizontal ? this.playingNote : undefined;
+    const target = horizontal ? this.scoreViewport()?.nativeElement : score ? note?.closest('.abcjs-staff-wrapper') :
       this.readerBody()?.nativeElement.querySelector(`[data-stanza="${verse}"]`);
     if (!target) return;
 
@@ -327,6 +370,40 @@ export class PsalterPageComponent {
     } else if (bounds.bottom > readingBottom) {
       this.scrollFollowBy(Math.min(bounds.top - top, bounds.bottom - readingBottom));
     }
+  }
+
+  private followHorizontalScore(force: boolean): void {
+    const viewport = this.scoreViewport()?.nativeElement;
+    const position = this.audio.position();
+    if (!viewport || !viewport.clientWidth || position < 0 || !this.scoreOnsets.length) return;
+
+    const nextIndex = this.scoreOnsets.findIndex(onset => onset.start > position);
+    const index = nextIndex < 0 ? this.scoreOnsets.length - 1 : Math.max(0, nextIndex - 1);
+    const current = this.scoreOnsets[index];
+    const next = this.scoreOnsets[index + 1];
+    const bounds = viewport.getBoundingClientRect();
+    const centerOf = ({ notehead }: ScoreOnset) => {
+      const note = notehead.getBoundingClientRect();
+      return (note.left + note.right) / 2 - bounds.left;
+    };
+    const currentX = centerOf(current);
+    const middle = viewport.clientWidth / 2;
+
+    if (this.reducedMotion.matches) {
+      if (force || currentX < 12 || currentX > viewport.clientWidth - 12) {
+        viewport.scrollLeft += currentX - middle;
+      }
+      return;
+    }
+
+    let x = currentX;
+    if (next) {
+      const nextX = centerOf(next);
+      // Stay on the current passage until the actual beat of a backward repeat.
+      if (nextX >= currentX) x += (nextX - currentX) * Math.max(0, (position - current.start) / (next.start - current.start));
+    }
+    const distance = x - middle;
+    if (Math.abs(distance) >= 1) viewport.scrollLeft += distance;
   }
 
   private followScore(top: number, bottom: number): void {
@@ -408,7 +485,7 @@ export class PsalterPageComponent {
   beginSwipe(event: PointerEvent): void {
     const target = event.target;
     this.swipeStart = this.compact() && event.pointerType === 'touch' && event.isPrimary &&
-      !(target instanceof Element && target.closest('a, button, input, select'))
+      !(target instanceof Element && target.closest('a, button, input, select, .horizontal-notation'))
       ? event
       : undefined;
   }
@@ -460,7 +537,7 @@ export class PsalterPageComponent {
       const bounds = element.getBoundingClientRect();
       const offset = Math.hypot(bounds.left - x, bounds.top - y);
       if (offset >= distance) continue;
-      nearest = { note, y: bounds.top };
+      nearest = { note, x: bounds.left, y: bounds.top };
       distance = offset;
     }
     return nearest;
@@ -489,10 +566,6 @@ export class PsalterPageComponent {
 
   changeReverb(event: Event): void {
     this.audio.setReverb((event.target as HTMLInputElement).valueAsNumber);
-  }
-
-  changeTone(event: Event): void {
-    this.audio.setTone((event.target as HTMLSelectElement).value);
   }
 
   changeVoice(voice: Voice, event: Event): void {

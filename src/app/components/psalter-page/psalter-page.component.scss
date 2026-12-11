@@ -44,6 +44,14 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .score-option select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 .notation-viewport { margin: 4px auto 0; max-width: 700px; overflow: clip; touch-action: pan-y; }
 .notation-frame { margin-inline: auto; }
+.notation-viewport.horizontal-notation {
+  max-width: none; overflow-x: auto; overscroll-behavior-x: contain; touch-action: pan-x pan-y;
+}
+.horizontal-notation .notation-frame { width: max-content; min-width: 100%; margin: 0; }
+.horizontal-notation .notation ::ng-deep svg {
+  width: min(var(--strip-width), calc(var(--strip-ratio) * max(120px, 100svh - 154px)));
+  height: auto;
+}
 .notation ::ng-deep .is-playing .abcjs-notehead {
   fill: #2458b8;
   stroke: #2458b8;
@@ -100,7 +108,7 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .range-control input::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; border: 1px solid white; background: var(--accent); }
 .sound-row {
   display: grid;
-  grid-template-columns: minmax(180px, 208px) minmax(100px, 112px) minmax(0, 1fr);
+  grid-template-columns: minmax(180px, 208px) minmax(0, 1fr);
   align-items: start;
   gap: 20px;
   border-top: 1px solid var(--line);

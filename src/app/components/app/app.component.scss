@@ -167,6 +167,11 @@
 .settings-section h3 { margin: 0; font: 650 1rem/1.35 var(--heading); }
 .settings-section p { color: var(--muted); font-size: .9rem; line-height: 1.45; }
 .settings-section .build-info { font-size: .81rem; }
+.experiment-control { display: grid; gap: 4px; font-size: .9rem; font-weight: 650; }
+.experiment-control select {
+  min-height: 44px; width: 100%; padding: 5px 8px; border: 1px solid var(--control-line);
+  border-radius: 6px; color: var(--ink); background: var(--paper);
+}
 
 @media (max-width: 940px) {
   .container { width: calc(100% - 44px); }

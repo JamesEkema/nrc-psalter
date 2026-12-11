@@ -89,9 +89,11 @@ export function wrapScore(music: VerseMusic, size: ScoreMeasurements, staffWidth
   return breaks;
 }
 
-export function markScoreBarlines(score: HTMLElement, music: VerseMusic, breaks: readonly number[]): void {
+export function markScoreBarlines(
+  score: HTMLElement, music: VerseMusic, breaks: readonly number[], horizontal = false,
+): void {
   const ends = [...breaks, music.repeatMeasures.length];
-  const phraseBreaks = new Set(music.phraseBreaks);
+  const phraseBreaks = new Set(horizontal ? [...music.phraseBreaks, ...music.printSystemBreaks] : music.phraseBreaks);
   score.querySelectorAll('.abcjs-staff-wrapper').forEach((system, index) => {
     const start = ends[index - 1] ?? 0;
     const end = ends[index];

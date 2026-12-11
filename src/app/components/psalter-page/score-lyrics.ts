@@ -22,6 +22,30 @@ export function alignScoreLyrics(score: HTMLElement, repeatSystems: readonly boo
   });
 }
 
+export function alignHorizontalLyrics(score: HTMLElement, repeatMeasures: readonly boolean[]): void {
+  const system = score.querySelector<SVGGElement>('.abcjs-staff-wrapper');
+  const columns = Array.from(system?.querySelectorAll<SVGTextElement>('text[data-name="lyric"]') ?? []);
+  if (!system || !columns.length) return;
+
+  const firstStart = alignFirstColumn(system, columns[0], !!repeatMeasures[0]);
+  const repeatedColumns = columns.filter(column => {
+    const note = column.closest('.abcjs-note, .abcjs-rest');
+    const measure = note?.getAttribute('class')?.match(/\babcjs-m(\d+)\b/);
+    return measure && repeatMeasures[Number(measure[1])];
+  });
+  // Close and reopen braces where a tune alternates between ordinary and paired lyrics.
+  let start = 0;
+  while (start < repeatedColumns.length) {
+    const first = repeatedColumns[start];
+    let end = start;
+    while (repeatedColumns[end + 1] && columns[columns.indexOf(repeatedColumns[end]) + 1] === repeatedColumns[end + 1]) end++;
+    const last = repeatedColumns[end].getBBox();
+    addRepeatBraces(system, first, (first === columns[0] ? firstStart : first.getBBox().x) - 10, 1);
+    addRepeatBraces(system, first, last.x + last.width + 10, -1);
+    start = end + 1;
+  }
+}
+
 function alignFirstColumn(system: SVGGElement, first: SVGTextElement, opensRepeat: boolean): number {
   const rows = Array.from(first.querySelectorAll('tspan'));
   const numbered = rows.map(row => row.textContent?.match(/^(\d+\.)\s+/));

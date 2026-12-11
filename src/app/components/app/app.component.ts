@@ -31,7 +31,7 @@ interface InstallPrompt extends Event {
 export class AppComponent {
   private readonly catalog = inject(PsalterService);
   private readonly storage = inject(StorageService);
-  private readonly audio = inject(AudioService);
+  readonly audio = inject(AudioService);
   private readonly updates = inject(SwUpdate);
   private readonly changeDetector = inject(ChangeDetectorRef);
   private readonly findDialog = viewChild<ElementRef<HTMLDialogElement>>('findDialog');
@@ -51,6 +51,7 @@ export class AppComponent {
   readonly showInstallHelp = signal(false);
   private readonly narrowLayout = signal(this.compactLayout.matches);
   readonly scoreExpanded = signal(false);
+  readonly horizontalScore = signal(this.storage.horizontalScore);
   readonly compact = computed(() => this.narrowLayout() || this.scoreExpanded());
   private scrollBeforeExpand = 0;
   readonly readerView = signal<'score' | 'lyrics'>('score');
@@ -125,6 +126,16 @@ export class AppComponent {
     controller.addEventListener('controllerchange', checkOffline);
     inject(DestroyRef).onDestroy(() => controller.removeEventListener('controllerchange', checkOffline));
     void controller.ready.then(checkOffline);
+  }
+
+  changeScoreLayout(event: Event): void {
+    const horizontal = (event.target as HTMLSelectElement).value === 'horizontal';
+    this.horizontalScore.set(horizontal);
+    this.storage.horizontalScore = horizontal;
+  }
+
+  changeTone(event: Event): void {
+    this.audio.setTone((event.target as HTMLSelectElement).value);
   }
 
   @HostListener('document:visibilitychange')

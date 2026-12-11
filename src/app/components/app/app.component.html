@@ -38,6 +38,24 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
       </button>
     </header>
+    <section class="settings-section" aria-labelledby="experiments-title">
+      <h3 id="experiments-title">A/B testing</h3>
+      <label class="experiment-control">
+        <span>Score layout</span>
+        <select (change)="changeScoreLayout($event)">
+          <option value="wrapped" [selected]="!horizontalScore()">Wrapped</option>
+          <option value="horizontal" [selected]="horizontalScore()">Continuous horizontal</option>
+        </select>
+      </label>
+      <p>Turn on Follow playback in Sound to scroll with the music.</p>
+      <label class="experiment-control">
+        <span>Tone</span>
+        <select (change)="changeTone($event)">
+          <option value="original" [selected]="audio.tone() === 'original'">Original</option>
+          <option value="clear" [selected]="audio.tone() === 'clear'">Clear</option>
+        </select>
+      </label>
+    </section>
     <section class="settings-section" aria-labelledby="offline-title">
       <h3 id="offline-title">Offline access</h3>
       <p class="connection" role="status">
@@ -110,7 +128,7 @@
         }
       </section>
     } @else if (score.value(); as entry) {
-      <app-psalter-page [psalter]="entry" [compact]="compact()" [expanded]="scoreExpanded()"
+      <app-psalter-page [psalter]="entry" [compact]="compact()" [expanded]="scoreExpanded()" [horizontalScore]="horizontalScore()"
         (expandRequested)="toggleExpandedScore()" [(tab)]="readerView" [hasPrevious]="hasPrevious()" [hasNext]="hasNext()"
         [favorite]="isFavorite()" (favoriteToggled)="toggleFavorite(entry.identifier)"
         (stepRequested)="navigate($event)" (findRequested)="openFind()"></app-psalter-page>

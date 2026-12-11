@@ -47,6 +47,14 @@ export class StorageService {
     this.write('follow-playback', String(enabled));
   }
 
+  get horizontalScore(): boolean {
+    return this.read('horizontal-score') === 'true';
+  }
+
+  set horizontalScore(enabled: boolean) {
+    this.write('horizontal-score', String(enabled));
+  }
+
   psalterSetting(identifier: string, setting: 'tempo' | 'transposition'): number | undefined {
     const saved = this.read(`psalter.${identifier}.${setting}`);
     if (saved === null) return undefined;

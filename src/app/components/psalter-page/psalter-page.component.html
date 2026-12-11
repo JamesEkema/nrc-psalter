@@ -60,7 +60,6 @@
       </div>
       <div class="sound-row">
         <ng-container *ngTemplateOutlet="instrument"></ng-container>
-        <ng-container *ngTemplateOutlet="tone"></ng-container>
         <ng-container *ngTemplateOutlet="reverb"></ng-container>
       </div>
       <ng-container *ngTemplateOutlet="parts"></ng-container>
@@ -82,10 +81,11 @@
           </div>
         }
         @if (enabledVoices().size) {
-          <div class="notation-viewport" #scoreViewport tabindex="0" role="group"
-            aria-label="Music notation. Pinch to zoom, or use plus, minus, and zero to reset."
+          <div class="notation-viewport" [class.horizontal-notation]="horizontalScore()" #scoreViewport tabindex="0" role="group"
+            [attr.aria-label]="horizontalScore() ? 'Continuous music notation. Scroll sideways. Pinch to zoom, or use plus, minus, and zero to reset.' :
+              'Music notation. Pinch to zoom, or use plus, minus, and zero to reset.'"
             (keydown)="zoomWithKeyboard($event)">
-            <div class="notation-frame" #scoreFrame [style.width.%]="scoreWidth()">
+            <div class="notation-frame" #scoreFrame [style.width.%]="horizontalScore() ? null : scoreWidth()">
               <div class="notation" #score></div>
             </div>
           </div>
@@ -134,7 +134,6 @@
           <ng-container *ngTemplateOutlet="instrument"></ng-container>
           <ng-container *ngTemplateOutlet="key"></ng-container>
           <ng-container *ngTemplateOutlet="tempo"></ng-container>
-          <ng-container *ngTemplateOutlet="tone"></ng-container>
           <ng-container *ngTemplateOutlet="reverb"></ng-container>
           <ng-container *ngTemplateOutlet="followToggle"></ng-container>
         </div>
@@ -280,16 +279,6 @@
         }
       </small>
     }
-  </label>
-</ng-template>
-
-<ng-template #tone>
-  <label class="select-control">
-    <span class="control-title">Tone</span>
-    <select aria-label="Tone" (change)="changeTone($event)">
-      <option value="original" [selected]="audio.tone() === 'original'">Original</option>
-      <option value="clear" [selected]="audio.tone() === 'clear'">Clear</option>
-    </select>
   </label>
 </ng-template>
 
