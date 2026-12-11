@@ -164,10 +164,13 @@ export class PsalterPageComponent {
         ? measurements.barWidths.reduce((total, width) => total + width, measurements.margins)
         : measurements.overviewWidth / Math.max(1, this.scoreZoom());
       const breaks = horizontal ? [] : wrapScore(music, measurements, staffwidth);
+      // abcjs writes layout styles to the host. A new engraving needs fresh sizing.
+      score.removeAttribute('style');
+      score.classList.remove('abcjs-container');
       const [engraved] = renderAbc(score, music.abc, {
         ...this.engravingOptions(),
         selectTypes: false,
-        ...(horizontal ? { responsive: undefined, scale: this.scoreZoom() } : {}),
+        ...(horizontal ? { responsive: undefined, scale: 1 } : {}),
         staffwidth,
         // abcjs expects one array of zero-based bar indices per music section.
         lineBreaks: [breaks.map(end => end - 1)] as unknown as number[],
@@ -179,9 +182,10 @@ export class PsalterPageComponent {
         if (svg) {
           const width = svg.width.baseVal.value;
           const height = svg.height.baseVal.value;
+          score.style.removeProperty('height');
           svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
-          svg.style.setProperty('--strip-width', `${width}px`);
-          svg.style.setProperty('--strip-ratio', String(width / height * this.scoreZoom()));
+          svg.style.setProperty('--strip-width', `${width * this.scoreZoom()}px`);
+          svg.style.setProperty('--strip-ratio', String(width / height));
         }
       } else alignScoreLyrics(score, [0, ...breaks].map(start => music.repeatMeasures[start]));
       markScoreBarlines(score, music, breaks, horizontal);

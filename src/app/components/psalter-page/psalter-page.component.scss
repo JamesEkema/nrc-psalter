@@ -54,6 +54,7 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 }
 .horizontal-notation .notation-frame { width: max-content; min-width: 100%; margin: 0; }
 .horizontal-notation .notation ::ng-deep svg {
+  display: block;
   width: min(var(--strip-width), calc(var(--strip-ratio) * max(120px, 100svh - 154px)));
   height: auto;
 }

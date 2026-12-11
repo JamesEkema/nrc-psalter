@@ -47,14 +47,16 @@
           <option value="horizontal" [selected]="horizontalScore()">Continuous horizontal</option>
         </select>
       </label>
-      <p>Turn on Follow playback in Sound to scroll with the music.</p>
-      <label class="experiment-control">
-        <span>Wrapped follow position</span>
-        <select (change)="changeWrappedFollowPosition($event)">
-          <option value="center" [selected]="wrappedFollowPosition() === 'center'">Centered</option>
-          <option value="upper" [selected]="wrappedFollowPosition() === 'upper'">Upper third</option>
-        </select>
-      </label>
+      <p>Turn on Follow playback {{ compact() ? 'in Sound' : 'in the player' }} to scroll with the music.</p>
+      @if (!horizontalScore()) {
+        <label class="experiment-control">
+          <span>Wrapped follow position</span>
+          <select (change)="changeWrappedFollowPosition($event)">
+            <option value="center" [selected]="wrappedFollowPosition() === 'center'">Centered</option>
+            <option value="upper" [selected]="wrappedFollowPosition() === 'upper'">Upper third</option>
+          </select>
+        </label>
+      }
       <label class="experiment-control">
         <span>Playback highlight</span>
         <select (change)="changeScoreHighlight($event)">
