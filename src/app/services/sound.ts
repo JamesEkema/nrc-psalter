@@ -1,9 +1,10 @@
 import { grandDownloadBytes, grandRate, grandRegions } from './grand-piano-regions';
 import type { InstrumentPack } from './instrument-pack';
 import { fullOrganRegions, pipeOrganLoopCrossfade, pipeOrganRate, quietOrganRegions } from './pipe-organ-regions';
+import type { Voice } from './psalter.service';
 import { uprightRate, uprightRegions } from './upright-piano-regions';
 
-interface InstrumentPreset {
+export interface InstrumentPreset {
   readonly label: string;
   readonly harmonics: readonly number[];
   readonly fundamentalRatio: number;
@@ -12,6 +13,7 @@ interface InstrumentPreset {
   readonly sustain: number;
   readonly decay: number;
   readonly release: number;
+  readonly brassBrightness?: number;
 }
 
 export const synthesizedInstruments = {
@@ -50,6 +52,36 @@ export const synthesizedInstruments = {
     release: 0.17,
   },
 } as const satisfies Record<string, InstrumentPreset>;
+
+// Hand-shaped harmonic profiles informed by sustained University of Iowa MIS brass notes.
+// https://theremin.music.uiowa.edu/MIS.html
+const brassEnvelope = { fundamentalRatio: 1, sustain: 0.87, decay: 0.38 } as const;
+export const brassVoices: Readonly<Record<Voice, InstrumentPreset>> = {
+  soprano: {
+    ...brassEnvelope,
+    label: 'Trumpet',
+    harmonics: [0, 0.49, 0.70, 1, 0.86, 0.61, 0.39, 0.26, 0.17, 0.12, 0.075, 0.049, 0.032],
+    level: 0.14, attack: 0.045, release: 0.075, brassBrightness: 11,
+  },
+  alto: {
+    ...brassEnvelope,
+    label: 'French horn',
+    harmonics: [0, 0.85, 1, 0.54, 0.28, 0.16, 0.12, 0.083, 0.05, 0.037, 0.021],
+    level: 0.12, attack: 0.063, release: 0.095, brassBrightness: 7,
+  },
+  tenor: {
+    ...brassEnvelope,
+    label: 'Trombone',
+    harmonics: [0, 0.56, 0.76, 1, 0.86, 0.59, 0.59, 0.43, 0.35, 0.26, 0.21, 0.16, 0.12, 0.091],
+    level: 0.124, attack: 0.062, release: 0.082, brassBrightness: 10,
+  },
+  bass: {
+    ...brassEnvelope,
+    label: 'Tuba',
+    harmonics: [0, 0.72, 0.85, 1, 0.69, 0.45, 0.25, 0.16, 0.1, 0.064, 0.044, 0.026],
+    level: 0.16, attack: 0.078, release: 0.105, brassBrightness: 6,
+  },
+};
 
 const fullOrganPack = {
   file: 'instruments/vcsl-pipe-organ-full-v1.bin', rate: pipeOrganRate, regions: fullOrganRegions,
@@ -119,10 +151,10 @@ export const bufferedInstruments = {
 
 export const instruments = {
   ...synthesizedInstruments,
+  brassQuartet: { label: 'Brass quartet (SATB)', release: Math.max(...Object.values(brassVoices).map(voice => voice.release)) },
   ...bufferedInstruments,
 } as const;
 
-export type SynthInstrument = keyof typeof synthesizedInstruments;
 export type BufferedInstrument = keyof typeof bufferedInstruments;
 export type Instrument = keyof typeof instruments;
 export const instrumentOptions = Object.keys(instruments) as Instrument[];

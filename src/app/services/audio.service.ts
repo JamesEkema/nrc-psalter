@@ -5,7 +5,7 @@ import { loadSamplePack, removeRetiredOrganSamples, startBufferedNote } from './
 import { keepScreenAwake } from './screen-wake-lock';
 import {
   BufferedInstrument, bufferedInstruments, churchReverbGains, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
-  SynthInstrument, synthesizedInstruments, usesInstrumentBuffer,
+  brassVoices, InstrumentPreset, synthesizedInstruments, usesInstrumentBuffer,
 } from './sound';
 import { StorageService } from './storage.service';
 import { MediaSelection, SystemMedia } from './system-media';
@@ -59,7 +59,7 @@ export class AudioService {
   private readonly currentInstrument = signal<Instrument>(isInstrument(this.savedInstrument) ? this.savedInstrument : 'organ');
   private readonly currentReverb = signal(this.storage.soundReverb);
   private readonly currentTone = signal(this.storage.soundTone);
-  private readonly waves = new Map<SynthInstrument, PeriodicWave>();
+  private readonly waves = new Map<InstrumentPreset, PeriodicWave>();
   private readonly instrumentBuffers = new Map<BufferedInstrument, AudioBuffer>();
   private readonly instrumentLoads = new Map<BufferedInstrument, Promise<void>>();
   private readonly instrumentStates = signal<Partial<Record<BufferedInstrument, InstrumentStatus>>>({});
@@ -380,7 +380,6 @@ export class AudioService {
     this.position.set(offset);
     this.reportMediaPosition(offset, true);
 
-    const preset = instruments[instrument];
     const buffered = usesInstrumentBuffer(instrument);
     const buffer = buffered ? this.instrumentBuffers.get(instrument) : undefined;
 
@@ -391,21 +390,23 @@ export class AudioService {
       const start = startTime + (Math.max(note.start, offset) - offset) * this.wholeNoteSeconds;
       const release = startTime + (end - offset) * this.wholeNoteSeconds;
       const elapsed = Math.max(0, offset - note.start) * (previousWholeNoteSeconds ?? this.wholeNoteSeconds);
+      const preset = buffered ? bufferedInstruments[instrument] :
+        instrument === 'brassQuartet' ? brassVoices[note.voice] : synthesizedInstruments[instrument];
       const peak = preset.level * (0.65 + 0.0035 * note.volume);
       const envelope = context.createGain();
       envelope.connect(input);
       let source: AudioScheduledSourceNode | undefined;
-      if (buffered) {
+      if ('harmonics' in preset) {
+        source = this.startSynthNote(context, preset, envelope, note.pitch, start, release, peak, elapsed);
+      } else {
         envelope.gain.setValueAtTime(0, start);
         envelope.gain.linearRampToValueAtTime(peak, start + Math.min(elapsed > 0 ? .014 : .003, (release - start) * .5));
         envelope.gain.setValueAtTime(peak, release);
-        source = startBufferedNote(context, buffer!, bufferedInstruments[instrument].pack, envelope, note.pitch, start, elapsed);
+        source = startBufferedNote(context, buffer!, preset.pack, envelope, note.pitch, start, elapsed);
         if (!source) {
           envelope.disconnect();
           continue;
         }
-      } else {
-        source = this.startSynthNote(context, instrument, envelope, note.pitch, start, release, peak, elapsed);
       }
       envelope.gain.linearRampToValueAtTime(0, release + preset.release);
       source.stop(release + preset.release + 0.005);
@@ -443,14 +444,13 @@ export class AudioService {
   }
 
   private startSynthNote(
-    context: AudioContext, instrument: SynthInstrument, envelope: GainNode, pitch: number,
+    context: AudioContext, preset: InstrumentPreset, envelope: GainNode, pitch: number,
     start: number, release: number, peak: number, elapsed: number,
   ): OscillatorNode {
-    const preset = synthesizedInstruments[instrument];
-    let wave = this.waves.get(instrument);
+    let wave = this.waves.get(preset);
     if (!wave) {
       wave = context.createPeriodicWave(new Float32Array(preset.harmonics.length), new Float32Array(preset.harmonics));
-      this.waves.set(instrument, wave);
+      this.waves.set(preset, wave);
     }
 
     const length = elapsed + release - start;
@@ -464,7 +464,19 @@ export class AudioService {
     const oscillator = context.createOscillator();
     oscillator.setPeriodicWave(wave);
     oscillator.frequency.value = 440 * 2 ** ((pitch - 69) / 12) * preset.fundamentalRatio;
-    oscillator.connect(envelope);
+    if (preset.brassBrightness) {
+      const filter = context.createBiquadFilter();
+      const hz = oscillator.frequency.value;
+      const open = Math.min(context.sampleRate * .45, hz * preset.brassBrightness);
+      filter.type = 'lowpass';
+      filter.Q.value = 0.3;
+      filter.frequency.setValueAtTime(elapsed ? open : hz * 2.4, start);
+      filter.frequency.exponentialRampToValueAtTime(open, start + fade);
+      oscillator.connect(filter).connect(envelope);
+      oscillator.addEventListener('ended', () => filter.disconnect(), { once: true });
+    } else {
+      oscillator.connect(envelope);
+    }
     oscillator.start(start);
     return oscillator;
   }

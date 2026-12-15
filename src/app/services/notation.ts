@@ -4,7 +4,7 @@ import { Psalter, Voice, voices } from './psalter.service';
 export interface VerseMusic {
   readonly abc: string;
   readonly key: string;
-  readonly notes: readonly AudioTrackNoteItem[];
+  readonly notes: readonly (AudioTrackNoteItem & { readonly voice: Voice })[];
   readonly duration: number;
   readonly printSystemBreaks: readonly number[];
   readonly phraseBreaks: readonly number[];
@@ -81,8 +81,9 @@ export function readVerse(
   const display = semitones === 0 ? original : parseOnly(abc, { visualTranspose: semitones })[0];
   const audio = original.setUpAudio({ midiTranspose: semitones });
   const stretch = /!(?:inverted)?fermata!/.test(abc) ? fermataTimeline(original) : undefined;
-  const notes = audio.tracks.flatMap((track, index) =>
-    enabled.has(voices[index]) ? track.filter(event => event.cmd === 'note') : [],
+  const notes = voices.flatMap((voice, index) =>
+    enabled.has(voice) ? (audio.tracks[index] ?? [])
+      .filter(event => event.cmd === 'note').map(note => ({ ...note, voice })) : [],
   );
   const repeatMeasures: boolean[] = [];
   const phraseBreaks: number[] = [];
