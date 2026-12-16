@@ -14,6 +14,7 @@ export interface InstrumentPreset {
   readonly decay: number;
   readonly release: number;
   readonly brassBrightness?: number;
+  readonly brassAttackCents?: number;
 }
 
 export const synthesizedInstruments = {
@@ -80,6 +81,36 @@ export const brassVoices: Readonly<Record<Voice, InstrumentPreset>> = {
     label: 'Tuba',
     harmonics: [0, 0.72, 0.85, 1, 0.69, 0.45, 0.25, 0.16, 0.1, 0.064, 0.044, 0.026],
     level: 0.16, attack: 0.078, release: 0.105, brassBrightness: 6,
+  },
+};
+
+// Reference: soft and medium sustains from VSCO 2 Community Edition (CC0).
+// https://github.com/sgossner/VSCO-2-CE/tree/master/Brass
+const warmBrassEnvelope = { fundamentalRatio: 1, sustain: 0.74, decay: 0.26 } as const;
+export const warmBrassVoices: Readonly<Record<Voice, InstrumentPreset>> = {
+  soprano: {
+    ...warmBrassEnvelope,
+    label: 'Trumpet',
+    harmonics: [0, 1, 0.76, 0.58, 0.33, 0.17, 0.10, 0.063, 0.04],
+    level: 0.148, attack: 0.033, release: 0.068, brassBrightness: 5.8, brassAttackCents: -9,
+  },
+  alto: {
+    ...warmBrassEnvelope,
+    label: 'French horn',
+    harmonics: [0, 1, 0.52, 0.25, 0.10, 0.056, 0.03, 0.012],
+    level: 0.144, attack: 0.061, release: 0.099, brassBrightness: 4.1, brassAttackCents: -6,
+  },
+  tenor: {
+    ...warmBrassEnvelope,
+    label: 'Trombone',
+    harmonics: [0, 1, 0.72, 0.57, 0.45, 0.27, 0.12, 0.057, 0.031],
+    level: 0.155, attack: 0.042, release: 0.081, brassBrightness: 5.3, brassAttackCents: -13,
+  },
+  bass: {
+    ...warmBrassEnvelope,
+    label: 'Tuba',
+    harmonics: [0, 1, 0.59, 0.32, 0.11, 0.07, 0.035, 0.02],
+    level: 0.194, attack: 0.055, release: 0.104, brassBrightness: 4.3, brassAttackCents: -8,
   },
 };
 
@@ -152,6 +183,10 @@ export const bufferedInstruments = {
 export const instruments = {
   ...synthesizedInstruments,
   brassQuartet: { label: 'Brass quartet (SATB)', release: Math.max(...Object.values(brassVoices).map(voice => voice.release)) },
+  warmBrassQuartet: {
+    label: 'Brass quartet (Fuller)',
+    release: Math.max(...Object.values(warmBrassVoices).map(voice => voice.release)),
+  },
   ...bufferedInstruments,
 } as const;
 

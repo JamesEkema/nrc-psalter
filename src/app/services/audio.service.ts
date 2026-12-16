@@ -5,7 +5,7 @@ import { loadSamplePack, removeRetiredOrganSamples, startBufferedNote } from './
 import { keepScreenAwake } from './screen-wake-lock';
 import {
   BufferedInstrument, bufferedInstruments, churchReverbGains, createRoomImpulse, Instrument, instruments, isInstrument, roomTailSeconds,
-  brassVoices, InstrumentPreset, synthesizedInstruments, usesInstrumentBuffer,
+  brassVoices, InstrumentPreset, synthesizedInstruments, usesInstrumentBuffer, warmBrassVoices,
 } from './sound';
 import { StorageService } from './storage.service';
 import { MediaSelection, SystemMedia } from './system-media';
@@ -391,7 +391,8 @@ export class AudioService {
       const release = startTime + (end - offset) * this.wholeNoteSeconds;
       const elapsed = Math.max(0, offset - note.start) * (previousWholeNoteSeconds ?? this.wholeNoteSeconds);
       const preset = buffered ? bufferedInstruments[instrument] :
-        instrument === 'brassQuartet' ? brassVoices[note.voice] : synthesizedInstruments[instrument];
+        instrument === 'brassQuartet' ? brassVoices[note.voice] :
+        instrument === 'warmBrassQuartet' ? warmBrassVoices[note.voice] : synthesizedInstruments[instrument];
       const peak = preset.level * (0.65 + 0.0035 * note.volume);
       const envelope = context.createGain();
       envelope.connect(input);
@@ -470,8 +471,19 @@ export class AudioService {
       const open = Math.min(context.sampleRate * .45, hz * preset.brassBrightness);
       filter.type = 'lowpass';
       filter.Q.value = 0.3;
-      filter.frequency.setValueAtTime(elapsed ? open : hz * 2.4, start);
-      filter.frequency.exponentialRampToValueAtTime(open, start + fade);
+      if (elapsed) {
+        filter.frequency.setValueAtTime(open, start);
+      } else {
+        filter.frequency.setValueAtTime(hz * 2.4, start);
+        const edge = preset.brassAttackCents ? Math.min(context.sampleRate * .45, open * 1.65) : open;
+        filter.frequency.exponentialRampToValueAtTime(edge, start + fade);
+        if (preset.brassAttackCents) {
+          const settled = Math.min(release, start + fade + .08);
+          filter.frequency.exponentialRampToValueAtTime(open, settled);
+          oscillator.detune.setValueAtTime(preset.brassAttackCents, start);
+          oscillator.detune.linearRampToValueAtTime(0, start + fade);
+        }
+      }
       oscillator.connect(filter).connect(envelope);
       oscillator.addEventListener('ended', () => filter.disconnect(), { once: true });
     } else {
