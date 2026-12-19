@@ -1,10 +1,61 @@
 import { AbcVisualParams, KeySignature, TuneObject, VoiceItem, tuneMetrics } from 'abcjs';
 import type { VerseMusic } from '../../services/notation';
+import { Voice, voices } from '../../services/psalter.service';
 
 export interface ScoreMeasurements {
   readonly barWidths: readonly number[];
   readonly margins: number;
   readonly overviewWidth: number;
+}
+
+export function engraveOpeningUnison(tune: TuneObject, end: number, enabled: ReadonlySet<Voice>): void {
+  for (const line of tune.lines) {
+    line.staff?.forEach((staff, staffIndex) => {
+      const firstPart = staffIndex * 2;
+      const showFirst = enabled.has(voices[firstPart]);
+      const showSecond = enabled.has(voices[firstPart + 1]);
+      staff.voices = staff.voices?.map((voice, part) => {
+        const firstNote = voice.find(item => item.el_type === 'note');
+        if (!firstNote || firstNote.startChar >= end) return voice;
+        if (part === 1 && showFirst && showSecond) return muteUnisonEngraving(voice, end);
+
+        let previous = voice.find(item => item.el_type === 'stem')?.direction ?? (part === 0 ? 'up' : 'down');
+        return voice.flatMap<VoiceItem>(item => {
+          if (item.el_type !== 'note') return [item];
+          const unison = item.startChar < end;
+          const direction = unison ? 'auto' : part === 0 ? 'up' : 'down';
+          if (previous === direction) return [item];
+          previous = direction;
+          return [{ el_type: 'stem', direction }, item];
+        });
+      });
+    });
+  }
+}
+
+function muteUnisonEngraving(voice: readonly VoiceItem[], end: number): VoiceItem[] {
+  const result: VoiceItem[] = [];
+  let duration = 0;
+  let triplet = 1;
+  for (const item of voice) {
+    if (item.el_type === 'note' && item.startChar < end) {
+      triplet = item['tripletMultiplier'] ?? triplet;
+      duration += item.duration * triplet;
+      if (item['endTriplet']) triplet = 1;
+      continue;
+    }
+    if (item.el_type === 'bar' && duration) {
+      // The other part carries the notes and triplet brackets. Keep this
+      // voice aligned for the return to harmony with one invisible rest per bar.
+      result.push({
+        el_type: 'note', rest: { type: 'invisible' }, startChar: -1, endChar: -1,
+        duration: Math.round(duration * 1024) / 1024,
+      });
+      duration = 0;
+    }
+    result.push(item);
+  }
+  return result;
 }
 
 export function prepareInlineKeySignatures(tune: TuneObject): void {

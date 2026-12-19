@@ -11,6 +11,7 @@
   "printPage": 122,
   "scanLeaf": 127,
   "stanzasInScore": 4,
+  "openingUnisonPhrases": 4,
   "verses": [
     "God be merciful to me,\nOn Thy grace I rest my plea;\nPlenteous in compassion Thou,\nBlot out my transgressions now;\nWash me, make me pure within,\nCleanse, O cleanse me from my sin.\nWash me, make me pure within,\nCleanse, O cleanse me from my sin.",
     "I am evil, born in sin;\nThou desirest truth within.\nThou alone my Saviour art,\nTeach Thy wisdom to my heart;\nMake me pure, Thy grace bestow,\nWash me whiter than the snow.\nMake me pure, Thy grace bestow,\nWash me whiter than the snow.",
@@ -27,8 +28,8 @@
       "notes": {
         "soprano": "F3/2 F1/2 | F3 D G3/2 F1/2 | (F2 D2) |",
         "alto": "F3/2 F1/2 | F3 D G3/2 F1/2 | (F2 D2) |",
-        "tenor": "A,3/2 A,1/2 | A,3 F, B,3/2 A,1/2 | A,2 F,2 |",
-        "bass": "A,3/2 A,1/2 | A,3 F, B,3/2 A,1/2 | A,2 F,2 |"
+        "tenor": "A,3/2 A,1/2 | A,3 F, B,3/2 A,1/2 | (A,2 F,2) |",
+        "bass": "A,3/2 A,1/2 | A,3 F, B,3/2 A,1/2 | (A,2 F,2) |"
       },
       "underlay": "1.~God be mer- ci- ful to me, _",
       "additionalUnderlay": [
@@ -53,10 +54,10 @@
     },
     {
       "notes": {
-        "soprano": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
-        "alto": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
-        "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | A,2 F,2 |",
-        "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | A,2 F,2 |"
+        "soprano": "D3/2 D1/2 | E2- (3:2:3E^D E (3:2:3ED E | (F2 D2) |",
+        "alto": "D3/2 D1/2 | E2- (3:2:3E^D E (3:2:3ED E | (F2 D2) |",
+        "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | (A,2 F,2) |",
+        "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | (A,2 F,2) |"
       },
       "underlay": "Plen- teous in _ _ com- pas- _ sion Thou, _",
       "additionalUnderlay": [
@@ -67,8 +68,8 @@
     },
     {
       "notes": {
-        "soprano": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3EG F | D4 |",
-        "alto": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3EG F | D4 |",
+        "soprano": "D3/2 D1/2 | E2- (3:2:3E^D E (3:2:3EG F | D4 |",
+        "alto": "D3/2 D1/2 | E2- (3:2:3E^D E (3:2:3EG F | D4 |",
         "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,B, A, | F,4 |",
         "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,B, A, | F,4 |"
       },

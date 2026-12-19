@@ -7,6 +7,7 @@ export interface VerseMusic {
   readonly notes: readonly (AudioTrackNoteItem & { readonly voice: Voice })[];
   readonly duration: number;
   readonly introStart?: number;
+  readonly openingUnisonEnd?: number;
   readonly printSystemBreaks: readonly number[];
   readonly phraseBreaks: readonly number[];
   readonly repeatMeasures: readonly boolean[];
@@ -76,6 +77,9 @@ export function readVerse(
     return [line, ...[phrase.underlay, ...(phrase.additionalUnderlay ?? [])].map(words => `w: ${words}`)];
   }).join('\n'));
   const abc = [...header, ...phrases, ''].join('\n');
+  const openingUnisonEnd = psalter.openingUnisonPhrases
+    ? [...header, ...phrases.slice(0, psalter.openingUnisonPhrases), ''].join('\n').length
+    : undefined;
   const original = parseOnly(abc)[0];
   // Apply the same offset to the score and MIDI while preserving the source note positions.
   // Rewriting the ABC can lose an accidental cancellation inside a measure.
@@ -125,6 +129,7 @@ export function readVerse(
     }) : notes,
     duration: stretch ? stretch(audio.totalDuration) : audio.totalDuration,
     introStart: introStart < audio.totalDuration ? (stretch?.(introStart) ?? introStart) : undefined,
+    openingUnisonEnd,
     printSystemBreaks: [...systemBreaks].filter(end => end > 0 && end < repeatMeasures.length).sort((a, b) => a - b),
     phraseBreaks,
     repeatMeasures,

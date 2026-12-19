@@ -6,7 +6,8 @@ import { Psalter, Voice, voices } from '../../services/psalter.service';
 import { instrumentOptions, instruments } from '../../services/sound';
 import { clampScoreZoom, ScoreHighlight, StorageService, WrappedFollowPosition } from '../../services/storage.service';
 import {
-  hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures, scoreMeasureEnds, scoreMeasureIndex, wrapScore,
+  engraveOpeningUnison, hideDuplicateTuplets, markScoreBarlines, measureScore, prepareInlineKeySignatures,
+  scoreMeasureEnds, scoreMeasureIndex, wrapScore,
 } from './score-layout';
 import { alignHorizontalLyrics, alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
@@ -142,6 +143,8 @@ export class PsalterPageComponent {
     ariaLabel: `${this.psalter().tune}, in ${this.scoreKeyLabel()}, ${this.scoreVoiceLabel()}, ${this.scoreStanzaLabel()}`,
     afterParsing: tune => {
       prepareInlineKeySignatures(tune);
+      const unisonEnd = this.music().openingUnisonEnd;
+      if (unisonEnd !== undefined) engraveOpeningUnison(tune, unisonEnd, this.enabledVoices());
       return filterScoreVoices(tune, this.enabledVoices());
     },
     foregroundColor: '#292c25',
