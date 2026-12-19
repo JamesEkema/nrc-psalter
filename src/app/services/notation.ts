@@ -80,16 +80,30 @@ function applyGraceTiming<T extends AudioTrackNoteItem>(notes: T[], written: Rea
     const graces = notes.slice(first, index);
     if (!graces.every(note => 'style' in note && note.style === 'grace')) continue;
 
-    // abcjs reserves half of the principal note for graces, regardless of
-    // their written values. Recover any unused time for the principal note.
-    const available = principal.start - graces[0].start;
+    // abcjs schedules grace notes on the beat and delays the principal note.
+    // Use the preceding voice's time when there is room before the beat.
+    const beat = graces[0].start;
+    const available = principal.start - beat;
     const total = durations.reduce((sum, duration) => sum + duration, 0);
-    if (total >= available) continue;
-    let start = graces[0].start;
-    for (const [offset, duration] of durations.entries()) {
-      notes[first + offset] = { ...graces[offset], start, duration };
-      start += duration;
+    if (available <= 0 || total <= 0) continue;
+    const graceLength = Math.min(total, available);
+    const graceStart = beat - graceLength;
+    const previousStart = notes[first - 1]?.start;
+    const beforeBeat = graceStart >= 0 && (previousStart === undefined || graceStart > previousStart);
+    let start = beforeBeat ? graceStart : beat;
+    if (beforeBeat && previousStart !== undefined) {
+      for (let previous = first - 1; previous >= 0 && notes[previous].start === previousStart; previous--) {
+        const note = notes[previous];
+        const duration = Math.min(note.duration, start - note.start);
+        notes[previous] = { ...note, duration };
+      }
     }
+    for (const [offset, duration] of durations.entries()) {
+      const scaledDuration = duration * graceLength / total;
+      notes[first + offset] = { ...graces[offset], start, duration: scaledDuration };
+      start += scaledDuration;
+    }
+    if (beforeBeat) start = beat;
     const recovered = principal.start - start;
     for (let next = index; next < notes.length; next++) {
       const note = notes[next];
