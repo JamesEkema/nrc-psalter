@@ -50,6 +50,14 @@ export class StorageService {
     this.write('follow-playback', String(enabled));
   }
 
+  get lastLineIntro(): boolean {
+    return this.read('last-line-intro') === 'true';
+  }
+
+  set lastLineIntro(enabled: boolean) {
+    this.write('last-line-intro', String(enabled));
+  }
+
   get horizontalScore(): boolean {
     return this.read('horizontal-score') === 'true';
   }

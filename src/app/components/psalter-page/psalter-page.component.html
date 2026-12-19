@@ -209,10 +209,16 @@
 </ng-template>
 
 <ng-template #followToggle>
-  <label class="follow-toggle">
-    <input type="checkbox" [checked]="followPlayback()" (change)="changeFollowPlayback($event)">
-    Follow playback
-  </label>
+  <div class="playback-options">
+    <label class="follow-toggle">
+      <input type="checkbox" [checked]="followPlayback()" (change)="changeFollowPlayback($event)">
+      Follow playback
+    </label>
+    <label class="follow-toggle">
+      <input type="checkbox" [checked]="lastLineIntro()" (change)="changeLastLineIntro($event)">
+      Play last line as intro
+    </label>
+  </div>
 </ng-template>
 
 <ng-template #followReturn>
@@ -306,12 +312,12 @@
   @if (audio.playing() || audio.paused()) {
     <div class="playback-progress">
       <label class="range-control">
-        <input aria-label="Position in verse" type="range" min="0" max="100" step="1"
+        <input [attr.aria-label]="audio.introducing() ? 'Position in intro' : 'Position in verse'" type="range" min="0" max="100" step="1"
           [value]="scrubValue()" [style.--fill.%]="scrubValue()"
-          [attr.aria-valuetext]="'Verse ' + audio.verseNumber() + ' of ' + verseCount() + ', ' + (scrubValue() | number:'1.0-0') + '% played'"
+          [attr.aria-valuetext]="playbackLabel() + ', ' + (scrubValue() | number:'1.0-0') + '% played'"
           (input)="previewSeek($event)" (change)="seek($event)" (pointercancel)="scrubPreview.set(null)">
       </label>
-      <span class="verse-count">Verse {{ audio.verseNumber() }} of {{ verseCount() }}</span>
+      <span class="verse-count">{{ playbackLabel() }}</span>
     </div>
   }
 </ng-template>

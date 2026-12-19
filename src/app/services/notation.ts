@@ -6,6 +6,7 @@ export interface VerseMusic {
   readonly key: string;
   readonly notes: readonly (AudioTrackNoteItem & { readonly voice: Voice })[];
   readonly duration: number;
+  readonly introStart?: number;
   readonly printSystemBreaks: readonly number[];
   readonly phraseBreaks: readonly number[];
   readonly repeatMeasures: readonly boolean[];
@@ -69,18 +70,31 @@ export function readVerse(
     'V:bass clef=bass stem=down',
   ];
   // Keep one source for playback and engraving. Reflow preserves these note character offsets.
-  const music = psalter.phrases.flatMap(phrase => voices.flatMap(voice => {
+  const phrases = psalter.phrases.map(phrase => voices.flatMap(voice => {
     const line = `[V:${voice}] ${phrase.notes[voice]}`;
     if (voice !== 'soprano') return [line];
     return [line, ...[phrase.underlay, ...(phrase.additionalUnderlay ?? [])].map(words => `w: ${words}`)];
-  }));
-  const abc = [...header, ...music, ''].join('\n');
+  }).join('\n'));
+  const abc = [...header, ...phrases, ''].join('\n');
   const original = parseOnly(abc)[0];
   // Apply the same offset to the score and MIDI while preserving the source note positions.
   // Rewriting the ABC can lose an accidental cancellation inside a measure.
   const display = semitones === 0 ? original : parseOnly(abc, { visualTranspose: semitones })[0];
   const audio = original.setUpAudio({ midiTranspose: semitones });
   const stretch = /!(?:inverted)?fermata!/.test(abc) ? fermataTimeline(original) : undefined;
+  const lastLine = abc.length - (phrases.at(-1)?.length ?? 0) - 1;
+  let introStart = Infinity;
+  for (const track of audio.tracks) {
+    let firstChar = Infinity;
+    let lastStart = Infinity;
+    for (const event of track) {
+      if (event.cmd !== 'note' || event.startChar < lastLine || event.startChar > firstChar) continue;
+      // Use the final occurrence when the last line itself is repeated.
+      lastStart = event.startChar === firstChar ? Math.max(lastStart, event.start) : event.start;
+      firstChar = event.startChar;
+    }
+    introStart = Math.min(introStart, lastStart);
+  }
   const notes = voices.flatMap((voice, index) =>
     enabled.has(voice) ? (audio.tracks[index] ?? [])
       .filter(event => event.cmd === 'note').map(note => ({ ...note, voice })) : [],
@@ -107,6 +121,7 @@ export function readVerse(
       return { ...note, start, duration: stretch(note.start + note.duration) - start };
     }) : notes,
     duration: stretch ? stretch(audio.totalDuration) : audio.totalDuration,
+    introStart: introStart < audio.totalDuration ? (stretch?.(introStart) ?? introStart) : undefined,
     printSystemBreaks: [...systemBreaks].filter(end => end > 0 && end < repeatMeasures.length).sort((a, b) => a - b),
     phraseBreaks,
     repeatMeasures,
