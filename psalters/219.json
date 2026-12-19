@@ -86,7 +86,7 @@
         "soprano": "E4 A2 c2 | \"^Harmony\" E3 E F2 A2 | A4 B4 | A6 |]",
         "alto": "x4 x2 x2 | x3 x x2 D2 | E4 E4 | E6 |]",
         "tenor": "[E-A,-E,]8 | ([EA,-E,]4 [FA,]2) A,2 | C4 D4 | C6 |]",
-        "bass": "(C,8 | C,4) D,2 F,2 | E,4 E,4 | A,,6 |]"
+        "bass": "C,8- | C,4 D,2 F,2 | E,4 E,4 | A,,6 |]"
       },
       "underlay": "We shall be saved when shines Thy face once more.",
       "additionalUnderlay": [

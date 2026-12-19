@@ -7,6 +7,7 @@
   "meter": "3/4",
   "key": "D",
   "bpm": 68,
+  "fermataMultiplier": 1,
   "printPage": 122,
   "scanLeaf": 127,
   "stanzasInScore": 4,
@@ -52,8 +53,8 @@
     },
     {
       "notes": {
-        "soprano": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
-        "alto": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
+        "soprano": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
+        "alto": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3ED E | (F2 D2) |",
         "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | A,2 F,2 |",
         "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,F, G, | A,2 F,2 |"
       },
@@ -66,8 +67,8 @@
     },
     {
       "notes": {
-        "soprano": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3EG F | D4 |",
-        "alto": "D3/2 D1/2 | (E2 (3:2:3E)^D E (3:2:3EG F | D4 |",
+        "soprano": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3EG F | D4 |",
+        "alto": "D3/2 D1/2 | E2- (3:2:3E)^D E (3:2:3EG F | D4 |",
         "tenor": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,B, A, | F,4 |",
         "bass": "F,3/2 F,1/2 | G,2- (3:2:3G,F, G, (3:2:3G,B, A, | F,4 |"
       },
@@ -96,7 +97,7 @@
       "notes": {
         "soprano": "d3/2 B1/2 | A3 F E3/2 F1/2 | !fermata!G4 |",
         "alto": "F3/2 G1/2 | F3 D C3/2 D1/2 | E4 |",
-        "tenor": "A,3/2 B,1/2 | D3 A, A,3/2 D1/2 | !invertedfermata!C4 |",
+        "tenor": "A,3/2 B,1/2 | D3 A, A,3/2 D1/2 | !fermata!C4 |",
         "bass": "D,3/2 D,1/2 | D,3 D, A,,3/2 A,,1/2 | A,,4 |"
       },
       "underlay": "Cleanse, O cleanse me from my sin.",
