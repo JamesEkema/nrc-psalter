@@ -128,7 +128,6 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
   background-position: right 13px center, right 8px center; background-size: 5px 5px; background-repeat: no-repeat;
 }
-.playback-options { display: flex; flex-wrap: wrap; column-gap: 16px; }
 .playback-progress { display: flex; align-items: center; gap: 10px; }
 .playback-progress label { flex: 1; min-width: 0; }
 .verse-count { font-size: .78rem; white-space: nowrap; }

@@ -38,6 +38,13 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
       </button>
     </header>
+    <section class="settings-section" aria-labelledby="playback-settings-title">
+      <h3 id="playback-settings-title">Playback</h3>
+      <label class="playback-toggle">
+        <input type="checkbox" [checked]="lastLineIntro()" (change)="changeLastLineIntro($event)">
+        Play last line as intro
+      </label>
+    </section>
     <section class="settings-section" aria-labelledby="experiments-title">
       <h3 id="experiments-title">A/B testing</h3>
       <label class="experiment-control">

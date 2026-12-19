@@ -53,6 +53,7 @@ export class AppComponent {
   readonly scoreExpanded = signal(false);
   readonly horizontalScore = signal(this.storage.horizontalScore);
   readonly scoreHighlight = signal(this.storage.scoreHighlight);
+  readonly lastLineIntro = signal(this.storage.lastLineIntro);
   readonly wrappedFollowPosition = signal(this.storage.wrappedFollowPosition);
   readonly compact = computed(() => this.narrowLayout() || this.scoreExpanded());
   private scrollBeforeExpand = 0;
@@ -128,6 +129,12 @@ export class AppComponent {
     controller.addEventListener('controllerchange', checkOffline);
     inject(DestroyRef).onDestroy(() => controller.removeEventListener('controllerchange', checkOffline));
     void controller.ready.then(checkOffline);
+  }
+
+  changeLastLineIntro(event: Event): void {
+    const enabled = (event.target as HTMLInputElement).checked;
+    this.lastLineIntro.set(enabled);
+    this.storage.lastLineIntro = enabled;
   }
 
   changeScoreLayout(event: Event): void {

@@ -209,16 +209,10 @@
 </ng-template>
 
 <ng-template #followToggle>
-  <div class="playback-options">
-    <label class="follow-toggle">
-      <input type="checkbox" [checked]="followPlayback()" (change)="changeFollowPlayback($event)">
-      Follow playback
-    </label>
-    <label class="follow-toggle">
-      <input type="checkbox" [checked]="lastLineIntro()" (change)="changeLastLineIntro($event)">
-      Play last line as intro
-    </label>
-  </div>
+  <label class="playback-toggle">
+    <input type="checkbox" [checked]="followPlayback()" (change)="changeFollowPlayback($event)">
+    Follow playback
+  </label>
 </ng-template>
 
 <ng-template #followReturn>

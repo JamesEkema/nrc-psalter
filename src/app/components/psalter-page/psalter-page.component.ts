@@ -74,7 +74,6 @@ export class PsalterPageComponent {
   readonly wrappedFollowPosition = input<WrappedFollowPosition>('center');
   readonly expandRequested = output<void>();
   readonly followPlayback = signal(this.storage.followPlayback);
-  readonly lastLineIntro = signal(this.storage.lastLineIntro);
   readonly followSuspended = signal(false);
   readonly activeStanza = computed(() =>
     this.followPlayback() && (this.audio.playing() || this.audio.paused()) ? this.audio.verseNumber() : 0);
@@ -299,12 +298,6 @@ export class PsalterPageComponent {
     this.followPlayback.set(enabled);
     this.storage.followPlayback = enabled;
     this.followSuspended.set(false);
-  }
-
-  changeLastLineIntro(event: Event): void {
-    const enabled = (event.target as HTMLInputElement).checked;
-    this.lastLineIntro.set(enabled);
-    this.storage.lastLineIntro = enabled;
   }
 
   backToPlaying(): void {

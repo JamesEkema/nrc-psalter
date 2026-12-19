@@ -167,7 +167,7 @@ app-psalter-page.expanded-reader.compact-reader {
     border-radius: 0;
   }
 }
-.follow-toggle {
+.playback-toggle {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -176,7 +176,7 @@ app-psalter-page.expanded-reader.compact-reader {
   color: var(--accent);
   font-weight: 650;
 }
-.follow-toggle input { accent-color: var(--accent); }
+.playback-toggle input { accent-color: var(--accent); }
 .follow-return {
   display: block;
   margin: 5px auto;
