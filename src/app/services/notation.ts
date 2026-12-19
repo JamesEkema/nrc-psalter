@@ -56,6 +56,50 @@ function fermataTimeline(tune: TuneObject, multiplier: number): (time: number) =
   };
 }
 
+function writtenGraceDurations(tune: TuneObject): ReadonlyMap<number, readonly number[]> {
+  const durations = new Map<number, readonly number[]>();
+  for (const line of tune.lines) {
+    for (const staff of line.staff ?? []) {
+      for (const voice of staff.voices ?? []) {
+        for (const item of voice) {
+          if (item.el_type !== 'note') continue;
+          const graces: readonly { duration: number }[] | undefined = item['gracenotes'];
+          if (graces?.length) durations.set(item.startChar, graces.map(grace => grace.duration));
+        }
+      }
+    }
+  }
+  return durations;
+}
+
+function applyGraceTiming<T extends AudioTrackNoteItem>(notes: T[], written: ReadonlyMap<number, readonly number[]>): T[] {
+  for (const [index, principal] of notes.entries()) {
+    const durations = written.get(principal.startChar);
+    if (!durations || index < durations.length) continue;
+    const first = index - durations.length;
+    const graces = notes.slice(first, index);
+    if (!graces.every(note => 'style' in note && note.style === 'grace')) continue;
+
+    // abcjs reserves half of the principal note for graces, regardless of
+    // their written values. Recover any unused time for the principal note.
+    const available = principal.start - graces[0].start;
+    const total = durations.reduce((sum, duration) => sum + duration, 0);
+    if (total >= available) continue;
+    let start = graces[0].start;
+    for (const [offset, duration] of durations.entries()) {
+      notes[first + offset] = { ...graces[offset], start, duration };
+      start += duration;
+    }
+    const recovered = principal.start - start;
+    for (let next = index; next < notes.length; next++) {
+      const note = notes[next];
+      if (note.startChar !== principal.startChar || note.start !== principal.start) break;
+      notes[next] = { ...note, start, duration: note.duration + recovered };
+    }
+  }
+  return notes;
+}
+
 export function readVerse(
   psalter: Psalter, semitones: number, enabled: ReadonlySet<Voice>,
 ): VerseMusic {
@@ -102,10 +146,12 @@ export function readVerse(
     }
     introStart = Math.min(introStart, lastStart);
   }
-  const notes = voices.flatMap((voice, index) =>
-    enabled.has(voice) ? (audio.tracks[index] ?? [])
-      .filter(event => event.cmd === 'note').map(note => ({ ...note, voice })) : [],
-  );
+  const graceDurations = writtenGraceDurations(original);
+  const notes = voices.flatMap((voice, index) => {
+    if (!enabled.has(voice)) return [];
+    const track = (audio.tracks[index] ?? []).filter(event => event.cmd === 'note').map(note => ({ ...note, voice }));
+    return graceDurations.size ? applyGraceTiming(track, graceDurations) : track;
+  });
   const repeatMeasures: boolean[] = [];
   const phraseBreaks: number[] = [];
   for (const phrase of psalter.phrases) {

@@ -40,8 +40,8 @@
     },
     {
       "notes": {
-        "soprano": "e2 | (e2 d2) c2 | (B2 A2) G2 | (A2 {/G}F2) E2 | B6 |",
-        "alto": "G2 | (G2 F2) F2 | (G2 D2) E2 | (F2 {/E}D2) E2 | D6 |",
+        "soprano": "e2 | (e2 d2) c2 | (B2 A2) G2 | (A2 {/G/2}F2) E2 | B6 |",
+        "alto": "G2 | (G2 F2) F2 | (G2 D2) E2 | (F2 {/E/2}D2) E2 | D6 |",
         "tenor": "B,2 | B,4 D2 | (E2 B,2) B,2 | B,4 =A,2 | B,6 |",
         "bass": "E,2 | B,4 A,2 | (G,2 F,2) E,2 | D,4 C,2 | B,,6 |"
       },
