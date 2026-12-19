@@ -1,4 +1,4 @@
-import { AbcVisualParams, KeySignature, TuneObject, VoiceItem, tuneMetrics } from 'abcjs';
+import { AbcVisualParams, KeySignature, StemDirection, TuneObject, VoiceItem, VoiceItemNote, tuneMetrics } from 'abcjs';
 import type { VerseMusic } from '../../services/notation';
 import { Voice, voices } from '../../services/psalter.service';
 
@@ -56,6 +56,65 @@ function muteUnisonEngraving(voice: readonly VoiceItem[], end: number): VoiceIte
     result.push(item);
   }
   return result;
+}
+
+export function engraveSharedHarmonyStems(tune: TuneObject, enabled: ReadonlySet<Voice>): void {
+  for (const line of tune.lines) {
+    line.staff?.forEach((staff, index) => {
+      const [upper, lower] = staff.voices ?? [];
+      if (!upper || !lower || !enabled.has(voices[index * 2]) || !enabled.has(voices[index * 2 + 1])) return;
+
+      const upperBars = notesByBar(upper);
+      const lowerBars = notesByBar(lower);
+      if (upperBars.length !== lowerBars.length) return;
+
+      const partners = new Map<VoiceItemNote, VoiceItemNote>();
+      const hidden = new Set<VoiceItemNote>();
+      for (const [bar, notes] of upperBars.entries()) {
+        const otherNotes = lowerBars[bar];
+        for (const [position, note] of notes.entries()) {
+          const other = otherNotes[position];
+          // Match from the barline until the two parts diverge rhythmically.
+          if (!other || note.duration !== other.duration || note['startTriplet'] || other['startTriplet']) break;
+          if (!canShareStem(note) || !canShareStem(other) || other['decoration']?.length) continue;
+          partners.set(note, other);
+          hidden.add(other);
+        }
+      }
+      if (!partners.size) return;
+
+      let direction: StemDirection = 'up';
+      staff.voices = [upper.flatMap<VoiceItem>(item => {
+        if (item.el_type === 'stem') direction = item.direction;
+        if (item.el_type !== 'note') return [item];
+        const partner = partners.get(item);
+        if (!partner) return [item];
+        const first = item.pitches![0];
+        const second = partner.pitches![0];
+        const pitches = first.name === second.name ? [first] : [first, second];
+        return [{ el_type: 'stem', direction: 'auto' }, { ...item, pitches }, { el_type: 'stem', direction }];
+      }), lower.map(item => item.el_type === 'note' && hidden.has(item) ? {
+        el_type: 'note', duration: item.duration, startChar: item.startChar, endChar: item.endChar,
+        rest: { type: 'invisible' },
+      } : item)];
+    });
+  }
+}
+
+function notesByBar(voice: readonly VoiceItem[]): VoiceItemNote[][] {
+  const bars: VoiceItemNote[][] = [[]];
+  for (const item of voice) {
+    if (item.el_type === 'note') bars[bars.length - 1].push(item);
+    if (item.el_type === 'bar') bars.push([]);
+  }
+  return bars;
+}
+
+function canShareStem(note: VoiceItemNote): boolean {
+  if (note.pitches?.length !== 1 || note['gracenotes']?.length || note['startBeam'] || note['endBeam']
+    || note['startSlur'] || note['endSlur']) return false;
+  const [pitch] = note.pitches;
+  return !pitch.startTie && !pitch.endTie && !pitch.startSlur && !pitch.endSlur;
 }
 
 export function prepareInlineKeySignatures(tune: TuneObject): void {

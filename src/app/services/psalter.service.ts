@@ -42,6 +42,7 @@ export interface Psalter extends Selection {
   readonly scanLeaf: number;
   readonly stanzasInScore: number;
   readonly openingUnisonPhrases?: number;
+  readonly sharedHarmonyStems?: boolean;
   readonly printSystemBreaks?: readonly number[];
   readonly verses: readonly string[];
   readonly phrases: readonly Phrase[];
