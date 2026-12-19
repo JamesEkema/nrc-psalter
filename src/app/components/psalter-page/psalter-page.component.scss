@@ -62,6 +62,10 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
 .horizontal-score-previews:not(:empty) { padding-top: 8px; }
 .horizontal-score-previews ::ng-deep .horizontal-preview-row { min-width: 0; overflow: clip; }
 .horizontal-score-previews .notation ::ng-deep svg { display: block; }
+.notation ::ng-deep path[data-name='stem'] {
+  stroke: #292c25;
+  stroke-width: .5;
+}
 .notation ::ng-deep .is-playing .abcjs-notehead {
   fill: #2458b8;
   stroke: #2458b8;

@@ -121,10 +121,10 @@
     },
     {
       "notes": {
-        "soprano": "C C C F2 G | A2 F G2 F | (F6 | F3-) F2 |]",
+        "soprano": "C C C F2 G | A2 F G2 F | F6- | F3- F2 |]",
         "alto": "A, A, A, C2 F | F2 C C2 C | C3 C_E D | C3- C2 |]",
         "tenor": "F, F, F, A,2 B, | C2 A, B,2 A, | A,3 A,C B, | A,3- A,2 |]",
-        "bass": "C, C, C, C,2 C, | C,2 C, C,2 C, | (F,6 | F,3-) F,2 |]"
+        "bass": "C, C, C, C,2 C, | C,2 C, C,2 C, | F,6- | F,3- F,2 |]"
       },
       "underlay": "It is my med- i- ta- tion all the day, all~the~day. _"
     }

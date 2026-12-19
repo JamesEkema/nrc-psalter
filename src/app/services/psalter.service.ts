@@ -36,6 +36,8 @@ export interface Psalter extends Selection {
   readonly meter: string;
   readonly key: string;
   readonly bpm: number;
+  /** 1 plays the written duration while retaining the printed fermata. Defaults to 2. */
+  readonly fermataMultiplier?: number;
   readonly printPage: number;
   readonly scanLeaf: number;
   readonly stanzasInScore: number;

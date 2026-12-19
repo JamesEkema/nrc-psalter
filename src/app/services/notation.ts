@@ -28,7 +28,7 @@ export function transpositionOptions(key: string): readonly { shift: number; lab
   });
 }
 
-function fermataTimeline(tune: TuneObject): (time: number) => number {
+function fermataTimeline(tune: TuneObject, multiplier: number): (time: number) => number {
   const holds = new Map<number, number>();
   for (const voice of synth.sequence(tune, {})) {
     let time = 0;
@@ -51,7 +51,7 @@ function fermataTimeline(tune: TuneObject): (time: number) => number {
       extra += Math.max(0, Math.min(time, end) - Math.max(start, previousEnd));
       previousEnd = end;
     }
-    return time + extra;
+    return time + extra * (multiplier - 1);
   };
 }
 
@@ -81,7 +81,10 @@ export function readVerse(
   // Rewriting the ABC can lose an accidental cancellation inside a measure.
   const display = semitones === 0 ? original : parseOnly(abc, { visualTranspose: semitones })[0];
   const audio = original.setUpAudio({ midiTranspose: semitones });
-  const stretch = /!(?:inverted)?fermata!/.test(abc) ? fermataTimeline(original) : undefined;
+  const fermataMultiplier = psalter.fermataMultiplier ?? 2;
+  const stretch = fermataMultiplier !== 1 && /!(?:inverted)?fermata!/.test(abc)
+    ? fermataTimeline(original, fermataMultiplier)
+    : undefined;
   const lastLine = abc.length - (phrases.at(-1)?.length ?? 0) - 1;
   let introStart = Infinity;
   for (const track of audio.tracks) {
