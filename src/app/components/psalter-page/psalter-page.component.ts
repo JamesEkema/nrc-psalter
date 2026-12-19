@@ -10,6 +10,7 @@ import {
 } from './score-layout';
 import { alignHorizontalLyrics, alignScoreLyrics } from './score-lyrics';
 import { observeScorePinch } from './score-pinch';
+import { HorizontalScore } from './horizontal-score';
 
 interface ScoreAnchor {
   readonly note: number;
@@ -110,8 +111,11 @@ export class PsalterPageComponent {
   private readonly expandedHeader = viewChild<ElementRef<HTMLElement>>('expandedHeader');
   private readonly score = viewChild<ElementRef<HTMLDivElement>>('score');
   private readonly scoreViewport = viewChild<ElementRef<HTMLDivElement>>('scoreViewport');
+  private readonly scoreStack = viewChild<ElementRef<HTMLDivElement>>('scoreStack');
+  private readonly scorePreviews = viewChild<ElementRef<HTMLDivElement>>('scorePreviews');
   private readonly scoreFrame = viewChild<ElementRef<HTMLDivElement>>('scoreFrame');
   private readonly scoreCursor = viewChild<ElementRef<HTMLSpanElement>>('scoreCursor');
+  private horizontalStrip?: HorizontalScore;
   private readonly drawnNotes = new Map<number, SVGElement>();
   private scorePassages: readonly ScorePassage[] = [];
   private scoreOnsets: readonly ScoreOnset[] = [];
@@ -222,6 +226,7 @@ export class PsalterPageComponent {
         if (note && notehead) onsets.push({ notehead, system, measure: scoreMeasureIndex(note), start });
       }
       this.scoreOnsets = onsets;
+      if (horizontal) this.horizontalStrip?.setEngraving(onsets);
       this.scorePassages = passages.map(({ system, start }, index) => ({
         system,
         start,
@@ -240,6 +245,24 @@ export class PsalterPageComponent {
           this.scrollReaderBy(bounds.top - anchor.y);
         });
       }
+    });
+
+    effect(onCleanup => {
+      const viewport = this.scoreViewport()?.nativeElement;
+      const frame = this.scoreFrame()?.nativeElement;
+      const previews = this.scorePreviews()?.nativeElement;
+      const cursor = this.scoreCursor()?.nativeElement;
+      if (!viewport || !frame || !previews || !cursor) return;
+
+      const strip = new HorizontalScore(viewport, frame, previews, cursor,
+        this.readerToolbar()?.nativeElement, this.expandedHeader()?.nativeElement,
+        () => this.followCurrentPosition());
+      this.horizontalStrip = strip;
+      strip.setEngraving(this.scoreOnsets);
+      onCleanup(() => {
+        this.horizontalStrip = undefined;
+        strip.destroy();
+      });
     });
 
     effect(onCleanup => {
@@ -289,6 +312,7 @@ export class PsalterPageComponent {
       const playhead = playbackActive && mode !== 'notes' ? this.scorePlayhead(position) : undefined;
       this.drawScoreCursor(mode, playhead);
       this.followCurrentPosition(false, playhead);
+      this.horizontalStrip?.syncHighlights(active);
       if (!playbackActive) this.followSuspended.set(false);
     });
   }
@@ -377,7 +401,7 @@ export class PsalterPageComponent {
     }
 
     const note = score && !horizontal ? this.playingNote : undefined;
-    const target = horizontal ? this.scoreViewport()?.nativeElement : score ? note?.closest('.abcjs-staff-wrapper') :
+    const target = horizontal ? this.scoreStack()?.nativeElement : score ? note?.closest('.abcjs-staff-wrapper') :
       this.readerBody()?.nativeElement.querySelector(`[data-stanza="${verse}"]`);
     if (!target) return;
 
@@ -449,20 +473,7 @@ export class PsalterPageComponent {
   }
 
   private followHorizontalScore(force: boolean, playhead?: ScorePlayhead): void {
-    const viewport = this.scoreViewport()?.nativeElement;
-    if (!viewport || !viewport.clientWidth || !playhead) return;
-    const x = playhead.x - viewport.getBoundingClientRect().left;
-    const middle = viewport.clientWidth / 2;
-
-    if (this.reducedMotion.matches) {
-      if (force || x < 12 || x > viewport.clientWidth - 12) {
-        viewport.scrollLeft += x - middle;
-      }
-      return;
-    }
-
-    const distance = x - middle;
-    if (Math.abs(distance) >= 1) viewport.scrollLeft += distance;
+    if (playhead) this.horizontalStrip?.follow(this.audio.position(), playhead.x, force, this.reducedMotion.matches);
   }
 
   private followScore(top: number, bottom: number): void {
@@ -544,7 +555,7 @@ export class PsalterPageComponent {
   beginSwipe(event: PointerEvent): void {
     const target = event.target;
     this.swipeStart = this.compact() && event.pointerType === 'touch' && event.isPrimary &&
-      !(target instanceof Element && target.closest('a, button, input, select, .horizontal-notation'))
+      !(target instanceof Element && target.closest('a, button, input, select, .horizontal-score-stack'))
       ? event
       : undefined;
   }

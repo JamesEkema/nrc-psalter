@@ -58,6 +58,10 @@ article { background: var(--paper); border: 1px solid var(--line); border-radius
   width: min(var(--strip-width), calc(var(--strip-ratio) * max(120px, 100svh - 154px)));
   height: auto;
 }
+.horizontal-score-previews { display: grid; gap: 8px; }
+.horizontal-score-previews:not(:empty) { padding-top: 8px; }
+.horizontal-score-previews ::ng-deep .horizontal-preview-row { min-width: 0; overflow: clip; }
+.horizontal-score-previews .notation ::ng-deep svg { display: block; }
 .notation ::ng-deep .is-playing .abcjs-notehead {
   fill: #2458b8;
   stroke: #2458b8;

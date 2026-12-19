@@ -81,17 +81,20 @@
           </div>
         }
         @if (enabledVoices().size) {
-          <div class="notation-viewport" [class.horizontal-notation]="horizontalScore()" #scoreViewport tabindex="0" role="group"
-            [attr.aria-label]="horizontalScore() ? 'Continuous music notation. Scroll sideways. Pinch to zoom, or use plus, minus, and zero to reset.' :
-              'Music notation. Pinch to zoom, or use plus, minus, and zero to reset.'"
-            (keydown)="zoomWithKeyboard($event)">
-            <div class="notation-frame" #scoreFrame [style.width.%]="horizontalScore() ? null : scoreWidth()">
-              <div class="notation" #score></div>
-              @if (scoreHighlight() !== 'notes') {
+          <div #scoreStack [class.horizontal-score-stack]="horizontalScore()">
+            <div class="notation-viewport" [class.horizontal-notation]="horizontalScore()" #scoreViewport tabindex="0" role="group"
+              [attr.aria-label]="horizontalScore() ? 'Continuous music notation. Scroll sideways. Pinch to zoom, or use plus, minus, and zero to reset.' :
+                'Music notation. Pinch to zoom, or use plus, minus, and zero to reset.'"
+              (keydown)="zoomWithKeyboard($event)">
+              <div class="notation-frame" #scoreFrame [style.width.%]="horizontalScore() ? null : scoreWidth()">
+                <div class="notation" #score></div>
                 <span #scoreCursor class="score-cursor" [class.measure-highlight]="scoreHighlight() === 'measure'"
                   aria-hidden="true" hidden></span>
-              }
+              </div>
             </div>
+            @if (horizontalScore()) {
+              <div #scorePreviews class="horizontal-score-previews" aria-hidden="true" inert></div>
+            }
           </div>
         } @else {
           <p class="voice-parts-empty" role="status">Turn on a voice part to show the score and play it.</p>
